@@ -1,0 +1,136 @@
+{
+  "utc": "2026-11-30T18:31:17.134877+00:00",
+  "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+  "cpu_state_rva": "0x45070c0",
+  "cycles_offset": 92,
+  "candidates": [
+    {
+      "function_rva": "0x74710",
+      "end_rva": "0x7477f",
+      "cpuid_flag_rva": "0x4506d94",
+      "rip_references": [
+        {
+          "instruction": "0x74714",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x3f1b8a5]",
+          "target_rva": "0x3f8ffc0",
+          "static_qword": "0x144506d94"
+        },
+        {
+          "instruction": "0x74721",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x3f29a88]",
+          "target_rva": "0x3f9e1b0",
+          "static_qword": "0x1445070c0"
+        },
+        {
+          "instruction": "0x74745",
+          "mnemonic": "mov",
+          "operands": "rdx, qword ptr [rip + 0x3f2af94]",
+          "target_rva": "0x3f9f6e0",
+          "static_qword": "0x144507284"
+        },
+        {
+          "instruction": "0x74760",
+          "mnemonic": "mov",
+          "operands": "rdx, qword ptr [rip + 0x3f29a49]",
+          "target_rva": "0x3f9e1b0",
+          "static_qword": "0x1445070c0"
+        },
+        {
+          "instruction": "0x74770",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x3f29a39]",
+          "target_rva": "0x3f9e1b0",
+          "static_qword": "0x1445070c0"
+        }
+      ],
+      "instructions": [
+        "00074710 sub rsp, 0x28",
+        "00074714 mov rax, qword ptr [rip + 0x3f1b8a5]",
+        "0007471b mov eax, dword ptr [rax]",
+        "0007471d test eax, eax",
+        "0007471f jne 0x74740",
+        "00074721 mov rax, qword ptr [rip + 0x3f29a88]",
+        "00074728 mov edx, dword ptr [rax + 0x48]",
+        "0007472b mov dword ptr [rax + 0x44], edx",
+        "0007472e call 0x12ec80",
+        "00074733 mov eax, 1",
+        "00074738 add rsp, 0x28",
+        "0007473c ret ",
+        "0007473d nop dword ptr [rax]",
+        "00074740 call 0x2580",
+        "00074745 mov rdx, qword ptr [rip + 0x3f2af94]",
+        "0007474c mov eax, dword ptr [rdx]",
+        "0007474e test eax, eax",
+        "00074750 jle 0x74770",
+        "00074752 sub eax, 9",
+        "00074755 mov dword ptr [rdx], eax",
+        "00074757 js 0x74760",
+        "00074759 xor eax, eax",
+        "0007475b add rsp, 0x28",
+        "0007475f ret ",
+        "00074760 mov rdx, qword ptr [rip + 0x3f29a49]",
+        "00074767 add dword ptr [rdx + 0x5c], eax",
+        "0007476a xor eax, eax",
+        "0007476c jmp 0x7475b",
+        "0007476e nop ",
+        "00074770 mov rax, qword ptr [rip + 0x3f29a39]",
+        "00074777 sub dword ptr [rax + 0x5c], 9",
+        "0007477b xor eax, eax",
+        "0007477d jmp 0x7475b"
+      ]
+    },
+    {
+      "function_rva": "0x15a5e0",
+      "end_rva": "0x15a627",
+      "cpuid_flag_rva": "0x4506d94",
+      "rip_references": [
+        {
+          "instruction": "0x15a5e4",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x3e359d5]",
+          "target_rva": "0x3f8ffc0",
+          "static_qword": "0x144506d94"
+        },
+        {
+          "instruction": "0x15a5f1",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x3e43bb8]",
+          "target_rva": "0x3f9e1b0",
+          "static_qword": "0x1445070c0"
+        },
+        {
+          "instruction": "0x15a615",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x3e43b94]",
+          "target_rva": "0x3f9e1b0",
+          "static_qword": "0x1445070c0"
+        }
+      ],
+      "instructions": [
+        "0015a5e0 sub rsp, 0x28",
+        "0015a5e4 mov rax, qword ptr [rip + 0x3e359d5]",
+        "0015a5eb mov eax, dword ptr [rax]",
+        "0015a5ed test eax, eax",
+        "0015a5ef jne 0x15a610",
+        "0015a5f1 mov rax, qword ptr [rip + 0x3e43bb8]",
+        "0015a5f8 mov edx, dword ptr [rax + 0x48]",
+        "0015a5fb mov dword ptr [rax + 0x44], edx",
+        "0015a5fe call 0x12ec80",
+        "0015a603 mov eax, 1",
+        "0015a608 add rsp, 0x28",
+        "0015a60c ret ",
+        "0015a60d nop dword ptr [rax]",
+        "0015a610 call 0x2580",
+        "0015a615 mov rax, qword ptr [rip + 0x3e43b94]",
+        "0015a61c sub dword ptr [rax + 0x5c], 9",
+        "0015a620 xor eax, eax",
+        "0015a622 add rsp, 0x28",
+        "0015a626 ret "
+      ]
+    }
+  ],
+  "source": "https://github.com/86Box/86Box/blob/v6.0/src/cpu/x86_ops_misc.h#L1048-L1058",
+  "read_only": true
+}

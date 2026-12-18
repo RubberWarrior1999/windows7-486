@@ -1,0 +1,401 @@
+{
+  "phase0_exception": {
+    "pointers": "0x8a9614e0",
+    "record": "0x8a9619fc",
+    "context": "0x8a9615e0",
+    "exception": {
+      "code": "0xc000001d",
+      "flags": "0x0",
+      "nested": "0x0",
+      "address": "0x8a8110f4",
+      "parameter_count": "0x0"
+    },
+    "registers": {
+      "Eax": "0x0",
+      "Ebx": "0x1",
+      "Ecx": "0x10",
+      "Edx": "0x0",
+      "Esi": "0x89835a38",
+      "Edi": "0x0",
+      "Ebp": "0x8a961af0",
+      "Esp": "0x8a961ac4",
+      "Eip": "0x8a8110f4",
+      "EFlags": "0x246",
+      "SegCs": "0x8",
+      "SegDs": "0x23"
+    },
+    "module": {
+      "name": "halacpi.dll",
+      "base": "0x8a800000",
+      "rva": "0x110f4",
+      "nearest_symbols": [
+        [
+          12,
+          "WRMSR"
+        ],
+        [
+          16,
+          "RDMSR"
+        ],
+        [
+          40,
+          "WRITE_PORT_BUFFER_ULONG"
+        ]
+      ],
+      "nearest_labels": []
+    },
+    "code_bytes": "0f30c20c00ccccccccccccccccccccccfbf4c3cccccccccc0fb65c240883eb30ff249d382e808ab00be6a0eb00e4a0a8",
+    "instructions": [
+      {
+        "address": "0x8a8110f4",
+        "asm": "wrmsr "
+      },
+      {
+        "address": "0x8a8110f6",
+        "asm": "ret 0xc"
+      },
+      {
+        "address": "0x8a8110f9",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a8110fa",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a8110fb",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a8110fc",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a8110fd",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a8110fe",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a8110ff",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811100",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811101",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811102",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811103",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811104",
+        "asm": "sti "
+      },
+      {
+        "address": "0x8a811105",
+        "asm": "hlt "
+      },
+      {
+        "address": "0x8a811106",
+        "asm": "ret "
+      },
+      {
+        "address": "0x8a811107",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811108",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a811109",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a81110a",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a81110b",
+        "asm": "int3 "
+      },
+      {
+        "address": "0x8a81110c",
+        "asm": "movzx ebx, byte ptr [esp + 8]"
+      },
+      {
+        "address": "0x8a811111",
+        "asm": "sub ebx, 0x30"
+      },
+      {
+        "address": "0x8a811114",
+        "asm": "jmp dword ptr [ebx*4 - 0x757fd1c8]"
+      },
+      {
+        "address": "0x8a81111b",
+        "asm": "mov al, 0xb"
+      },
+      {
+        "address": "0x8a81111d",
+        "asm": "out 0xa0, al"
+      },
+      {
+        "address": "0x8a81111f",
+        "asm": "jmp 0x8a811121"
+      },
+      {
+        "address": "0x8a811121",
+        "asm": "in al, 0xa0"
+      }
+    ],
+    "stack_dwords": [
+      "0x8a80a40a",
+      "0x10",
+      "0x0",
+      "0x0",
+      "0x8a822fc4",
+      "0x89835a38",
+      "0x8be31648",
+      "0x0",
+      "0x1",
+      "0x8a961af0",
+      "0x8a823318",
+      "0x8a961ca4",
+      "0x8abd72f9",
+      "0x0",
+      "0x89835a38",
+      "0x8a96e340",
+      "0x0",
+      "0x8a964d20",
+      "0x0",
+      "0x89835a38",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "frame_chain": [
+      {
+        "frame": "0x8a961af0",
+        "return": "0x8abd72f9",
+        "arguments": [
+          "0x0",
+          "0x89835a38",
+          "0x8a96e340",
+          "0x0"
+        ]
+      },
+      {
+        "frame": "0x8a961ca4",
+        "return": "0x8ab52a1c",
+        "arguments": [
+          "0x31d6fb42",
+          "0x8a5aac00",
+          "0x8abb5964",
+          "0x8a96e340"
+        ]
+      },
+      {
+        "frame": "0x8a961d0c",
+        "return": "0x8a958801",
+        "arguments": [
+          "0x8a96e600",
+          "0x8a96e340",
+          "0x8a962000",
+          "0x8a964d20"
+        ]
+      }
+    ],
+    "mapping": "early loader KSEG0 direct mapping"
+  },
+  "described_frames": [
+    {
+      "frame": "0x8a961af0",
+      "return": "0x8abd72f9",
+      "arguments": [
+        "0x0",
+        "0x89835a38",
+        "0x8a96e340",
+        "0x0"
+      ],
+      "module": "ntoskrnl.exe",
+      "rva": "0x3952f9",
+      "symbols": [
+        [
+          260,
+          "InitBootProcessor"
+        ],
+        [
+          324,
+          "MX_INITIAL_FREE_DESCRIPTOR"
+        ]
+      ],
+      "labels": [],
+      "return_bytes": "ffe86713ddffe8ca29ffff57ff3590109a8aff157031848a84c0751d6a5ce8e7d0d3ffcc33c050ff",
+      "disassembly": []
+    },
+    {
+      "frame": "0x8a961ca4",
+      "return": "0x8ab52a1c",
+      "arguments": [
+        "0x31d6fb42",
+        "0x8a5aac00",
+        "0x8abb5964",
+        "0x8a96e340"
+      ],
+      "module": "ntoskrnl.exe",
+      "rva": "0x310a1c",
+      "symbols": [
+        [
+          1761,
+          "KiInitializeKernel"
+        ],
+        [
+          1830,
+          "PfTAccessTracingInitialize"
+        ]
+      ],
+      "labels": [],
+      "return_bytes": "04897308897b0c8975fc807d180075118b4dc8e8d9470800c745fcfeffffffeb38e832010000566a",
+      "disassembly": [
+        [
+          "0x8ab52a04",
+          "add al, 0x89"
+        ],
+        [
+          "0x8ab52a06",
+          "jae 0x8ab52a10"
+        ],
+        [
+          "0x8ab52a08",
+          "mov dword ptr [ebx + 0xc], edi"
+        ],
+        [
+          "0x8ab52a0b",
+          "mov dword ptr [ebp - 4], esi"
+        ],
+        [
+          "0x8ab52a0e",
+          "cmp byte ptr [ebp + 0x18], 0"
+        ],
+        [
+          "0x8ab52a12",
+          "jne 0x8ab52a25"
+        ],
+        [
+          "0x8ab52a14",
+          "mov ecx, dword ptr [ebp - 0x38]"
+        ],
+        [
+          "0x8ab52a17",
+          "call 0x8abd71f5"
+        ],
+        [
+          "0x8ab52a1c",
+          "mov dword ptr [ebp - 4], 0xfffffffe"
+        ],
+        [
+          "0x8ab52a23",
+          "jmp 0x8ab52a5d"
+        ],
+        [
+          "0x8ab52a25",
+          "call 0x8ab52b5c"
+        ],
+        [
+          "0x8ab52a2a",
+          "push esi"
+        ]
+      ]
+    },
+    {
+      "frame": "0x8a961d0c",
+      "return": "0x8a958801",
+      "arguments": [
+        "0x8a96e600",
+        "0x8a96e340",
+        "0x8a962000",
+        "0x8a964d20"
+      ],
+      "module": "ntoskrnl.exe",
+      "rva": "0x116801",
+      "symbols": [
+        [
+          809,
+          "KiSystemStartup"
+        ],
+        [
+          857,
+          "CPUID"
+        ]
+      ],
+      "labels": [],
+      "return_bytes": "f4279a8a5064ff352000000052536800e6968ae83a9b1f0064803d51000000007505e86e442700fb",
+      "disassembly": [
+        [
+          "0x8a9587e9",
+          "hlt "
+        ],
+        [
+          "0x8a9587ea",
+          "daa "
+        ],
+        [
+          "0x8a9587eb",
+          "lcall 0x2035, 0xff64508a"
+        ],
+        [
+          "0x8a9587f2",
+          "add byte ptr [eax], al"
+        ],
+        [
+          "0x8a9587f4",
+          "add byte ptr [edx + 0x53], dl"
+        ],
+        [
+          "0x8a9587f7",
+          "push 0x8a96e600"
+        ],
+        [
+          "0x8a9587fc",
+          "call 0x8ab5233b"
+        ],
+        [
+          "0x8a958801",
+          "cmp byte ptr fs:[0x51], 0"
+        ],
+        [
+          "0x8a958809",
+          "jne 0x8a958810"
+        ],
+        [
+          "0x8a95880b",
+          "call 0x8abccc7e"
+        ],
+        [
+          "0x8a958810",
+          "sti "
+        ]
+      ]
+    }
+  ]
+}

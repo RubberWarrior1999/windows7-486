@@ -1,0 +1,5649 @@
+{
+  "generated_utc": "2026-11-30T20:27:17.497876+00:00",
+  "source_sha256": "0655202d1c6ee05afb6ad113cb415ab8fa4a63b3a5c12931f4bb8a51a4a5ed61",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/dxgmms1.pdb/194FC7A94A1E4CA9846AC3B0FBE3A7001/dxgmms1.pdb",
+  "pdb_guid": "194fc7a9-4a1e-4ca9-846a-c3b0fbe3a700",
+  "pdb_age": 1,
+  "pdb_sha256": "e07377a25b502392a34ff8805e1e0b8ccf9bd7006ab4b3e82a5c16332ba2cbfd",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "194fc7a9-4a1e-4ca9-846a-c3b0fbe3a700",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 56872,
+      "size": 70,
+      "tag": 5
+    },
+    "_imp__TraceDxgkContext": {
+      "rva": 61468,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::IsActive": {
+      "rva": 78096,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::RestoreFromAlternateVA": {
+      "rva": 160382,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WasAllocationUsedLastPeriod": {
+      "rva": 76764,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReportSegmentState": {
+      "rva": 160148,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiGetVSyncState": {
+      "rva": 25802,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 61580,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSkipSegment": {
+      "rva": 12446,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RecordAgpMappingOperation": {
+      "rva": 144118,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::VIDMM_LINEAR_POOL": {
+      "rva": 177948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshr": {
+      "rva": 61936,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 61752,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceHighPagingLevel": {
+      "rva": 14476,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::GetTransferMaskMdl": {
+      "rva": 152620,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::Init": {
+      "rva": 173518,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 208366,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::xWaitForAllEngines": {
+      "rva": 94922,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::~VIDMM_LINEAR_POOL": {
+      "rva": 179102,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ApertureCorruptionCheck": {
+      "rva": 16456,
+      "size": 0,
+      "tag": 10
+    },
+    "TdrIsTimeoutForcedFlip": {
+      "rva": 57216,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::ValidateApertureUnmapToDummyPage": {
+      "rva": 174134,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckTimeoutForced": {
+      "rva": 25882,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeInvalidateRangeAllCaches": {
+      "rva": 61892,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::Init": {
+      "rva": 127764,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DpiGetDxgAdapter": {
+      "rva": 61472,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CompleteBuildPagingBufferIteration": {
+      "rva": 88246,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::HysteresisCount": {
+      "rva": 78118,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AcquireGPUResourcesFromSegmentSet": {
+      "rva": 84836,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::`vftable'": {
+      "rva": 63440,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchWaitForCompletionEvent": {
+      "rva": 187054,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 57368,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::AddCommitment": {
+      "rva": 128272,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::UnmapPagingBuffer": {
+      "rva": 152504,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmRestoreFromPurge": {
+      "rva": 4708,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 57120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DpSynchronizeExecution": {
+      "rva": 61540,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchIsWorkerThread": {
+      "rva": 21560,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSetSchedulerStatus": {
+      "rva": 196944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 61788,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::Reset": {
+      "rva": 141562,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReleaseSwizzlingRanges": {
+      "rva": 87322,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::UpdateFairResourceUsage": {
+      "rva": 130936,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessIsrPreemptedPacket": {
+      "rva": 42856,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FindResourcesForAllocations": {
+      "rva": 94506,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::ResizeBuffersInPool": {
+      "rva": 136142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmCreateSection": {
+      "rva": 61652,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CancelAllReclaimedAllocationsInList": {
+      "rva": 76640,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CreateAllocation": {
+      "rva": 121574,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::SafeProbeAndLockPages": {
+      "rva": 158780,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::IsPagingOperationPending": {
+      "rva": 86890,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitForAllNonPagingEngines": {
+      "rva": 100976,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RemoveAllocationFromMigrationTable": {
+      "rva": 79106,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitDeferredCommand": {
+      "rva": 200896,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmMapViewOfAllocation": {
+      "rva": 74462,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 69960,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkVidMmDmaTrimmingPolicy": {
+      "rva": 14346,
+      "size": 0,
+      "tag": 10
+    },
+    "DxgCoreInterface": {
+      "rva": 61492,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_FairPatchLocationListBytes": {
+      "rva": 70932,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_MaxNbDmaBuffers": {
+      "rva": 70848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcess": {
+      "rva": 61924,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchResetFlipQueueTimeout": {
+      "rva": 194432,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::NotifyFullscreen": {
+      "rva": 156824,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 65536,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 15269,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnpinOneAllocation": {
+      "rva": 75540,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReadMigrationConfiguration": {
+      "rva": 146832,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiProcessTerminationCommand": {
+      "rva": 119992,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::TerminatePrimaryCpuAccess": {
+      "rva": 80814,
+      "size": 0,
+      "tag": 10
+    },
+    "CopyNodeStatistics": {
+      "rva": 22638,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitForAllPagingEngines": {
+      "rva": 101012,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::RemoveCommitment": {
+      "rva": 128370,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ValidateSegmentForAcquisitionOfResource": {
+      "rva": 83704,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiAcquireSyncObject": {
+      "rva": 30244,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessCompletedQueuePacket": {
+      "rva": 48490,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiHandleControlEvent": {
+      "rva": 200316,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?TdrIsRecoveryRequiredYG_NPAU_TDR_RECOVERY_CONTEXTZ": {
+      "rva": 61488,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessIsrVSync": {
+      "rva": 32458,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCompleteAllPendingCommand": {
+      "rva": 25670,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::`vector deleting destructor'": {
+      "rva": 21114,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::OpenAdapter": {
+      "rva": 130016,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToPagedLookasideList": {
+      "rva": 20510,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiInterlockedInsertTailList": {
+      "rva": 56018,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FindResourcesForOneAllocation": {
+      "rva": 93646,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckPendingDeviceCommand": {
+      "rva": 31086,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::VerifySegmentSet": {
+      "rva": 81676,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReleaseResource": {
+      "rva": 154278,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 56237,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CheckPrimaryAllocationReferences": {
+      "rva": 16360,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReportVidMmState": {
+      "rva": 4628,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UpdateTime": {
+      "rva": 86250,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmETWAllocationHandle": {
+      "rva": 5438,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullrem": {
+      "rva": 61600,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiDecrementContextReference": {
+      "rva": 35388,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKPROCESSTERMINATEALLOCATION": {
+      "rva": 62252,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkElectAllocationForMigration": {
+      "rva": 9840,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::~VIDMM_SEGMENT": {
+      "rva": 152886,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchIsVSyncAvailable": {
+      "rva": 182402,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?g_TdrConfig": {
+      "rva": 61536,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCreateNode": {
+      "rva": 187942,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkVSyncDpc": {
+      "rva": 8556,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::`scalar deleting destructor'": {
+      "rva": 20560,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 61808,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::WriteDmaBufferToMinidump": {
+      "rva": 132704,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryAllocationResidency": {
+      "rva": 80518,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiScheduleCommandToRun": {
+      "rva": 55366,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiReadDeviceConfiguration": {
+      "rva": 27514,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWaitForFence": {
+      "rva": 199912,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::VIDMM_MEMORY_SEGMENT": {
+      "rva": 163782,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmCreateDmaPool": {
+      "rva": 5706,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGFASTMUTEX::~DXGFASTMUTEX": {
+      "rva": 15406,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIntegerToUnicodeString": {
+      "rva": 61748,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TraceDxgkDevice": {
+      "rva": 61500,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 56168,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnmapVideoApertureSegmentInternal": {
+      "rva": 105190,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmSetWorkingSetInformation": {
+      "rva": 5570,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCreateDeviceInternal": {
+      "rva": 190384,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::Init": {
+      "rva": 175126,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FreeScratchRange": {
+      "rva": 152212,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSelectContext": {
+      "rva": 7654,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_UPDATE_CONTEXTRUNNINGTIME": {
+      "rva": 62092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsIsSystemThread": {
+      "rva": 61800,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchRegisterCompletionEvent": {
+      "rva": 182096,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SetOneAllocationPriority": {
+      "rva": 75030,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::StartPreparation": {
+      "rva": 77358,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 217240,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReadWorkingSetConfiguration": {
+      "rva": 145014,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::LockAllocationRange": {
+      "rva": 151034,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiInterlockedReadUlong": {
+      "rva": 55822,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PinAllocation": {
+      "rva": 122742,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::DestroyOneAllocation": {
+      "rva": 121804,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkCompleteDmaPacketByScheduler": {
+      "rva": 7520,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EvictOneAllocation": {
+      "rva": 87942,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::VerifyResidentLimit": {
+      "rva": 154220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 61624,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 56942,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckHwProgress": {
+      "rva": 198876,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::InitBankInformation": {
+      "rva": 153446,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchResumeAdapter": {
+      "rva": 184144,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::VIDMM_SEGMENT": {
+      "rva": 152712,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmResizeBuffersInPool": {
+      "rva": 5862,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RecommitTrimmedList": {
+      "rva": 79706,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetPinnedAllocationInfo": {
+      "rva": 5048,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 61948,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EndPreparation": {
+      "rva": 105974,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetTrimmingPriorityLimitFromPolicy": {
+      "rva": 83844,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkUnlockAllocation": {
+      "rva": 11054,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInitDmaPool": {
+      "rva": 5780,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiMarkTdrFaultingDevice": {
+      "rva": 25772,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetMonitorPowerState": {
+      "rva": 21590,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiAllocateDmaPacket": {
+      "rva": 196360,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetNextOuterIteration": {
+      "rva": 78730,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReportSegment": {
+      "rva": 160098,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSelectContext": {
+      "rva": 48606,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchIsVSyncEnabled": {
+      "rva": 182562,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::MarkBlockForEviction": {
+      "rva": 178546,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmAcquireDmaBuffer": {
+      "rva": 5926,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkPerformanceWarning": {
+      "rva": 57156,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmDestoryDmaPool": {
+      "rva": 6328,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::UnlockAllocationRange": {
+      "rva": 169142,
+      "size": 0,
+      "tag": 10
+    },
+    "gulPriorityClassRequiresPrivilege": {
+      "rva": 69860,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CancelAllReclaimedAllocations": {
+      "rva": 83666,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::FreeBlock": {
+      "rva": 139994,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryNodeStatistics": {
+      "rva": 22870,
+      "size": 0,
+      "tag": 10
+    },
+    "Dxgk_SqmIncrementDwordEvt": {
+      "rva": 63312,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKREPORTSEGMENT2": {
+      "rva": 62604,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKVIDMMDMAPOOLTRIMMINGPOLICY": {
+      "rva": 62684,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkStartInnerIteration": {
+      "rva": 12826,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchCreateProcess": {
+      "rva": 181170,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKREPORTSEGMENT": {
+      "rva": 62588,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiPreemptCommand": {
+      "rva": 4318,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 61744,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?TdrResetFromTimeoutYGJPAU_TDR_RECOVERY_CONTEXTZ": {
+      "rva": 61480,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::PropagatePresentHistoryToken": {
+      "rva": 31672,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::FlushPendingCPUAccess": {
+      "rva": 174794,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetPriorityThread": {
+      "rva": 61856,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::VIDMM_GLOBAL": {
+      "rva": 79816,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::FindBlockRun": {
+      "rva": 178052,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiControlInterrupt": {
+      "rva": 4128,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRestartQueuedFlip": {
+      "rva": 48986,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::Init": {
+      "rva": 138032,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::VerifyAllocationPagingOperationDone": {
+      "rva": 86994,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::GetCommitmentInformation": {
+      "rva": 127632,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FreeForwardProgressMdl": {
+      "rva": 150436,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::~VIDMM_GLOBAL": {
+      "rva": 89086,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitOnAllDMAReferencesExceptThis": {
+      "rva": 16940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindMostSignificantBit": {
+      "rva": 61852,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::_Config": {
+      "rva": 70328,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUnblockUnorderedWaitQueuePacket": {
+      "rva": 38524,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EvictAllAllocationInList": {
+      "rva": 76440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapViewInSystemSpace": {
+      "rva": 61648,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchTerminateDevice": {
+      "rva": 188916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRaiseIrqlToDpcLevel": {
+      "rva": 61452,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_watchdog": {
+      "rva": 217200,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKEVICTALLOCATION": {
+      "rva": 62540,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::FreeBlock": {
+      "rva": 179042,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 61944,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmRecordLock": {
+      "rva": 17306,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiAcceptDriverCallback": {
+      "rva": 192906,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ComputeNewWorkingSet": {
+      "rva": 154006,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitDummyPacketGroupCommand": {
+      "rva": 202084,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MarkCandidateForEviction": {
+      "rva": 163102,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::GetLargestGap": {
+      "rva": 152698,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::MapVideoApertureSegment": {
+      "rva": 113534,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiControlVSyncThread": {
+      "rva": 39568,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ValidateApertureCoherency": {
+      "rva": 175714,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGPROCESS::GetCurrent": {
+      "rva": 4490,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInvalidateAllVirtualAddresses": {
+      "rva": 4774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmSecureVirtualMemory": {
+      "rva": 61728,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RunApertureCoherencyTest": {
+      "rva": 176662,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgSchedulerWorkerThread": {
+      "rva": 6616,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::CheckForApertureGuardPageCorruption": {
+      "rva": 20816,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::GetLargestGap": {
+      "rva": 177812,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::`scalar deleting destructor'": {
+      "rva": 21114,
+      "size": 0,
+      "tag": 10
+    },
+    "DpiGetSchedulerCallbackState": {
+      "rva": 57312,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::MapPagesIntoAperture": {
+      "rva": 172490,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 61616,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiResetContextQuantumAtISR": {
+      "rva": 28320,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReferenceAllocationForPreparation": {
+      "rva": 93090,
+      "size": 0,
+      "tag": 10
+    },
+    "DpiSetSchedulerCallbackState": {
+      "rva": 57228,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::TerminateAllocation": {
+      "rva": 122606,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQueryAdapterStatistics": {
+      "rva": 5296,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRewindPacket": {
+      "rva": 32900,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitCommandPacketToQueue": {
+      "rva": 205230,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWaitForCompletePreemption": {
+      "rva": 200140,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReportMultiAlloc": {
+      "rva": 74828,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_CriticalPatchLocationListBytes": {
+      "rva": 70920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 61440,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ProcessTerminationCommand": {
+      "rva": 114214,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmTerminateDevice": {
+      "rva": 6234,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRundownUnorderedWaiterDevice": {
+      "rva": 38824,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AddGlobalAllocReferenceToDmaBuffer": {
+      "rva": 94732,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_MMIO_FLIP": {
+      "rva": 62188,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiInterlockedRemoveHeadListIfExist": {
+      "rva": 55870,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 61704,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkVidMmSegmentPolicyChange": {
+      "rva": 14162,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::NotifyOnFlip": {
+      "rva": 16602,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiIsQuantumLeft": {
+      "rva": 33918,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RestoreFromPurge": {
+      "rva": 80402,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::SignalVerticalBlankEvent": {
+      "rva": 31888,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckPreemptionPolicy": {
+      "rva": 39768,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchWaitForQueuedPresentLimit": {
+      "rva": 188352,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetProcessAdapterInfo": {
+      "rva": 6208,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetOrGeneratePendingPagingBufferFence": {
+      "rva": 85138,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 61780,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_HighPatchLocationListBytes": {
+      "rva": 70924,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PurgeAllSegments": {
+      "rva": 121086,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::Init": {
+      "rva": 161876,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKUNLOCKALLOCATION": {
+      "rva": 62284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapViewOfSection": {
+      "rva": 61596,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSystemProcess": {
+      "rva": 69864,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::UnmapViewOfAllocation": {
+      "rva": 140644,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiMarkDeviceAsError": {
+      "rva": 25252,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdatePriorityTables": {
+      "rva": 33464,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmDestroyAllocation": {
+      "rva": 6106,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInitGlobals": {
+      "rva": 4522,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdLogNewEntry5": {
+      "rva": 61984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DxgkSqmCreateStringStreamEntry": {
+      "rva": 61512,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryProcessedSubmissionFenceId": {
+      "rva": 194488,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::xWaitOnDMAReferences": {
+      "rva": 86566,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::CommitResource": {
+      "rva": 164110,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 56728,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SuspendPrimaryCpuAccess": {
+      "rva": 80710,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::ReleaseBuffer": {
+      "rva": 20418,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FlushPagingBufferInternal": {
+      "rva": 85250,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CloseLocalAllocation": {
+      "rva": 82978,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmUnpinAllocation": {
+      "rva": 5112,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::UnmapTemporaryResource": {
+      "rva": 171956,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::FreeScratchArea": {
+      "rva": 173992,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkRetireAllocation": {
+      "rva": 12326,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 61972,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::CommitResource": {
+      "rva": 169992,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 57018,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::LockAllocationBackingStore": {
+      "rva": 163232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 61568,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessDpcCompletedPacket": {
+      "rva": 53112,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSwitchContextWithCheck": {
+      "rva": 51914,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::CheckIfDmaInformationPresent": {
+      "rva": 131208,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQueryAllocationResidency": {
+      "rva": 4942,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::UnmapApertureRange": {
+      "rva": 172338,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_WORKERTHREAD": {
+      "rva": 62108,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AcquireSwizzlingRange": {
+      "rva": 95468,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkPageInAllocation": {
+      "rva": 11426,
+      "size": 0,
+      "tag": 10
+    },
+    "_VIDMM_DMA_BUFFER::PushGlobalAllocIntoReferenceTable": {
+      "rva": 131468,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmNotifyFullscreen": {
+      "rva": 5964,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchFlushContext": {
+      "rva": 23770,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiComputeWorkerThreadPriority": {
+      "rva": 196534,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::TrimAllProcesses": {
+      "rva": 156250,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 56654,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkBlockThread": {
+      "rva": 57144,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::FreeSmallAllocation": {
+      "rva": 142790,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiAllocateQueuePacket": {
+      "rva": 199062,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 61668,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSetMonitorPowerState": {
+      "rva": 187444,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReleaseTemporaryResource": {
+      "rva": 150962,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryProcessVidPnSourceStatistics": {
+      "rva": 23178,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 57104,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 57104,
+      "size": 0,
+      "tag": 10
+    },
+    "_purecall": {
+      "rva": 56690,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::IsAllocationCPUVisible": {
+      "rva": 75838,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitQueueCommand": {
+      "rva": 205024,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRun_PriorityTable": {
+      "rva": 205754,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 61576,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SegmentAddressToSegmentOffset": {
+      "rva": 79402,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::IsAllocationInUse": {
+      "rva": 86728,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::RotateCopyCallback": {
+      "rva": 165578,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReferencePrimaryAllocationForFlipping": {
+      "rva": 16246,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ValidateApertureUnmapToDummyPage": {
+      "rva": 176312,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::IsAllocationTerminated": {
+      "rva": 89354,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_LowAllocationListBytes": {
+      "rva": 70904,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSendToExecutionQueueWithWait": {
+      "rva": 201748,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetDriverPagingContext": {
+      "rva": 182042,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnreferenceDisplayingAllocation": {
+      "rva": 16162,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::MapApertureRange": {
+      "rva": 174144,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 56630,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchResetGPUTimeout": {
+      "rva": 194372,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCleanupPacket_PriorityTable": {
+      "rva": 192766,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEventObjectType": {
+      "rva": 61796,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 61776,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckOutstandingControlEvent": {
+      "rva": 31984,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_TotalDmaBufferBytes": {
+      "rva": 70864,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitRenderCommand": {
+      "rva": 202384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindLeastSignificantBit": {
+      "rva": 61572,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiBuildPagingBuffer": {
+      "rva": 4448,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_LowDmaBufferBytes": {
+      "rva": 70880,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiPropagatePresentHistoryToken": {
+      "rva": 32648,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmUnreferenceDmaBuffer": {
+      "rva": 6584,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::MapPagingBuffer": {
+      "rva": 168966,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReadUnusedAllocationConfiguration": {
+      "rva": 145160,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 57112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedFlushSList": {
+      "rva": 61872,
+      "size": 0,
+      "tag": 10
+    },
+    "LongLongZero": {
+      "rva": 70952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 61880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCaptureStackBackTrace": {
+      "rva": 61828,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 61956,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGFASTMUTEX::DXGFASTMUTEX": {
+      "rva": 15346,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueueSystemCommandAndWait": {
+      "rva": 114384,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchDestroySyncObject": {
+      "rva": 187830,
+      "size": 0,
+      "tag": 10
+    },
+    "gVidMmTrimmingPriorityTable": {
+      "rva": 65552,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchUnregisterCompletionEvent": {
+      "rva": 182278,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::Init": {
+      "rva": 137236,
+      "size": 0,
+      "tag": 10
+    },
+    "TdrIsTimeoutForced": {
+      "rva": 25850,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullrem": {
+      "rva": 56642,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::VerifyAllocationIsIdle": {
+      "rva": 86804,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryProcessAdapterStatistics": {
+      "rva": 19572,
+      "size": 0,
+      "tag": 10
+    },
+    "MmUserProbeAddress": {
+      "rva": 61584,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_MaxPatchLocationListBytes": {
+      "rva": 70916,
+      "size": 0,
+      "tag": 10
+    },
+    "ApertureCheckPattern": {
+      "rva": 69176,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetQueuedPacketCount": {
+      "rva": 184082,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSetProcessWorkingSet": {
+      "rva": 13680,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiQueryAdapterInfo": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::DiscardAllocation": {
+      "rva": 113346,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQueryProcessSegmentStatistics": {
+      "rva": 5406,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QuerySegmentStatistics": {
+      "rva": 19858,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiClearDeferredPreemptionMode": {
+      "rva": 194298,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 61948,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_dxgkrnl": {
+      "rva": 217220,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::ResetPolicies": {
+      "rva": 128466,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ValidateApertureUnmapToDummyPage": {
+      "rva": 174134,
+      "size": 0,
+      "tag": 10
+    },
+    "operator new": {
+      "rva": 73734,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateNodeRunningTime": {
+      "rva": 36218,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmRecordAlloc": {
+      "rva": 17494,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReadConfiguration": {
+      "rva": 147270,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::CheckForApertureGuardPageCorruption": {
+      "rva": 20620,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnreferencePrimaryAllocation": {
+      "rva": 16280,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::ReserveTemporaryResource": {
+      "rva": 171034,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::AddDmaBufferToPool": {
+      "rva": 133696,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiGetSchedulerStatus": {
+      "rva": 30924,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::_GlobalTotalBytesCommitedInAperture": {
+      "rva": 70940,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiSubmitCommand": {
+      "rva": 4292,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::AllocateSmallAllocation": {
+      "rva": 141052,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_FairDmaBufferBytes": {
+      "rva": 70884,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkLockAllocation": {
+      "rva": 10928,
+      "size": 0,
+      "tag": 10
+    },
+    "gVidMmPolicyTable": {
+      "rva": 65576,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCompleteFlipEntry": {
+      "rva": 37624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcessId": {
+      "rva": 61708,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReferencePrimaryAllocationForSubmission": {
+      "rva": 75866,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::AllocateAt": {
+      "rva": 180708,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiAcquireSwizzlingRange": {
+      "rva": 4396,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckNodeTimeout": {
+      "rva": 198316,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?g_TdrForceTimeout": {
+      "rva": 61548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryPriorityThread": {
+      "rva": 61804,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryDmaHeader": {
+      "rva": 193274,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSchedulerNodeToDriverNode": {
+      "rva": 30190,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiQueryCurrentFence": {
+      "rva": 4266,
+      "size": 0,
+      "tag": 10
+    },
+    "operator delete[]": {
+      "rva": 73774,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSuspend": {
+      "rva": 200254,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmSuspendMemorySegmentAccess": {
+      "rva": 4730,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AdapterId": {
+      "rva": 81660,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmWaitOnAllocationDmaReferences": {
+      "rva": 5222,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSyncPriorityDevice": {
+      "rva": 23724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 61860,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSubmitDmaPacketToDriver": {
+      "rva": 7236,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::GetProcessWorkingSetInformation": {
+      "rva": 129114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?TdrIsTimeoutForcedFlipYG_NXZ": {
+      "rva": 61544,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::UnlockAllocationBackingStore": {
+      "rva": 163450,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetTotalSegmentSize": {
+      "rva": 77584,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkDmaPreparationStart": {
+      "rva": 11774,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::IsGPUWriteFlushRequired": {
+      "rva": 20612,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkCompleteAllocationMigration": {
+      "rva": 10054,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReserveResource": {
+      "rva": 162460,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 217094,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceExcessiveMemoryTransfer": {
+      "rva": 14584,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchControlVSyncAdapter": {
+      "rva": 183058,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MapTemporaryResource": {
+      "rva": 151180,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiAdjustWorkerThreadPriority": {
+      "rva": 196704,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReleaseDmaBuffer": {
+      "rva": 6356,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWaitFlushCompletion": {
+      "rva": 197314,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_CriticalDmaBufferBytes": {
+      "rva": 70872,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkMigrateAllocation": {
+      "rva": 9950,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::MapVidPnTargetToVidPnSource": {
+      "rva": 31932,
+      "size": 0,
+      "tag": 10
+    },
+    "gulPriorityRequiresPrivilege": {
+      "rva": 69856,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReportDmaPoolState": {
+      "rva": 5840,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWaitForEmptyHwQueue": {
+      "rva": 199572,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::VIDMM_POLICY": {
+      "rva": 77978,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::FreeGuardPages": {
+      "rva": 168860,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmTerminateProcess": {
+      "rva": 5542,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DpiGetDriverVersion": {
+      "rva": 61504,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_HighDmaBufferBytes": {
+      "rva": 70876,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::NotifyMigrationFailure": {
+      "rva": 129336,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiProcessSystemCommand": {
+      "rva": 114314,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SetupForBuildPagingBufferIteration": {
+      "rva": 97838,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiPatch": {
+      "rva": 4370,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiReleaseSwizzlingRange": {
+      "rva": 4422,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryProcessStatistics": {
+      "rva": 19442,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchReportContext": {
+      "rva": 181674,
+      "size": 0,
+      "tag": 10
+    },
+    "DpSynchronizeExecution": {
+      "rva": 57204,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::GetAllocationPriorityClass": {
+      "rva": 152632,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCloseProcessAdapterInfo": {
+      "rva": 197866,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InitializePagingHistory": {
+      "rva": 143282,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::NotifyAllocationEviction": {
+      "rva": 83456,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RecordAgpUnmappingOperation": {
+      "rva": 144308,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::FlushPendingGPUAccess": {
+      "rva": 174836,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateContextStatus": {
+      "rva": 29448,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::VerifyCommitLimit": {
+      "rva": 154122,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ClearTrimmedList": {
+      "rva": 79662,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DxgkSqmAddToStream": {
+      "rva": 61520,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::FlushChipsetCaches": {
+      "rva": 174682,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkMmIoFlip": {
+      "rva": 7920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLockAtDpcLevel": {
+      "rva": 61848,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKPAGEINALLOCATION": {
+      "rva": 62524,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::`scalar deleting destructor'": {
+      "rva": 5660,
+      "size": 0,
+      "tag": 10
+    },
+    "MmRotatePhysicalView": {
+      "rva": 56678,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::DeInitGlobals": {
+      "rva": 130894,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmEscape": {
+      "rva": 4596,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwAllocateVirtualMemory": {
+      "rva": 61732,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReadPreparationPeriodConfiguration": {
+      "rva": 146306,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiBuildMdlForContiguousMmIo": {
+      "rva": 74066,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSignalSingleSyncObject": {
+      "rva": 21960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenSection": {
+      "rva": 61620,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmFreeDeferredMapping": {
+      "rva": 5280,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkUpdateContextRunningTime": {
+      "rva": 8068,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiSetVidPnSourceAddress": {
+      "rva": 4344,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReferenceDmaBuffer": {
+      "rva": 90970,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmUpdateContextDirectory": {
+      "rva": 5698,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CleanupPagingHistory": {
+      "rva": 143370,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiDiscardQueuePacket": {
+      "rva": 201456,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::MapApertureRange": {
+      "rva": 172198,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSelectQueuePacketByScheduler": {
+      "rva": 7804,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmLogInformationToMinidump": {
+      "rva": 5464,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::AllocatePhysicalMemoryMdl": {
+      "rva": 160940,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetPriorityClassProcess": {
+      "rva": 181414,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchUnwaitFlipQueue": {
+      "rva": 52396,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PrefetchAllocation": {
+      "rva": 77740,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiResetContextQuantum": {
+      "rva": 28548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFreeVirtualMemory": {
+      "rva": 61720,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSubmitDeviceCommand": {
+      "rva": 24130,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchFlushAdapter": {
+      "rva": 24778,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnreferenceDmaBuffer": {
+      "rva": 15976,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_TotalAllocationListBytes": {
+      "rva": 70888,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshr": {
+      "rva": 56154,
+      "size": 0,
+      "tag": 10
+    },
+    "gs_PhysicalAddressZero": {
+      "rva": 63328,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::InitializeForwardProgressMdl": {
+      "rva": 153038,
+      "size": 0,
+      "tag": 10
+    },
+    "gVidMmLowResourceAccumulated": {
+      "rva": 69968,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::`scalar deleting destructor'": {
+      "rva": 20290,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::Init": {
+      "rva": 130232,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmCreateProcess": {
+      "rva": 6134,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkPresentHistory": {
+      "rva": 57288,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetNextBuffersContractedSize": {
+      "rva": 5894,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::WriteDmaHistoryToMinidump": {
+      "rva": 136572,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 61840,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::`scalar deleting destructor'": {
+      "rva": 5802,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkEvictAllocation": {
+      "rva": 11548,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchDdiNotifyDpcWorker": {
+      "rva": 54380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetPhysicalMemoryRanges": {
+      "rva": 61740,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::NeedToBeTrimmed": {
+      "rva": 132272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?TdrCreateRecoveryContextYGPAU_TDR_RECOVERY_CONTEXTXZ": {
+      "rva": 61484,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdDiagGetEtwHandle": {
+      "rva": 61992,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitForAllEnginesIdle": {
+      "rva": 104220,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkPagingOperation": {
+      "rva": 14620,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchFlushDevice": {
+      "rva": 23252,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitSystemCommand": {
+      "rva": 201294,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkAddDmaBuffer": {
+      "rva": 9288,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PrepareDmaBuffer": {
+      "rva": 106326,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkVSyncInterrupt": {
+      "rva": 8434,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQueryProcessStatistics": {
+      "rva": 5322,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 217104,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SetupAllocationForCPUAccess": {
+      "rva": 96912,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkReferenceAllocations": {
+      "rva": 13292,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKRESERVERESOURCE": {
+      "rva": 62460,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnmapVideoApertureSegment": {
+      "rva": 113850,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DxgCoreInterface": {
+      "rva": 61492,
+      "size": 0,
+      "tag": 10
+    },
+    "`vector constructor iterator'": {
+      "rva": 20328,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSetNextRunPacket": {
+      "rva": 27660,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertVidMmPlacementRestriction": {
+      "rva": 12094,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkProcessTerminateAllocation": {
+      "rva": 10824,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::Init": {
+      "rva": 98202,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::AddCommitment": {
+      "rva": 150590,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::UnmapPagesFromAperture": {
+      "rva": 152360,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FlushPendingGPUAccess": {
+      "rva": 150670,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchInitializeAdapter": {
+      "rva": 191196,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSubmitCommand": {
+      "rva": 184634,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetDmaBufferLength": {
+      "rva": 6438,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKMEMORYTRANSFER": {
+      "rva": 62348,
+      "size": 0,
+      "tag": 10
+    },
+    "GetPreparationFailureSize": {
+      "rva": 76090,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MarkResourcesForEviction": {
+      "rva": 154924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnsecureVirtualMemory": {
+      "rva": 61724,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmBeginDmaBufferCPUAccess": {
+      "rva": 6382,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::VIDMM_AGP_SEGMENT": {
+      "rva": 173676,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSETALLOCATIONPRIORITY": {
+      "rva": 62316,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetAllocationInstance": {
+      "rva": 75626,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullshr": {
+      "rva": 56714,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKOPENALLOCATION": {
+      "rva": 62220,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkCompleteDmaPacketByDriver": {
+      "rva": 7380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 61680,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 56272,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::AllocateScratchRange": {
+      "rva": 165846,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::SafeFlushMdl": {
+      "rva": 151952,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiCreateDevice": {
+      "rva": 4158,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKRENAMEALLOCATION": {
+      "rva": 62428,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TraceDxgkBlockThread": {
+      "rva": 61528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitAnsiString": {
+      "rva": 61636,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkAttemptPreemptionResult": {
+      "rva": 6734,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkRenameAllocation": {
+      "rva": 12200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 61964,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReportVidMmStateWorker": {
+      "rva": 77234,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::BeginCPUAccess": {
+      "rva": 131022,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::EvictToAlternateVA": {
+      "rva": 163574,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmCloseAllocation": {
+      "rva": 4888,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::AddCommitment": {
+      "rva": 130580,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::DiscardAllocationInternal": {
+      "rva": 103314,
+      "size": 0,
+      "tag": 10
+    },
+    "DpiGetDriverVersion": {
+      "rva": 57168,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiFreeMdl": {
+      "rva": 74374,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchRestartAdapter": {
+      "rva": 4512,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmPurgeAllSegments": {
+      "rva": 4682,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmFreeDeferredDmaBufferMapping": {
+      "rva": 20598,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetProcessImageFileName": {
+      "rva": 61640,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FillAllocation": {
+      "rva": 113078,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::TerminateOneAllocation": {
+      "rva": 120018,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_DmaPoolsListHead": {
+      "rva": 70840,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::MemoryTransferInternal": {
+      "rva": 102400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLockFromDpcLevel": {
+      "rva": 61844,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryVidPnSourceStatistics": {
+      "rva": 22958,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRundownUnorderedWaiterGlobal": {
+      "rva": 38868,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReportVidMmDeviceState": {
+      "rva": 20598,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::Rotate": {
+      "rva": 138240,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReportVidMmState": {
+      "rva": 114646,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetAllocationInstance": {
+      "rva": 5254,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RecordPagingOperation": {
+      "rva": 143414,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdDiagIsTracingEnabled": {
+      "rva": 61980,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReserveTemporaryResource": {
+      "rva": 150886,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 61960,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 65540,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::`scalar deleting destructor'": {
+      "rva": 5504,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MakeRangePageable": {
+      "rva": 158734,
+      "size": 0,
+      "tag": 10
+    },
+    "g_loggerInfo": {
+      "rva": 61496,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAllocationPriorityClassFromPriority": {
+      "rva": 74400,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckFlipQueueTimeout": {
+      "rva": 32374,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::~VIDMM_AGP_SEGMENT": {
+      "rva": 174748,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CloseOneAllocation": {
+      "rva": 120230,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSubmitSystemCommand": {
+      "rva": 185870,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::OpenOneAllocation": {
+      "rva": 118766,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchFlushPendingCommand": {
+      "rva": 185652,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReturnPinnedBackingStore": {
+      "rva": 79546,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::`scalar deleting destructor'": {
+      "rva": 21270,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::UnmapPagingBuffer": {
+      "rva": 169058,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetDeviceError": {
+      "rva": 181498,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUnblockUnorderedWaiter": {
+      "rva": 38674,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGFASTMUTEX::Acquire": {
+      "rva": 15550,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::UnlockAllPoolForAddRemove": {
+      "rva": 131190,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSetPriorityContext": {
+      "rva": 29060,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateFlipContextStatus": {
+      "rva": 37460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 61448,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetPriorityContext": {
+      "rva": 181954,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::`scalar deleting destructor'": {
+      "rva": 20660,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DxgkSqmGenericDword": {
+      "rva": 61508,
+      "size": 0,
+      "tag": 10
+    },
+    "DxgkReportCommitedAllocation": {
+      "rva": 9112,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitQueueCommandDirect": {
+      "rva": 54574,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::FindAdjacentBlocksOnFreeList": {
+      "rva": 177636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 61916,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::TrimProcess": {
+      "rva": 155792,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_MaxNbCddDmaBuffers": {
+      "rva": 70852,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::_GlobalTotalBytesResidentInAperture": {
+      "rva": 70944,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSelectContextFromThisPriority": {
+      "rva": 34034,
+      "size": 0,
+      "tag": 10
+    },
+    "gVidMmGlobalFault": {
+      "rva": 70320,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::UnmapPagingBuffers": {
+      "rva": 131408,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::ValidateApertureUnmapToDummyPage": {
+      "rva": 172606,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_QUEUEPACKET": {
+      "rva": 62044,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_ATTEMPT_PREEMPTION": {
+      "rva": 62156,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessDpcVSyncCookie": {
+      "rva": 44024,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCompleteSignalCommmand": {
+      "rva": 39216,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetDeviceFlipMode": {
+      "rva": 186766,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ResumeMemorySegmentAccess": {
+      "rva": 121354,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchTimeoutSyncObject": {
+      "rva": 22518,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetSystemInformation": {
+      "rva": 61884,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReferencePrimaryAllocationForSubmission": {
+      "rva": 6262,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiIsPagingNode": {
+      "rva": 186892,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::`vector deleting destructor'": {
+      "rva": 20772,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FreeBankInformation": {
+      "rva": 150538,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUserProbeAddress": {
+      "rva": 61584,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkMarkAllocationForEviction": {
+      "rva": 11322,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkCreateAllocation": {
+      "rva": 10164,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshl": {
+      "rva": 56702,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::GetProcessCommitedState": {
+      "rva": 129934,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::xWaitForAllEnginesIdle": {
+      "rva": 101084,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCopyA": {
+      "rva": 27100,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetDmaPatchLocationList": {
+      "rva": 6478,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GPUReadWritePhysicalInternal": {
+      "rva": 105816,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiBuildMdlFromMdl": {
+      "rva": 73910,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FlushAllocationFromProcessorCache": {
+      "rva": 77054,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiReadGlobalConfiguration": {
+      "rva": 194706,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchUnreferenceDmaBuffer": {
+      "rva": 186948,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkTerminateAllocation": {
+      "rva": 10720,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiStartContextRunningTime": {
+      "rva": 36166,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryFlipQueueInfo": {
+      "rva": 187660,
+      "size": 0,
+      "tag": 10
+    },
+    "operator delete": {
+      "rva": 73774,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AllocateTemporaryResourcesForAllocation": {
+      "rva": 104248,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::Init": {
+      "rva": 163828,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FlushAllTemporaryAllocation": {
+      "rva": 76884,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 56970,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKVIDMMPROCESSPOLICYCHANGE2": {
+      "rva": 62652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAnsiStringToUnicodeString": {
+      "rva": 61632,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::InitializeGuardPages": {
+      "rva": 169736,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EvictTemporaryAllocations": {
+      "rva": 101598,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 217180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 61952,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiFreeDmaPacket": {
+      "rva": 28018,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreePagesFromMdl": {
+      "rva": 61756,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiBuildMdlRedirectedToDummy": {
+      "rva": 74232,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ResumeCpuAccess": {
+      "rva": 151614,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::~VIDMM_DMA_POOL": {
+      "rva": 137144,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::InitGlobals": {
+      "rva": 131660,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::`vftable'": {
+      "rva": 63544,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::SpecialLockRotateCopyCallback": {
+      "rva": 160838,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::Free": {
+      "rva": 179758,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmResumeMemorySegmentAccess": {
+      "rva": 4752,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AcquireGPUResourcesFromPreferredSegmentSet": {
+      "rva": 84386,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkChangePriority": {
+      "rva": 6844,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::FreeScratchRange": {
+      "rva": 163808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeSinglePrivilegeCheck": {
+      "rva": 61932,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::Enable": {
+      "rva": 77998,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateNodeRunningTimeAtISR": {
+      "rva": 36048,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 15334,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitOnDMAReferences": {
+      "rva": 94870,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchCreateContext": {
+      "rva": 191096,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSignalRegisteredEvent": {
+      "rva": 28600,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInitDevice": {
+      "rva": 5632,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::ReferenceCommitment": {
+      "rva": 130830,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::LogInformationToMinidump": {
+      "rva": 88892,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyAllocationReclaimed": {
+      "rva": 94700,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::SafeUnlockPages": {
+      "rva": 159982,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmCreateAllocation": {
+      "rva": 6042,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiExecuteMmIoFlip": {
+      "rva": 36408,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_NbActiveDmaPools": {
+      "rva": 70860,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 61900,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::EndCPUAccess": {
+      "rva": 131064,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKCREATEALLOCATION": {
+      "rva": 62204,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PageInOneAllocation": {
+      "rva": 105470,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateContextRunningTimeAtISR": {
+      "rva": 35560,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::MemoryTransfer": {
+      "rva": 112768,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReAllocateOldResource": {
+      "rva": 155130,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::ChargeEvictionTransfer": {
+      "rva": 128816,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReleasePendingResources": {
+      "rva": 76718,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FreePhysicalMemoryMdl": {
+      "rva": 152576,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetQueuedPresentLimit": {
+      "rva": 181590,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FlushPendingCPUAccess": {
+      "rva": 156932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 61920,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCompleteRewindPacket": {
+      "rva": 32678,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 56993,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::AllocateScratchRange": {
+      "rva": 152136,
+      "size": 0,
+      "tag": 10
+    },
+    "TdrCreateRecoveryContext": {
+      "rva": 57264,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___purecall": {
+      "rva": 61764,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReferenceDisplayingAllocation": {
+      "rva": 16104,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 61444,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::ReleaseAgpRange": {
+      "rva": 174638,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SpecialLockTransfer": {
+      "rva": 113418,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSetAllocationPriority": {
+      "rva": 13570,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSetPriorityClassProcess": {
+      "rva": 184184,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReferenceDmaBuffer": {
+      "rva": 6538,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitForAllPagingOperations": {
+      "rva": 101048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 61820,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SuspendMemorySegmentAccess": {
+      "rva": 121322,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiDestroyDevice": {
+      "rva": 4184,
+      "size": 0,
+      "tag": 10
+    },
+    "g_TdrForceTimeout": {
+      "rva": 61548,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::SafeAttach": {
+      "rva": 127588,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkApertureUnmapping": {
+      "rva": 9710,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiIncrementContextReference": {
+      "rva": 35346,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_MaxAllocationListBytes": {
+      "rva": 70892,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::Disable": {
+      "rva": 78048,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitForAllEngines": {
+      "rva": 100940,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmPinAllocation": {
+      "rva": 5080,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_CHANGE_PRIORITY": {
+      "rva": 62140,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessIsrFaultedPacket": {
+      "rva": 43456,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkSubmitQueuePacketToScheduler": {
+      "rva": 6960,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSignalFlipEvents": {
+      "rva": 28830,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::ReportState": {
+      "rva": 133430,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGFASTMUTEX::`scalar deleting destructor'": {
+      "rva": 17150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TraceDxgkFunctionProfiler": {
+      "rva": 61532,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 217161,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKTERMINATEALLOCATION": {
+      "rva": 62236,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiInterlockedRemoveEntryList": {
+      "rva": 56084,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkEndInnerIteration": {
+      "rva": 13164,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmEndDmaBufferCPUAccess": {
+      "rva": 6412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapLockedPages": {
+      "rva": 61760,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::VIDMM_DEVICE": {
+      "rva": 130168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmRotatePhysicalView": {
+      "rva": 61716,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryProcessSegmentStatistics": {
+      "rva": 20044,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::VIDMM_APERTURE_SEGMENT": {
+      "rva": 168802,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::UnmapApertureRange": {
+      "rva": 174354,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryProcessNodeStatistics": {
+      "rva": 23108,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiFlipImmediateAndCompleteFlipEntry": {
+      "rva": 38150,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::~VIDMM_DEVICE": {
+      "rva": 130190,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::ReclaimBlock": {
+      "rva": 177530,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InvalidateAllocation": {
+      "rva": 122776,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CloseAllocation": {
+      "rva": 122652,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetTotalSegmentSize": {
+      "rva": 4650,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::OpenAllocation": {
+      "rva": 122362,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateFlipDeviceStatus": {
+      "rva": 37572,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWaitForDrainFlipQueue": {
+      "rva": 199740,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ETWAllocationHandle": {
+      "rva": 98096,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::_RotationHistory": {
+      "rva": 70760,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::`vector deleting destructor'": {
+      "rva": 21270,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkOpenAllocation": {
+      "rva": 10518,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetDmaPrivateData": {
+      "rva": 6518,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::AdjustMigrationPolicies": {
+      "rva": 129364,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::UnmapPagesFromAperture": {
+      "rva": 169654,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKPAGINGOPERATION": {
+      "rva": 62396,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ChooseCandidateForMigrationAndReset": {
+      "rva": 79220,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueueDeferredCommandAndWait": {
+      "rva": 114506,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::ReserveAgpRange": {
+      "rva": 175050,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::UnlockAllocationRange": {
+      "rva": 151108,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::`vector deleting destructor'": {
+      "rva": 20660,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InsertAllocationInMigrationTable": {
+      "rva": 78856,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_MaxDmaBufferBytes": {
+      "rva": 70868,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InitGlobals": {
+      "rva": 74988,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeUnstackDetachProcess": {
+      "rva": 61660,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ChargePinnedBackingStore": {
+      "rva": 79454,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSchedulerNodeToDriverEngine": {
+      "rva": 30218,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryActiveProcessorCountEx": {
+      "rva": 61832,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitMmIoFlipCommand": {
+      "rva": 49604,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::LockAllocationRange": {
+      "rva": 171398,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SetAllocationPriority": {
+      "rva": 80468,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKREPORTALLOCATION": {
+      "rva": 62620,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmReportMultiGlobalAlloc": {
+      "rva": 74702,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::PurgeContent": {
+      "rva": 151324,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::IsAllowedToGrow": {
+      "rva": 131992,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_LowPatchLocationListBytes": {
+      "rva": 70928,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::VIDMM_DMA_POOL": {
+      "rva": 131518,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::AllocateBlock": {
+      "rva": 138930,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryOneAllocationResidency": {
+      "rva": 75216,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::ReleaseTemporaryResource": {
+      "rva": 171188,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmTerminateAdapter": {
+      "rva": 5990,
+      "size": 0,
+      "tag": 10
+    },
+    "gulQuantumMultiplierTableByPriorityClass": {
+      "rva": 69448,
+      "size": 0,
+      "tag": 10
+    },
+    "gulSyncObjTimeouted": {
+      "rva": 70960,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCompletePendingFlip": {
+      "rva": 25528,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::`scalar deleting destructor'": {
+      "rva": 20772,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SetupPrimaryCpuAccess": {
+      "rva": 89722,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckConditionDeviceCommand": {
+      "rva": 30944,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmOpenAllocation": {
+      "rva": 4796,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchControlVSyncDevice": {
+      "rva": 183252,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchEscape": {
+      "rva": 182312,
+      "size": 0,
+      "tag": 10
+    },
+    "Dxgk_ExcessiveMemoryTransfer": {
+      "rva": 63296,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmIsAllocationTerminated": {
+      "rva": 4862,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreeContiguousMemory": {
+      "rva": 61784,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::~VIDMM_PROCESS_HEAP": {
+      "rva": 140820,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::BeginCPUAccess": {
+      "rva": 123870,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FlushPagingBuffer": {
+      "rva": 94810,
+      "size": 0,
+      "tag": 10
+    },
+    "ExEventObjectType": {
+      "rva": 61796,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::OpenLocalAllocation": {
+      "rva": 81858,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryPerformanceCounter": {
+      "rva": 61456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KePulseEvent": {
+      "rva": 61864,
+      "size": 0,
+      "tag": 10
+    },
+    "gulPreemptionQuantumMultiplierTableByPriorityClass": {
+      "rva": 69472,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WritePagingHistoryToMinidump": {
+      "rva": 143724,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::VIDMM_PROCESS_HEAP": {
+      "rva": 137950,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKVIDMMPROCESSPOLICYCHANGE": {
+      "rva": 62636,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitOnAllocationDmaReferences": {
+      "rva": 17188,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiIncrementDeviceReference": {
+      "rva": 28212,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKAPERTUREUNMAPPING": {
+      "rva": 62380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdLogEvent5": {
+      "rva": 61988,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetDmaGpuVirtualAddress": {
+      "rva": 5952,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ShrinkMultiAllocation": {
+      "rva": 123626,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessDpcDmaPacket": {
+      "rva": 54156,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitWaitCommand": {
+      "rva": 49192,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKDMAPREPARATION": {
+      "rva": 62412,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::EvictUnusedAllocations": {
+      "rva": 163088,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiReportHwHang": {
+      "rva": 25964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 61868,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCallNotifyInterruptAtISR": {
+      "rva": 25282,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::IncrementVidMmUniqueness": {
+      "rva": 20748,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::NotifyAllocationReclaimed": {
+      "rva": 83562,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRecoverFromTDR": {
+      "rva": 193014,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 57044,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::InitializeProcessAdapterInfo": {
+      "rva": 129414,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UnpinAllocation": {
+      "rva": 80546,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::RemoveDmaBufferFromPool": {
+      "rva": 135748,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSKIPSEGMENT": {
+      "rva": 62444,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryLastCompletedPresentId": {
+      "rva": 21308,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::UnmapTemporaryResource": {
+      "rva": 151252,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReclaimReservedApertureRangeTemporarily": {
+      "rva": 88062,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::DestroyAllocation": {
+      "rva": 123794,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessIsrCompletedPacket": {
+      "rva": 42336,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_TotalPatchLocationListBytes": {
+      "rva": 70912,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 15290,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessDpcSystemRequest": {
+      "rva": 46258,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::GetAgpHighestVisibleAddress": {
+      "rva": 174708,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 56666,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchCreateSyncObject": {
+      "rva": 183442,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiBlockInterruptCallbackAtISR": {
+      "rva": 25928,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QuerySystemMemorySize": {
+      "rva": 144490,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWaitForSchedulerEvents": {
+      "rva": 200372,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchResetAdapter": {
+      "rva": 4504,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitSoftwareCommand": {
+      "rva": 49512,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetAllocationSwizzlingRangeInfo": {
+      "rva": 87802,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TraceDxgkPresentHistory": {
+      "rva": 61476,
+      "size": 0,
+      "tag": 10
+    },
+    "TdrCompleteRecoveryContext": {
+      "rva": 57240,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInvalidateAllocation": {
+      "rva": 4994,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetDxgContext": {
+      "rva": 184106,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForWrite": {
+      "rva": 61588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInvalidateAllCaches": {
+      "rva": 61888,
+      "size": 0,
+      "tag": 10
+    },
+    "dxgkrnl_NULL_THUNK_DATA": {
+      "rva": 61564,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitSignalCommand": {
+      "rva": 49376,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::InitializeScratchArea": {
+      "rva": 173746,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiBlockDriverCallback": {
+      "rva": 192940,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::UnusedPass": {
+      "rva": 155426,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EvictAllReclaimedAllocation": {
+      "rva": 101762,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsTerminateSystemThread": {
+      "rva": 61816,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryProcessStatistics": {
+      "rva": 23040,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EvictAllocation": {
+      "rva": 87080,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCaptureProcessName": {
+      "rva": 27204,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_UPDATECONTEXTSTATUS": {
+      "rva": 62124,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RemoveAllocationFromTrimmedList": {
+      "rva": 79622,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessCompletedQueuePacketInternal": {
+      "rva": 47290,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkEndReserveResource": {
+      "rva": 12726,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_VSYNC_DPC": {
+      "rva": 62076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 61672,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 63768,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::Allocate": {
+      "rva": 141874,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 61768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullshr": {
+      "rva": 61836,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmRecordEviction": {
+      "rva": 17662,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FlushTLB": {
+      "rva": 20606,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocateContiguousMemorySpecifyCache": {
+      "rva": 61696,
+      "size": 0,
+      "tag": 10
+    },
+    "TdrResetFromTimeout": {
+      "rva": 57276,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiDecrementDeviceReference": {
+      "rva": 28240,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkStartReserveResource": {
+      "rva": 12562,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiInterlockedRemoveHeadListIfExistAndMoreThanSpecified": {
+      "rva": 55942,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::TrimPool": {
+      "rva": 136414,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::NotifyAllocationReclaimed": {
+      "rva": 154612,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSignalSyncObject": {
+      "rva": 38912,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkUpdateContextStatus": {
+      "rva": 8202,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetAllocationGpuVirtualAddress": {
+      "rva": 5138,
+      "size": 0,
+      "tag": 10
+    },
+    "IsTracingEnabledExcessiveMemoryTransfer": {
+      "rva": 14564,
+      "size": 0,
+      "tag": 10
+    },
+    "DpiGetDxgAdapter": {
+      "rva": 57300,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiReadCommandFromContextQueue": {
+      "rva": 48766,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchTerminateProcess": {
+      "rva": 181332,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_VSYNC_INTERRUPT": {
+      "rva": 62060,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AreEvictionTransferCharged": {
+      "rva": 20366,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FreeDeferredMapping": {
+      "rva": 89420,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSetFlipDevice": {
+      "rva": 36936,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryProcessAdapterStatistics": {
+      "rva": 23074,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::~VIDMM_PROCESS": {
+      "rva": 127678,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchIsTDRPending": {
+      "rva": 21532,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmIsAllocationCPUVisible": {
+      "rva": 4968,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchPrepareForRecovery": {
+      "rva": 193240,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiGetNewPreemptionFenceId": {
+      "rva": 27458,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitForAllPagingEnginesIdle": {
+      "rva": 104234,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReferenceAllocationForSubmission": {
+      "rva": 101264,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryAdapterStatistics": {
+      "rva": 17788,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_SELECT_CONTEXT": {
+      "rva": 62172,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmBeginCPUAccess": {
+      "rva": 5148,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 56618,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCompletePendingCommandInNodeHwQueue": {
+      "rva": 25314,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::VIDMM_PROCESS": {
+      "rva": 127538,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRequestSchedulerStatus": {
+      "rva": 197028,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitDeviceCommand": {
+      "rva": 201132,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::AllocateBlock": {
+      "rva": 178808,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::NotifyFullscreen": {
+      "rva": 114578,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProcessDpcPreemptedPacket": {
+      "rva": 45428,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ProcessDeferredCommand": {
+      "rva": 110782,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SpecialLockTransferInternal": {
+      "rva": 103626,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 61700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapViewOfSection": {
+      "rva": 61592,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AllocateResourceForPinnedAllocation": {
+      "rva": 104472,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetPreparationFailureInformation": {
+      "rva": 80858,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkContext": {
+      "rva": 57180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeletePagedLookasideList": {
+      "rva": 61736,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::Init": {
+      "rva": 179204,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSetPriorityContext": {
+      "rva": 181774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializePagedLookasideList": {
+      "rva": 61968,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::Escape": {
+      "rva": 121386,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReadStateEvent": {
+      "rva": 61644,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::VerifySegmentSetAny": {
+      "rva": 81780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 61460,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKAPERTUREMAPPING": {
+      "rva": 62364,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::IsGPUWriteFlushRequired": {
+      "rva": 21152,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiControlVSync": {
+      "rva": 182732,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::FillAllocationInternal": {
+      "rva": 103036,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiResumeVSync": {
+      "rva": 198020,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckHeadTimeout": {
+      "rva": 32042,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DpiGetSchedulerCallbackState": {
+      "rva": 61556,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiProfilePerformanceTick": {
+      "rva": 34152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetActualBasePriorityThread": {
+      "rva": 61876,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::SafeDetach": {
+      "rva": 127614,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchIsTDRFaultingDevice": {
+      "rva": 182076,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 69940,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmCreateDevice": {
+      "rva": 5596,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::InvalidateAllVirtualAddress": {
+      "rva": 157948,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmDeInitGlobals": {
+      "rva": 4532,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInitializeAdapter": {
+      "rva": 4542,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::SuspendCpuAccess": {
+      "rva": 157160,
+      "size": 0,
+      "tag": 10
+    },
+    "CopyVidPnSourceStatistics": {
+      "rva": 22780,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_DmaBufferUniqueness": {
+      "rva": 65544,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQuerySegmentStatistics": {
+      "rva": 5378,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::SetupForBuildPagingBuffer": {
+      "rva": 101122,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForMultipleObjects": {
+      "rva": 61812,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GrowMultiAllocation": {
+      "rva": 122806,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InitializeRotationHistory": {
+      "rva": 143846,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EndCPUAccess": {
+      "rva": 90614,
+      "size": 0,
+      "tag": 10
+    },
+    "IsTracingEnabledHighPagingLevel": {
+      "rva": 14456,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkDmaPreparationEnd": {
+      "rva": 11894,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 61628,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSCHEDULER_DMAPACKET": {
+      "rva": 62028,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkDmaPreparationNewPass": {
+      "rva": 11994,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKREFERENCEALLOCATIONS": {
+      "rva": 62300,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::LockAllPoolForAddRemove": {
+      "rva": 131148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 61908,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_FairAllocationListBytes": {
+      "rva": 70908,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::Set": {
+      "rva": 78138,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 61664,
+      "size": 0,
+      "tag": 10
+    },
+    "Dxgk_HighPagingLevel": {
+      "rva": 63280,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiStartContextRunningTimeAtISR": {
+      "rva": 35924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_?TdrCompleteRecoveryContextYGXPAU_TDR_RECOVERY_CONTEXT_NZ": {
+      "rva": 61560,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchTerminateContext": {
+      "rva": 188692,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::UpdateFence": {
+      "rva": 86464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 61604,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 63888,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PurgeAllocation": {
+      "rva": 96712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocatePagesForMdl": {
+      "rva": 61772,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiCreateContext": {
+      "rva": 4210,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::FlushPendingCPUAccess": {
+      "rva": 131072,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGDEVICE::UpdatePriorityClass": {
+      "rva": 4474,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiRundownUnorderedWaiterContext": {
+      "rva": 38760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 61712,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmNbSegment": {
+      "rva": 6018,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKADDDMABUFFER": {
+      "rva": 62572,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GPUReadWritePhysical": {
+      "rva": 114154,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSwitchContext": {
+      "rva": 48520,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::AcquireBuffer": {
+      "rva": 137464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetPhysicalAddress": {
+      "rva": 61692,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ResumePrimaryCpuAccess": {
+      "rva": 90196,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_DmaPoolsAddRemoveLock": {
+      "rva": 70856,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InsertAllocationInTrimmedList": {
+      "rva": 79576,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ProcessSystemCommand": {
+      "rva": 110060,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchWaitForSingleSyncObject": {
+      "rva": 21688,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKUNRESET": {
+      "rva": 62556,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchWaitForEvents": {
+      "rva": 24494,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSuspendAdapter": {
+      "rva": 181056,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetDmaAllocationList": {
+      "rva": 6498,
+      "size": 0,
+      "tag": 10
+    },
+    "TdrIsRecoveryRequired": {
+      "rva": 57252,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiComputePriority": {
+      "rva": 199396,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::EvictAllReclaimedApertureAllocation": {
+      "rva": 83646,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_MEMORY_SEGMENT::EvictResource": {
+      "rva": 165934,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::`scalar deleting destructor'": {
+      "rva": 4558,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSetQueuedPresentLimit": {
+      "rva": 184426,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::MapPagingBuffers": {
+      "rva": 131348,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchCreateDevice": {
+      "rva": 192676,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiInsertCommandToSoftwareQueue": {
+      "rva": 33104,
+      "size": 0,
+      "tag": 10
+    },
+    "gulPriorityMapping": {
+      "rva": 69496,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MapPagesIntoAperture": {
+      "rva": 152284,
+      "size": 0,
+      "tag": 10
+    },
+    "g_TdrConfig": {
+      "rva": 61536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshl": {
+      "rva": 61824,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiClearFlipDevice": {
+      "rva": 48938,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::GetNextGuardPagePhysicalAddress": {
+      "rva": 168932,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::HysteresisNext": {
+      "rva": 78128,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGFASTMUTEX::Release": {
+      "rva": 15798,
+      "size": 0,
+      "tag": 10
+    },
+    "gulPriorityToPriorityClass": {
+      "rva": 69192,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DEVICE::RemoveCommitment": {
+      "rva": 130710,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::DeInitGlobals": {
+      "rva": 75014,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RecordRotation": {
+      "rva": 143954,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmCreateMdl": {
+      "rva": 61940,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::GetBankRestrictions": {
+      "rva": 151744,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchDdiNotifyDpc": {
+      "rva": 55226,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CreateOneAllocation": {
+      "rva": 114678,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::AcquireGPUResourcesFromHintedBankInformation": {
+      "rva": 84044,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCleanupQueuedCommand": {
+      "rva": 192824,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CheckDMAReferenceOnGlobalAllocExceptThis": {
+      "rva": 16830,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchTerminateAdapter": {
+      "rva": 189920,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkDevice": {
+      "rva": 57192,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKALLOCATIONMIGRATION": {
+      "rva": 62332,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::InitPagesHistory": {
+      "rva": 153818,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 61684,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::SplitBlock": {
+      "rva": 179332,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmRecordTransfer": {
+      "rva": 17400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__g_loggerInfo": {
+      "rva": 61496,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::FlushTLB": {
+      "rva": 174598,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::EvictResource": {
+      "rva": 170526,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PageInAllocations": {
+      "rva": 101964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DxgkSqmCreateDwordStreamEntry": {
+      "rva": 61516,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkApertureMapping": {
+      "rva": 9580,
+      "size": 0,
+      "tag": 10
+    },
+    "DxgkReportSegment": {
+      "rva": 8838,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_HighAllocationListBytes": {
+      "rva": 70900,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::`vftable'": {
+      "rva": 63656,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::SetWorkingSetInformation": {
+      "rva": 128960,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkVidMmProcessPolicyChange": {
+      "rva": 13798,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::GetNextBuffersContractedSize": {
+      "rva": 137870,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchCollectDbgInfo": {
+      "rva": 193524,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WaitOnWriteDMAReferences": {
+      "rva": 94896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInterlockedAddLargeInteger": {
+      "rva": 61912,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiInit": {
+      "rva": 126852,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiAllocateMdl": {
+      "rva": 73804,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchReportAdapter": {
+      "rva": 180772,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_POLICY::Reset": {
+      "rva": 78186,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmGetDmaPatchLocationListLength": {
+      "rva": 6458,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkAllocationFault": {
+      "rva": 9456,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmTerminateAllocation": {
+      "rva": 4836,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReadCommitLimitInformation": {
+      "rva": 144644,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::~VIDMM_APERTURE_SEGMENT": {
+      "rva": 169706,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryRequiredDmaQueueEntry": {
+      "rva": 180762,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InvalidateOneAllocation": {
+      "rva": 120846,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::MapVideoApertureSegmentInternal": {
+      "rva": 104882,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::`vftable'": {
+      "rva": 63336,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::DisableMigration": {
+      "rva": 129236,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchDdiNotifyInterruptWorker": {
+      "rva": 51104,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGPROCESS::GetWin32kInterface": {
+      "rva": 17084,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::GetPinnedAllocationInfo": {
+      "rva": 80574,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::_CriticalAllocationListBytes": {
+      "rva": 70896,
+      "size": 0,
+      "tag": 10
+    },
+    "operator new[]": {
+      "rva": 73734,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TraceDxgkPerformanceWarning": {
+      "rva": 61524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 61676,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::TrimResidentBytes": {
+      "rva": 156850,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreeContiguousMemorySpecifyCache": {
+      "rva": 61688,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::RestoreReservedApertureRangeTemporarily": {
+      "rva": 76960,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchInterface": {
+      "rva": 62720,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKLOCKALLOCATION": {
+      "rva": 62268,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmiTestUpdatePageData": {
+      "rva": 175672,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::FreePagesHistory": {
+      "rva": 150572,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryAdapterStatistics": {
+      "rva": 22816,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_LINEAR_POOL::Allocate": {
+      "rva": 180176,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::WriteSegmentInformationToMinidump": {
+      "rva": 78284,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::Free": {
+      "rva": 143010,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToUInt": {
+      "rva": 20698,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiExtractPendingCommandToPriorityTable": {
+      "rva": 55098,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSubmitPreemptionCommand": {
+      "rva": 198142,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKVIDMMSEGMENTPOLICYCHANGE": {
+      "rva": 62668,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQueryAllocationSizeInSystemMemory": {
+      "rva": 4916,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::InvalidateAllVirtualAddresses": {
+      "rva": 75652,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiIsHardwareCompletedDependingCommandForFlip": {
+      "rva": 31326,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::PinOneAllocation": {
+      "rva": 120676,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ReclaimResource": {
+      "rva": 154820,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::WaitDmaBufferNotBusy": {
+      "rva": 132444,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS_HEAP::MapViewOfAllocation": {
+      "rva": 140158,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKMARKALLOCATION": {
+      "rva": 62508,
+      "size": 0,
+      "tag": 10
+    },
+    "_VIDMM_PROCESS_COMMITMENT_INFO::_VIDMM_PROCESS_COMMITMENT_INFO": {
+      "rva": 20392,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCreateContextInternal": {
+      "rva": 189190,
+      "size": 0,
+      "tag": 10
+    },
+    "watchdog_NULL_THUNK_DATA": {
+      "rva": 61996,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiOpenProcessAdapterInfo": {
+      "rva": 197372,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSelectReadyNode": {
+      "rva": 27858,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 61976,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKALLOCATIONFAULT": {
+      "rva": 62492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapViewInSystemSpace": {
+      "rva": 61612,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiResume": {
+      "rva": 197222,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchDdiNotifyInterrupt": {
+      "rva": 52978,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ComputeBaseAddressAndSizeOfPageableRegion": {
+      "rva": 151876,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiVerifyDriverReportedFenceId": {
+      "rva": 27296,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmInterface": {
+      "rva": 62976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 61608,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUpdateCurrentIsrFrameTime": {
+      "rva": 31420,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::ResetBackingStore": {
+      "rva": 161246,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkUnreset": {
+      "rva": 11652,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CleanupRotationHistory": {
+      "rva": 143920,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchQueryDmaData": {
+      "rva": 193406,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::QueryAllocationSizeInSystemMemory": {
+      "rva": 75188,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmUnreferencePrimaryAllocation": {
+      "rva": 6294,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_AGP_SEGMENT::CheckForApertureGuardPageCorruption": {
+      "rva": 21162,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiUnwaitWaitQueuePacket": {
+      "rva": 30732,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiWorkerThread": {
+      "rva": 205830,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_APERTURE_SEGMENT::MapTemporaryResource": {
+      "rva": 169436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeStackAttachProcess": {
+      "rva": 61656,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MapPagingBuffer": {
+      "rva": 152432,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchGetNewSubmissionFenceId": {
+      "rva": 194552,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmUnmapViewOfAllocation": {
+      "rva": 74600,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_DMA_POOL::SearchDmaBufferInAllPool": {
+      "rva": 132628,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryVirtualMemory": {
+      "rva": 61928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DpiSetSchedulerCallbackState": {
+      "rva": 61552,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiFreeQueuePacket": {
+      "rva": 28066,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::MarkSwizzlingRangeUnused": {
+      "rva": 87236,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiCheckGPUTimeout": {
+      "rva": 198800,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::ReleaseTemporaryResourcesForAllocation": {
+      "rva": 76840,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_GLOBAL::CleanupPrimaryAllocation": {
+      "rva": 75710,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkFunctionProfiler": {
+      "rva": 57132,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkCompleteQueuePacketByScheduler": {
+      "rva": 7114,
+      "size": 0,
+      "tag": 10
+    },
+    "gulPublicPriorityToSchedulingPriority": {
+      "rva": 69320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 61896,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKPREPARATIONINNERITERATION": {
+      "rva": 62476,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 57081,
+      "size": 0,
+      "tag": 10
+    },
+    "ETWGUID_DXGKSETPROCESSWORKINGSET": {
+      "rva": 62700,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::MakeRangeNonPageable": {
+      "rva": 158490,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_SEGMENT::RemoveCommitment": {
+      "rva": 150630,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmQueryProcessAdapterStatistics": {
+      "rva": 5350,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 57114,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiSendToExecutionQueue": {
+      "rva": 40212,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 57072,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::CloseAdapter": {
+      "rva": 128032,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 61464,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmEndCPUAccess": {
+      "rva": 5188,
+      "size": 0,
+      "tag": 10
+    },
+    "VidMmSetAllocationPriority": {
+      "rva": 5020,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiExecuteMmIoFlipAtISR": {
+      "rva": 36294,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceDxgkMemoryTransfer": {
+      "rva": 11174,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchSubmitPagingCommand": {
+      "rva": 186100,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 217260,
+      "size": 0,
+      "tag": 10
+    },
+    "VidSchiTerminateNode": {
+      "rva": 181120,
+      "size": 0,
+      "tag": 10
+    },
+    "DXGADAPTER::DdiDestroyContext": {
+      "rva": 4240,
+      "size": 0,
+      "tag": 10
+    },
+    "VIDMM_PROCESS::_DxProcessPerAdapterCount": {
+      "rva": 70776,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 61792,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromPagedLookasideList": {
+      "rva": 20460,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

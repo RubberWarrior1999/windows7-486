@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-11-30T06:38:11.579245+00:00",
+  "status": "final_wims_integrated_verified",
+  "wims": [
+    {
+      "wim": "winre",
+      "path": "<WORKSPACE>\\windows7-486\\r4\\media\\wims\\winre.wim",
+      "sha256": "20a8fd14528e759824318ca1c4131c658f9aef1722b83b4ae2287e4e69853f09",
+      "bytes": 141656183,
+      "indices": [
+        1
+      ],
+      "full_verify": "pass",
+      "all_operations_and_preserved_paths_verified": true
+    },
+    {
+      "wim": "boot",
+      "path": "<WORKSPACE>\\windows7-486\\r4\\media\\wims\\boot.wim",
+      "sha256": "e6f52d315892e1152e6b21a3597f8a3836588349e9022596923d874996d0cedb",
+      "bytes": 146169504,
+      "indices": [
+        1,
+        2
+      ],
+      "full_verify": "pass",
+      "all_operations_and_preserved_paths_verified": true
+    },
+    {
+      "wim": "install",
+      "path": "<WORKSPACE>\\windows7-486\\r4\\media\\wims\\install.wim",
+      "sha256": "ab956ea5f808ea79e491b83707ac944e357213db3b4de6e78a9404aa7ab1680f",
+      "bytes": 2099087378,
+      "indices": [
+        1
+      ],
+      "full_verify": "pass",
+      "all_operations_and_preserved_paths_verified": true
+    }
+  ],
+  "source_wims_modified": false,
+  "host_registry_modified": false,
+  "boot_index": 2,
+  "install_edition": "Ultimate",
+  "admission_patch_verified": true,
+  "embedded_winre_updated": true,
+  "installation_runtime_validated": false
+}

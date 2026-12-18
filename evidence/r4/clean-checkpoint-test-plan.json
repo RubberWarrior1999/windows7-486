@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-30T17:05:08.547151+00:00",
+  "source_disk": "<WORKSPACE>\\windows7-486\\r4\\vm\\disk-before-nsi-trace.img",
+  "target_disk": "<WORKSPACE>\\windows7-486\\r4\\clean-checkpoint-test\\disk.img",
+  "original_checkpoint_never_written": true,
+  "prepared_hive_sha256": "ff8add2776cd320c700cbfe5e1ef1f0c20690a73e46b9554dc2835eaa58acec2",
+  "hive_bytes": 8388608,
+  "changed_hive_bytes": [
+    871084
+  ],
+  "keys_verified": 19240,
+  "values_verified": 55196,
+  "only_hive_change": "Setup\\Status\\ChildCompletion\\setup.exe 1->0",
+  "completion3_not_forced": true,
+  "account_or_credentials_injected": false,
+  "original_nsi_unchanged": true,
+  "writes": [
+    {
+      "guest_path": "/Windows/System32/config/SYSTEM",
+      "source": "<WORKSPACE>\\windows7-486\\r4\\hives\\SYSTEM-clean-checkpoint-retry0",
+      "sha256": "ff8add2776cd320c700cbfe5e1ef1f0c20690a73e46b9554dc2835eaa58acec2",
+      "expected_old_sha256": "2ff8bce3ad9d707f1eb957311514a260b50730b409ef8821b298576bd244e5c5"
+    },
+    {
+      "guest_path": "/Windows/System32/nt486krn.exe",
+      "source": "<WORKSPACE>\\windows7-486\\r4\\bin\\nt486krn-cas4.exe",
+      "sha256": "a04bb5fe796ff043f3b73216f5afe69585621b115a632d529fc9f0df0ac75d97",
+      "expected_old_sha256": "95bac40dda79f7f059dbb9ee8ef989edd01bbe87ee3c83fa6d230374acab968d"
+    }
+  ],
+  "runtime_test_started": false,
+  "current_vm_repair_has_priority": true
+}

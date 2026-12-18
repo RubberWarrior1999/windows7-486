@@ -1,0 +1,29 @@
+{
+  "purpose": "kernel microbenchmark only; not an installer",
+  "driver": "5ce1c84dd71ceb470c1605bf3b24339f95daf0681f8aaa73b44358f98a016291",
+  "wim": {
+    "path": "<WORKSPACE>\\windows7-486\\r6\\benchmark\\bench-boot.wim",
+    "sha256": "8fb0d857373e52566443aa07540680e35a1620c3014292143b48cd732abd961d"
+  },
+  "iso": {
+    "path": "<WORKSPACE>\\windows7-486\\r6\\benchmark\\W7-r6-CAS-benchmark-DX4.iso",
+    "bytes": 197695488,
+    "sha256": "4b1685fd4a99c00589b1733f46f8ec9938f59a5350f95513c76111b1e887304f"
+  },
+  "original_installer_modified": false,
+  "current_VM_modified": false,
+  "original_system_hive": "cf9bfa9ecbb03a2c701277f92f4920ea63425294f37fcaef58c241315869a9de",
+  "benchmark_system_hive": "ba029d4975c2b6171a5dbde2bc7df19fb5a6176c9df355b4e7109f03c03ceb43",
+  "selected_files": {
+    "/bootmgr": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "/boot/boot.sdi": "cd2c00ce027687ce4a8bdc967f26a8ab82f651c9becd703658ba282ec49702bd",
+    "/boot/bcd": "6a5f9b1a2f4f55325eba0884175a55a44445ca841f0a979f8d9f7f20d794f88c",
+    "/boot/fonts/wgl4_boot.ttf": "9ab081731e46db6cf1248669db7d6b09e9178b61b552a6a2287ca4202c83da2b",
+    "/boot/fonts/kor_boot.ttf": "295a115432230017ac2e7e892da1594f58fb3af04b217e4d0aa4ed948afe9471",
+    "/boot/fonts/jpn_boot.ttf": "f2d36224161e8a1772208473c4310b2897f2b25af7733174afadf61773870f95",
+    "/boot/fonts/cht_boot.ttf": "713ea9cdf88a141b9f5fe983afe7296ff60749f934663d5a2b62cb49aaf7be12",
+    "/boot/fonts/chs_boot.ttf": "13e470ab455716e87e0c7a89a8605a33d8dadc245f445141b3d9869da87feb20",
+    "/sources/boot.wim": "8fb0d857373e52566443aa07540680e35a1620c3014292143b48cd732abd961d",
+    "/boot/ACPIBOOT.IMG": "4cf4c918310ad1ab4adaf3fe45bea8a7ddb9cecea8381e232786f29dd7247a02"
+  }
+}

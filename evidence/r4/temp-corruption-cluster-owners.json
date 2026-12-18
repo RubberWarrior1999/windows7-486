@@ -1,0 +1,180 @@
+{
+  "utc": "2026-11-30T15:19:08.408746+00:00",
+  "read_only": true,
+  "disk": "<WORKSPACE>\\windows7-486\\r4\\vm\\disk-temp-corruption-preserved.img",
+  "target_lcn": 1428164,
+  "mft_data_bytes": 44040192,
+  "valid_in_use_records": 42989,
+  "owners": [
+    {
+      "inode": 2872,
+      "attribute_type": "0xa0",
+      "attribute_name": "$I30",
+      "vcn": 0,
+      "lcn": 1428164,
+      "clusters": 1,
+      "target_vcn": 0,
+      "path": "/Windows/Temp"
+    },
+    {
+      "inode": 28155,
+      "attribute_type": "0x80",
+      "attribute_name": "",
+      "vcn": 14,
+      "lcn": 1428164,
+      "clusters": 14,
+      "target_vcn": 14,
+      "path": "/Windows/System32/wdi/LogFiles/WdiContextLog.etl.001"
+    }
+  ],
+  "block_sha256": "e475e19a13c1cc39159eb3e1df23ed5ba04bd649439e0d7e2b26638b67f086c0",
+  "block_first_256_hex": "20200000000000403b03000000000000000000000000000000000000000000000500720064006200730073000000000011005c00460069006c006500530079007300740065006d005c007200640062007300730001000600620012c00000000008000000040000008c040c0100000000395a209c50127d48abd7e831c6290539d40000100401d40020200000000000403b030000000000000000000000000000000000000000000008006e0073006900700072006f0078007900000000000000c20012c0000000000800000004000000bcb90c0100000000395a209c50127d48abd7e831c6290539e20000100401e20020000200000000403d03000000000000",
+  "nonresident_extents_examined": 34515,
+  "all_detected_allocation_overlaps": [
+    {
+      "start_lcn": 1428164,
+      "clusters": 1,
+      "owners": [
+        {
+          "inode": 2872,
+          "type": "0xa0",
+          "stream": "$I30",
+          "vcn": 0,
+          "lcn": 1428164,
+          "clusters": 1,
+          "path": "/Windows/Temp"
+        },
+        {
+          "inode": 28155,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 14,
+          "lcn": 1428164,
+          "clusters": 14,
+          "path": "/Windows/System32/wdi/LogFiles/WdiContextLog.etl.001"
+        }
+      ]
+    },
+    {
+      "start_lcn": 1441090,
+      "clusters": 1,
+      "owners": [
+        {
+          "inode": 41835,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1440504,
+          "clusters": 2048,
+          "path": "/Windows/System32/config/SYSTEM"
+        },
+        {
+          "inode": 9,
+          "type": "0x80",
+          "stream": "$SDS",
+          "vcn": 82,
+          "lcn": 1441090,
+          "clusters": 1,
+          "path": "/$Secure"
+        }
+      ]
+    },
+    {
+      "start_lcn": 1441112,
+      "clusters": 16,
+      "owners": [
+        {
+          "inode": 41835,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1440504,
+          "clusters": 2048,
+          "path": "/Windows/System32/config/SYSTEM"
+        },
+        {
+          "inode": 42878,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1441112,
+          "clusters": 16,
+          "path": "/Windows/System32/winevt/Logs/Microsoft-Windows-Kernel-EventTracing%4Admin.evtx/netsstpa.inf"
+        }
+      ]
+    },
+    {
+      "start_lcn": 1441849,
+      "clusters": 144,
+      "owners": [
+        {
+          "inode": 41835,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1440504,
+          "clusters": 2048,
+          "path": "/Windows/System32/config/SYSTEM"
+        },
+        {
+          "inode": 42879,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1441849,
+          "clusters": 144,
+          "path": "/Windows/System32/winevt/Logs/Microsoft-Windows-Kernel-EventTracing%4Admin.evtx/WER45A8.tmp.mdmp"
+        }
+      ]
+    },
+    {
+      "start_lcn": 1442009,
+      "clusters": 1,
+      "owners": [
+        {
+          "inode": 41835,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1440504,
+          "clusters": 2048,
+          "path": "/Windows/System32/config/SYSTEM"
+        },
+        {
+          "inode": 20011,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 149,
+          "lcn": 1442009,
+          "clusters": 1,
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "start_lcn": 1442010,
+      "clusters": 1,
+      "owners": [
+        {
+          "inode": 41835,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 0,
+          "lcn": 1440504,
+          "clusters": 2048,
+          "path": "/Windows/System32/config/SYSTEM"
+        },
+        {
+          "inode": 20011,
+          "type": "0x80",
+          "stream": "",
+          "vcn": 157,
+          "lcn": 1442010,
+          "clusters": 1,
+          "path": "/"
+        }
+      ]
+    }
+  ],
+  "overlap_ranges_count": 6
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "field": "site_rva",
+    "rva": "0x16a857",
+    "file_offset": "0x129657",
+    "bytes_r4": "e9a4872d00f7d91bc95623c85153e823",
+    "file_backed": true
+  },
+  {
+    "field": "continuation_rva",
+    "rva": "0x16a85c",
+    "file_offset": "0x12965c",
+    "bytes_r4": "f7d91bc95623c85153e8239ee9ff5f5e",
+    "file_backed": true
+  },
+  {
+    "field": "trampoline_rva",
+    "rva": "0x443000",
+    "file_offset": "0x3ed400",
+    "bytes_r4": "9c6085c00f842a0000008b505485d20f",
+    "file_backed": true
+  },
+  {
+    "field": "ci_enabled_rva",
+    "rva": "0x138ddc",
+    "file_offset": null,
+    "bytes_r4": null,
+    "file_backed": false,
+    "storage": "Zero-initialized virtual data; no patchable on-disk byte at this RVA"
+  },
+  {
+    "field": "marker_rva",
+    "rva": "0x44305c",
+    "file_offset": "0x3ed45c",
+    "bytes_r4": "57494e375f3438365f43495f4f464600",
+    "file_backed": true
+  }
+]

@@ -1,0 +1,1461 @@
+{
+  "status": "pass",
+  "candidate": "rc2",
+  "wims": [
+    {
+      "wim": "winre",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\media\\rc2\\winre-direct.wim",
+      "sha256": "0dd4f1cdd01d695d045d37f6eca29e172acfc45a8babcb91abb4170163453c78",
+      "bytes": 143453039,
+      "indices": [
+        1
+      ],
+      "full_verify": "pass",
+      "all_operations_and_preserved_paths_verified": true,
+      "direct_driver_paths_verified": true
+    },
+    {
+      "wim": "boot",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\media\\rc2\\boot-direct.wim",
+      "sha256": "91513023cbcba7afe6868fcd29a388e9f2369f3400d71484b7e6fc95489be3ca",
+      "bytes": 147968124,
+      "indices": [
+        1,
+        2
+      ],
+      "full_verify": "pass",
+      "all_operations_and_preserved_paths_verified": true,
+      "direct_driver_paths_verified": true
+    },
+    {
+      "wim": "install",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\media\\rc2\\install-direct.wim",
+      "sha256": "c6f98751ed9e4ce3e7bc6e238999e2f3b9ea0bb24f2f85e3bf34ca7f0ff82127",
+      "bytes": 2103145243,
+      "indices": [
+        1
+      ],
+      "full_verify": "pass",
+      "all_operations_and_preserved_paths_verified": true,
+      "direct_driver_paths_verified": true
+    }
+  ],
+  "verified_driver_paths": [
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7601.17514_none_c113edc0e028acfa\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7601.17514_none_1310dcdd890e2a90\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7601.17514_none_d8bc65108f8fec1e\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "winre",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7601.17514_none_c113edc0e028acfa\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7601.17514_none_1310dcdd890e2a90\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7601.17514_none_d8bc65108f8fec1e\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7601.17514_none_c113edc0e028acfa\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7601.17514_none_1310dcdd890e2a90\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7601.17514_none_d8bc65108f8fec1e\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "path": "Windows\\System32\\drivers\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vmbus.sys",
+      "sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\storvsc.sys",
+      "sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vmstorfl.sys",
+      "sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys",
+      "sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\volsnap.sys",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\vhdmp.sys",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\tcpip.sys",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7600.16385_none_bee2d9f8e33a2960\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\msrpc.sys",
+      "sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\wanarp.sys",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\ntfs.sys",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\netio.sys",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\cng.sys",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7600.16385_none_10dfc9158c1fa6f6\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\fltMgr.sys",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7600.16385_none_d68b514892a16884\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\fileinfo.sys",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\dfsc.sys",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_wdmvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_6461728656f6f78c\\dmvsc.sys",
+      "sha256": "fe860eb458df611d907f1ab8dc002e636876b4fffcf5c9db9e012eac1f1aaa6b",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\wdmvsc.inf_x86_neutral_a2cf745000e2ea92\\dmvsc.sys",
+      "sha256": "fe860eb458df611d907f1ab8dc002e636876b4fffcf5c9db9e012eac1f1aaa6b",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\dmvsc.sys",
+      "sha256": "fe860eb458df611d907f1ab8dc002e636876b4fffcf5c9db9e012eac1f1aaa6b",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_tsusbhub.inf_31bf3856ad364e35_6.1.7601.17514_none_0bf80d28d3996dee\\tsusbhub.sys",
+      "sha256": "a164175b05882eca54c83210790ef5d61d9345a5bfdfa7f31d9935dc6f12e6bb",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\tsusbhub.inf_x86_neutral_927afe150d9ff343\\tsusbhub.sys",
+      "sha256": "a164175b05882eca54c83210790ef5d61d9345a5bfdfa7f31d9935dc6f12e6bb",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\tsusbhub.sys",
+      "sha256": "a164175b05882eca54c83210790ef5d61d9345a5bfdfa7f31d9935dc6f12e6bb",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_synth3dvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_33bfee9049cf7897\\Synth3dVsc.sys",
+      "sha256": "17abb0b5e82dd84eff0ce1f43eab450abf93aa739ecf53332d5dad67dd7d0d4d",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\synth3dvsc.inf_x86_neutral_bccbc5fb46a05558\\Synth3dVsc.sys",
+      "sha256": "17abb0b5e82dd84eff0ce1f43eab450abf93aa739ecf53332d5dad67dd7d0d4d",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\Synth3dVsc.sys",
+      "sha256": "17abb0b5e82dd84eff0ce1f43eab450abf93aa739ecf53332d5dad67dd7d0d4d",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_rdvgwddm.inf_31bf3856ad364e35_6.1.7601.17514_none_71371a60b47f79ab\\rdvgkmd.sys",
+      "sha256": "f09b214ef71c2bede1f7b64b44001d3ea6f07bc45174864c13781bd267d96ae5",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\rdvgwddm.inf_x86_neutral_345f205da00aaad5\\rdvgkmd.sys",
+      "sha256": "f09b214ef71c2bede1f7b64b44001d3ea6f07bc45174864c13781bd267d96ae5",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_msdsm.inf_31bf3856ad364e35_6.1.7601.17514_none_cc4eaca039cdaa88\\msdsm.sys",
+      "sha256": "5e3628a0c1099604867b4dcf4cbc0ad9fcc10801ed95eba87130525069f3aa25",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\DriverStore\\FileRepository\\msdsm.inf_x86_neutral_cacb427259f0d93e\\msdsm.sys",
+      "sha256": "5e3628a0c1099604867b4dcf4cbc0ad9fcc10801ed95eba87130525069f3aa25",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\msdsm.sys",
+      "sha256": "5e3628a0c1099604867b4dcf4cbc0ad9fcc10801ed95eba87130525069f3aa25",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-virtualpc-usb-rpm_31bf3856ad364e35_6.1.7601.17514_none_393f7514d3f6e374\\usbrpm.sys",
+      "sha256": "ede908084ad8dadd68c72223e1696c9bb553886ad94212bbfa8d94fa9a1768d6",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\usbrpm.sys",
+      "sha256": "ede908084ad8dadd68c72223e1696c9bb553886ad94212bbfa8d94fa9a1768d6",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-tunnel_31bf3856ad364e35_6.1.7601.17514_none_a57172f9e2f67385\\tunnel.sys",
+      "sha256": "829431b3521bf76a8c84df88e54057230d46627f6d15d00b7f05d21b2355c302",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\tunnel.sys",
+      "sha256": "829431b3521bf76a8c84df88e54057230d46627f6d15d00b7f05d21b2355c302",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-systemindexer_31bf3856ad364e35_6.1.7600.16385_none_d5726d6f847c1ef3\\discache.sys",
+      "sha256": "cfd7131578ba8f07b0424bc9e0ea8c930b386fe1d03ac55fc9862206dc6964ef",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\discache.sys",
+      "sha256": "cfd7131578ba8f07b0424bc9e0ea8c930b386fe1d03ac55fc9862206dc6964ef",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-smbserver-common_31bf3856ad364e35_6.1.7601.17514_none_05dd981f6e692fc2\\srvnet.sys",
+      "sha256": "fb384565cc379c9370a3a9532fb3c597cb047938eb2a5bedd2b10fa80b89e022",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\srvnet.sys",
+      "sha256": "fb384565cc379c9370a3a9532fb3c597cb047938eb2a5bedd2b10fa80b89e022",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-s..ive-blackbox-driver_31bf3856ad364e35_6.1.7600.16385_none_0948d857092a4b6c\\spsys.sys",
+      "sha256": "11284fbae473325322da0ca6f9317b9a700a666d6d907bbbc812fd0e7be7fe67",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\spsys.sys",
+      "sha256": "11284fbae473325322da0ca6f9317b9a700a666d6d907bbbc812fd0e7be7fe67",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-rmcast_31bf3856ad364e35_6.1.7601.17514_none_5685361ce62d187b\\rmcast.sys",
+      "sha256": "6651282462073be16050e7ca9f8879537476247ebda1910794600ab24ba96d39",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\rmcast.sys",
+      "sha256": "6651282462073be16050e7ca9f8879537476247ebda1910794600ab24ba96d39",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-qos_31bf3856ad364e35_6.1.7600.16385_none_ae21beb3b8f83754\\pacer.sys",
+      "sha256": "13e6f26e982d43a4557f4a00ee0adb9361f3148e712fc46e67182fe2d45d30ff",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\pacer.sys",
+      "sha256": "13e6f26e982d43a4557f4a00ee0adb9361f3148e712fc46e67182fe2d45d30ff",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-offlinefiles-core_31bf3856ad364e35_6.1.7601.17514_none_a04fb2d2ba296321\\csc.sys",
+      "sha256": "7f8f9036c0dc46e9c680d026117b143f2d4aecf43982c25c818ba5e940fb6208",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\csc.sys",
+      "sha256": "7f8f9036c0dc46e9c680d026117b143f2d4aecf43982c25c818ba5e940fb6208",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-lddmcore_31bf3856ad364e35_6.1.7601.17514_none_add0028a41cede87\\dxgmms1.sys",
+      "sha256": "64742b8f6f0f652e1e5dc2435a57dae6a00593d952e5b03cc94ca36c06248c3a",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\dxgmms1.sys",
+      "sha256": "64742b8f6f0f652e1e5dc2435a57dae6a00593d952e5b03cc94ca36c06248c3a",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-ipnat_31bf3856ad364e35_6.1.7600.16385_none_5aee6dbbdcaf7199\\ipnat.sys",
+      "sha256": "c250d9b53d8d044ce937c45a254f784b120c91c2aa6fca33e389d10daf7e8fa5",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\ipnat.sys",
+      "sha256": "c250d9b53d8d044ce937c45a254f784b120c91c2aa6fca33e389d10daf7e8fa5",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-http_31bf3856ad364e35_6.1.7601.17514_none_aec86634771d0623\\http.sys",
+      "sha256": "dd863749e606f0e564dc66aa090a25a27d96de1b70e1dd8042fd902ba282f254",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\http.sys",
+      "sha256": "dd863749e606f0e564dc66aa090a25a27d96de1b70e1dd8042fd902ba282f254",
+      "patched": true
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\winsxs\\x86_microsoft-windows-d..frameworks-usermode_31bf3856ad364e35_6.1.7601.17514_none_9f18fa775385aefd\\WUDFRd.sys",
+      "sha256": "62221c80c3f719a585266247482a64f7cb2f5ef69afa8fa07d563ca2b0a37561",
+      "patched": false
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "path": "Windows\\System32\\drivers\\WUDFRd.sys",
+      "sha256": "62221c80c3f719a585266247482a64f7cb2f5ef69afa8fa07d563ca2b0a37561",
+      "patched": false
+    }
+  ],
+  "all_source_wims_preserved": true,
+  "embedded_winre_updated": true
+}

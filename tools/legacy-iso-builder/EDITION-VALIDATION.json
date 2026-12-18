@@ -1,0 +1,388 @@
+{
+  "status": "pass",
+  "source": {
+    "status": "pass",
+    "source": "retained verified original extracted files",
+    "checks": [
+      {
+        "edition": "Starter",
+        "binary_targets_identity": "pass",
+        "preserved_native_components": "pass",
+        "microcode_sources": "pass",
+        "embedded_WinRE_identity": "pass",
+        "omitted_absent_driver_targets": 9
+      },
+      {
+        "edition": "HomeBasic",
+        "binary_targets_identity": "pass",
+        "preserved_native_components": "pass",
+        "microcode_sources": "pass",
+        "embedded_WinRE_identity": "pass",
+        "omitted_absent_driver_targets": 9
+      },
+      {
+        "edition": "HomePremium",
+        "binary_targets_identity": "pass",
+        "preserved_native_components": "pass",
+        "microcode_sources": "pass",
+        "embedded_WinRE_identity": "pass",
+        "omitted_absent_driver_targets": 9
+      },
+      {
+        "edition": "Professional",
+        "binary_targets_identity": "pass",
+        "preserved_native_components": "pass",
+        "microcode_sources": "pass",
+        "embedded_WinRE_identity": "pass",
+        "omitted_absent_driver_targets": 5
+      },
+      {
+        "edition": "Ultimate",
+        "binary_targets_identity": "pass",
+        "preserved_native_components": "pass",
+        "microcode_sources": "pass",
+        "embedded_WinRE_identity": "pass",
+        "omitted_absent_driver_targets": 0
+      }
+    ]
+  },
+  "registry": {
+    "status": "pass",
+    "profile": "windows7",
+    "hives": [
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 183,
+        "values": 149,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "b5a7aae8cadc0d1bf7b99fae8367cfa6807b8323f7422da616c121b291a21638"
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18675,
+        "values": 53715,
+        "exact_declared_edits_only": true,
+        "original_sha256": "eaffeaa72ee8e18709d4dad6c499a4cd69583a8a6d3f95a773a01145d39ddae6",
+        "output_sha256": "360cae85387426e05e106cd07dd027dbf080332910f042875992f0480852b218"
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 81617,
+        "values": 131224,
+        "exact_declared_edits_only": true,
+        "original_sha256": "6210fa95f22ef245e2c215b95fcb90df665da3a42315a0d1c8e7109c709a12ed",
+        "output_sha256": "9ed099c6140afb1932f5be522c467994e5b990d2206651c8cc720154e994d7b9"
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 183,
+        "values": 149,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "2d2a8690c2d6df0b9553722f53de9ea6626c86f59125247e6f60567fbcca7ab9"
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18693,
+        "values": 53761,
+        "exact_declared_edits_only": true,
+        "original_sha256": "fff93012fe932706f591c2e5f83235ba87f84237a4d4a32ef077177f8aeb477e",
+        "output_sha256": "a3773b46b8dfda21c2f18795f6ff6c397f87eed3fc247b11cecef447fc6ac92c"
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 82038,
+        "values": 132323,
+        "exact_declared_edits_only": true,
+        "original_sha256": "cb7566dab33453cfa11308b4e145d0030912225042bfe181ca6f357b14f31203",
+        "output_sha256": "342e4aef4b8c5a0a8afe1e878f847552339f81690c60ab70915ec467f8279921"
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 183,
+        "values": 149,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "a2eafe780dbb7c92c0a8e1903d67e918ca1a5880a6b201f1760e436a48f567c9"
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18721,
+        "values": 53922,
+        "exact_declared_edits_only": true,
+        "original_sha256": "9654a2f9dff5fde5b0cf932b92264782c46ec291df0ab6c20b97ccfe85f62db0",
+        "output_sha256": "87b6075af7862352ca1723ec8d99d42c67f22b77969777dc1308d095f40e71fe"
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 85860,
+        "values": 137412,
+        "exact_declared_edits_only": true,
+        "original_sha256": "7ec2bdba579ab9eefa83dd4795f6aa0fa0fcdcc630cc10c524e9a4f3ebdfccad",
+        "output_sha256": "f3e37ff3304d759d678dc76c3596ff437efcaaa754f74b9926f105217f88baa3"
+      },
+      {
+        "route": "486",
+        "edition": "Professional",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 183,
+        "values": 149,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "b69488ba74edeaa4409316be7676ac7b8a5d4233539d5263286c33f8010050e0"
+      },
+      {
+        "route": "486",
+        "edition": "Professional",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18801,
+        "values": 54269,
+        "exact_declared_edits_only": true,
+        "original_sha256": "7c6c39df493f1293fd66e008ae533400664c1b7b737af48495358c1e22579c7b",
+        "output_sha256": "1535310a0279375b0afa2698dadebca064c456d4f2cd39d1198440a1ba989458"
+      },
+      {
+        "route": "486",
+        "edition": "Professional",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 87459,
+        "values": 140002,
+        "exact_declared_edits_only": true,
+        "original_sha256": "4ed541c33fb1f862da97d30e3960524d856f49eeea3dd08685afa498707a8f3f",
+        "output_sha256": "930f7b1bb2166fdd47f2c141c44a64b4d1943a59e4518336c5a03a95963d0401"
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 183,
+        "values": 149,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "641bf2ebb76af75f06fef3bbcd3a301057f2b65086301dfaac0b04e28577295b"
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18817,
+        "values": 54335,
+        "exact_declared_edits_only": true,
+        "original_sha256": "e8c3192f76caac7865e66831e038b607b399af03b1270baf92c38c3eb60f54d3",
+        "output_sha256": "7acaa6690605578dfbcae6b60b97358a0321cb788c8130089cec7a75d79ae1d5"
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 87848,
+        "values": 141089,
+        "exact_declared_edits_only": true,
+        "original_sha256": "7efa4efb225416e26fc12316f705d1de11718aa294680601ea3cc3ecc905f101",
+        "output_sha256": "cf6770aff5e12ad41138150c0f6e9a49cb52f7f327f071f450cc6d11366ac972"
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 169,
+        "values": 135,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "4d08c41ae878d6d5695adc4d2b9d643f859967746fc89f93b93630c2ab23dcc8"
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18675,
+        "values": 53715,
+        "exact_declared_edits_only": true,
+        "original_sha256": "eaffeaa72ee8e18709d4dad6c499a4cd69583a8a6d3f95a773a01145d39ddae6",
+        "output_sha256": "360cae85387426e05e106cd07dd027dbf080332910f042875992f0480852b218"
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 81617,
+        "values": 131224,
+        "exact_declared_edits_only": true,
+        "original_sha256": "6210fa95f22ef245e2c215b95fcb90df665da3a42315a0d1c8e7109c709a12ed",
+        "output_sha256": "9ed099c6140afb1932f5be522c467994e5b990d2206651c8cc720154e994d7b9"
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 169,
+        "values": 135,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "66c968112404dee00b5fba4165a800b3d9fc76f382b32dae954625e7dd73a074"
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18693,
+        "values": 53761,
+        "exact_declared_edits_only": true,
+        "original_sha256": "fff93012fe932706f591c2e5f83235ba87f84237a4d4a32ef077177f8aeb477e",
+        "output_sha256": "a3773b46b8dfda21c2f18795f6ff6c397f87eed3fc247b11cecef447fc6ac92c"
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 82038,
+        "values": 132323,
+        "exact_declared_edits_only": true,
+        "original_sha256": "cb7566dab33453cfa11308b4e145d0030912225042bfe181ca6f357b14f31203",
+        "output_sha256": "342e4aef4b8c5a0a8afe1e878f847552339f81690c60ab70915ec467f8279921"
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 169,
+        "values": 135,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "81f5a7c8dd3609ce21e838c8dea26f1a2a858a99db163e187949db38fc29c4f4"
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18721,
+        "values": 53922,
+        "exact_declared_edits_only": true,
+        "original_sha256": "9654a2f9dff5fde5b0cf932b92264782c46ec291df0ab6c20b97ccfe85f62db0",
+        "output_sha256": "87b6075af7862352ca1723ec8d99d42c67f22b77969777dc1308d095f40e71fe"
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 85860,
+        "values": 137412,
+        "exact_declared_edits_only": true,
+        "original_sha256": "7ec2bdba579ab9eefa83dd4795f6aa0fa0fcdcc630cc10c524e9a4f3ebdfccad",
+        "output_sha256": "f3e37ff3304d759d678dc76c3596ff437efcaaa754f74b9926f105217f88baa3"
+      },
+      {
+        "route": "native",
+        "edition": "Professional",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 169,
+        "values": 135,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "7e84b883243ac7f3a9a814b69967e92f679ee61297adf4878b8a714977523302"
+      },
+      {
+        "route": "native",
+        "edition": "Professional",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18801,
+        "values": 54269,
+        "exact_declared_edits_only": true,
+        "original_sha256": "7c6c39df493f1293fd66e008ae533400664c1b7b737af48495358c1e22579c7b",
+        "output_sha256": "1535310a0279375b0afa2698dadebca064c456d4f2cd39d1198440a1ba989458"
+      },
+      {
+        "route": "native",
+        "edition": "Professional",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 87459,
+        "values": 140002,
+        "exact_declared_edits_only": true,
+        "original_sha256": "4ed541c33fb1f862da97d30e3960524d856f49eeea3dd08685afa498707a8f3f",
+        "output_sha256": "930f7b1bb2166fdd47f2c141c44a64b4d1943a59e4518336c5a03a95963d0401"
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/BCD-Template",
+        "keys": 169,
+        "values": 135,
+        "exact_declared_edits_only": true,
+        "original_sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "output_sha256": "a4b9f0ae5abdc943f9256e7b332ae80d51fee4d873186daa14186d0f7948dd44"
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SYSTEM",
+        "keys": 18817,
+        "values": 54335,
+        "exact_declared_edits_only": true,
+        "original_sha256": "e8c3192f76caac7865e66831e038b607b399af03b1270baf92c38c3eb60f54d3",
+        "output_sha256": "7acaa6690605578dfbcae6b60b97358a0321cb788c8130089cec7a75d79ae1d5"
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "keys": 87848,
+        "values": 141089,
+        "exact_declared_edits_only": true,
+        "original_sha256": "7efa4efb225416e26fc12316f705d1de11718aa294680601ea3cc3ecc905f101",
+        "output_sha256": "cf6770aff5e12ad41138150c0f6e9a49cb52f7f327f071f450cc6d11366ac972"
+      }
+    ],
+    "unrelated_registry_data_and_edition_identity_preserved": true,
+    "absent_optional_drivers_stayed_absent": true,
+    "new_guest_installation_test": false
+  },
+  "editions": [
+    {
+      "edition_id": "Starter",
+      "source_index": 1
+    },
+    {
+      "edition_id": "HomeBasic",
+      "source_index": 2
+    },
+    {
+      "edition_id": "HomePremium",
+      "source_index": 3
+    },
+    {
+      "edition_id": "Professional",
+      "source_index": 4
+    },
+    {
+      "edition_id": "Ultimate",
+      "source_index": 5
+    }
+  ],
+  "ISO_payloads_verified": 15,
+  "output_install_images_per_CPU_route": 5,
+  "output_WIM_files": 6,
+  "base_profiles_and_delta_packages_unchanged": true,
+  "Windows7_original_ISO_file_build_repeated": false,
+  "source_WIM_build_input": "retained verified original extracted files",
+  "new_guest_boot_or_installation_test": false,
+  "Vista_additional_editions": "pending multiedition original; owner will download later"
+}

@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-11-30T20:16:48.097413+00:00",
+  "pid": 14836,
+  "read_only": true,
+  "source": "timestamped log fragments in guest physical RAM; incomplete and potentially stale",
+  "lines": [
+    "1980-01-01 14:54:39, Info                         CDepImageInfoSetCache::GetCachedInfoSet: Found cached image info for [D:\\NATIVEX\\install.wim]",
+    "1980-01-01 14:54:39, Info                  IBS    GetWindowsImageFilePath:Path specified on the command line [D:\\NATIVEX\\install.wim]",
+    "1980-01-01 14:54:41, Info                  DIAG   GetVolumePath - D:\\NATIVEX\\install.wim-- D:\\-- WIN7_486_SP1_R5,-- 642045903"
+  ],
+  "native_install_image_selected": true,
+  "full_install_validated": false,
+  "guest_clock_date_valid": false
+}

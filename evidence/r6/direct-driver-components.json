@@ -1,0 +1,5327 @@
+{
+  "status": "built",
+  "candidate": "rc2",
+  "generated_utc": "2026-11-30T20:46:36.434676+00:00",
+  "components": [
+    {
+      "name": "vmbus.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\vmbus.sys-fe499f189b50",
+      "source_sha256": "fe499f189b5016fce0018aa3de3970b72275b7b15f3d4d608117f6ddec6b90dc",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vmbus.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vmbus.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\vmbus.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wvmbus.inf_31bf3856ad364e35_6.1.7601.17514_none_3b880f8b08497764\\vmbus.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wvmbus.inf_x86_neutral_fca91999602b0343\\vmbus.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vmbus.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-vmbus.sys-fe499f189b50.json",
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 54107,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 55210,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 56663,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 57523,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 58435,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 58757,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 59531,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 59824,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 60438,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 60780,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        }
+      ]
+    },
+    {
+      "name": "storvsc.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\storvsc.sys-cbd12ff9bbf3",
+      "source_sha256": "cbd12ff9bbf33d18b0f3d322b12ec62e7df3bf45c6ad43d2e91ff4c4762e05d0",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\storvsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\storvsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\storvsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wstorvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_2951363bc62e3c3d\\storvsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorvsc.inf_x86_neutral_d7bf942e99bb1d41\\storvsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\storvsc.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-storvsc.sys-cbd12ff9bbf3.json",
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 9816,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 11269,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 11997,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 12290,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 12904,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        }
+      ]
+    },
+    {
+      "name": "vmstorfl.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\vmstorfl.sys-089414057eb2",
+      "source_sha256": "089414057eb2047e42c96c1ace79d509967461dc5a4d2836f63c04268637a3fc",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vmstorfl.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vmstorfl.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\vmstorfl.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wstorflt.inf_31bf3856ad364e35_6.1.7601.17514_none_c29b5886768f497d\\vmstorfl.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wstorflt.inf_x86_neutral_3db956c41708f7f5\\vmstorfl.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vmstorfl.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-vmstorfl.sys-089414057eb2.json",
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 12524,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 13977,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 14705,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 14998,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 15612,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        }
+      ]
+    },
+    {
+      "name": "netvsc50.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\netvsc50.sys-dd6387ea37b6",
+      "source_sha256": "dd6387ea37b6974ff20d4eb3dc8f5d1558872688803113a0096a725ad7947864",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc50.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc50.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-netvsc50.sys-dd6387ea37b6.json",
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 44900,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 46003,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 47456,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 48316,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 49228,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 49550,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 50324,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 50617,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 51231,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        },
+        {
+          "rva": 51573,
+          "bytes": "f00fc70e",
+          "asm": "lock cmpxchg8b qword ptr [esi]",
+          "decoder_admitted": true,
+          "reason": "Low-alignment PE: retained original layout and #UD path"
+        }
+      ]
+    },
+    {
+      "name": "netvsc60.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\netvsc60.sys-d91dcef02d28",
+      "source_sha256": "d91dcef02d28868cf3e21246f47cdbfe0fa89788f68517abe2d8118f84d22c7f",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\netvsc60.sys-d91dcef02d28",
+      "sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+      "bytes": 128000,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wnetvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_592595b52dbde5aa\\netvsc60.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wnetvsc.inf_x86_neutral_548addf09cb466fa\\netvsc60.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-netvsc60.sys-d91dcef02d28.json",
+      "changes": [
+        {
+          "site": "0x14d9e",
+          "trampoline": "0x22188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketSimple",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x151ed",
+          "trampoline": "0x22199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketTransferPage",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x1579a",
+          "trampoline": "0x221aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketGpaDirect",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x15af6",
+          "trampoline": "0x221bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCancel",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x15e86",
+          "trampoline": "0x221cc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x15fc8",
+          "trampoline": "0x221dd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x162ce",
+          "trampoline": "0x221ee",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x163f3",
+          "trampoline": "0x221ff",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x16659",
+          "trampoline": "0x22210",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x167af",
+          "trampoline": "0x22221",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkChargeIncomingTransactionQuota",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 139264,
+        "family_ready": 139367,
+        "software_mode": 139396,
+        "known": 139399,
+        "native": 139578,
+        "native_opcode": 139583,
+        "fallback": 139588,
+        "fallback_opcode": 139593,
+        "atomic": 139598,
+        "imports": 139828,
+        "import_int": 139948,
+        "import_hint": 139956,
+        "import_dll": 139977
+      },
+      "state_rva": 172032,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 172296,
+      "normalization": [],
+      "section_rva": 139264,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "volsnap.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\volsnap.sys-dae544ed99d2",
+      "source_sha256": "dae544ed99d2cf570da31343bd87d2f856d0d13529656d38e1bf854c77f017f6",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\volsnap.sys-dae544ed99d2",
+      "sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+      "bytes": 240128,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\volsnap.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\volsnap.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\volsnap.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_volume.inf_31bf3856ad364e35_6.1.7601.17514_none_17be216c5a5713d8\\volsnap.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\volume.inf_x86_neutral_6dee0205881d1a1d\\volsnap.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\volsnap.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-volsnap.sys-dae544ed99d2.json",
+      "changes": [
+        {
+          "site": "0x1198",
+          "trampoline": "0x3f188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VspFreeContext",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 258048,
+        "family_ready": 258151,
+        "software_mode": 258180,
+        "known": 258183,
+        "native": 258362,
+        "native_opcode": 258367,
+        "fallback": 258372,
+        "fallback_opcode": 258377,
+        "atomic": 258382,
+        "imports": 258460,
+        "import_int": 258540,
+        "import_hint": 258548,
+        "import_dll": 258569
+      },
+      "state_rva": 294912,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 295176,
+      "normalization": [],
+      "section_rva": 258048,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "vhdmp.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\vhdmp.sys-2721d0659aa8",
+      "source_sha256": "2721d0659aa890172fcad4ec4d926b58acd0ee4887da51545dc7237420d5bf84",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\vhdmp.sys-2721d0659aa8",
+      "sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+      "bytes": 154624,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vhdmp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vhdmp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\vhdmp.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_vhdmp.inf_31bf3856ad364e35_6.1.7601.17514_none_a897c85327df6665\\vhdmp.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\vhdmp.inf_x86_neutral_efa659e9a38d5b8c\\vhdmp.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\vhdmp.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-vhdmp.sys-2721d0659aa8.json",
+      "changes": [
+        {
+          "site": "0x645f",
+          "trampoline": "0x29188",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiIsZeroedSpaceLow",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x72a6",
+          "trampoline": "0x2919c",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiAllocatePhysicalSectors",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x72e3",
+          "trampoline": "0x291ac",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiAllocatePhysicalSectors",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xb4f2",
+          "trampoline": "0x291bd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiCompleteSrbRequest",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x185ca",
+          "trampoline": "0x291ce",
+          "length": 5,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiTryPrepareMoreZeroedSpaceWorkItem",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x18605",
+          "trampoline": "0x291dd",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiTryPrepareMoreZeroedSpaceWorkItem",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x18a5f",
+          "trampoline": "0x291f1",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiTryPrepareMoreZeroedSpaceWorkItem",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x18ae4",
+          "trampoline": "0x29205",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "VhdmpiTryPrepareMoreZeroedSpaceWorkItem",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 167936,
+        "family_ready": 168039,
+        "software_mode": 168068,
+        "known": 168071,
+        "native": 168250,
+        "native_opcode": 168255,
+        "fallback": 168260,
+        "fallback_opcode": 168265,
+        "atomic": 168270,
+        "imports": 168472,
+        "import_int": 168592,
+        "import_hint": 168600,
+        "import_dll": 168621
+      },
+      "state_rva": 204800,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 205064,
+      "normalization": [],
+      "section_rva": 167936,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "FWPKCLNT.SYS",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\fwpkclnt.sys-428ee8d67a83",
+      "source_sha256": "428ee8d67a83db14309f835d28a07ef8e083bfe4b809cae8e689abe831eff3d9",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\fwpkclnt.sys-428ee8d67a83",
+      "sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+      "bytes": 182272,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\FWPKCLNT.SYS"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\FWPKCLNT.SYS"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-fwpkclnt.sys-428ee8d67a83.json",
+      "changes": [
+        {
+          "site": "0x67b7",
+          "trampoline": "0x31188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "FwpsNetBufferListGetTagForContext0",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xaa79",
+          "trampoline": "0x31198",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "WfpObjectInsert",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 200704,
+        "family_ready": 200807,
+        "software_mode": 200836,
+        "known": 200839,
+        "native": 201018,
+        "native_opcode": 201023,
+        "fallback": 201028,
+        "fallback_opcode": 201033,
+        "atomic": 201038,
+        "imports": 201128,
+        "import_int": 201268,
+        "import_hint": 201276,
+        "import_dll": 201297
+      },
+      "state_rva": 233472,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 233736,
+      "normalization": [],
+      "section_rva": 200704,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "tcpip.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\tcpip.sys-fdda99b7501c",
+      "source_sha256": "fdda99b7501cdbc3032aa12fd8e929f5e3b47da112d0f8a05e2d833e5609edea",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\tcpip.sys-fdda99b7501c",
+      "sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+      "bytes": 1285632,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\tcpip.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\tcpip.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\tcpip.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.1.7601.17514_none_b5257c3dc4a85a01\\tcpip.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\tcpip.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-tcpip.sys-fdda99b7501c.json",
+      "changes": [
+        {
+          "site": "0x18f8",
+          "trampoline": "0x14a188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpMppQuerySqmParameters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x191e",
+          "trampoline": "0x14a198",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TcpMppQuerySqmParameters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1977",
+          "trampoline": "0x14a1a9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpMppQuerySqmParameters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x17ca5",
+          "trampoline": "0x14a1b9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "FlIncrementInterfaceEpoch",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3605f",
+          "trampoline": "0x14a1c9",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "IppInspectQueryRealNextHopInterfaceInternal",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x449e8",
+          "trampoline": "0x14a1dd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WfpAleGetIPSecLastAcquireTimestamp",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x44a31",
+          "trampoline": "0x14a1ee",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WfpAleSetIPSecLastAcquireTimestamp",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x4fbac",
+          "trampoline": "0x14a1ff",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "WfpAlepGenerateEndpointHandle",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5945e",
+          "trampoline": "0x14a20f",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IpSecEspAuthCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5d363",
+          "trampoline": "0x14a220",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WfpAleSetIPSecInboundFilterId",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x687c0",
+          "trampoline": "0x14a231",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IpSecNLPacketsOutProcessing",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x79aa5",
+          "trampoline": "0x14a241",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpMppEventHandler",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x8a545",
+          "trampoline": "0x14a251",
+          "length": 5,
+          "label": "direct_driver_cas",
+          "function": "InterlockedFlushSList",
+          "source_bytes": "f00fc74d00"
+        },
+        {
+          "site": "0x90080",
+          "trampoline": "0x14a25f",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpTcbReassemblyIncrementDataLength",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x900dc",
+          "trampoline": "0x14a26f",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpTcbReassemblyDecrementDataLength",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xa4fe5",
+          "trampoline": "0x14a27f",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TcpPartitionStartOrContinueMppEvaluation",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xa6b9c",
+          "trampoline": "0x14a290",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpMppEvaluateFootprint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xa6d2b",
+          "trampoline": "0x14a2a0",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TcpMppStartEpisode",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xb6437",
+          "trampoline": "0x14a2b0",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "WfpAleRequestEndpointDeleteNotification",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xba3ea",
+          "trampoline": "0x14a2c0",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "WfpAlepAssignCredentialHandle",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xbf6d5",
+          "trampoline": "0x14a2d0",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "EQoSReportUrlApplicationCollision",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xc278e",
+          "trampoline": "0x14a2e1",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "EQoSSqmUpdatePacketCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xc27d1",
+          "trampoline": "0x14a2f1",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "EQoSSqmUpdateResponseCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xc2804",
+          "trampoline": "0x14a301",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "EQoSSqmUpdateResponseCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3b7e",
+          "trampoline": "0x14a311",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3bab",
+          "trampoline": "0x14a321",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3bde",
+          "trampoline": "0x14a331",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3c0b",
+          "trampoline": "0x14a341",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3c3e",
+          "trampoline": "0x14a351",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3c6b",
+          "trampoline": "0x14a361",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3c9e",
+          "trampoline": "0x14a371",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3ccb",
+          "trampoline": "0x14a381",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3d04",
+          "trampoline": "0x14a391",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3d33",
+          "trampoline": "0x14a3a1",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd3d60",
+          "trampoline": "0x14a3b1",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundRatelimitDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x107d0e",
+          "trampoline": "0x14a3c1",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecUpdateLifeTimeSa",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x107d50",
+          "trampoline": "0x14a3d2",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecUpdateLifeTimeSa",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x107e0d",
+          "trampoline": "0x14a3e3",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecCheckLifetime",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x108f02",
+          "trampoline": "0x14a3f4",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x108f34",
+          "trampoline": "0x14a405",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x108f7b",
+          "trampoline": "0x14a416",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x108fc1",
+          "trampoline": "0x14a427",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x108ff3",
+          "trampoline": "0x14a438",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x109037",
+          "trampoline": "0x14a448",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x109181",
+          "trampoline": "0x14a459",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecProcessSecurePacketOnInboundTransportFilter",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x1098dc",
+          "trampoline": "0x14a46a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10990e",
+          "trampoline": "0x14a47b",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x109955",
+          "trampoline": "0x14a48c",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10999b",
+          "trampoline": "0x14a49d",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1099cd",
+          "trampoline": "0x14a4ae",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecSignalPacketCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10b4f4",
+          "trampoline": "0x14a4bf",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IpSecEspCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10b5d4",
+          "trampoline": "0x14a4d0",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IpSecEspCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10b610",
+          "trampoline": "0x14a4e1",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IpSecEspCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10bedd",
+          "trampoline": "0x14a4f2",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPSecReapSa",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10da26",
+          "trampoline": "0x14a503",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IPSecInboundTunnelFilterCalloutClassifyCommon",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x10f6f2",
+          "trampoline": "0x14a513",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IpSecAhCompleteInbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10fa07",
+          "trampoline": "0x14a524",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IpSecAhCompleteOutbound",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x10fd48",
+          "trampoline": "0x14a535",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IpSecEspDecryptCompleteInbound",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x1122a5",
+          "trampoline": "0x14a545",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPsecVerifyFwdStateIdleCallback",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x11256d",
+          "trampoline": "0x14a556",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IPsecUpdateFwdStateForAllowedPkt",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x112982",
+          "trampoline": "0x14a567",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IPSecGenerateIV",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x11461f",
+          "trampoline": "0x14a577",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IPsecUpdateActivityLevel",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x11642f",
+          "trampoline": "0x14a587",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalStateEntries",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x116476",
+          "trampoline": "0x14a597",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateCurrentActiveStateEntries",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1164a5",
+          "trampoline": "0x14a5a7",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateCurrentActiveStateEntries",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1164ee",
+          "trampoline": "0x14a5b7",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateCurrentPerIPRateLimitQueues",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x11651d",
+          "trampoline": "0x14a5c7",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateCurrentPerIPRateLimitQueues",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x116579",
+          "trampoline": "0x14a5d7",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundAllowedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1165ac",
+          "trampoline": "0x14a5e7",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundAllowedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1165df",
+          "trampoline": "0x14a5f7",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundAllowedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x11660e",
+          "trampoline": "0x14a607",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundAllowedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x11663d",
+          "trampoline": "0x14a617",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundAllowedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x116693",
+          "trampoline": "0x14a627",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1166c6",
+          "trampoline": "0x14a637",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1166f5",
+          "trampoline": "0x14a647",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x116724",
+          "trampoline": "0x14a657",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "IdpStatsUpdateTotalInboundDiscardedPkts",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x116c8b",
+          "trampoline": "0x14a667",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IdpQosSetFlowOnInboundPkt",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x116d70",
+          "trampoline": "0x14a678",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IdpQosVerifyPerIPIdleCallback",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x117264",
+          "trampoline": "0x14a689",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IdpStateUpdatePerSessionCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x117291",
+          "trampoline": "0x14a69a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IdpStateUpdatePerSessionCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1172e0",
+          "trampoline": "0x14a6ab",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IdpVerifyIdleCallback",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x117446",
+          "trampoline": "0x14a6bc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "IdpProcessStateLookup",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 1351680,
+        "family_ready": 1351783,
+        "software_mode": 1351812,
+        "known": 1351815,
+        "native": 1351994,
+        "native_opcode": 1351999,
+        "fallback": 1352004,
+        "fallback_opcode": 1352009,
+        "atomic": 1352014,
+        "imports": 1353424,
+        "import_int": 1353624,
+        "import_hint": 1353632,
+        "import_dll": 1353653
+      },
+      "state_rva": 1536000,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 1536264,
+      "normalization": [],
+      "section_rva": 1351680,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "mrxsmb20.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\mrxsmb20.sys-4014a1f0720f",
+      "source_sha256": "4014a1f0720f6d15a2fb0cf4f1f970595bc29929f92f461cdd68e4513f49563e",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\mrxsmb20.sys-4014a1f0720f",
+      "sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+      "bytes": 98304,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\mrxsmb20.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\mrxsmb20.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\mrxsmb20.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.1.7601.17514_none_8ce25f86e807fa01\\mrxsmb20.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\mrxsmb20.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-mrxsmb20.sys-4014a1f0720f.json",
+      "changes": [
+        {
+          "site": "0x11a2",
+          "trampoline": "0x1b188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "MRxSmb2AssembleSmb",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1bb1",
+          "trampoline": "0x1b199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "MRxSmb2PreprocessSmb",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3c17",
+          "trampoline": "0x1b1aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "Smb2CheckFileExistsInDirCache",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x55fa",
+          "trampoline": "0x1b1bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "MRxSmb2Create",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5ecf",
+          "trampoline": "0x1b1cc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "Smb2AttemptDeferredOpen",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x6e3b",
+          "trampoline": "0x1b1dd",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "Smb2FetchFileInfoFromCache",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x722a",
+          "trampoline": "0x1b1f1",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "MRxSmb2EnumerateDirectoryFromCache",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x73ad",
+          "trampoline": "0x1b202",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "MRxSmb2EnumerateDirectoryFromCache",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x8efc",
+          "trampoline": "0x1b213",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "Smb2QueryFileInformationFromDirCache",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9cd0",
+          "trampoline": "0x1b224",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "Smb2ReconnectOpenAsync",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9d32",
+          "trampoline": "0x1b235",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "Smb2ReconnectOpenAsync",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xf5db",
+          "trampoline": "0x1b246",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "MRxSmb2UndeferOpen",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1014f",
+          "trampoline": "0x1b257",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "Smb2StartPopulateFileInfoCache",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 110592,
+        "family_ready": 110695,
+        "software_mode": 110724,
+        "known": 110727,
+        "native": 110906,
+        "native_opcode": 110911,
+        "fallback": 110916,
+        "fallback_opcode": 110921,
+        "atomic": 110926,
+        "imports": 111208,
+        "import_int": 111348,
+        "import_hint": 111356,
+        "import_dll": 111377
+      },
+      "state_rva": 139264,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 139528,
+      "normalization": [],
+      "section_rva": 110592,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "msrpc.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\msrpc.sys-141fcebdd058",
+      "source_sha256": "141fcebdd05874407eaec35a9dcd3bb16f2a428f23e55487d6a5dbfcadbf10d2",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7601.17514_none_c113edc0e028acfa\\msrpc.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\msrpc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7601.17514_none_c113edc0e028acfa\\msrpc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\msrpc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7601.17514_none_c113edc0e028acfa\\msrpc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\msrpc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rpc-kernel_31bf3856ad364e35_6.1.7600.16385_none_bee2d9f8e33a2960\\msrpc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\msrpc.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-msrpc.sys-141fcebdd058.json",
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 29537,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        },
+        {
+          "rva": 29607,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "MmPageEntireDriver can page the new dispatcher/state: retain resident-kernel #UD backend"
+        }
+      ]
+    },
+    {
+      "name": "wanarp.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\wanarp.sys-35284174a420",
+      "source_sha256": "35284174a42039c3c1ff8a3c8bc187a5e067c7782fc62d19749c2cb28c4e36c7",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\wanarp.sys-35284174a420",
+      "sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+      "bytes": 65024,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\wanarp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\wanarp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\wanarp.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.1.7601.17514_none_0fe7d1ccd8b15e24\\wanarp.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\wanarp.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-wanarp.sys-35284174a420.json",
+      "changes": [
+        {
+          "site": "0x2c7e",
+          "trampoline": "0x13188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanNdisSendComplete",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2cab",
+          "trampoline": "0x13199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanNdisSendComplete",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3092",
+          "trampoline": "0x131aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanNdisReceivePackets",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x30e7",
+          "trampoline": "0x131bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanNdisReceivePackets",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x31a7",
+          "trampoline": "0x131cc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanNdisReceivePackets",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x3291",
+          "trampoline": "0x131dd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanNdisReceivePackets",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xd951",
+          "trampoline": "0x131ee",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanpPreparePacketsForSend",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xdce1",
+          "trampoline": "0x131ff",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "WanIpSendPackets",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 77824,
+        "family_ready": 77927,
+        "software_mode": 77956,
+        "known": 77959,
+        "native": 78138,
+        "native_opcode": 78143,
+        "fallback": 78148,
+        "fallback_opcode": 78153,
+        "atomic": 78158,
+        "imports": 78352,
+        "import_int": 78492,
+        "import_hint": 78500,
+        "import_dll": 78521
+      },
+      "state_rva": 106496,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 106760,
+      "normalization": [],
+      "section_rva": 77824,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "ntfs.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\ntfs.sys-de46c7a53c36",
+      "source_sha256": "de46c7a53c3606f036ded1ee8a81b79caf3171a7e97da2f71712e2da046a262e",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\ntfs.sys-de46c7a53c36",
+      "sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+      "bytes": 1206272,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\ntfs.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\ntfs.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\ntfs.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.1.7601.17514_none_a87893a87b2db29e\\ntfs.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\ntfs.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-ntfs.sys-de46c7a53c36.json",
+      "changes": [
+        {
+          "site": "0x5c60",
+          "trampoline": "0x12f188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfKtmNotification",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5c8d",
+          "trampoline": "0x12f199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfKtmNotification",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1a5de",
+          "trampoline": "0x12f1aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "NtfsProcessException",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2e055",
+          "trampoline": "0x12f1bb",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfAdvanceBaseLsn",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2e805",
+          "trampoline": "0x12f1cf",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfAdvanceBaseLsn",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x4741d",
+          "trampoline": "0x12f1e3",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfTransDoNextRedo",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x47438",
+          "trampoline": "0x12f1f4",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfTransDoNextRedo",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x54cda",
+          "trampoline": "0x12f205",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54cfd",
+          "trampoline": "0x12f219",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54d2f",
+          "trampoline": "0x12f22d",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54d52",
+          "trampoline": "0x12f241",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54e65",
+          "trampoline": "0x12f255",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54e88",
+          "trampoline": "0x12f269",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54ed4",
+          "trampoline": "0x12f27d",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x54ef8",
+          "trampoline": "0x12f291",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrCheckpoint",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x554b9",
+          "trampoline": "0x12f2a5",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfComputeTargetLsnsForCheckpoint",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5556e",
+          "trampoline": "0x12f2b6",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfComputeTargetLsnsForCheckpoint",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x599f8",
+          "trampoline": "0x12f2c7",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfRollforwardRedo",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x59a13",
+          "trampoline": "0x12f2d8",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfRollforwardRedo",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5d3e1",
+          "trampoline": "0x12f2e9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TxfStartRm",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5d3ff",
+          "trampoline": "0x12f2f9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TxfStartRm",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5d970",
+          "trampoline": "0x12f309",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfStartRm",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5d985",
+          "trampoline": "0x12f31d",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfStartRm",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5d9d8",
+          "trampoline": "0x12f331",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfStartRm",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5d9ed",
+          "trampoline": "0x12f345",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfStartRm",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5ddac",
+          "trampoline": "0x12f359",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfMakeRmLive",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5ddc9",
+          "trampoline": "0x12f36a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfMakeRmLive",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5edec",
+          "trampoline": "0x12f37b",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfRollforwardUndo",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x65893",
+          "trampoline": "0x12f38c",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfScavengeTxfIds",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x67244",
+          "trampoline": "0x12f3a0",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrSearchAddTrans",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x691b3",
+          "trampoline": "0x12f3b0",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TxfTransWriteLogArray",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x691c5",
+          "trampoline": "0x12f3c0",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TxfTransWriteLogArray",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x69cb2",
+          "trampoline": "0x12f3d0",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrPrepareCommit",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x6b6b0",
+          "trampoline": "0x12f3e1",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfCriticalRmWorkItem",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x6d50f",
+          "trampoline": "0x12f3f2",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "TxfTransMgrAbort",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xe281e",
+          "trampoline": "0x12f406",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfFreezeRmForSnapshot",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xe3b26",
+          "trampoline": "0x12f417",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfShutdownRm",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xe4a1e",
+          "trampoline": "0x12f428",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfSetAttrSize",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xe7976",
+          "trampoline": "0x12f439",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfFsctlQueryRmInformation",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xed738",
+          "trampoline": "0x12f44a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TxfFreeVersionInTopsStream",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 1241088,
+        "family_ready": 1241191,
+        "software_mode": 1241220,
+        "known": 1241223,
+        "native": 1241402,
+        "native_opcode": 1241407,
+        "fallback": 1241412,
+        "fallback_opcode": 1241417,
+        "atomic": 1241422,
+        "imports": 1242204,
+        "import_int": 1242344,
+        "import_hint": 1242352,
+        "import_dll": 1242373
+      },
+      "state_rva": 1396736,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 1397000,
+      "normalization": [],
+      "section_rva": 1241088,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "netio.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\netio.sys-1892542e5a2a",
+      "source_sha256": "1892542e5a2acc76e92c81bd0b8d34d6e384cfe514d73a75704c78dab651bab2",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\netio.sys-1892542e5a2a",
+      "sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+      "bytes": 234496,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\netio.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\netio.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\netio.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.1.7601.17514_none_58a2d6c1138fa06a\\netio.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\netio.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-netio.sys-1892542e5a2a.json",
+      "changes": [
+        {
+          "site": "0x39e2",
+          "trampoline": "0x3e188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "GenerateFlowHandle",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x74be",
+          "trampoline": "0x3e198",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "WfpPacketTagCountIncrement",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x269c5",
+          "trampoline": "0x3e1a8",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "WfpObjectInsert",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [
+        {
+          "rva": 35151,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "CAS not reachable from matched public entry"
+        }
+      ],
+      "labels": {
+        "dispatch": 253952,
+        "family_ready": 254055,
+        "software_mode": 254084,
+        "known": 254087,
+        "native": 254266,
+        "native_opcode": 254271,
+        "fallback": 254276,
+        "fallback_opcode": 254281,
+        "atomic": 254286,
+        "imports": 254392,
+        "import_int": 254512,
+        "import_hint": 254520,
+        "import_dll": 254541
+      },
+      "state_rva": 294912,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 295176,
+      "normalization": [],
+      "section_rva": 253952,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "cng.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\cng.sys-a55c41b2b343",
+      "source_sha256": "a55c41b2b343b1cf53d737ed1752d0510052094ffc60fdb833279a8a52398132",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\cng.sys-a55c41b2b343",
+      "sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+      "bytes": 360448,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\cng.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\cng.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\cng.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.1.7601.17514_none_a851f4adbb0d5141\\cng.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\cng.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-cng.sys-a55c41b2b343.json",
+      "changes": [
+        {
+          "site": "0x46c9",
+          "trampoline": "0x5d188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "EntropyProvideData",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x4874",
+          "trampoline": "0x5d199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "EntropyRegisterSource",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x48cb",
+          "trampoline": "0x5d1aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "EntropyRegisterSource",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 380928,
+        "family_ready": 381031,
+        "software_mode": 381060,
+        "known": 381063,
+        "native": 381242,
+        "native_opcode": 381247,
+        "fallback": 381252,
+        "fallback_opcode": 381257,
+        "atomic": 381262,
+        "imports": 381372,
+        "import_int": 381452,
+        "import_hint": 381460,
+        "import_dll": 381481
+      },
+      "state_rva": 421888,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 422152,
+      "normalization": [],
+      "section_rva": 380928,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "fltMgr.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\fltmgr.sys-6ec65511b483",
+      "source_sha256": "6ec65511b4838a7172a8f89e35c2f9df4f0bfce3be12eda790f3eb567102ff67",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\fltmgr.sys-6ec65511b483",
+      "sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+      "bytes": 192512,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7601.17514_none_1310dcdd890e2a90\\fltMgr.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\fltMgr.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7601.17514_none_1310dcdd890e2a90\\fltMgr.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\fltMgr.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7601.17514_none_1310dcdd890e2a90\\fltMgr.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\fltMgr.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.1.7600.16385_none_10dfc9158c1fa6f6\\fltMgr.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\fltMgr.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-fltmgr.sys-6ec65511b483.json",
+      "changes": [
+        {
+          "site": "0x7eeb",
+          "trampoline": "0x34188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "FltSendMessage",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 212992,
+        "family_ready": 213095,
+        "software_mode": 213124,
+        "known": 213127,
+        "native": 213306,
+        "native_opcode": 213311,
+        "fallback": 213316,
+        "fallback_opcode": 213321,
+        "atomic": 213326,
+        "imports": 213400,
+        "import_int": 213480,
+        "import_hint": 213488,
+        "import_dll": 213509
+      },
+      "state_rva": 249856,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 250120,
+      "normalization": [],
+      "section_rva": 212992,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "fileinfo.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\fileinfo.sys-f65f35324a2f",
+      "source_sha256": "f65f35324a2fb9dfb533b1c4d089d990cc242218fe83414329d07b786d8eff33",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\fileinfo.sys-f65f35324a2f",
+      "sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+      "bytes": 52736,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7601.17514_none_d8bc65108f8fec1e\\fileinfo.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\fileinfo.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7601.17514_none_d8bc65108f8fec1e\\fileinfo.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\fileinfo.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7601.17514_none_d8bc65108f8fec1e\\fileinfo.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\fileinfo.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-fileinfominifilter_31bf3856ad364e35_6.1.7600.16385_none_d68b514892a16884\\fileinfo.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\fileinfo.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-fileinfo.sys-f65f35324a2f.json",
+      "changes": [
+        {
+          "site": "0x1245",
+          "trampoline": "0x11188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "FIPostMoveFile",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 69632,
+        "family_ready": 69735,
+        "software_mode": 69764,
+        "known": 69767,
+        "native": 69946,
+        "native_opcode": 69951,
+        "fallback": 69956,
+        "fallback_opcode": 69961,
+        "atomic": 69966,
+        "imports": 70040,
+        "import_int": 70140,
+        "import_hint": 70148,
+        "import_dll": 70169
+      },
+      "state_rva": 90112,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 90376,
+      "normalization": [],
+      "section_rva": 69632,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "dfsc.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\dfsc.sys-7ef1e241892e",
+      "source_sha256": "7ef1e241892e098a472bca14c724dff1aaccf190954af1c4a38b6d542cc74bd2",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\dfsc.sys-7ef1e241892e",
+      "sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+      "bytes": 79872,
+      "locations": [
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys"
+        },
+        {
+          "wim": "winre",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\dfsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\dfsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys"
+        },
+        {
+          "wim": "boot",
+          "index": 2,
+          "path": "Windows\\System32\\drivers\\dfsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.1.7601.17514_none_89a197c9445dfde9\\dfsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\dfsc.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-dfsc.sys-7ef1e241892e.json",
+      "changes": [
+        {
+          "site": "0x6868",
+          "trampoline": "0x18188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DfscCacheExpire",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x115bc",
+          "trampoline": "0x18199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DfscRmGetReferralTtlTickCounts",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x11675",
+          "trampoline": "0x181aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DfscRmSetReferralTtl",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 98304,
+        "family_ready": 98407,
+        "software_mode": 98436,
+        "known": 98439,
+        "native": 98618,
+        "native_opcode": 98623,
+        "fallback": 98628,
+        "fallback_opcode": 98633,
+        "atomic": 98638,
+        "imports": 98748,
+        "import_int": 98868,
+        "import_hint": 98876,
+        "import_dll": 98897
+      },
+      "state_rva": 126976,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 127240,
+      "normalization": [],
+      "section_rva": 98304,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "dmvsc.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\dmvsc.sys-c83511685ee1",
+      "source_sha256": "c83511685ee1ce85a5adf9b5be96c375a521601f66024bdc3ee044c0b6e85d69",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\dmvsc.sys-c83511685ee1",
+      "sha256": "fe860eb458df611d907f1ab8dc002e636876b4fffcf5c9db9e012eac1f1aaa6b",
+      "bytes": 64000,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_wdmvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_6461728656f6f78c\\dmvsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\wdmvsc.inf_x86_neutral_a2cf745000e2ea92\\dmvsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\dmvsc.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-dmvsc.sys-c83511685ee1.json",
+      "changes": [
+        {
+          "site": "0x1801",
+          "trampoline": "0x13188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketSimple",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x1c50",
+          "trampoline": "0x13199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketTransferPage",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x21fd",
+          "trampoline": "0x131aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketGpaDirect",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x2559",
+          "trampoline": "0x131bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCancel",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x28e9",
+          "trampoline": "0x131cc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x2a2b",
+          "trampoline": "0x131dd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x2d31",
+          "trampoline": "0x131ee",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x2e56",
+          "trampoline": "0x131ff",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x30bc",
+          "trampoline": "0x13210",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x3212",
+          "trampoline": "0x13221",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkChargeIncomingTransactionQuota",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 77824,
+        "family_ready": 77927,
+        "software_mode": 77956,
+        "known": 77959,
+        "native": 78138,
+        "native_opcode": 78143,
+        "fallback": 78148,
+        "fallback_opcode": 78153,
+        "atomic": 78158,
+        "imports": 78388,
+        "import_int": 78488,
+        "import_hint": 78496,
+        "import_dll": 78517
+      },
+      "state_rva": 102400,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 102664,
+      "normalization": [],
+      "section_rva": 77824,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "tsusbhub.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\tsusbhub.sys-c1cddf7dabae",
+      "source_sha256": "c1cddf7dabae531c53290c7c70f35dd65751b399d269711865ad65f9e4e43b0b",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\tsusbhub.sys-c1cddf7dabae",
+      "sha256": "a164175b05882eca54c83210790ef5d61d9345a5bfdfa7f31d9935dc6f12e6bb",
+      "bytes": 114176,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_tsusbhub.inf_31bf3856ad364e35_6.1.7601.17514_none_0bf80d28d3996dee\\tsusbhub.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\tsusbhub.inf_x86_neutral_927afe150d9ff343\\tsusbhub.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\tsusbhub.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-tsusbhub.sys-c1cddf7dabae.json",
+      "changes": [
+        {
+          "site": "0x4f3a",
+          "trampoline": "0x20188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CUsbHubPdo::UpdateBusFrame",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x60df",
+          "trampoline": "0x20199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CUsbHubPdo::QueryBusTime",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 131072,
+        "family_ready": 131175,
+        "software_mode": 131204,
+        "known": 131207,
+        "native": 131386,
+        "native_opcode": 131391,
+        "fallback": 131396,
+        "fallback_opcode": 131401,
+        "atomic": 131406,
+        "imports": 131500,
+        "import_int": 131600,
+        "import_hint": 131608,
+        "import_dll": 131629
+      },
+      "state_rva": 172032,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 172296,
+      "normalization": [],
+      "section_rva": 131072,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "Synth3dVsc.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\synth3dvsc.sys-fac91e940d37",
+      "source_sha256": "fac91e940d3735738908447e58792c32e6f86427612114a624041b7213831105",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\synth3dvsc.sys-fac91e940d37",
+      "sha256": "17abb0b5e82dd84eff0ce1f43eab450abf93aa739ecf53332d5dad67dd7d0d4d",
+      "bytes": 71680,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_synth3dvsc.inf_31bf3856ad364e35_6.1.7601.17514_none_33bfee9049cf7897\\Synth3dVsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\synth3dvsc.inf_x86_neutral_bccbc5fb46a05558\\Synth3dVsc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\Synth3dVsc.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-synth3dvsc.sys-fac91e940d37.json",
+      "changes": [
+        {
+          "site": "0x8663",
+          "trampoline": "0x16188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketSimple",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x8ab2",
+          "trampoline": "0x16199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketTransferPage",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x905f",
+          "trampoline": "0x161aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendPacketGpaDirect",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x93bb",
+          "trampoline": "0x161bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCancel",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x974b",
+          "trampoline": "0x161cc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x988d",
+          "trampoline": "0x161dd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkSendCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x9b93",
+          "trampoline": "0x161ee",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x9cb8",
+          "trampoline": "0x161ff",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x9f1e",
+          "trampoline": "0x16210",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkReceivePacket",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xa074",
+          "trampoline": "0x16221",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "PkChargeIncomingTransactionQuota",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 90112,
+        "family_ready": 90215,
+        "software_mode": 90244,
+        "known": 90247,
+        "native": 90426,
+        "native_opcode": 90431,
+        "fallback": 90436,
+        "fallback_opcode": 90441,
+        "atomic": 90446,
+        "imports": 90676,
+        "import_int": 90776,
+        "import_hint": 90784,
+        "import_dll": 90805
+      },
+      "state_rva": 118784,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 119048,
+      "normalization": [],
+      "section_rva": 90112,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "rdvgkmd.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\rdvgkmd.sys-b4dd0ac69604",
+      "source_sha256": "b4dd0ac69604c06b3fc8b5c235cf6523d4307c966e79eb419747cb9e94de1a0a",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\rdvgkmd.sys-b4dd0ac69604",
+      "sha256": "f09b214ef71c2bede1f7b64b44001d3ea6f07bc45174864c13781bd267d96ae5",
+      "bytes": 88064,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_rdvgwddm.inf_31bf3856ad364e35_6.1.7601.17514_none_71371a60b47f79ab\\rdvgkmd.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\rdvgwddm.inf_x86_neutral_345f205da00aaad5\\rdvgkmd.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-rdvgkmd.sys-b4dd0ac69604.json",
+      "changes": [
+        {
+          "site": "0x3e78",
+          "trampoline": "0x1a188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "KmdAllocation::KmdAllocation",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 106496,
+        "family_ready": 106599,
+        "software_mode": 106628,
+        "known": 106631,
+        "native": 106810,
+        "native_opcode": 106815,
+        "fallback": 106820,
+        "fallback_opcode": 106825,
+        "atomic": 106830,
+        "imports": 106908,
+        "import_int": 106988,
+        "import_hint": 106996,
+        "import_dll": 107017
+      },
+      "state_rva": 135168,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 135432,
+      "normalization": [],
+      "section_rva": 106496,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "msdsm.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\msdsm.sys-c2c9fd1f6130",
+      "source_sha256": "c2c9fd1f61302997117b1cd0835e8234405bb80084065ed05363b77868397304",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\msdsm.sys-c2c9fd1f6130",
+      "sha256": "5e3628a0c1099604867b4dcf4cbc0ad9fcc10801ed95eba87130525069f3aa25",
+      "bytes": 110592,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_msdsm.inf_31bf3856ad364e35_6.1.7601.17514_none_cc4eaca039cdaa88\\msdsm.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\DriverStore\\FileRepository\\msdsm.inf_x86_neutral_cacb427259f0d93e\\msdsm.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\msdsm.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-msdsm.sys-c2c9fd1f6130.json",
+      "changes": [
+        {
+          "site": "0x243e",
+          "trampoline": "0x20188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DsmLBGetPath",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x24e6",
+          "trampoline": "0x20199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DsmLBGetPath",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2926",
+          "trampoline": "0x201aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DsmSetCompletion",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x6e0e",
+          "trampoline": "0x201bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "DsmpRequestComplete",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 131072,
+        "family_ready": 131175,
+        "software_mode": 131204,
+        "known": 131207,
+        "native": 131386,
+        "native_opcode": 131391,
+        "fallback": 131396,
+        "fallback_opcode": 131401,
+        "atomic": 131406,
+        "imports": 131532,
+        "import_int": 131632,
+        "import_hint": 131640,
+        "import_dll": 131661
+      },
+      "state_rva": 167936,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 168200,
+      "normalization": [],
+      "section_rva": 131072,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "usbrpm.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\usbrpm.sys-84a04e669bca",
+      "source_sha256": "84a04e669bca3da26075b296ab574acaa8abc8353fa644e401957e03e163bd6f",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\usbrpm.sys-84a04e669bca",
+      "sha256": "ede908084ad8dadd68c72223e1696c9bb553886ad94212bbfa8d94fa9a1768d6",
+      "bytes": 27648,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-virtualpc-usb-rpm_31bf3856ad364e35_6.1.7601.17514_none_393f7514d3f6e374\\usbrpm.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\usbrpm.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-usbrpm.sys-84a04e669bca.json",
+      "changes": [
+        {
+          "site": "0x167d",
+          "trampoline": "0xd188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "HubCreate",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 53248,
+        "family_ready": 53351,
+        "software_mode": 53380,
+        "known": 53383,
+        "native": 53562,
+        "native_opcode": 53567,
+        "fallback": 53572,
+        "fallback_opcode": 53577,
+        "atomic": 53582,
+        "imports": 53660,
+        "import_int": 53740,
+        "import_hint": 53748,
+        "import_dll": 53769
+      },
+      "state_rva": 73728,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 73992,
+      "normalization": [],
+      "section_rva": 53248,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "tunnel.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\tunnel.sys-0146931b733c",
+      "source_sha256": "0146931b733cab1cd87f94c35f97e110d6ed6c55eaff03345400a29aede99bde",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\tunnel.sys-0146931b733c",
+      "sha256": "829431b3521bf76a8c84df88e54057230d46627f6d15d00b7f05d21b2355c302",
+      "bytes": 110080,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-tunnel_31bf3856ad364e35_6.1.7601.17514_none_a57172f9e2f67385\\tunnel.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\tunnel.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-tunnel.sys-0146931b733c.json",
+      "changes": [
+        {
+          "site": "0x2d8a",
+          "trampoline": "0x21188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpCreateAndInsertV4Flow",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2f23",
+          "trampoline": "0x21199",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpCreateAndInsertV6Flow",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x7e99",
+          "trampoline": "0x211a9",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpQueryKernelOffloadStats",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x7ecd",
+          "trampoline": "0x211ba",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpQueryKernelOffloadStats",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x7fda",
+          "trampoline": "0x211cb",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpAleLayerNotify",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x8437",
+          "trampoline": "0x211db",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpDereferenceFlowContextImp",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x8466",
+          "trampoline": "0x211eb",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpDereferenceFlowContextImp",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x89e0",
+          "trampoline": "0x211fb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpInitializeCloneForInjection",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x8c09",
+          "trampoline": "0x2120c",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpNewFlowV4Flow",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x8fa7",
+          "trampoline": "0x2121d",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpTryToOffloadFlow",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9171",
+          "trampoline": "0x2122d",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpCloneAndIndicatePacket",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x92fe",
+          "trampoline": "0x2123e",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpDdLayerDelete",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9404",
+          "trampoline": "0x2124e",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpIsPotentialTeredoFlow",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x947b",
+          "trampoline": "0x2125e",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpAleLayerClassify",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x94bd",
+          "trampoline": "0x2126f",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpAleLayerClassify",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9528",
+          "trampoline": "0x2127f",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpAleLayerClassify",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9584",
+          "trampoline": "0x2128f",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpAleLayerClassify",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x95b3",
+          "trampoline": "0x2129f",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "TeredoWfpAleLayerClassify",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 135168,
+        "family_ready": 135271,
+        "software_mode": 135300,
+        "known": 135303,
+        "native": 135482,
+        "native_opcode": 135487,
+        "fallback": 135492,
+        "fallback_opcode": 135497,
+        "atomic": 135502,
+        "imports": 135856,
+        "import_int": 136016,
+        "import_hint": 136024,
+        "import_dll": 136045
+      },
+      "state_rva": 167936,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 168200,
+      "normalization": [],
+      "section_rva": 135168,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "discache.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\discache.sys-79d74f4679a2",
+      "source_sha256": "79d74f4679a2ee040faaf4d0392a9311239a10a5f8a5ccb48656c6f89b6d62fb",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\discache.sys-79d74f4679a2",
+      "sha256": "cfd7131578ba8f07b0424bc9e0ea8c930b386fe1d03ac55fc9862206dc6964ef",
+      "bytes": 33792,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-systemindexer_31bf3856ad364e35_6.1.7600.16385_none_d5726d6f847c1ef3\\discache.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\discache.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-discache.sys-79d74f4679a2.json",
+      "changes": [
+        {
+          "site": "0x2ffa",
+          "trampoline": "0xc188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "DispGenerateLru",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 49152,
+        "family_ready": 49255,
+        "software_mode": 49284,
+        "known": 49287,
+        "native": 49466,
+        "native_opcode": 49471,
+        "fallback": 49476,
+        "fallback_opcode": 49481,
+        "atomic": 49486,
+        "imports": 49560,
+        "import_int": 49640,
+        "import_hint": 49648,
+        "import_dll": 49669
+      },
+      "state_rva": 69632,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 69896,
+      "normalization": [],
+      "section_rva": 49152,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "srvnet.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\srvnet.sys-25a68a6f943f",
+      "source_sha256": "25a68a6f943fcba79a0d97abc5b2eaeeb65c268f1cb2dd445abf7e2758df2802",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\srvnet.sys-25a68a6f943f",
+      "sha256": "fb384565cc379c9370a3a9532fb3c597cb047938eb2a5bedd2b10fa80b89e022",
+      "bytes": 115712,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-smbserver-common_31bf3856ad364e35_6.1.7601.17514_none_05dd981f6e692fc2\\srvnet.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\srvnet.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-srvnet.sys-25a68a6f943f.json",
+      "changes": [
+        {
+          "site": "0x9b38",
+          "trampoline": "0x21188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "SrvNetSendCompletion",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9bbe",
+          "trampoline": "0x21199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "SrvNetSendCompletion",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 135168,
+        "family_ready": 135271,
+        "software_mode": 135300,
+        "known": 135303,
+        "native": 135482,
+        "native_opcode": 135487,
+        "fallback": 135492,
+        "fallback_opcode": 135497,
+        "atomic": 135502,
+        "imports": 135596,
+        "import_int": 135756,
+        "import_hint": 135764,
+        "import_dll": 135785
+      },
+      "state_rva": 172032,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 172296,
+      "normalization": [],
+      "section_rva": 135168,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "spsys.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\spsys.sys-11284fbae473",
+      "source_sha256": "11284fbae473325322da0ca6f9317b9a700a666d6d907bbbc812fd0e7be7fe67",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-s..ive-blackbox-driver_31bf3856ad364e35_6.1.7600.16385_none_0948d857092a4b6c\\spsys.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\spsys.sys"
+        }
+      ],
+      "symbol_report": null,
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 350169,
+          "bytes": "0fc78a525b276b",
+          "asm": "cmpxchg8b qword ptr [edx + 0x6b275b52]",
+          "decoder_admitted": false,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        }
+      ]
+    },
+    {
+      "name": "rmcast.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\rmcast.sys-b6fd3fd29ce3",
+      "source_sha256": "b6fd3fd29ce337cd3d50495e4988c49a3bda4aaf20384c969ea7209611db20a4",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\rmcast.sys-b6fd3fd29ce3",
+      "sha256": "6651282462073be16050e7ca9f8879537476247ebda1910794600ab24ba96d39",
+      "bytes": 119296,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-rmcast_31bf3856ad364e35_6.1.7601.17514_none_5685361ce62d187b\\rmcast.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\rmcast.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-rmcast.sys-b6fd3fd29ce3.json",
+      "changes": [
+        {
+          "site": "0x134d",
+          "trampoline": "0x31188",
+          "length": 5,
+          "label": "direct_driver_cas",
+          "function": "InterlockedFlushSList",
+          "source_bytes": "f00fc74d00"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 200704,
+        "family_ready": 200807,
+        "software_mode": 200836,
+        "known": 200839,
+        "native": 201018,
+        "native_opcode": 201023,
+        "fallback": 201028,
+        "fallback_opcode": 201033,
+        "atomic": 201038,
+        "imports": 201112,
+        "import_int": 201232,
+        "import_hint": 201240,
+        "import_dll": 201261
+      },
+      "state_rva": 237568,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 237832,
+      "normalization": [],
+      "section_rva": 200704,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "pacer.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\pacer.sys-463209cbaf1b",
+      "source_sha256": "463209cbaf1b0e269dc8fc6fbdee5bb7e5adb5d3f024930bfd0b97e0a9678883",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\pacer.sys-463209cbaf1b",
+      "sha256": "13e6f26e982d43a4557f4a00ee0adb9361f3148e712fc46e67182fe2d45d30ff",
+      "bytes": 105984,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-qos_31bf3856ad364e35_6.1.7600.16385_none_ae21beb3b8f83754\\pacer.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\pacer.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-pacer.sys-463209cbaf1b.json",
+      "changes": [
+        {
+          "site": "0x1b12",
+          "trampoline": "0x1f188",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "PcpUpdateBoundary",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2380",
+          "trampoline": "0x1f198",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "PcpTbcSendNetBufferList",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 126976,
+        "family_ready": 127079,
+        "software_mode": 127108,
+        "known": 127111,
+        "native": 127290,
+        "native_opcode": 127295,
+        "fallback": 127300,
+        "fallback_opcode": 127305,
+        "atomic": 127310,
+        "imports": 127400,
+        "import_int": 127540,
+        "import_hint": 127548,
+        "import_dll": 127569
+      },
+      "state_rva": 151552,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 151816,
+      "normalization": [],
+      "section_rva": 126976,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "csc.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\csc.sys-98575cbd0664",
+      "source_sha256": "98575cbd0664586e6211d02e71bdd52cbaa149a1658573550e29e74e5f7b1553",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\csc.sys-98575cbd0664",
+      "sha256": "7f8f9036c0dc46e9c680d026117b143f2d4aecf43982c25c818ba5e940fb6208",
+      "bytes": 389632,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-offlinefiles-core_31bf3856ad364e35_6.1.7601.17514_none_a04fb2d2ba296321\\csc.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\csc.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-csc.sys-98575cbd0664.json",
+      "changes": [
+        {
+          "site": "0x4f13",
+          "trampoline": "0x64188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x50d4",
+          "trampoline": "0x64199",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x511d",
+          "trampoline": "0x641aa",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x515e",
+          "trampoline": "0x641bb",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5395",
+          "trampoline": "0x641cc",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x53f4",
+          "trampoline": "0x641dd",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5431",
+          "trampoline": "0x641ee",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x553a",
+          "trampoline": "0x641ff",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5613",
+          "trampoline": "0x64210",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5646",
+          "trampoline": "0x64221",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRead",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9ce5",
+          "trampoline": "0x64232",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "CscStorepLowIoReadWriteFilePostedRoutine",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd2d8",
+          "trampoline": "0x64242",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscRetrieveHashData",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xf246",
+          "trampoline": "0x64253",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscReadFinalize",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xf375",
+          "trampoline": "0x64264",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscReadFinalize",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xf456",
+          "trampoline": "0x64275",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscReadFinalize",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xf770",
+          "trampoline": "0x64286",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscReadCompletion",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xfd12",
+          "trampoline": "0x64297",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "CscWriteFinalize",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 409600,
+        "family_ready": 409703,
+        "software_mode": 409732,
+        "known": 409735,
+        "native": 409914,
+        "native_opcode": 409919,
+        "fallback": 409924,
+        "fallback_opcode": 409929,
+        "atomic": 409934,
+        "imports": 410280,
+        "import_int": 410400,
+        "import_hint": 410408,
+        "import_dll": 410429
+      },
+      "state_rva": 483328,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 483592,
+      "normalization": [],
+      "section_rva": 409600,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "dxgmms1.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\dxgmms1.sys-0655202d1c6e",
+      "source_sha256": "0655202d1c6ee05afb6ad113cb415ab8fa4a63b3a5c12931f4bb8a51a4a5ed61",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\dxgmms1.sys-0655202d1c6e",
+      "sha256": "64742b8f6f0f652e1e5dc2435a57dae6a00593d952e5b03cc94ca36c06248c3a",
+      "bytes": 220160,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-lddmcore_31bf3856ad364e35_6.1.7601.17514_none_add0028a41cede87\\dxgmms1.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\dxgmms1.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-dxgmms1.sys-0655202d1c6e.json",
+      "changes": [
+        {
+          "site": "0x4195",
+          "trampoline": "0x39188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VIDMM_GLOBAL::NotifyOnFlip",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x664c",
+          "trampoline": "0x39199",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VidSchiReportHwHang",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x66c7",
+          "trampoline": "0x391ad",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiReportHwHang",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x66e6",
+          "trampoline": "0x391be",
+          "length": 8,
+          "label": "direct_driver_cas",
+          "function": "VidSchiReportHwHang",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x674e",
+          "trampoline": "0x391d0",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VidSchiReportHwHang",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x676d",
+          "trampoline": "0x391e4",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiReportHwHang",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x7012",
+          "trampoline": "0x391f5",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiSignalRegisteredEvent",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x7b20",
+          "trampoline": "0x39206",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiUpdateCurrentIsrFrameTime",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xacd0",
+          "trampoline": "0x39217",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiProcessDpcVSyncCookie",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0xb34c",
+          "trampoline": "0x39228",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiProcessDpcPreemptedPacket",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xb605",
+          "trampoline": "0x39239",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiProcessDpcSystemRequest",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xb62d",
+          "trampoline": "0x3924a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiProcessDpcSystemRequest",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xd161",
+          "trampoline": "0x3925b",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiProcessDpcCompletedPacket",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x191ce",
+          "trampoline": "0x3926c",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VIDMM_GLOBAL::MemoryTransferInternal",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1969b",
+          "trampoline": "0x3927d",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VIDMM_GLOBAL::SpecialLockTransferInternal",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x219ed",
+          "trampoline": "0x3928e",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VIDMM_DMA_POOL::AcquireBuffer",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x2f7de",
+          "trampoline": "0x3929f",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchQueryProcessedSubmissionFenceId",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x30753",
+          "trampoline": "0x392b0",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VidSchiCheckNodeTimeout",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x30824",
+          "trampoline": "0x392c4",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "VidSchiCheckNodeTimeout",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x30d11",
+          "trampoline": "0x392d8",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiWaitForFence",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x30d78",
+          "trampoline": "0x392e9",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "VidSchiWaitForFence",
+          "source_bytes": "f00fc70e"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 233472,
+        "family_ready": 233575,
+        "software_mode": 233604,
+        "known": 233607,
+        "native": 233786,
+        "native_opcode": 233791,
+        "fallback": 233796,
+        "fallback_opcode": 233801,
+        "atomic": 233806,
+        "imports": 234236,
+        "import_int": 234356,
+        "import_hint": 234364,
+        "import_dll": 234385
+      },
+      "state_rva": 274432,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 274696,
+      "normalization": [],
+      "section_rva": 233472,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "ipnat.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\ipnat.sys-edb828d596e4",
+      "source_sha256": "edb828d596e43372f97dae1aada46428c4c45fb80646ddc64fad5f25c826cf63",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\ipnat.sys-edb828d596e4",
+      "sha256": "c250d9b53d8d044ce937c45a254f784b120c91c2aa6fca33e389d10daf7e8fa5",
+      "bytes": 103424,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-ipnat_31bf3856ad364e35_6.1.7600.16385_none_5aee6dbbdcaf7199\\ipnat.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\ipnat.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-ipnat.sys-edb828d596e4.json",
+      "changes": [
+        {
+          "site": "0x11d4d",
+          "trampoline": "0x26188",
+          "length": 5,
+          "label": "direct_driver_cas",
+          "function": "InterlockedFlushSList",
+          "source_bytes": "f00fc74d00"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 155648,
+        "family_ready": 155751,
+        "software_mode": 155780,
+        "known": 155783,
+        "native": 155962,
+        "native_opcode": 155967,
+        "fallback": 155972,
+        "fallback_opcode": 155977,
+        "atomic": 155982,
+        "imports": 156056,
+        "import_int": 156216,
+        "import_hint": 156224,
+        "import_dll": 156245
+      },
+      "state_rva": 188416,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 188680,
+      "normalization": [],
+      "section_rva": 155648,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "http.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\http.sys-30c702008d0e",
+      "source_sha256": "30c702008d0ee57d63f74864967dd19a55a268e77e42b5b3cc73037ad51d2987",
+      "path": "<WORKSPACE>\\windows7-486\\r6\\drivers-rc2\\http.sys-30c702008d0e",
+      "sha256": "dd863749e606f0e564dc66aa090a25a27d96de1b70e1dd8042fd902ba282f254",
+      "bytes": 516096,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-http_31bf3856ad364e35_6.1.7601.17514_none_aec86634771d0623\\http.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\http.sys"
+        }
+      ],
+      "symbol_report": "<WORKSPACE>\\windows7-486\\reports\\symbols-r6-http.sys-30c702008d0e.json",
+      "changes": [
+        {
+          "site": "0x7c6f",
+          "trampoline": "0x85188",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlIncSiteCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x97de",
+          "trampoline": "0x85199",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateResponseCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9811",
+          "trampoline": "0x851a9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateResponseCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9844",
+          "trampoline": "0x851b9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateResponseCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x9877",
+          "trampoline": "0x851c9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateResponseCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xacfe",
+          "trampoline": "0x851d9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UxTlCreateConnection",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xad2d",
+          "trampoline": "0x851e9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UxTlCreateConnection",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xb58a",
+          "trampoline": "0x851f9",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlIncCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xc254",
+          "trampoline": "0x8520a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpFastSendCompleteWorker",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xc3a1",
+          "trampoline": "0x8521b",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlAddSiteCounter64",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xcc66",
+          "trampoline": "0x8522c",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlDecSiteCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xe4df",
+          "trampoline": "0x8523d",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlDecCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xe53e",
+          "trampoline": "0x8524e",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlAddCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0xe936",
+          "trampoline": "0x8525f",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlResetSiteCounter",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x1159b",
+          "trampoline": "0x85270",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpRestartDeliverHttpRequest",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x165af",
+          "trampoline": "0x85281",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpCompleteSendToExtensionWorker",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x348be",
+          "trampoline": "0x85292",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpDeliverHttpRequest",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x34917",
+          "trampoline": "0x852a3",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpDeliverHttpRequest",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x35418",
+          "trampoline": "0x852b4",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x35456",
+          "trampoline": "0x852c4",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3548a",
+          "trampoline": "0x852d5",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x354d2",
+          "trampoline": "0x852e6",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x35509",
+          "trampoline": "0x852f7",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3553d",
+          "trampoline": "0x85308",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x35577",
+          "trampoline": "0x85318",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x355aa",
+          "trampoline": "0x85328",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x355e0",
+          "trampoline": "0x85338",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3561f",
+          "trampoline": "0x85349",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x35655",
+          "trampoline": "0x85359",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x3568a",
+          "trampoline": "0x85369",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSqmUpdateRequestCounterSet",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x39c31",
+          "trampoline": "0x8537a",
+          "length": 10,
+          "label": "direct_driver_cas",
+          "function": "UlpCookUrl",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x464cf",
+          "trampoline": "0x8538e",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlFlushLogFileBuffer",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x4e23a",
+          "trampoline": "0x8539f",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpCompleteSendResponseWorker",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x4fc88",
+          "trampoline": "0x853b0",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlSendCachedResponse",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x50313",
+          "trampoline": "0x853c1",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpBuildCacheEntry",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x50345",
+          "trampoline": "0x853d2",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpBuildCacheEntry",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5039e",
+          "trampoline": "0x853e2",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpBuildCacheEntry",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x503cb",
+          "trampoline": "0x853f2",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpBuildCacheEntry",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x506a2",
+          "trampoline": "0x85402",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlCacheAndSendResponse",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x520f6",
+          "trampoline": "0x85412",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52121",
+          "trampoline": "0x85422",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52157",
+          "trampoline": "0x85432",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x52185",
+          "trampoline": "0x85443",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x521c5",
+          "trampoline": "0x85453",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x521eb",
+          "trampoline": "0x85464",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52234",
+          "trampoline": "0x85475",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5225f",
+          "trampoline": "0x85485",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5229d",
+          "trampoline": "0x85495",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x522c3",
+          "trampoline": "0x854a6",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52318",
+          "trampoline": "0x854b7",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5233e",
+          "trampoline": "0x854c8",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52387",
+          "trampoline": "0x854d9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x523b2",
+          "trampoline": "0x854e9",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x523e9",
+          "trampoline": "0x854f9",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x52418",
+          "trampoline": "0x8550a",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5244e",
+          "trampoline": "0x8551b",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x5247c",
+          "trampoline": "0x8552c",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x524b9",
+          "trampoline": "0x8553c",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x524e7",
+          "trampoline": "0x8554d",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52524",
+          "trampoline": "0x8555d",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70e"
+        },
+        {
+          "site": "0x52552",
+          "trampoline": "0x8556e",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetRequestCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x525a6",
+          "trampoline": "0x8557e",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x525d1",
+          "trampoline": "0x8558e",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5260e",
+          "trampoline": "0x8559e",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52634",
+          "trampoline": "0x855af",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52689",
+          "trampoline": "0x855c0",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x526af",
+          "trampoline": "0x855d1",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x526f8",
+          "trampoline": "0x855e2",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52723",
+          "trampoline": "0x855f2",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x5275a",
+          "trampoline": "0x85602",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52785",
+          "trampoline": "0x85612",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmSnapshotAndResetResponseCounters",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52d0a",
+          "trampoline": "0x85622",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmLogPeriodicDatapoints",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52d39",
+          "trampoline": "0x85632",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmLogPeriodicDatapoints",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52d64",
+          "trampoline": "0x85642",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmLogPeriodicDatapoints",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x52d92",
+          "trampoline": "0x85652",
+          "length": 6,
+          "label": "direct_driver_cas",
+          "function": "UlpSqmLogPeriodicDatapoints",
+          "source_bytes": "f00fc70f"
+        },
+        {
+          "site": "0x57380",
+          "trampoline": "0x85662",
+          "length": 7,
+          "label": "direct_driver_cas",
+          "function": "UxpTpMdlSendCompleteWorker",
+          "source_bytes": "f00fc70f"
+        }
+      ],
+      "deferred": [],
+      "labels": {
+        "dispatch": 544768,
+        "family_ready": 544871,
+        "software_mode": 544900,
+        "known": 544903,
+        "native": 545082,
+        "native_opcode": 545087,
+        "fallback": 545092,
+        "fallback_opcode": 545097,
+        "atomic": 545102,
+        "imports": 546420,
+        "import_int": 546580,
+        "import_hint": 546588,
+        "import_dll": 546609
+      },
+      "state_rva": 630784,
+      "counter_offsets": {
+        "software": 4,
+        "native": 8,
+        "fallback": 12
+      },
+      "new_import": "ntoskrnl.exe!KeNumberProcessors",
+      "state_iat_rva": 631048,
+      "normalization": [],
+      "section_rva": 544768,
+      "contract": "CPL0, one processor, non-PAE self-map, ordinary same-page present writable kernel RAM; original instruction fallback otherwise",
+      "native_selector": "EFLAGS.ID, CPUID maximum>=1, effective family>=5, CPUID.1.EDX.CX8; cached per loaded driver",
+      "user_mode_components_changed": false
+    },
+    {
+      "name": "WUDFRd.sys",
+      "source": "<WORKSPACE>\\windows7-486\\r6\\driver-inputs\\wudfrd.sys-62221c80c3f7",
+      "source_sha256": "62221c80c3f719a585266247482a64f7cb2f5ef69afa8fa07d563ca2b0a37561",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-d..frameworks-usermode_31bf3856ad364e35_6.1.7601.17514_none_9f18fa775385aefd\\WUDFRd.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\WUDFRd.sys"
+        }
+      ],
+      "symbol_report": null,
+      "changes": [],
+      "deferred": [
+        {
+          "rva": 43044,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 59169,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 59401,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 68086,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 68177,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 68246,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 68415,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "rva": 68657,
+          "bytes": "f00fc70f",
+          "asm": "lock cmpxchg8b qword ptr [edi]",
+          "decoder_admitted": true,
+          "reason": "No matched PDB: <urlopen error [Errno 11001] getaddrinfo failed>"
+        }
+      ]
+    }
+  ],
+  "total_direct_sites": 342,
+  "total_fallback_sites": 42,
+  "source_revision": "r4 audited RC3 driver payloads, byte-identity checked again against RC4 before integration",
+  "boot_validated": false,
+  "clean_install_validated": false
+}

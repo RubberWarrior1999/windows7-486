@@ -1,0 +1,38 @@
+[
+  {
+    "local_path": "r3/vm/disk.img",
+    "state": "first stage completed",
+    "recorded_sha256": "672daadfb1937c6a562fa00577cf87660cd88806f78fd3c72e340cf1947eeed4",
+    "included_in_public_package": false
+  },
+  {
+    "local_path": "r4/vm/disk-before-nsi-trace.img",
+    "state": "second-phase checkpoint",
+    "recorded_sha256": "ab375078eb1b03e02e0090c0661850556f078905c9a7687c8649cbb35ada68cd",
+    "included_in_public_package": false
+  },
+  {
+    "local_path": "r4/vm/disk-temp-corruption-preserved.img",
+    "state": "cross-linked Temp/SYSTEM before CHKDSK",
+    "recorded_sha256": "e2c6132c6689f668c3869ef9de1f8e98f2d8cd63aaa1642e108587e2b5efc599",
+    "included_in_public_package": false
+  },
+  {
+    "local_path": "r4/vm/disk-post-chkdsk-preserved.img",
+    "state": "SYSTEM zero bytes",
+    "recorded_sha256": "5fbd994a7dc29f394e5c2a54513db34f5813adc85c4ec18ff0be6bc6634a1c71",
+    "included_in_public_package": false
+  },
+  {
+    "local_path": "r4/vm/disk-post-oobe-no-user-preserved.img",
+    "state": "OOBE completed without account",
+    "recorded_sha256": "93219a239ad3b4cc80d61608c552abc61afb5077b82d558a6db8b8d4853d5fe6",
+    "included_in_public_package": false
+  },
+  {
+    "local_path": "r4/vm/disk-before-sam-alias-repair-preserved.img",
+    "state": "before NPFS aliases repair",
+    "recorded_sha256": "18c7d717bc3f35d4630f43c9bb7f96ad888822bd9263673b10328c8de6e43e97",
+    "included_in_public_package": false
+  }
+]

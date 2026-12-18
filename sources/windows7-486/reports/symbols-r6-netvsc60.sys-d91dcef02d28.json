@@ -1,0 +1,3904 @@
+{
+  "generated_utc": "2026-11-30T20:26:16.163962+00:00",
+  "source_sha256": "d91dcef02d28868cf3e21246f47cdbfe0fa89788f68517abe2d8118f84d22c7f",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/netvsc60.pdb/8864B1F4A8FD4F5EAB1A0B1D0D57C7E31/netvsc60.pdb",
+  "pdb_guid": "8864b1f4-a8fd-4f5e-ab1a-0b1d0d57c7e3",
+  "pdb_age": 1,
+  "pdb_sha256": "71e1bfb2f022502c2acbc4892dec7ec3774dea0559633b20c6c5e136af98a455",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "8864b1f4-a8fd-4f5e-ab1a-0b1d0d57c7e3",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "RndismpFreeInitiateOffloadContext": {
+      "rva": 66742,
+      "size": 302,
+      "tag": 5
+    },
+    "RndismpFreeChimneyContext": {
+      "rva": 80816,
+      "size": 75,
+      "tag": 5
+    },
+    "IORAllocNVSPOffloadContextCallback": {
+      "rva": 65982,
+      "size": 193,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 97580,
+      "size": 70,
+      "tag": 5
+    },
+    "RndisSerializeCallback": {
+      "rva": 80326,
+      "size": 75,
+      "tag": 5
+    },
+    "RndismpCreateInitiateOffloadContext": {
+      "rva": 66536,
+      "size": 201,
+      "tag": 5
+    },
+    "RndismpIORFinalize": {
+      "rva": 67050,
+      "size": 89,
+      "tag": 5
+    },
+    "RndismpStartUploadProcess": {
+      "rva": 60386,
+      "size": 338,
+      "tag": 5
+    },
+    "RndismpSendIORMessage": {
+      "rva": 68184,
+      "size": 205,
+      "tag": 5
+    },
+    "RndismpIORRollbackNVSP": {
+      "rva": 67392,
+      "size": 138,
+      "tag": 5
+    },
+    "IORAllocNVSCOffloadContextCallback": {
+      "rva": 65536,
+      "size": 225,
+      "tag": 5
+    },
+    "RndismpInsertStalledList": {
+      "rva": 49068,
+      "size": 193,
+      "tag": 5
+    },
+    "RndismpInsertTOR": {
+      "rva": 59282,
+      "size": 116,
+      "tag": 5
+    },
+    "PkUpdateMaskingHistogram": {
+      "rva": 89380,
+      "size": 90,
+      "tag": 5
+    },
+    "RndismpSendIORMessageComplete": {
+      "rva": 67910,
+      "size": 268,
+      "tag": 5
+    },
+    "RndismpIORFinalizeCallback": {
+      "rva": 66180,
+      "size": 253,
+      "tag": 5
+    },
+    "RndismpGetAllTCPOffloadStats": {
+      "rva": 71354,
+      "size": 89,
+      "tag": 5
+    },
+    "RndismpResumeVSPRxIndication": {
+      "rva": 48126,
+      "size": 141,
+      "tag": 5
+    },
+    "TerminateOffloadCompleteNode": {
+      "rva": 59096,
+      "size": 41,
+      "tag": 5
+    },
+    "SerializePlaceHolder": {
+      "rva": 95586,
+      "size": 103,
+      "tag": 5
+    },
+    "IncomingNPagedLookasideAllocate": {
+      "rva": 25497,
+      "size": 23,
+      "tag": 5
+    },
+    "IORAllocNVSCOffloadContextRollbackCallback": {
+      "rva": 65766,
+      "size": 23,
+      "tag": 5
+    },
+    "RndismpTcpOffloadReceiveProcessingInternal": {
+      "rva": 56800,
+      "size": 127,
+      "tag": 5
+    },
+    "RndismpGetAllIPOffloadStats": {
+      "rva": 71236,
+      "size": 113,
+      "tag": 5
+    },
+    "IORFreeNVSCOffloadContextCallback": {
+      "rva": 66438,
+      "size": 54,
+      "tag": 5
+    },
+    "OffloadStateTreeCopyStatus": {
+      "rva": 80406,
+      "size": 368,
+      "tag": 5
+    },
+    "RndismpAllocNVSPOffloadContext": {
+      "rva": 68816,
+      "size": 111,
+      "tag": 5
+    },
+    "NvscKmclChimneyPacketSent": {
+      "rva": 12460,
+      "size": 320,
+      "tag": 5
+    },
+    "SerializeNonPlaceHolder": {
+      "rva": 95694,
+      "size": 600,
+      "tag": 5
+    },
+    "IORCollectEmbeddedNBLCallback": {
+      "rva": 65322,
+      "size": 135,
+      "tag": 5
+    },
+    "RndismpSendIORMessageCompleteCallback": {
+      "rva": 64900,
+      "size": 224,
+      "tag": 5
+    },
+    "RndismpProcessTORNode": {
+      "rva": 59988,
+      "size": 211,
+      "tag": 5
+    },
+    "IORFreeNVSPOffloadContextCallback": {
+      "rva": 65130,
+      "size": 186,
+      "tag": 5
+    },
+    "RndisSerializeObl": {
+      "rva": 96299,
+      "size": 72,
+      "tag": 5
+    },
+    "NvscKmclChimneyRecvRequestPosted": {
+      "rva": 11488,
+      "size": 131,
+      "tag": 5
+    },
+    "OffloadStateTreeSetStatus": {
+      "rva": 81064,
+      "size": 22,
+      "tag": 5
+    },
+    "RndismpLinearizeTORNode": {
+      "rva": 59142,
+      "size": 134,
+      "tag": 5
+    },
+    "IORUncollectEmbeddedNBLCallback": {
+      "rva": 65462,
+      "size": 69,
+      "tag": 5
+    },
+    "RndismpTrySendRxReqToVsp": {
+      "rva": 56282,
+      "size": 182,
+      "tag": 5
+    },
+    "PkSendPacketSimple": {
+      "rva": 84965,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 98660,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterPlugPlayNotification": {
+      "rva": 98564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeMdl": {
+      "rva": 98332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshr": {
+      "rva": 98784,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelCloseComplete": {
+      "rva": 107529,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfDriverGlobals": {
+      "rva": 105344,
+      "size": 0,
+      "tag": 10
+    },
+    "HaltMessage": {
+      "rva": 38972,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeepCopyNblChain": {
+      "rva": 95175,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmSizeOfMdl": {
+      "rva": 98700,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveDriverBlock": {
+      "rva": 69346,
+      "size": 0,
+      "tag": 10
+    },
+    "UndoChimneySendNetBufferModification": {
+      "rva": 83824,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelCloseComplete": {
+      "rva": 114830,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 106016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_NetworkVsc": {
+      "rva": 98908,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 97828,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMSetNVSPChimneyHandle": {
+      "rva": 65844,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateMessageAndFrame": {
+      "rva": 69996,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerWaitForActionCompletion": {
+      "rva": 36354,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 97998,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCollectStatistics": {
+      "rva": 92458,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketSetCompletionRoutine": {
+      "rva": 22820,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportPnpNotifyHandler": {
+      "rva": 4290,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclFreeChimneyHandleComplete": {
+      "rva": 14690,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializePath4OffloadState": {
+      "rva": 94754,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerCreated": {
+      "rva": 111938,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpSetOptions": {
+      "rva": 58674,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 102768,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 21908,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscAllocateNVSPChimneyHandle": {
+      "rva": 14580,
+      "size": 0,
+      "tag": 10
+    },
+    "KeepAliveCompletionMessage": {
+      "rva": 39032,
+      "size": 0,
+      "tag": 10
+    },
+    "PkRegisterMonitorTriggerAddress": {
+      "rva": 92327,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingAllocateBuffers": {
+      "rva": 26537,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTerminateTcpChimneyContext": {
+      "rva": 83044,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 98720,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpFreeTcpChimneyContext": {
+      "rva": 82210,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenConfigurationEx": {
+      "rva": 98416,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMGetVspHandle": {
+      "rva": 48272,
+      "size": 0,
+      "tag": 10
+    },
+    "DecrementAdapterReceiveCount": {
+      "rva": 63366,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscFreeNVSPChimneyHandle": {
+      "rva": 14744,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 97061,
+      "size": 0,
+      "tag": 10
+    },
+    "NetvscDriverObject": {
+      "rva": 103768,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCopyChimneyRequestResult": {
+      "rva": 80780,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscTcpOffloadDisconnect": {
+      "rva": 20746,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpDeInitChimneyQueue": {
+      "rva": 76790,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCleanup": {
+      "rva": 92239,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSendControlPacket": {
+      "rva": 33605,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalPostChimneyRecvRequest": {
+      "rva": 18626,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscFreeVmbPacket": {
+      "rva": 8908,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpQueryOffloadComplete": {
+      "rva": 46894,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingAcquireLockFromDpc": {
+      "rva": 32660,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclPacketSent": {
+      "rva": 4774,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingRelease": {
+      "rva": 25590,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientWaitForActionCompletion": {
+      "rva": 37519,
+      "size": 0,
+      "tag": 10
+    },
+    "DereferenceMsgFrame": {
+      "rva": 69798,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclClassifyPacket": {
+      "rva": 4366,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionBind": {
+      "rva": 98520,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 103760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisInitializeReadWriteLock": {
+      "rva": 98456,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledClosed": {
+      "rva": 112121,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 96992,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadNdisConfigFromRegistry": {
+      "rva": 40424,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCancellingSentPacketTrusted": {
+      "rva": 35428,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpAcquireRundown": {
+      "rva": 30774,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpSupportedOids": {
+      "rva": 103560,
+      "size": 0,
+      "tag": 10
+    },
+    "GetOffloadCapabilities": {
+      "rva": 42066,
+      "size": 0,
+      "tag": 10
+    },
+    "CustomGuidList": {
+      "rva": 103680,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledOpen": {
+      "rva": 115093,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadSend": {
+      "rva": 52506,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializePathOffloadCachedState": {
+      "rva": 92758,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 98620,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientChannelCloseComplete": {
+      "rva": 117570,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdqq": {
+      "rva": 80052,
+      "size": 0,
+      "tag": 10
+    },
+    "AddNetBufferListData": {
+      "rva": 84322,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 123184,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleVmqPacket": {
+      "rva": 14128,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclChimneyPacketSent2": {
+      "rva": 8930,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSetTimerObject": {
+      "rva": 98376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 98572,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 97650,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscShrinkRingBuffer": {
+      "rva": 8128,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeGetNodeCounter": {
+      "rva": 96376,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpResetRundown": {
+      "rva": 30758,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpUnload": {
+      "rva": 38552,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscResumeNvspRxIndication": {
+      "rva": 9176,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpReturnBufferedTcpData": {
+      "rva": 82122,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverObjectToDriverBlock": {
+      "rva": 69432,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusSendInterfaceQuery": {
+      "rva": 109729,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 98324,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjMarkCancelable": {
+      "rva": 22843,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 98692,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadReceiveProcessingHelper": {
+      "rva": 54170,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeSendResources": {
+      "rva": 76904,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetWdfObject": {
+      "rva": 30023,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCompleteChimneySendCommon": {
+      "rva": 84546,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeTcpOffloadConstState": {
+      "rva": 92948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCancelTimerObject": {
+      "rva": 98392,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_WDFLDR": {
+      "rva": 123224,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnicodeStringToAnsiString": {
+      "rva": 98608,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMSendComplete": {
+      "rva": 38722,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1AllocateAndSendReceiveBuffers": {
+      "rva": 16902,
+      "size": 0,
+      "tag": 10
+    },
+    "IndicateStatusMessage": {
+      "rva": 62896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualUnicodeString": {
+      "rva": 98652,
+      "size": 0,
+      "tag": 10
+    },
+    "RcvIndicateCount": {
+      "rva": 105968,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketIdleDequeue": {
+      "rva": 22635,
+      "size": 0,
+      "tag": 10
+    },
+    "PkFreeDoubleMappedBuffer": {
+      "rva": 92180,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingCleanup": {
+      "rva": 106946,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpRestart": {
+      "rva": 41972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 98716,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializePath6OffloadState": {
+      "rva": 94803,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpProcessTCPTORNode": {
+      "rva": 59494,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 102400,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSaveAction": {
+      "rva": 103376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 98688,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendPacketGpaDirect": {
+      "rva": 87434,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMChimneyOffloadResume": {
+      "rva": 49266,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 98636,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpIORFreeNVSCOffloadContext": {
+      "rva": 66498,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCleanup": {
+      "rva": 32021,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMIndicateReceiveNetBufferLists": {
+      "rva": 98344,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdi": {
+      "rva": 46506,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdd": {
+      "rva": 80052,
+      "size": 0,
+      "tag": 10
+    },
+    "LookupHandle": {
+      "rva": 36252,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportSendChimneyDataMessage": {
+      "rva": 8268,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 98536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReadConfiguration": {
+      "rva": 98412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSpinLock": {
+      "rva": 98764,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpIORAllocNVSPOffloadContextCompletion": {
+      "rva": 68556,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadAndSetRegistryParameters": {
+      "rva": 42802,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscDeleteVmbPacket": {
+      "rva": 8092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 98308,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetVMBusInterface": {
+      "rva": 30046,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTraceReceiveComplete": {
+      "rva": 47130,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelPacketComplete": {
+      "rva": 26505,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 105980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 98740,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 98612,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingValidatePacket": {
+      "rva": 28924,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerEnabledOffered": {
+      "rva": 112030,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpAbortRxRequests": {
+      "rva": 52860,
+      "size": 0,
+      "tag": 10
+    },
+    "KeepAliveTimerHandler": {
+      "rva": 70840,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStartIo": {
+      "rva": 109497,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscTcpOffloadSend": {
+      "rva": 20716,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q_MAC__MAC_": {
+      "rva": 80170,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 98792,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpDisconnectReceive": {
+      "rva": 50138,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMFreeChimneyHandleComplete": {
+      "rva": 67178,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 103544,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRemoveFromWaitingList": {
+      "rva": 22996,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPkSendBasedOnTransferMode": {
+      "rva": 33461,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateOpenFunc": {
+      "rva": 116427,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInitChimneyQueue": {
+      "rva": 76628,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalSendInitMessage": {
+      "rva": 16474,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMChimneyResumeVspRxIndicationComplete": {
+      "rva": 47908,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 97436,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingFreeCompletionContext": {
+      "rva": 29369,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceNotification": {
+      "rva": 110309,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleFreePool": {
+      "rva": 31993,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportInit": {
+      "rva": 20838,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscCreateVmbPacket": {
+      "rva": 7946,
+      "size": 0,
+      "tag": 10
+    },
+    "PollingTimer": {
+      "rva": 31218,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferListPool": {
+      "rva": 98448,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_NVSC_VMBPACKET_CONTEXT_TYPE_INFO": {
+      "rva": 102424,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpSendNetBufferLists": {
+      "rva": 79960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 98728,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisSetOffloadStateTreeStatus": {
+      "rva": 83454,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 22402,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_OUTGOING_PACKET_CONTEXT_TYPE_INFO": {
+      "rva": 102828,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 97726,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadReceiveReturn": {
+      "rva": 47808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 98724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenConfigurationKeyByIndex": {
+      "rva": 98384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedIncrement": {
+      "rva": 98748,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpRetireNblFromPendingQueue": {
+      "rva": 47248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCopyFromNetBufferToNetBuffer": {
+      "rva": 98356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMGetDeviceProperty": {
+      "rva": 98452,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateEnabledClosed": {
+      "rva": 117055,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMPauseComplete": {
+      "rva": 98348,
+      "size": 0,
+      "tag": 10
+    },
+    "NDIS_NULL_THUNK_DATA": {
+      "rva": 98516,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientIsr": {
+      "rva": 37342,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpAbortBufferedData": {
+      "rva": 47438,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 84918,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 97812,
+      "size": 0,
+      "tag": 10
+    },
+    "SyncQueryDevice": {
+      "rva": 72322,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 97812,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 38474,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 103744,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMTcpOffloadEventHandler": {
+      "rva": 56470,
+      "size": 0,
+      "tag": 10
+    },
+    "FreePacketMsgWrapper": {
+      "rva": 77626,
+      "size": 0,
+      "tag": 10
+    },
+    "PrepareDataMessage": {
+      "rva": 78278,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeNeighborOffloadConstState": {
+      "rva": 92481,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscAllocateTerminateDescriptor": {
+      "rva": 10684,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeNeighborOffloadState": {
+      "rva": 92799,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpWaitForRundown": {
+      "rva": 30915,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpQueryOffload": {
+      "rva": 49938,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleSendChimneyBufferCompleteMessage": {
+      "rva": 9280,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMAllocateNVSPChimneyHandleComplete": {
+      "rva": 68668,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 98584,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 84894,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclChimneyStage1TORSent": {
+      "rva": 10500,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerEnabledDisabling": {
+      "rva": 112474,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 98788,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdqd": {
+      "rva": 80052,
+      "size": 0,
+      "tag": 10
+    },
+    "WDFLDR_NULL_THUNK_DATA": {
+      "rva": 98528,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscSendVmbPacket": {
+      "rva": 9008,
+      "size": 0,
+      "tag": 10
+    },
+    "KeepAliveMessage": {
+      "rva": 39112,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCheckForHang": {
+      "rva": 38630,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteSendKeepAlive": {
+      "rva": 69916,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q_guid_": {
+      "rva": 35759,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMQueryAdapterInstanceName": {
+      "rva": 98340,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendCompletion": {
+      "rva": 89475,
+      "size": 0,
+      "tag": 10
+    },
+    "MsgFrameAllocs": {
+      "rva": 105976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 98648,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportCompleteMessage": {
+      "rva": 4184,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeTcpOffloadCachedState": {
+      "rva": 93270,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 97820,
+      "size": 0,
+      "tag": 10
+    },
+    "SendConfiguredParameter": {
+      "rva": 39256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 98796,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetClientContext": {
+      "rva": 29241,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 98776,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingContextAttach": {
+      "rva": 34027,
+      "size": 0,
+      "tag": 10
+    },
+    "SetupSendQueues": {
+      "rva": 76850,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCancelAfterFailure": {
+      "rva": 33348,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1AllocateAndSendSendBuffers": {
+      "rva": 17982,
+      "size": 0,
+      "tag": 10
+    },
+    "PkReceivePacket": {
+      "rva": 90647,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 98640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMGetOffloadHandlers": {
+      "rva": 98404,
+      "size": 0,
+      "tag": 10
+    },
+    "CustomGuidCount": {
+      "rva": 103708,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalConvertStatus": {
+      "rva": 5758,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 103756,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSendCancelPacketUntrusted": {
+      "rva": 35603,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 98692,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelCreate": {
+      "rva": 109326,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1HandleSendReceiveBufferCompleteMessage": {
+      "rva": 5012,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMOidRequestComplete": {
+      "rva": 98464,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingMessageHandlersV2": {
+      "rva": 102520,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportSendMessage": {
+      "rva": 14978,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverQueryInformation": {
+      "rva": 73936,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotification": {
+      "rva": 98556,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateTransportResources": {
+      "rva": 77422,
+      "size": 0,
+      "tag": 10
+    },
+    "RcvReturnCount": {
+      "rva": 105972,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionBind": {
+      "rva": 84954,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildRndisChimneyMessageCommon": {
+      "rva": 81092,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscSendStage1TOR": {
+      "rva": 10562,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclAllocateNVSPChimneyHandleComplete": {
+      "rva": 14526,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjUnmarkCancelable": {
+      "rva": 22894,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscAllocateChimneyTerminatingDescriptors": {
+      "rva": 9464,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpHalt": {
+      "rva": 42512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedPushEntrySList": {
+      "rva": 98680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferList": {
+      "rva": 98420,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpPostIORProcessing": {
+      "rva": 58860,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelOfferCompletion": {
+      "rva": 37002,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRetryOpenChannel": {
+      "rva": 23448,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpUpdateOffloadComplete": {
+      "rva": 47012,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 103764,
+      "size": 0,
+      "tag": 10
+    },
+    "typeWDF_IFR_HEADER": {
+      "rva": 105324,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceInit": {
+      "rva": 111055,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerIsr": {
+      "rva": 37342,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 98644,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusDropInterface": {
+      "rva": 110143,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2AllocateAndSendChimneyBuffer": {
+      "rva": 9924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateMdl": {
+      "rva": 98396,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_KMODE_CLIENT_CONTEXT_TYPE_INFO": {
+      "rva": 102808,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverSetInformation": {
+      "rva": 71448,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubInitTypes": {
+      "rva": 22341,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjChannelNotOpen": {
+      "rva": 23103,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDd": {
+      "rva": 80052,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientWaitForActionWorker": {
+      "rva": 118171,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 25307,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_VMBUS_INTERFACE_STANDARD": {
+      "rva": 98940,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_SERVER_WORK_ITEM_CONTEXT_TYPE_INFO": {
+      "rva": 103504,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddd": {
+      "rva": 80052,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 122886,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteMiniportReset": {
+      "rva": 42718,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalPostOneChimneyRecvNbl": {
+      "rva": 18426,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpDeepCopyNblChain": {
+      "rva": 82004,
+      "size": 0,
+      "tag": 10
+    },
+    "EnqueuePollingWorker": {
+      "rva": 31009,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledClosing": {
+      "rva": 112519,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscExpandRingBuffer": {
+      "rva": 8190,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeGetFlatBufferSize": {
+      "rva": 95470,
+      "size": 0,
+      "tag": 10
+    },
+    "InitCompletionMessage": {
+      "rva": 38798,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscCancelChimneyRecvRequest": {
+      "rva": 11624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 98732,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMIndicateReceive": {
+      "rva": 64636,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleTableInit": {
+      "rva": 111749,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 98672,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingMessageHandlersV1": {
+      "rva": 102448,
+      "size": 0,
+      "tag": 10
+    },
+    "PollingWorker": {
+      "rva": 107903,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpInitializeRundown": {
+      "rva": 30727,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerSendWaitforAction": {
+      "rva": 36650,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientTeardown": {
+      "rva": 116547,
+      "size": 0,
+      "tag": 10
+    },
+    "GetChimneyOffloadCapabilities": {
+      "rva": 42326,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q_guid_d": {
+      "rva": 37286,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeMemory": {
+      "rva": 98492,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalReadConfigValues": {
+      "rva": 5408,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeNeighborOffloadDelegatedState": {
+      "rva": 92719,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpIORRollbackNVSPCompletion": {
+      "rva": 67144,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpUpdateOffload": {
+      "rva": 50038,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketSetPointer": {
+      "rva": 22777,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientChannelEnable": {
+      "rva": 117669,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDeviceFriendlyName": {
+      "rva": 69610,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocatePacketMsgWrapper": {
+      "rva": 77540,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalSendOneChimneyPacket": {
+      "rva": 19442,
+      "size": 0,
+      "tag": 10
+    },
+    "CalibrateTsc": {
+      "rva": 30313,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpNdisVersions": {
+      "rva": 103556,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeTcpOffloadDelegatedState": {
+      "rva": 93603,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "PollingDpcRoutine": {
+      "rva": 31590,
+      "size": 0,
+      "tag": 10
+    },
+    "CompletePendingRequests": {
+      "rva": 40516,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 38086,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscSendStage2TOR": {
+      "rva": 10870,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadReceive": {
+      "rva": 56932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMResetComplete": {
+      "rva": 98388,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscHandleInitCompleteMessage": {
+      "rva": 4950,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfClassExtensionList": {
+      "rva": 105872,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelCleanup": {
+      "rva": 107307,
+      "size": 0,
+      "tag": 10
+    },
+    "QuerySetCompletionMessage": {
+      "rva": 73372,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclParseCompletionPacket": {
+      "rva": 15252,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateHandle": {
+      "rva": 35891,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 120584,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateChannel": {
+      "rva": 108054,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshr": {
+      "rva": 96978,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleIndicateChimneyEventMessage": {
+      "rva": 10986,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRetrySendControlPacket": {
+      "rva": 23486,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionUnbind": {
+      "rva": 84942,
+      "size": 0,
+      "tag": 10
+    },
+    "TerminateOffloadWorkerRoutine": {
+      "rva": 62660,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingRestoringSentCancelled": {
+      "rva": 34002,
+      "size": 0,
+      "tag": 10
+    },
+    "PkGetIncomingRingAvailableBytes": {
+      "rva": 91931,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelEnable": {
+      "rva": 114968,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpGlobalLock": {
+      "rva": 105984,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpReleaseRundown": {
+      "rva": 30835,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializePathOffloadCachedState": {
+      "rva": 94682,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 98532,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientSendWaitforAction": {
+      "rva": 37749,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTerminateOffloadComplete": {
+      "rva": 59404,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeTransportResources": {
+      "rva": 77196,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpRollbackTcpChimneyContext": {
+      "rva": 82334,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclChimneyStage2TORSent": {
+      "rva": 10808,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInitiateOffload": {
+      "rva": 69046,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingAcquire": {
+      "rva": 25525,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjectInit": {
+      "rva": 106501,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStateTable": {
+      "rva": 102872,
+      "size": 0,
+      "tag": 10
+    },
+    "AddNetBufferData": {
+      "rva": 84134,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpNumMicroports": {
+      "rva": 105956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisWaitEvent": {
+      "rva": 98476,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingStateMachine": {
+      "rva": 29428,
+      "size": 0,
+      "tag": 10
+    },
+    "DiscountOldDpcCycles": {
+      "rva": 30471,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingReleaseLockFromDpc": {
+      "rva": 35391,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerIoTargetQueryRemove": {
+      "rva": 109674,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 123091,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVICE_INTERFACE_ARRIVAL": {
+      "rva": 98892,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleAllocPool": {
+      "rva": 31963,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisGetSystemUpTime": {
+      "rva": 69532,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 121558,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1HandleSendSendBufferCompleteMessage": {
+      "rva": 5204,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeHandle": {
+      "rva": 36105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMInvalidateOffloadComplete": {
+      "rva": 98408,
+      "size": 0,
+      "tag": 10
+    },
+    "ReferenceMsgFrame": {
+      "rva": 69504,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpNotifyTcpUpload": {
+      "rva": 48292,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingRequestCleanup": {
+      "rva": 32215,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerWaitForActionWorker": {
+      "rva": 115191,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMSendNetBufferListsComplete": {
+      "rva": 98400,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjCompleteCancelled": {
+      "rva": 23077,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingCompletePacket": {
+      "rva": 25641,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedCompareExchange": {
+      "rva": 98780,
+      "size": 0,
+      "tag": 10
+    },
+    "EnqueuePollingDpc": {
+      "rva": 30277,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 97088,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 119980,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketGetPointer": {
+      "rva": 22800,
+      "size": 0,
+      "tag": 10
+    },
+    "DoChimneyMultipleForwardNbl": {
+      "rva": 84688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 98736,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessQueryInformation": {
+      "rva": 76490,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 103752,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeOIDLists": {
+      "rva": 72232,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpOidRequest": {
+      "rva": 76554,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpSupportedOidsNum": {
+      "rva": 103676,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerInit": {
+      "rva": 115468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 98588,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscHandleChimneySendCompleteMessage": {
+      "rva": 11916,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpRemoveFromStalledList": {
+      "rva": 48948,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingParseGpaDirect": {
+      "rva": 26707,
+      "size": 0,
+      "tag": 10
+    },
+    "AddDriverBlock": {
+      "rva": 69260,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpPacketSend": {
+      "rva": 23883,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 98576,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 102772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildPartialMdl": {
+      "rva": 98704,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingInsertInWaitingForResourceList": {
+      "rva": 32321,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateMsgFrame": {
+      "rva": 69718,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpExceededWatchdogLimit": {
+      "rva": 30122,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeTcpOffloadCachedState": {
+      "rva": 93154,
+      "size": 0,
+      "tag": 10
+    },
+    "SendChimneyRequest": {
+      "rva": 83508,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocPreallocatedSendResources": {
+      "rva": 77228,
+      "size": 0,
+      "tag": 10
+    },
+    "RcvFrameAllocs": {
+      "rva": 105964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisInitializeEvent": {
+      "rva": 98472,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpMiniportBlockListHead": {
+      "rva": 105880,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelSetPointer": {
+      "rva": 30678,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCloseConfiguration": {
+      "rva": 98504,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendCancel": {
+      "rva": 88507,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 120708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 98320,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjOpenChannelCheck": {
+      "rva": 23229,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpAllocateChimneyContext": {
+      "rva": 81606,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPollForTimeouts": {
+      "rva": 35098,
+      "size": 0,
+      "tag": 10
+    },
+    "EnqueuePollingTimer": {
+      "rva": 30188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateMemoryWithTagPriority": {
+      "rva": 98468,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceTargetQueryRemove": {
+      "rva": 109674,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 98304,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingReceivePacket": {
+      "rva": 28970,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeTimerObject": {
+      "rva": 98336,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 98632,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisForceReset": {
+      "rva": 105960,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeTcpOffloadState": {
+      "rva": 93919,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingQueueInit": {
+      "rva": 109359,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportShutdown": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInvalidateOffloadComplete": {
+      "rva": 46776,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalTcpOffloadSendOrDisconnect": {
+      "rva": 19920,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendPacketTransferPage": {
+      "rva": 85964,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildRndisMessageCommon": {
+      "rva": 70256,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportUnload": {
+      "rva": 4162,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDfsPreOrderTraverseOffloadStateTree": {
+      "rva": 94002,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSetOptionalHandlers": {
+      "rva": 98352,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpDeepCopyMdlChain": {
+      "rva": 82060,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshl": {
+      "rva": 84930,
+      "size": 0,
+      "tag": 10
+    },
+    "DereferenceMessageContext": {
+      "rva": 63480,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerEnabledClosed": {
+      "rva": 113725,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedDecrement": {
+      "rva": 98752,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalSendNextChimneyRecv": {
+      "rva": 11322,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 46448,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStateMachineInsertEvent": {
+      "rva": 32754,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingInsertInWaitingForTimeoutList": {
+      "rva": 32437,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 31906,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 46448,
+      "size": 0,
+      "tag": 10
+    },
+    "FreePreallocatedSendResources": {
+      "rva": 76992,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSetThresholds": {
+      "rva": 92298,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclInternalFailure": {
+      "rva": 4850,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleAllocateRxBufMessage": {
+      "rva": 13138,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 38136,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CLIENT_WORK_ITEM_CONTEXT_TYPE_INFO": {
+      "rva": 103524,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadForward": {
+      "rva": 52686,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMIndicateStatusEx": {
+      "rva": 98360,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMInitializeWrapper": {
+      "rva": 45974,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 97678,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingQueueInit": {
+      "rva": 106569,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 98656,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeOffloadStateTree": {
+      "rva": 96451,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 123164,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpPause": {
+      "rva": 41850,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeNeighborOffloadConstState": {
+      "rva": 92544,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientInit": {
+      "rva": 118261,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpIORSendEmbeddedNbl": {
+      "rva": 67536,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleFreeRxBufMessage": {
+      "rva": 13542,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbPrintfW": {
+      "rva": 14882,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjExternalDataPacketsSent": {
+      "rva": 23192,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketIdleEnqueue": {
+      "rva": 22593,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscAllocateVmbPacket": {
+      "rva": 8642,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMRemoveMiniport": {
+      "rva": 98480,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 21972,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTerminateChimneyComplete": {
+      "rva": 60730,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCommitChimneyContext": {
+      "rva": 80986,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleAllocateChimneyHandleCompleteMessage": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMQueryOffloadStateComplete": {
+      "rva": 98496,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMChimneyUploadAll": {
+      "rva": 49520,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1DeleteReceiveBuffers": {
+      "rva": 6714,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMSendStage1TORComplete": {
+      "rva": 59064,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMSendStage2TORComplete": {
+      "rva": 61594,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscProtcolVersions": {
+      "rva": 102728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisWriteEventLogEntry": {
+      "rva": 98436,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializePath6OffloadConstState": {
+      "rva": 94623,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMInitiateOffloadComplete": {
+      "rva": 98508,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpSendVmbChimneyRequest": {
+      "rva": 80226,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMSetMiniportAttributes": {
+      "rva": 98368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 98696,
+      "size": 0,
+      "tag": 10
+    },
+    "FxDriverEntry": {
+      "rva": 22114,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 97701,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingReleaseResources": {
+      "rva": 32054,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertMdlToNbl": {
+      "rva": 63540,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingProcessPacketList": {
+      "rva": 28423,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInternalTcpOffloadSend": {
+      "rva": 51628,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientVmbusInterfaceDeparture": {
+      "rva": 118029,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 98668,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocPacketWrapper": {
+      "rva": 84448,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDfsPostOrderTraverseOffloadStateTree": {
+      "rva": 94202,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRetryAllocateHandle": {
+      "rva": 23415,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCompleteUploadForSurpriseRemoval": {
+      "rva": 60204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMSleep": {
+      "rva": 98460,
+      "size": 0,
+      "tag": 10
+    },
+    "DoMultipleSend": {
+      "rva": 79028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueueDpc": {
+      "rva": 98628,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenConfigurationKeyByName": {
+      "rva": 98380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 98768,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketCreate": {
+      "rva": 23573,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInvalidateOffload": {
+      "rva": 49838,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCalculateGpaRangesSize": {
+      "rva": 87067,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 123148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionUnbind": {
+      "rva": 98524,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjCompletionPacketArrived": {
+      "rva": 23155,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1HandleRndisSendMessage": {
+      "rva": 15404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdvanceNetBufferDataStart": {
+      "rva": 98432,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteSendHalt": {
+      "rva": 39214,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclParseOtherPacket": {
+      "rva": 4420,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledOpenCloseComplete": {
+      "rva": 114740,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2HandleTerminateCompleteMessage": {
+      "rva": 10746,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalPrepareForNormalSend": {
+      "rva": 6258,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscFreeTerminateDescriptor": {
+      "rva": 10714,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscHandleChimneyRecvCompleteMessage": {
+      "rva": 11226,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPacketCompleteBatch": {
+      "rva": 34317,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscCancelTcpOffloadSendAndDisconnect": {
+      "rva": 12786,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadReceiveReturnInternal": {
+      "rva": 47636,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateOpenFailedFunc": {
+      "rva": 116819,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessSetInformation": {
+      "rva": 73872,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_NVSC_VMBCHANNEL_CONTEXT_TYPE_INFO": {
+      "rva": 102404,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalSendChimneyPackets": {
+      "rva": 19822,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPollForResources": {
+      "rva": 34699,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingBuildMdls": {
+      "rva": 27206,
+      "size": 0,
+      "tag": 10
+    },
+    "DelayedRndismpTerminateOffload": {
+      "rva": 61888,
+      "size": 0,
+      "tag": 10
+    },
+    "PkChargeIncomingTransactionQuota": {
+      "rva": 92011,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteDeviceRequest": {
+      "rva": 71540,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingPollForWork": {
+      "rva": 29820,
+      "size": 0,
+      "tag": 10
+    },
+    "AddAdapter": {
+      "rva": 69110,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMChimneyOffloadPause": {
+      "rva": 46628,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportHalt": {
+      "rva": 21788,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelEnable": {
+      "rva": 107377,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 98580,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceUnregister": {
+      "rva": 109968,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadFillReceive": {
+      "rva": 53664,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingFlushPacketPump": {
+      "rva": 107208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMUpdateOffloadComplete": {
+      "rva": 98500,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscOptimizeSmallChimneySend": {
+      "rva": 12012,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteSendReset": {
+      "rva": 45728,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscMicroportTestOidHandler": {
+      "rva": 20790,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpReset": {
+      "rva": 45774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryPerformanceCounter": {
+      "rva": 98312,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscDeleteChimneyTerminatingDescriptors": {
+      "rva": 9362,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeNeighborOffloadState": {
+      "rva": 92868,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpAllocateTcpChimneyContext": {
+      "rva": 82402,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusWakeUpOppositeEndpoint": {
+      "rva": 35858,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAcquireReadWriteLock": {
+      "rva": 98428,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjWaitForCompletionTrusted": {
+      "rva": 23548,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingStopIo": {
+      "rva": 107285,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeNeighborOffloadDelegatedState": {
+      "rva": 92758,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSetEvent": {
+      "rva": 98484,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPacketComplete": {
+      "rva": 34204,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjSendCompleteSimple": {
+      "rva": 23524,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeNeighborOffloadCachedState": {
+      "rva": 92609,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelOpening": {
+      "rva": 112696,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 97752,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCommitTcpChimneyContext": {
+      "rva": 80896,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTerminateOffload": {
+      "rva": 62766,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalAllocateMemoryForAllocatedSend": {
+      "rva": 8524,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalCreateVmbChannel": {
+      "rva": 15526,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 21929,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjStop": {
+      "rva": 24773,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qL": {
+      "rva": 22402,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ql": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingRemoveFromWaitingForTimeoutList": {
+      "rva": 32562,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 103748,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 84906,
+      "size": 0,
+      "tag": 10
+    },
+    "UnknownMessage": {
+      "rva": 63356,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdq": {
+      "rva": 46448,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializePath4OffloadConstState": {
+      "rva": 94513,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpSetupBarrierNbl": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStopIo": {
+      "rva": 109553,
+      "size": 0,
+      "tag": 10
+    },
+    "FreePacketWrapper": {
+      "rva": 83884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedPopEntrySList": {
+      "rva": 98676,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializePath4OffloadState": {
+      "rva": 94850,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalSendNextChimneyPacket": {
+      "rva": 12146,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjSendComplete": {
+      "rva": 22946,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjWaitingForRingSpace": {
+      "rva": 23353,
+      "size": 0,
+      "tag": 10
+    },
+    "GetOIDSupport": {
+      "rva": 72164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 98772,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverUnloadCommon": {
+      "rva": 22007,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpIORSendBarrierNblComplete": {
+      "rva": 68394,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjCleanup": {
+      "rva": 22453,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalPrepareForAllocatedSend": {
+      "rva": 5962,
+      "size": 0,
+      "tag": 10
+    },
+    "CommonIsrCode": {
+      "rva": 31334,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 46448,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabling": {
+      "rva": 112211,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclSendChimneyBufferComplete": {
+      "rva": 9866,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 100096,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 98756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMRegisterMiniportDriver": {
+      "rva": 98364,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingDefaultParseOtherPacketBatch": {
+      "rva": 29303,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMTcpOffloadReceiveComplete": {
+      "rva": 56180,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_KMCL_TIMER_CONTEXT_TYPE_INFO": {
+      "rva": 102848,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelSetAllowableDpcCpuUsage": {
+      "rva": 107813,
+      "size": 0,
+      "tag": 10
+    },
+    "DeviceQueryInformation": {
+      "rva": 72710,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_TARGET_CONTEXT_TYPE_INFO": {
+      "rva": 103484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 25413,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1ConvertPacketDataToMdl": {
+      "rva": 7692,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCompletedCancelSent": {
+      "rva": 33426,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 98684,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2ConvertPacketDataToMdl": {
+      "rva": 13748,
+      "size": 0,
+      "tag": 10
+    },
+    "FreePacketMsgFrame": {
+      "rva": 83770,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 21996,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoFreeMdlAndMem": {
+      "rva": 95147,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingAllocateHandle": {
+      "rva": 33144,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongAdd": {
+      "rva": 77494,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 98712,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2DeleteChimneyBuffer": {
+      "rva": 9634,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverUnload": {
+      "rva": 22061,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetPointer": {
+      "rva": 30704,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeTcpOffloadState": {
+      "rva": 93850,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMTcpOffloadSendComplete": {
+      "rva": 50882,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfFunctions": {
+      "rva": 103776,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializePath6OffloadConstState": {
+      "rva": 94566,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverMiniportUnload": {
+      "rva": 22101,
+      "size": 0,
+      "tag": 10
+    },
+    "PkInterruptArrived": {
+      "rva": 92126,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveAdapter": {
+      "rva": 69180,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 103712,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelStop": {
+      "rva": 107571,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateTimerObject": {
+      "rva": 98372,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpRollbackChimneyContext": {
+      "rva": 83322,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForMultipleObjects": {
+      "rva": 98708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimerEx": {
+      "rva": 98616,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializePathOffloadDelegatedState": {
+      "rva": 94721,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientVmbusInterfaceArrival": {
+      "rva": 118767,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclChannelClosed": {
+      "rva": 4592,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStateMachineLoop": {
+      "rva": 32701,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 98560,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpPnPEventNotify": {
+      "rva": 43316,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketComplete": {
+      "rva": 22761,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildSynchronousFsdRequest": {
+      "rva": 98548,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclRxIndicationPacketSent": {
+      "rva": 9122,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscPostChimneyRecvRequest": {
+      "rva": 18724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 98760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 98544,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqL": {
+      "rva": 31906,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 100208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMTerminateOffloadComplete": {
+      "rva": 98512,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_TYPE_INIT_START": {
+      "rva": 103728,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadReceiveCompleteWithLock": {
+      "rva": 55458,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeReceiveResources": {
+      "rva": 76950,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReleaseReadWriteLock": {
+      "rva": 98424,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscKmclChannelOpened": {
+      "rva": 4528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTagPriority": {
+      "rva": 98592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 98664,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocPacketWrapperFromMsgFrame": {
+      "rva": 83946,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCreateGpaRanges": {
+      "rva": 87220,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_NVSP_CHANNEL_TYPE": {
+      "rva": 98956,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeTcpOffloadConstState": {
+      "rva": 93050,
+      "size": 0,
+      "tag": 10
+    },
+    "CompletionMessageHandlersV1": {
+      "rva": 102484,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetPacketDescriptor": {
+      "rva": 29271,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceTargetRemoved": {
+      "rva": 109687,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateCloseCompleteFunc": {
+      "rva": 117466,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 25359,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1SendNdisVersion": {
+      "rva": 6432,
+      "size": 0,
+      "tag": 10
+    },
+    "RndisMTerminateChimneyComplete": {
+      "rva": 61324,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTerminateChimneyContext": {
+      "rva": 83372,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalDisableVmbChannel": {
+      "rva": 16406,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketGetWdfObject": {
+      "rva": 22573,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadForwardComplete": {
+      "rva": 47540,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializePath6OffloadState": {
+      "rva": 94924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshl": {
+      "rva": 98568,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdi": {
+      "rva": 46564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfRaiseIrql": {
+      "rva": 98316,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeSerializeNeighborOffloadCachedState": {
+      "rva": 92663,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCancelSendNetBufferLists": {
+      "rva": 71228,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscInternalCopyMdlIntoSendBuffer": {
+      "rva": 5838,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscGetChimneySendQuota": {
+      "rva": 14858,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingParsePackets": {
+      "rva": 27714,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMDeregisterMiniportDriver": {
+      "rva": 98488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferAndNetBufferList": {
+      "rva": 98440,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientChannelDisable": {
+      "rva": 117900,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializeTcpOffloadDelegatedState": {
+      "rva": 93388,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_TYPE_INIT_END": {
+      "rva": 103732,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qId": {
+      "rva": 31849,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocatePacketMsgFrame": {
+      "rva": 83648,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildOIDLists": {
+      "rva": 71752,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscGetReceiveBuffers": {
+      "rva": 14240,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NDIS": {
+      "rva": 123204,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion1DeleteSendBuffers": {
+      "rva": 7426,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteSendData": {
+      "rva": 77654,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 98600,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInitMiniportReservedInChimneyNbl": {
+      "rva": 47318,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketSend": {
+      "rva": 24757,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 98604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimer": {
+      "rva": 98596,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateClosedFunc": {
+      "rva": 117366,
+      "size": 0,
+      "tag": 10
+    },
+    "CompletionMessageHandlersV2": {
+      "rva": 102616,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadDisconnect": {
+      "rva": 52536,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjWaitForCompletionUntrusted": {
+      "rva": 23548,
+      "size": 0,
+      "tag": 10
+    },
+    "PkDoubleMapBuffer": {
+      "rva": 120810,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscSendVmbPacketInternal": {
+      "rva": 14452,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToMdl": {
+      "rva": 96537,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerCleanup": {
+      "rva": 116070,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSendVtfPacket": {
+      "rva": 33451,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpCancelOidRequest": {
+      "rva": 71228,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscVersion2SendNdisConfig": {
+      "rva": 6570,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateClosingFunc": {
+      "rva": 117790,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoAllocMdlAndMem": {
+      "rva": 94998,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoSerializePath4OffloadConstState": {
+      "rva": 94464,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeGeneralAttributes": {
+      "rva": 40716,
+      "size": 0,
+      "tag": 10
+    },
+    "SetupReceiveQueues": {
+      "rva": 77088,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpReturnNetBufferLists": {
+      "rva": 64030,
+      "size": 0,
+      "tag": 10
+    },
+    "DeviceSetInformation": {
+      "rva": 73046,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpOnTcpFatalError": {
+      "rva": 53474,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDeviceReference": {
+      "rva": 98552,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientCleanup": {
+      "rva": 37386,
+      "size": 0,
+      "tag": 10
+    },
+    "TcoDeepCopyMdlChain": {
+      "rva": 95354,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeAdapter": {
+      "rva": 70136,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelDisable": {
+      "rva": 107487,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferListPool": {
+      "rva": 98444,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 98800,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteSendDeviceRequest": {
+      "rva": 71602,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpAllocateVmbForChimneyRequests": {
+      "rva": 81342,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 21984,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpNdisVersionTable": {
+      "rva": 103548,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjParseCompletion": {
+      "rva": 23270,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInitiateOffloadForOneTree": {
+      "rva": 68932,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteSendInit": {
+      "rva": 39192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 98540,
+      "size": 0,
+      "tag": 10
+    },
+    "ResetCompletionMessage": {
+      "rva": 45692,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingAllocateHandleFailed": {
+      "rva": 33286,
+      "size": 0,
+      "tag": 10
+    },
+    "NvscpFreeVmbPacket": {
+      "rva": 4654,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpTcpOffloadReceiveIndicate": {
+      "rva": 57764,
+      "size": 0,
+      "tag": 10
+    },
+    "ReceivePacketMessage": {
+      "rva": 64192,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpShutdownHandler": {
+      "rva": 71228,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateDisablingClosedFunc": {
+      "rva": 116901,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelDisable": {
+      "rva": 116273,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 98744,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_l": {
+      "rva": 59018,
+      "size": 0,
+      "tag": 10
+    },
+    "PkGetIncomingRingSize": {
+      "rva": 91902,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 97789,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 25452,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 25452,
+      "size": 0,
+      "tag": 10
+    },
+    "RaiseAndDeleteWdfObject": {
+      "rva": 35809,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 97822,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpInitialize": {
+      "rva": 43372,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 97780,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 25452,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q_IPV6__IPV6_": {
+      "rva": 80114,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 98328,
+      "size": 0,
+      "tag": 10
+    },
+    "RndismpStalledConnectionTimeout": {
+      "rva": 48388,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 119758,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 123244,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleTableFree": {
+      "rva": 111886,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 98624,
+      "size": 0,
+      "tag": 10
+    },
+    "PkInit": {
+      "rva": 121205,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

@@ -1,0 +1,169 @@
+{
+  "utc": "2026-11-30T17:55:45.426454+00:00",
+  "read_only": true,
+  "snapshot_not_atomic": true,
+  "host_vm_pid": 8876,
+  "cpu": "AMD Am5x86 160 MHz interpreter, chosen by user",
+  "account_logon_validated_separately": true,
+  "chain": [
+    "explorer1068 RunInstallUninstallStubsWorker / ShellExecuteRegApp",
+    "regsvr32 580: /s /n /i:U shell32.dll; DllInstall / ReindexProfile waits for COM reply",
+    "SearchIndexer1520 project lookup waits for catalog initialization",
+    "SearchIndexer worker680: InitializeNew / InitSchema / AddParser / PropertyToPropid / Flush / Commit"
+  ],
+  "worker_observations": [
+    {
+      "utc": "2026-11-30T17:46:54.486577+00:00",
+      "state": 1,
+      "context_switches": 535,
+      "frames": [
+        "TQUERY.DLL+0xa1e3",
+        "TQUERY.DLL+0x2bee4",
+        "TQUERY.DLL+0x2c529",
+        "TQUERY.DLL+0x89aa4",
+        "TQUERY.DLL+0x898ee",
+        "TQUERY.DLL+0x77f6",
+        "MSSRCH.DLL+0x72f0",
+        "MSSRCH.DLL+0x7059",
+        "MSSRCH.DLL+0xbac19",
+        "MSSRCH.DLL+0xbb5f8",
+        "MSSRCH.DLL+0xbb89b",
+        "MSSRCH.DLL+0xc6c7e",
+        "SearchIndexer.exe+0x27774",
+        "SearchIndexer.exe+0x2a78b",
+        "SearchIndexer.exe+0x2ada7",
+        "SearchIndexer.exe+0x1bed0",
+        "SearchIndexer.exe+0xa808",
+        "SearchIndexer.exe+0xbd1f",
+        "kernel32.dll+0x53c45",
+        "ntdll.dll+0x637f5"
+      ]
+    },
+    {
+      "utc": "2026-11-30T17:51:07.669335+00:00",
+      "state": 1,
+      "context_switches": 793,
+      "frames": [
+        "TQUERY.DLL+0xa1e3",
+        "TQUERY.DLL+0x2bee4",
+        "TQUERY.DLL+0x2c599",
+        "TQUERY.DLL+0x89aa4",
+        "TQUERY.DLL+0x898ee",
+        "TQUERY.DLL+0x77f6",
+        "MSSRCH.DLL+0x72f0",
+        "MSSRCH.DLL+0x7059",
+        "MSSRCH.DLL+0xbac19",
+        "MSSRCH.DLL+0xbb5f8",
+        "MSSRCH.DLL+0xbb89b",
+        "MSSRCH.DLL+0xc6c7e",
+        "SearchIndexer.exe+0x27774",
+        "SearchIndexer.exe+0x2a78b",
+        "SearchIndexer.exe+0x2ada7",
+        "SearchIndexer.exe+0x1bed0",
+        "SearchIndexer.exe+0xa808",
+        "SearchIndexer.exe+0xbd1f",
+        "kernel32.dll+0x53c45",
+        "ntdll.dll+0x637f5"
+      ]
+    }
+  ],
+  "forward_execution_observed": true,
+  "public_symbol_mapping": [
+    {
+      "module": "shell32.dll",
+      "rva": "0x3b6442",
+      "nearest_public_symbols": [
+        "_ShellExecuteRegAppWorker"
+      ],
+      "displacement": "0x62",
+      "source_image_sha256": "8bf53004f8a413598b46c2ecfba1ea581836e0e0839047471622f31a4a065dd7",
+      "pdb_sha256": "388e4a7233d62e9a3fa73e104c95a7f15370c58777252bd39623d52d46a3c8f5"
+    },
+    {
+      "module": "shell32.dll",
+      "rva": "0x36a8",
+      "nearest_public_symbols": [
+        "RunInstallUninstallStubsWorker"
+      ],
+      "displacement": "0x17d",
+      "source_image_sha256": "8bf53004f8a413598b46c2ecfba1ea581836e0e0839047471622f31a4a065dd7",
+      "pdb_sha256": "388e4a7233d62e9a3fa73e104c95a7f15370c58777252bd39623d52d46a3c8f5"
+    },
+    {
+      "module": "shell32.dll",
+      "rva": "0x23bba5",
+      "nearest_public_symbols": [
+        "ReindexProfile"
+      ],
+      "displacement": "0xbe",
+      "source_image_sha256": "8bf53004f8a413598b46c2ecfba1ea581836e0e0839047471622f31a4a065dd7",
+      "pdb_sha256": "388e4a7233d62e9a3fa73e104c95a7f15370c58777252bd39623d52d46a3c8f5"
+    },
+    {
+      "module": "mssrch.dll",
+      "rva": "0x72f0",
+      "nearest_public_symbols": [
+        "CSchemaCache::AddParser"
+      ],
+      "displacement": "0x193",
+      "source_image_sha256": "01c717f212efbfdfac23c9fd4ebfcc269490dd6dca2a948b38b4f2d2de9b1315",
+      "pdb_sha256": "684b6cec3a8bfc2d51f0fc8904421d5ddf20aa9393a87891c4d688319ccbd169"
+    },
+    {
+      "module": "mssrch.dll",
+      "rva": "0x7059",
+      "nearest_public_symbols": [
+        "CGthrPrj::InitSchema"
+      ],
+      "displacement": "0x1c7",
+      "source_image_sha256": "01c717f212efbfdfac23c9fd4ebfcc269490dd6dca2a948b38b4f2d2de9b1315",
+      "pdb_sha256": "684b6cec3a8bfc2d51f0fc8904421d5ddf20aa9393a87891c4d688319ccbd169"
+    },
+    {
+      "module": "mssrch.dll",
+      "rva": "0xbac19",
+      "nearest_public_symbols": [
+        "CGthrPrj::InitializeNew"
+      ],
+      "displacement": "0x658",
+      "source_image_sha256": "01c717f212efbfdfac23c9fd4ebfcc269490dd6dca2a948b38b4f2d2de9b1315",
+      "pdb_sha256": "684b6cec3a8bfc2d51f0fc8904421d5ddf20aa9393a87891c4d688319ccbd169"
+    },
+    {
+      "module": "tquery.dll",
+      "rva": "0xa1e3",
+      "nearest_public_symbols": [
+        "CMmStream::Flush"
+      ],
+      "displacement": "0x25",
+      "source_image_sha256": "75402d915e36861107f3e55c829efe5daf8766fb2afbfa565d9ac4f12c6a0303",
+      "pdb_sha256": "41da530b089fff0f684ea3095da377127485327d418062352f81c013f85ae03c"
+    },
+    {
+      "module": "tquery.dll",
+      "rva": "0x2bee4",
+      "nearest_public_symbols": [
+        "CRcovStrmTrans::Unmap"
+      ],
+      "displacement": "0x47",
+      "source_image_sha256": "75402d915e36861107f3e55c829efe5daf8766fb2afbfa565d9ac4f12c6a0303",
+      "pdb_sha256": "41da530b089fff0f684ea3095da377127485327d418062352f81c013f85ae03c"
+    },
+    {
+      "module": "tquery.dll",
+      "rva": "0x2c529",
+      "nearest_public_symbols": [
+        "CRcovStrmTrans::CommitPh1"
+      ],
+      "displacement": "0x25",
+      "source_image_sha256": "75402d915e36861107f3e55c829efe5daf8766fb2afbfa565d9ac4f12c6a0303",
+      "pdb_sha256": "41da530b089fff0f684ea3095da377127485327d418062352f81c013f85ae03c"
+    }
+  ],
+  "related_native_check_index_inode": 14786,
+  "related_native_check_directory": "/ProgramData/Microsoft/Search/Data/Applications/Windows/Projects/SystemIndex/Indexer/CiFiles",
+  "search_reset_events_also_observed": true,
+  "long_initialization_not_proven_deadlock": true,
+  "search_service_or_catalog_not_disabled_or_deleted": true,
+  "first_desktop_ui_not_yet_complete": true
+}

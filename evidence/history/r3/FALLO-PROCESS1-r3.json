@@ -1,0 +1,41 @@
+{
+  "observed_utc": "2026-11-30T05:58:53.888155+00:00",
+  "revision": "r3",
+  "bugcheck": "0x6b",
+  "name": "PROCESS1_INITIALIZATION_FAILED",
+  "parameters": [
+    "0xc0000428",
+    "0x3",
+    "0x0",
+    "0x0"
+  ],
+  "status": "STATUS_INVALID_IMAGE_HASH",
+  "kernel_base": "0x8140e000",
+  "hal_base": "0x81851000",
+  "callsite_rva": "0x17473c",
+  "return_rva": "0x174741",
+  "function": "PspLocateSystemDll",
+  "failing_operation": "ZwCreateSection returns failure; KeBugCheckEx called with site 3",
+  "native_system_dll_data_va": "0x8176ef30",
+  "native_system_dll_name_va": "0x816069c0",
+  "native_system_dll_name": "\\SystemRoot\\System32\\ntdll.dll",
+  "g_CiEnabled": 1,
+  "stack_matches_guest_va": [
+    "0x81568900",
+    "0x82c35b60"
+  ],
+  "stack_match_caveat": "Two retained copies found in physical RAM; matches identify the call signature, not two separate crashes",
+  "failure_guest_ram": {
+    "path": "<WORKSPACE>\\windows7-486\\r3\\failure-guest-ram-pid-13160.bin",
+    "bytes": 268435456,
+    "sha256": "40ce8461ee8abbc179fd0af91137e5f1c6047a2a6d899a19b4f77553ca0369d7",
+    "snapshot_not_atomic": true
+  },
+  "ntdll_copied_hash_verified_before_restart": true,
+  "no_kernel_ci_policy_fix_applied": true,
+  "proposed_followup": "Analyze guest CI handling of explicit nointegritychecks; unimplemented and untested",
+  "references": [
+    "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x6b--process1-initialization-failed",
+    "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55"
+  ]
+}

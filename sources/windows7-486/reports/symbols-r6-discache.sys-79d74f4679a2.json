@@ -1,0 +1,1509 @@
+{
+  "generated_utc": "2026-11-30T20:27:07.225077+00:00",
+  "source_sha256": "79d74f4679a2ee040faaf4d0392a9311239a10a5f8a5ccb48656c6f89b6d62fb",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/discache.pdb/1F3066C30EA34CC381D3006454C11BD11/discache.pdb",
+  "pdb_guid": "1f3066c3-0ea3-4cc3-81d3-006454c11bd1",
+  "pdb_age": 1,
+  "pdb_sha256": "dbf94ef54a8bd13336ca669ad433bfd6bfa33858ebde607042402194e404641c",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "1f3066c3-0ea3-4cc3-81d3-006454c11bd1",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 10732,
+      "size": 70,
+      "tag": 5
+    },
+    "DispGetFileId": {
+      "rva": 20032,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetObjectLru": {
+      "rva": 16081,
+      "size": 0,
+      "tag": 10
+    },
+    "ScAcquireCacheEntry": {
+      "rva": 9536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 28968,
+      "size": 0,
+      "tag": 10
+    },
+    "CurrentObjectId": {
+      "rva": 33184,
+      "size": 0,
+      "tag": 10
+    },
+    "ScPurgeInFlight": {
+      "rva": 33024,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCreateObjectRecord": {
+      "rva": 18006,
+      "size": 0,
+      "tag": 10
+    },
+    "ScUninitializeCache": {
+      "rva": 8574,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 10980,
+      "size": 0,
+      "tag": 10
+    },
+    "DispSetObjectAttribute": {
+      "rva": 15740,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetObjectAttribute": {
+      "rva": 15782,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 28768,
+      "size": 0,
+      "tag": 10
+    },
+    "DispQueueLruFlush": {
+      "rva": 12098,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpBuildHashSignature": {
+      "rva": 9054,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 32872,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 10018,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLruTimerDpcRoutine": {
+      "rva": 12207,
+      "size": 0,
+      "tag": 10
+    },
+    "DispBuildInformation": {
+      "rva": 21615,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetFileUsnNumber": {
+      "rva": 23267,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseRundownProtection": {
+      "rva": 28908,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCachePurgeWorkItem": {
+      "rva": 33120,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpInitializeCache": {
+      "rva": 5596,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUpdateObjectLru": {
+      "rva": 12839,
+      "size": 0,
+      "tag": 10
+    },
+    "LruHashTable": {
+      "rva": 33048,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 10153,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 28804,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpInitializationWorker": {
+      "rva": 5930,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 28948,
+      "size": 0,
+      "tag": 10
+    },
+    "ScRegistration": {
+      "rva": 33096,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 10084,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpBuildHashEntryKey": {
+      "rva": 6158,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpBuildAttributeArray": {
+      "rva": 4772,
+      "size": 0,
+      "tag": 10
+    },
+    "ScInitializeCacheTable": {
+      "rva": 9176,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCalculateCurrentObjectId": {
+      "rva": 17284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 28692,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 10802,
+      "size": 0,
+      "tag": 10
+    },
+    "RootIndexTableHandle": {
+      "rva": 33064,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCloseObjectIndex": {
+      "rva": 25421,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpGetNextAttribute": {
+      "rva": 4644,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpPurgeItemWorker": {
+      "rva": 4168,
+      "size": 0,
+      "tag": 10
+    },
+    "ScReleaseCacheEntry": {
+      "rva": 9096,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 28892,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExRegisterAttributeInformationCallback": {
+      "rva": 28816,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLookupVolume": {
+      "rva": 24315,
+      "size": 0,
+      "tag": 10
+    },
+    "DisDeleteObjectRecord": {
+      "rva": 15666,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 28720,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCreateIndexTable": {
+      "rva": 24923,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLoadPersistentLru": {
+      "rva": 12421,
+      "size": 0,
+      "tag": 10
+    },
+    "LruTimer": {
+      "rva": 33248,
+      "size": 0,
+      "tag": 10
+    },
+    "DefaultStoreName": {
+      "rva": 32944,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGenerateLru": {
+      "rva": 12240,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCloseObjectRecord": {
+      "rva": 15723,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 28896,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 27062,
+      "size": 0,
+      "tag": 10
+    },
+    "ScInitializeCache": {
+      "rva": 8480,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLruWorkerRoutine": {
+      "rva": 14499,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfAcquirePushLockExclusive": {
+      "rva": 28832,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpConvertHandleToKernelHandle": {
+      "rva": 6226,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetFileVolumeDevice": {
+      "rva": 24126,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchPrintfW": {
+      "rva": 13119,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 33136,
+      "size": 0,
+      "tag": 10
+    },
+    "DispFlushLru": {
+      "rva": 14101,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfReleasePushLockShared": {
+      "rva": 28852,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpValidateBuffer": {
+      "rva": 6416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 28844,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 10588,
+      "size": 0,
+      "tag": 10
+    },
+    "ScContinuePurge": {
+      "rva": 33020,
+      "size": 0,
+      "tag": 10
+    },
+    "RootKeyHandle": {
+      "rva": 33060,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteKey": {
+      "rva": 28924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 28736,
+      "size": 0,
+      "tag": 10
+    },
+    "ScDeferredInitializeCache": {
+      "rva": 5986,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 10878,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 28700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInitializeRundownProtection": {
+      "rva": 28812,
+      "size": 0,
+      "tag": 10
+    },
+    "ExUnregisterAttributeInformationCallback": {
+      "rva": 10574,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheHashTableLock": {
+      "rva": 33068,
+      "size": 0,
+      "tag": 10
+    },
+    "DispSetObjectLru": {
+      "rva": 16214,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 10964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 29008,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 10964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 28748,
+      "size": 0,
+      "tag": 10
+    },
+    "ObjectLruName": {
+      "rva": 32912,
+      "size": 0,
+      "tag": 10
+    },
+    "LruWorkItemQueued": {
+      "rva": 33196,
+      "size": 0,
+      "tag": 10
+    },
+    "DispDeleteIndexEntries": {
+      "rva": 14933,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteHashTable": {
+      "rva": 28860,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheLruLock": {
+      "rva": 33072,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheInitialized": {
+      "rva": 33012,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 28788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenFile": {
+      "rva": 29020,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexTableName": {
+      "rva": 32952,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 10972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 28900,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 28744,
+      "size": 0,
+      "tag": 10
+    },
+    "DispDeleteObjectRecordIndexes": {
+      "rva": 15195,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUninitializeStoreManagement": {
+      "rva": 18908,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheHashTable": {
+      "rva": 33032,
+      "size": 0,
+      "tag": 10
+    },
+    "ScInitializeCacheLru": {
+      "rva": 8678,
+      "size": 0,
+      "tag": 10
+    },
+    "ScUninitializeCacheTable": {
+      "rva": 9216,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUpdatePersistentLru": {
+      "rva": 11071,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 28892,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUninitializeLruManagement": {
+      "rva": 14669,
+      "size": 0,
+      "tag": 10
+    },
+    "CurrentLru": {
+      "rva": 33040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupEntryHashTable": {
+      "rva": 28880,
+      "size": 0,
+      "tag": 10
+    },
+    "ScStoreHandle": {
+      "rva": 33004,
+      "size": 0,
+      "tag": 10
+    },
+    "DisSetObjectAttribute": {
+      "rva": 18688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 28712,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCreateObjectIndex": {
+      "rva": 25013,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpRemoveCacheEntry": {
+      "rva": 9120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenEvent": {
+      "rva": 28780,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 4130,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetVolumeInfo": {
+      "rva": 23845,
+      "size": 0,
+      "tag": 10
+    },
+    "ScHiveHighWaterMark": {
+      "rva": 32868,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObQueryNameString": {
+      "rva": 29024,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 28960,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCreateObjectLru": {
+      "rva": 13213,
+      "size": 0,
+      "tag": 10
+    },
+    "DispBuildHashSignature": {
+      "rva": 12057,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetVolumeUsnJournalId": {
+      "rva": 22582,
+      "size": 0,
+      "tag": 10
+    },
+    "ExRegisterAttributeInformationCallback": {
+      "rva": 10562,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUninitializeVolumeMgmt": {
+      "rva": 23551,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwUnloadKey": {
+      "rva": 28980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__AppHashComputeFileAttributes": {
+      "rva": 28672,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfTryToWakePushLock": {
+      "rva": 28836,
+      "size": 0,
+      "tag": 10
+    },
+    "VolumeHashTableLock": {
+      "rva": 33164,
+      "size": 0,
+      "tag": 10
+    },
+    "RootObjectTableHandle": {
+      "rva": 33056,
+      "size": 0,
+      "tag": 10
+    },
+    "LruDpc": {
+      "rva": 33344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetBaseFileSystemDeviceObject": {
+      "rva": 28796,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheLruListHead": {
+      "rva": 33080,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateHashTable": {
+      "rva": 28856,
+      "size": 0,
+      "tag": 10
+    },
+    "NtSystemCacheHive": {
+      "rva": 32996,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 28804,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 36869,
+      "size": 0,
+      "tag": 10
+    },
+    "DisGetObjectRecordCount": {
+      "rva": 14774,
+      "size": 0,
+      "tag": 10
+    },
+    "LruHashTableLock": {
+      "rva": 33312,
+      "size": 0,
+      "tag": 10
+    },
+    "DosDevicesPrefix": {
+      "rva": 32768,
+      "size": 0,
+      "tag": 10
+    },
+    "ObjectTableName": {
+      "rva": 32920,
+      "size": 0,
+      "tag": 10
+    },
+    "RootKeyName": {
+      "rva": 33176,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfAcquirePushLockShared": {
+      "rva": 28848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireRundownProtection": {
+      "rva": 28680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryKey": {
+      "rva": 28920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 28684,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpAccessCheck": {
+      "rva": 5348,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 10192,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGenerateObjectId": {
+      "rva": 17151,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 28708,
+      "size": 0,
+      "tag": 10
+    },
+    "DispVerifyEmptyObjectTable": {
+      "rva": 14879,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetNextEntryHashTable": {
+      "rva": 28876,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashComputeFileAttributes": {
+      "rva": 26992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 28944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUuidCreate": {
+      "rva": 28976,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 32876,
+      "size": 0,
+      "tag": 10
+    },
+    "LruRunDown": {
+      "rva": 33288,
+      "size": 0,
+      "tag": 10
+    },
+    "LruWorkItem": {
+      "rva": 33200,
+      "size": 0,
+      "tag": 10
+    },
+    "DispInsertVolume": {
+      "rva": 24520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObIsKernelHandle": {
+      "rva": 28808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 28776,
+      "size": 0,
+      "tag": 10
+    },
+    "DisAddObjectToIndex": {
+      "rva": 25738,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateKey": {
+      "rva": 28916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 28936,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUninitializeObjectManagement": {
+      "rva": 14745,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 29016,
+      "size": 0,
+      "tag": 10
+    },
+    "LruTimerQueued": {
+      "rva": 33216,
+      "size": 0,
+      "tag": 10
+    },
+    "LruQueueLock": {
+      "rva": 33304,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpWaitForNamedEvent": {
+      "rva": 5452,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetIndexName": {
+      "rva": 25453,
+      "size": 0,
+      "tag": 10
+    },
+    "DispAddIndexInformationToObject": {
+      "rva": 16268,
+      "size": 0,
+      "tag": 10
+    },
+    "DispInitializeVolumeMgmt": {
+      "rva": 23440,
+      "size": 0,
+      "tag": 10
+    },
+    "ScInsertCacheEntry": {
+      "rva": 9696,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 10830,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 36944,
+      "size": 0,
+      "tag": 10
+    },
+    "DisOpenObjectRecord": {
+      "rva": 18482,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 28724,
+      "size": 0,
+      "tag": 10
+    },
+    "DispInitializeLruManagement": {
+      "rva": 14525,
+      "size": 0,
+      "tag": 10
+    },
+    "LruListHandle": {
+      "rva": 33052,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnicodeStringCopyString": {
+      "rva": 21426,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 10550,
+      "size": 0,
+      "tag": 10
+    },
+    "DispBuildRootKeyName": {
+      "rva": 18958,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 28740,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 28840,
+      "size": 0,
+      "tag": 10
+    },
+    "DispOpenIndexTable": {
+      "rva": 25214,
+      "size": 0,
+      "tag": 10
+    },
+    "ScSetAttributeInformation": {
+      "rva": 7906,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 29012,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGUIDFromString": {
+      "rva": 29000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryInformationFile": {
+      "rva": 28704,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 10853,
+      "size": 0,
+      "tag": 10
+    },
+    "ScRemoveLruEntry": {
+      "rva": 8962,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeSid": {
+      "rva": 28732,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetVolumeInformation": {
+      "rva": 24211,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 28696,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpGetHiveLimits": {
+      "rva": 4388,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheInitializeWorkItem": {
+      "rva": 33104,
+      "size": 0,
+      "tag": 10
+    },
+    "ScInsertLruEntry": {
+      "rva": 8708,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUninitializeIndexManagement": {
+      "rva": 24894,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchLengthW": {
+      "rva": 6314,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 28932,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 36926,
+      "size": 0,
+      "tag": 10
+    },
+    "ScRefreshLruEntry": {
+      "rva": 8852,
+      "size": 0,
+      "tag": 10
+    },
+    "ScQueryAttributeInformation": {
+      "rva": 6770,
+      "size": 0,
+      "tag": 10
+    },
+    "ScRunDown": {
+      "rva": 33088,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 28716,
+      "size": 0,
+      "tag": 10
+    },
+    "VolumeHashTable": {
+      "rva": 33152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDuplicateObject": {
+      "rva": 28940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlStringFromGUID": {
+      "rva": 28972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeAccessCheck": {
+      "rva": 28752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 28912,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpGetFileId": {
+      "rva": 4854,
+      "size": 0,
+      "tag": 10
+    },
+    "LruLock": {
+      "rva": 33308,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpLookupCacheEntry": {
+      "rva": 9382,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCreateLruList": {
+      "rva": 12621,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCloseObjectAttributeStore": {
+      "rva": 19129,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 28792,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 10904,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCreateDefaultSecurityDescriptor": {
+      "rva": 19241,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexNameValue": {
+      "rva": 32960,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 10039,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLruQueueTimer": {
+      "rva": 12146,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpGetDeviceObject": {
+      "rva": 6074,
+      "size": 0,
+      "tag": 10
+    },
+    "DispOpenObjectTable": {
+      "rva": 18370,
+      "size": 0,
+      "tag": 10
+    },
+    "DispDeleteObjectAttributes": {
+      "rva": 16858,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 29004,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInt64ToUnicodeString": {
+      "rva": 28964,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 29584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEnumerateEntryHashTable": {
+      "rva": 28868,
+      "size": 0,
+      "tag": 10
+    },
+    "CurrentObjectIdLock": {
+      "rva": 33192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEndEnumerationHashTable": {
+      "rva": 28864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 28904,
+      "size": 0,
+      "tag": 10
+    },
+    "ScHiveMax": {
+      "rva": 32864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwLoadKeyEx": {
+      "rva": 28992,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 10538,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCreateObjectAttributeStore": {
+      "rva": 19678,
+      "size": 0,
+      "tag": 10
+    },
+    "CurrentLruName": {
+      "rva": 32904,
+      "size": 0,
+      "tag": 10
+    },
+    "DisGetObjectAttribute": {
+      "rva": 18795,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpUpdateCallerBuffer": {
+      "rva": 4688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFsControlFile": {
+      "rva": 28996,
+      "size": 0,
+      "tag": 10
+    },
+    "DisPurgeObjectsLru": {
+      "rva": 11413,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 32880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateValueKey": {
+      "rva": 28956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 28824,
+      "size": 0,
+      "tag": 10
+    },
+    "ScCacheInitInProgress": {
+      "rva": 33008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 28688,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 29696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 28728,
+      "size": 0,
+      "tag": 10
+    },
+    "ScAccessCount": {
+      "rva": 33016,
+      "size": 0,
+      "tag": 10
+    },
+    "DispInitializeFileObjectManagement": {
+      "rva": 21411,
+      "size": 0,
+      "tag": 10
+    },
+    "DisGetFileObjectAttribute": {
+      "rva": 20729,
+      "size": 0,
+      "tag": 10
+    },
+    "LruListName": {
+      "rva": 32896,
+      "size": 0,
+      "tag": 10
+    },
+    "SystemHive": {
+      "rva": 32784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExGetPreviousMode": {
+      "rva": 28760,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverUnload": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "DisCreateFileObjectRecord": {
+      "rva": 21875,
+      "size": 0,
+      "tag": 10
+    },
+    "DisQueryObjectIndex": {
+      "rva": 26491,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpCheckHiveLimits": {
+      "rva": 4300,
+      "size": 0,
+      "tag": 10
+    },
+    "ScpCreateDefaultSecurityDescriptor": {
+      "rva": 4910,
+      "size": 0,
+      "tag": 10
+    },
+    "DispUpdatePersistentId": {
+      "rva": 14841,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitEnumerationHashTable": {
+      "rva": 28872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlRemoveEntryHashTable": {
+      "rva": 28884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContext": {
+      "rva": 28764,
+      "size": 0,
+      "tag": 10
+    },
+    "DefaultSecurityDescriptor": {
+      "rva": 32992,
+      "size": 0,
+      "tag": 10
+    },
+    "DisOpenObjectIndex": {
+      "rva": 25300,
+      "size": 0,
+      "tag": 10
+    },
+    "DriveSuffix": {
+      "rva": 32776,
+      "size": 0,
+      "tag": 10
+    },
+    "cng_NULL_THUNK_DATA": {
+      "rva": 28676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObOpenObjectByPointer": {
+      "rva": 28800,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGenerateAndUpdateLru": {
+      "rva": 12323,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertEntryHashTable": {
+      "rva": 28888,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateFileObjectLock": {
+      "rva": 33172,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCalculateLru": {
+      "rva": 11112,
+      "size": 0,
+      "tag": 10
+    },
+    "DispModifyObjectLru": {
+      "rva": 13536,
+      "size": 0,
+      "tag": 10
+    },
+    "DisSetFileObjectAttribute": {
+      "rva": 20088,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUnregisterAttributeInformationCallback": {
+      "rva": 28828,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 28952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimer": {
+      "rva": 28928,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetObjectId": {
+      "rva": 15948,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_cng": {
+      "rva": 36964,
+      "size": 0,
+      "tag": 10
+    },
+    "ScLruCacheEntries": {
+      "rva": 33028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExWaitForRundownProtectionRelease": {
+      "rva": 28820,
+      "size": 0,
+      "tag": 10
+    },
+    "DispRemoveIndexInformationFromObject": {
+      "rva": 16526,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLoadPersistentId": {
+      "rva": 17656,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexesName": {
+      "rva": 32928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSystemVolumeInformationFolder": {
+      "rva": 28784,
+      "size": 0,
+      "tag": 10
+    },
+    "DispGetVolumeGuid": {
+      "rva": 22659,
+      "size": 0,
+      "tag": 10
+    },
+    "CurrentIdName": {
+      "rva": 32936,
+      "size": 0,
+      "tag": 10
+    },
+    "DisInitializeSystem": {
+      "rva": 10991,
+      "size": 0,
+      "tag": 10
+    },
+    "DisUnitializeSystem": {
+      "rva": 11041,
+      "size": 0,
+      "tag": 10
+    },
+    "DisRemoveObjectFromIndex": {
+      "rva": 26135,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 29028,
+      "size": 0,
+      "tag": 10
+    },
+    "DispCreateObjectTable": {
+      "rva": 17879,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 27004,
+      "size": 0,
+      "tag": 10
+    },
+    "DispLookupLruEntry": {
+      "rva": 12734,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 28772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteFile": {
+      "rva": 28988,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetFileObjectGenericMapping": {
+      "rva": 28756,
+      "size": 0,
+      "tag": 10
+    },
+    "LruQueue": {
+      "rva": 33296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetSecurityObject": {
+      "rva": 28984,
+      "size": 0,
+      "tag": 10
+    },
+    "DispInitializeObjectManagement": {
+      "rva": 17136,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 10941,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 10974,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 10932,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 36984,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

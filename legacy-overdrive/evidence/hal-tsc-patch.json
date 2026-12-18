@@ -1,0 +1,47 @@
+{
+  "source": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\components\\boot\\1\\Windows\\System32\\halacpi.dll",
+  "version": "6.1.7601.17514",
+  "source_sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+  "patched_sha256": "07c471de3b0f98174bfa50a836e586975c39c66adff21027d676f1e9b382c51f",
+  "shim_rva": 73968,
+  "shim_offset": 70896,
+  "shim_hex": "530f3189c189d3b89911ff0af7e189d1b89911ff0af7e301c825ffffff005bc20400",
+  "cpu_hz": 83333333,
+  "pm_hz": 3579545,
+  "multiplier": 184488345,
+  "formula": "((TSC * 184488345) >> 32) & 0xffffff",
+  "port_read_rva": 69660,
+  "calls": [
+    {
+      "rva": 38426,
+      "offset": 35354,
+      "before": "e8fd790000",
+      "after": "e8d18a0000"
+    },
+    {
+      "rva": 38597,
+      "offset": 35525,
+      "before": "e852790000",
+      "after": "e8268a0000"
+    },
+    {
+      "rva": 38624,
+      "offset": 35552,
+      "before": "e837790000",
+      "after": "e80b8a0000"
+    },
+    {
+      "rva": 38895,
+      "offset": 35823,
+      "before": "e828780000",
+      "after": "e8fc880000"
+    },
+    {
+      "rva": 46912,
+      "offset": 43840,
+      "before": "e8d7580000",
+      "after": "e8ab690000"
+    }
+  ],
+  "runtime_validated": false
+}

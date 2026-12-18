@@ -1,0 +1,180 @@
+{
+  "driver_count": 28,
+  "totals": {
+    "file_delta_bytes": -36272,
+    "image_virtual_delta_bytes": 1384448,
+    "new_nonpageable_sections_page_rounded_bytes": 233472
+  },
+  "working_set_measured": false,
+  "scope": "PE file/layout costs across all optimized drivers; not all loaded simultaneously",
+  "drivers": [
+    {
+      "driver": "netvsc60.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "volsnap.sys",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "vhdmp.sys",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "FWPKCLNT.SYS",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "tcpip.sys",
+      "file_delta_bytes": -4480,
+      "image_virtual_delta_bytes": 188416,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "mrxsmb20.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "wanarp.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "ntfs.sys",
+      "file_delta_bytes": -4992,
+      "image_virtual_delta_bytes": 159744,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "netio.sys",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "cng.sys",
+      "file_delta_bytes": -9120,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "fltMgr.sys",
+      "file_delta_bytes": -5696,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "fileinfo.sys",
+      "file_delta_bytes": -5712,
+      "image_virtual_delta_bytes": 24576,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "dfsc.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "dmvsc.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 28672,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "tsusbhub.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "Synth3dVsc.sys",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "rdvgkmd.sys",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "msdsm.sys",
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "usbrpm.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 24576,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "tunnel.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "discache.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 24576,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "srvnet.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "rmcast.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "pacer.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 28672,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "csc.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 77824,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "dxgmms1.sys",
+      "file_delta_bytes": 8192,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 12288
+    },
+    {
+      "driver": "ipnat.sys",
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "http.sys",
+      "file_delta_bytes": 2560,
+      "image_virtual_delta_bytes": 90112,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    }
+  ]
+}

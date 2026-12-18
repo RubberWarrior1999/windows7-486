@@ -1,0 +1,36 @@
+{
+  "candidate": "r6 RC1",
+  "bugcheck_name": "DRIVER_IRQL_NOT_LESS_OR_EQUAL",
+  "bugcheck_hex": [
+    "0xd1",
+    "0x82240000",
+    "0xff",
+    "0x0",
+    "0x82239010"
+  ],
+  "faulting_module": "msrpc.sys",
+  "module_base": "0x8220e000",
+  "fault_instruction_rva": "0x2b010",
+  "fault_address": "0x82240000",
+  "private_state_rva": "0x32000",
+  "private_state_pte": "0x0ab4f8c2",
+  "private_state_present": false,
+  "private_state_transition": true,
+  "new_state_section_characteristics": "0xc8000040",
+  "MmPageEntireDriver_imported": true,
+  "cause": "New dispatcher executes CLI before reading its private state; whole-driver paging overrides nonpageable section attributes and the state was not resident.",
+  "correction": "RC2 excludes drivers importing MmPageEntireDriver; their original CAS instructions continue using the resident kernel #UD backend.",
+  "affected_direct_driver_candidates": [
+    "msrpc.sys",
+    "storvsc.sys"
+  ],
+  "RC1_direct_sites": 349,
+  "RC2_direct_sites_expected": 342,
+  "retained_evidence": [
+    "rc1-failed/direct-driver-components.json",
+    "r6-first-irql-error-ram.json",
+    "r6-first-irql-error-state.json"
+  ],
+  "original_user_disk_connected": false,
+  "documentation_source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-mmpageentiredriver"
+}

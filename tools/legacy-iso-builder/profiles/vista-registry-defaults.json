@@ -1,0 +1,65 @@
+{
+  "service_dlls": [
+    {
+      "path": "Windows/System32/nsisvc.dll",
+      "sha256": "15ca178518eb3d457aa4c109d97a8490821590842ae4e9841703b5a55870c8f6"
+    },
+    {
+      "path": "Windows/System32/nlasvc.dll",
+      "sha256": "5455536515fe740e18e090329fdcc40288724372ad18acdb2cb4bb9d85cf681e"
+    },
+    {
+      "path": "Windows/System32/netprofm.dll",
+      "sha256": "55db91edd0339d2434c06445f8a716a48ea90925b0ff7ebf45bb79d4b54b80bf"
+    },
+    {
+      "path": "Windows/System32/netman.dll",
+      "sha256": "417deb86d157dd3f0b4678410fe27fdd3e8fa04ab03af398f6c02bf207070b35"
+    }
+  ],
+  "values": [
+    {
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "kind": 7,
+      "name": "lsass",
+      "strings": [
+        "protected_storage",
+        "netlogon",
+        "lsarpc",
+        "samr"
+      ]
+    },
+    {
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "kind": 7,
+      "name": "ntsvcs",
+      "strings": [
+        "svcctl"
+      ]
+    },
+    {
+      "key": "ControlSet001\\services\\nsi\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "text": "%systemroot%\\system32\\nsisvc.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\NlaSvc\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "text": "%SystemRoot%\\System32\\nlasvc.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\netprofm\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "text": "%SystemRoot%\\System32\\netprofm.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\Netman\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "text": "%SystemRoot%\\System32\\netman.dll"
+    }
+  ]
+}

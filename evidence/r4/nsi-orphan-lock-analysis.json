@@ -1,0 +1,61 @@
+{
+  "generated_utc": "2026-11-30T13:00:38.379791+00:00",
+  "diagnosis": "NSI RPC worker waits for NsiKernelClientNotificationListLock; owner absent from live process thread list",
+  "root_cause_of_orphaned_state_confirmed": false,
+  "captures": [
+    {
+      "label": "retry0-pptp",
+      "snapshot_sha256": "2531f4be575bf44a013a88cdc21e9ab6e4a7d7edcdc4e21107f43fb0aa09e469",
+      "observed_utc": "2026-11-30T12:40:54.567544+00:00",
+      "process": {
+        "address": "0x834bdd40",
+        "pid": 1076,
+        "name": "svchost.exe"
+      },
+      "lock": "0x72f350a0",
+      "debug_info_points_back_to_lock": true,
+      "lock_count": "0xfffffffa",
+      "recursion_count": 54,
+      "owner_thread_id": 1972,
+      "owner_present_in_thread_list": false,
+      "process_thread_ids": [
+        1080,
+        1084,
+        1128,
+        1620,
+        1628,
+        1684,
+        1724,
+        1776,
+        1304
+      ]
+    },
+    {
+      "label": "retry0-nsi",
+      "snapshot_sha256": "30daddba3cdf239943421d6773154ce4d4735c6f67a0620ecf77d551415eb37a",
+      "observed_utc": "2026-11-30T12:50:37.388583+00:00",
+      "process": {
+        "address": "0x834bdd40",
+        "pid": 1076,
+        "name": "svchost.exe"
+      },
+      "lock": "0x72f350a0",
+      "debug_info_points_back_to_lock": true,
+      "lock_count": "0xfffffffa",
+      "recursion_count": 54,
+      "owner_thread_id": 1972,
+      "owner_present_in_thread_list": false,
+      "process_thread_ids": [
+        1080,
+        1084,
+        1128,
+        1620,
+        1628,
+        1684,
+        1724,
+        1776,
+        1192
+      ]
+    }
+  ]
+}

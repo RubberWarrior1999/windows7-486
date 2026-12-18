@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "unchanged_direct_driver_binaries": 28,
+  "drivers_restored_to_original_instructions": [
+    "storvsc.sys",
+    "msrpc.sys"
+  ],
+  "direct_sites": 342,
+  "fix_does_not_change_other_emitted_driver_code": true
+}

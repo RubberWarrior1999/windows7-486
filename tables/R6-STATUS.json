@@ -1,0 +1,31 @@
+{
+  "revision": "r6 RC2",
+  "iso": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers.iso",
+    "bytes": 4704704512,
+    "sha256": "7ca23e0327296a484fd4bec009078b91b838ad44c36fcd5fe49819aaae1eb7a2"
+  },
+  "drivers": 28,
+  "direct_sites": 342,
+  "retained_fallback_sites": 42,
+  "changed_r5_files": [
+    "/sources/install.wim",
+    "/sources/boot.wim",
+    "/486-readme.txt",
+    "/cpu-profiles.txt"
+  ],
+  "selector_unchanged_from_r5": true,
+  "native_WIMs_byte_identical_to_r5": true,
+  "P24T_family5_model3_all_steppings": true,
+  "boot_validated": true,
+  "clean_install_validated": false,
+  "performance_measured": true,
+  "existing_user_disk_modified": false,
+  "RC1_D1_fix": "MmPageEntireDriver drivers retain original instructions and resident-kernel #UD backend",
+  "reproducibility_proof": "r6-reproducibility-proof.json",
+  "RC1_failure_diagnosis": "rc1-D1-diagnosis.json",
+  "runtime_validation": "driver-probe-validation.json",
+  "validation_scope": "DX4 kernel, WinPE services, direct driver execution and Setup language-selection GUI; no full installation",
+  "performance_scope": "Isolated DX4/86Box kernel CAS64 microbenchmark with representative full detour; not overall Windows performance",
+  "performance_report": "benchmark-full/results.json"
+}

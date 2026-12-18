@@ -1,0 +1,16 @@
+{
+  "system32_custom_hal_sha256": "23332B447FFC66009C3F81EFAC8F79A0B7A9E29357E7745535D1C1177FFCE027",
+  "component_store": [
+    {
+      "name": "hal.dll",
+      "sha256": "F8B007E41157452E8C2D262F37260EB662CB2099E22ACFFDF9D89836A6290264"
+    },
+    {
+      "name": "halacpi.dll",
+      "sha256": "778D2C3AFD587A2750A941CD98DB4C51A7A9460E056C2CD3C432A7942E9524CE"
+    }
+  ],
+  "intended_boot_source": "Windows\\System32\\halacpi-tsc.dll via BCD HAL path",
+  "native_generated_bcd_verified": false,
+  "note": "Component-store HAL copies remain original. WIM path updates did not change those copies. Verify generated native boot settings after Setup writes its BCD."
+}

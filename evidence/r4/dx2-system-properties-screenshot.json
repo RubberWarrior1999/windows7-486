@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-30T18:33:36.377Z",
+  "path": "<WORKSPACE>/Windows7-SP1-x86-486DX2-sin-CPUID-system-properties.jpg",
+  "evidence_path": "<WORKSPACE>/windows7-486/r4/screenshots/Windows7-SP1-x86-486DX2-sin-CPUID-system-properties.jpg",
+  "bytes": 78073,
+  "sha256": "aff095521770e97e5742739268acdc9d2f331ae136e1d1601fa22011545dde62",
+  "image_not_edited": true,
+  "observed_processor_label": "80486-C0 100 MHz",
+  "observed_ram": "256 MB",
+  "observed_os": "Windows 7 Ultimate SP1 32-bit",
+  "configured_cpu": "Intel i486DX2 66666666 Hz interpreter with FPU",
+  "native_cpuid_gate": 0,
+  "gate_evidence": "dx2-native-cpuid-gate.json"
+}

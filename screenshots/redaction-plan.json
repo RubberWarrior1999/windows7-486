@@ -1,0 +1,88 @@
+{
+  "images": [
+    {
+      "source": "486-system-properties-original.png",
+      "output": "486-system-properties.png",
+      "width": 1200,
+      "height": 900,
+      "rectangles": [
+        [
+          581,
+          695,
+          234,
+          133
+        ]
+      ],
+      "source_sha256": "9e2676ed504dd9750a8d31d85c09c8a33544a3e32834b446c024c736e7c11a41"
+    },
+    {
+      "source": "am5x86-system-properties.jpg",
+      "output": "am5x86-system-properties.png",
+      "width": 803,
+      "height": 696,
+      "rectangles": [
+        [
+          385,
+          535,
+          220,
+          93
+        ]
+      ],
+      "source_sha256": "77bf63175da4508d58145a5af82e53768405f5662a0c7268b2b87c3938ade604"
+    },
+    {
+      "source": "dx2-sin-cpuid.jpg",
+      "output": "dx2-sin-cpuid.png",
+      "width": 803,
+      "height": 696,
+      "rectangles": [
+        [
+          385,
+          535,
+          220,
+          93
+        ]
+      ],
+      "source_sha256": "aff095521770e97e5742739268acdc9d2f331ae136e1d1601fa22011545dde62"
+    },
+    {
+      "source": "overdrive-system-properties.png",
+      "output": "overdrive-system-properties.png",
+      "width": 1195,
+      "height": 1005,
+      "rectangles": [
+        [
+          582,
+          805,
+          246,
+          133
+        ]
+      ],
+      "source_sha256": "5fe5ec66b9adfd6dfaac30d52df71689404cd160c8fcc81bc5b62fc4d6ba3b52"
+    },
+    {
+      "source": "overdrive-desktop-no-testmode.png",
+      "output": "overdrive-desktop-no-testmode.png",
+      "width": 1200,
+      "height": 900,
+      "rectangles": [],
+      "source_sha256": "e64f0b49c4ab239c9cde9702ccd6ef4fe7ca35b6564c34161b94dbfd7e11cff1"
+    },
+    {
+      "source": "r5-overdrive-native-setup.jpg",
+      "output": "r5-overdrive-native-setup.jpg",
+      "width": 803,
+      "height": 696,
+      "rectangles": [],
+      "source_sha256": "8f6c3fea53dea6bbc27075d99d62a560ba424198615941ecbd3b2d912cc2999e"
+    },
+    {
+      "source": "r6-rc2-setup-language.jpg",
+      "output": "r6-rc2-setup-language.jpg",
+      "width": 803,
+      "height": 696,
+      "rectangles": [],
+      "source_sha256": "4e47a6480f7776c514bdbda005b9d3bd4c737fc7d75e8d4d2c1c960d10bcbac5"
+    }
+  ]
+}

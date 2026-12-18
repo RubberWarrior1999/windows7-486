@@ -1,0 +1,20 @@
+[
+  {
+    "path": "sources/windows7-486/consolidate_documentation.py",
+    "original_sha256": "eef895dcb674d6a959df69669c7209d338ee56e01273c09d9bce2d410e3a4db4",
+    "published_sha256": "23011a746238bd2d62a6586844be3b0abb348cb1906f02660b946c517d3a5b87",
+    "change": "Personal identifier removed or made configurable; no CPU/atomicity code changed"
+  },
+  {
+    "path": "sources/windows7-486/preserve_corrupt_trial.py",
+    "original_sha256": "8a81383e2f275e4ab6a7809b03c18139cf74a8312b84b20cb319f5c6a190af53",
+    "published_sha256": "e87f6ce23341151ed4fa5ee12d83c8b44e185e414601d18b08ed1b77c99a68cf",
+    "change": "Personal identifier removed or made configurable; no CPU/atomicity code changed"
+  },
+  {
+    "path": "sources/windows7-486/read_installation_wsl.py",
+    "original_sha256": "1765884c4efc6247156769d11e5a559b997bceb28ee50076e30c9f3cf290dec3",
+    "published_sha256": "76b01c370373059311adfa8fd62a43a927de351eb70c2a14c030d7e322a22625",
+    "change": "Personal identifier removed or made configurable; no CPU/atomicity code changed"
+  }
+]

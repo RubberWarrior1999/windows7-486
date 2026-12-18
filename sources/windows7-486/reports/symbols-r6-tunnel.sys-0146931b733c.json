@@ -1,0 +1,4659 @@
+{
+  "generated_utc": "2026-11-30T20:27:05.780877+00:00",
+  "source_sha256": "0146931b733cab1cd87f94c35f97e110d6ed6c55eaff03345400a29aede99bde",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/tunnel.pdb/2ED69E56DCD247FEAD22689E25ED118A1/tunnel.pdb",
+  "pdb_guid": "2ed69e56-dcd2-47fe-ad22-689e25ed118a",
+  "pdb_age": 1,
+  "pdb_sha256": "680d8f27184a30c2513222b2b00c06542186d3b524c5973fc1fb467a1839086c",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "2ed69e56-dcd2-47fe-ad22-689e25ed118a",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "TeredoWfpReclaimAllEntriesInBucket": {
+      "rva": 10630,
+      "size": 379,
+      "tag": 5
+    },
+    "TeredoWfpDdLayerClassify": {
+      "rva": 37454,
+      "size": 128,
+      "tag": 5
+    },
+    "TeredoWfpCreateAndInsertV6Flow": {
+      "rva": 11900,
+      "size": 192,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 64376,
+      "size": 70,
+      "tag": 5
+    },
+    "TeredoWfpDdLayerDelete": {
+      "rva": 37588,
+      "size": 124,
+      "tag": 5
+    },
+    "TeredoWfpCreateAndInsertV4Flow": {
+      "rva": 11482,
+      "size": 199,
+      "tag": 5
+    },
+    "TeredoWfpV4TupleToBucket": {
+      "rva": 10306,
+      "size": 124,
+      "tag": 5
+    },
+    "TeredoWfpRestoreAndFreeInjectionClone": {
+      "rva": 34718,
+      "size": 121,
+      "tag": 5
+    },
+    "TeredoWfpPrintV6Flow": {
+      "rva": 36600,
+      "size": 127,
+      "tag": 5
+    },
+    "TeredoWfpExtractV6AddressPairFromNb": {
+      "rva": 34178,
+      "size": 80,
+      "tag": 5
+    },
+    "TeredoWfpAddFilter": {
+      "rva": 32758,
+      "size": 268,
+      "tag": 5
+    },
+    "TeredoWfpReclaimEntriesInAllBuckets": {
+      "rva": 11014,
+      "size": 42,
+      "tag": 5
+    },
+    "TeredoWfpIsPotentialTeredoFlow": {
+      "rva": 37718,
+      "size": 200,
+      "tag": 5
+    },
+    "TeredoWfpRegisterDdLayerCallouts": {
+      "rva": 38358,
+      "size": 260,
+      "tag": 5
+    },
+    "TeredoWfpInitializeCloneForInjection": {
+      "rva": 34844,
+      "size": 529,
+      "tag": 5
+    },
+    "TeredoWfpDuplicateControlData": {
+      "rva": 32296,
+      "size": 59,
+      "tag": 5
+    },
+    "TeredoInitializeWorkQueues": {
+      "rva": 39530,
+      "size": 94,
+      "tag": 5
+    },
+    "TunnelTeredoQueryNeighbor": {
+      "rva": 52104,
+      "size": 160,
+      "tag": 5
+    },
+    "TeredoWfpAleLayerClassify": {
+      "rva": 37924,
+      "size": 429,
+      "tag": 5
+    },
+    "TeredoWfpRegisterAleLayerCallouts": {
+      "rva": 38624,
+      "size": 280,
+      "tag": 5
+    },
+    "TeredoWfpNewFlowV4Flow": {
+      "rva": 35784,
+      "size": 681,
+      "tag": 5
+    },
+    "TeredoWfpIsDataPacket": {
+      "rva": 34264,
+      "size": 48,
+      "tag": 5
+    },
+    "TeredoWfpRegisterCallouts": {
+      "rva": 38910,
+      "size": 501,
+      "tag": 5
+    },
+    "TeredoWfpLocateFlowForOutboundPacket": {
+      "rva": 34522,
+      "size": 191,
+      "tag": 5
+    },
+    "TeredoWfpAleLayerNotify": {
+      "rva": 32688,
+      "size": 64,
+      "tag": 5
+    },
+    "TeredoWfpDdLayerNotify": {
+      "rva": 59356,
+      "size": 5,
+      "tag": 5
+    },
+    "TeredoWfpLocateV6FlowForInboundPacket": {
+      "rva": 37344,
+      "size": 104,
+      "tag": 5
+    },
+    "TeredoUninitializeWorkQueues": {
+      "rva": 33032,
+      "size": 42,
+      "tag": 5
+    },
+    "TeredoWfpGetIpv6HeaderFromNb": {
+      "rva": 33940,
+      "size": 233,
+      "tag": 5
+    },
+    "TeredoWfpCloneAndIndicatePacket": {
+      "rva": 37074,
+      "size": 265,
+      "tag": 5
+    },
+    "_imp__NmrRegisterClient": {
+      "rva": 69852,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetNextNdisSend": {
+      "rva": 50228,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 70320,
+      "size": 0,
+      "tag": 10
+    },
+    "TwUdpHeaderPoolInitialized": {
+      "rva": 78764,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDeallocateInternalBuffer": {
+      "rva": 24546,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpGetCurrentAddress": {
+      "rva": 15522,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcUpdateInterfaceNotification": {
+      "rva": 16992,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlSetCurrentAddress": {
+      "rva": 19244,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserReceiveIndicationDpc": {
+      "rva": 54564,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderId": {
+      "rva": 87824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferList": {
+      "rva": 69772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsInjectTransportSendAsync0": {
+      "rva": 69936,
+      "size": 0,
+      "tag": 10
+    },
+    "MIDL_user_allocate": {
+      "rva": 24358,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsFlowAssociateContext0": {
+      "rva": 69956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyMdlToBuffer": {
+      "rva": 69832,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersProviderDereferenceEx": {
+      "rva": 26554,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpTimeout": {
+      "rva": 61954,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallAllocate": {
+      "rva": 60808,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportOidRequest": {
+      "rva": 49484,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallSet": {
+      "rva": 86352,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcGetNetBufferListCorrelationGuid": {
+      "rva": 52582,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsCancelIrps": {
+      "rva": 4496,
+      "size": 0,
+      "tag": 10
+    },
+    "AddressFamilyInformation": {
+      "rva": 77928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsCalloutRegister0": {
+      "rva": 69968,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsNetBufferListGetTagForContext0": {
+      "rva": 65368,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersAllocateBuffer": {
+      "rva": 29788,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallSetAllocate": {
+      "rva": 30478,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiParseIPv6Protocol0": {
+      "rva": 65116,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 66906,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_UPDATE_NOTIFICATION": {
+      "rva": 70760,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 87744,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeCloneNetBufferList": {
+      "rva": 64900,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2pQueryAcceptPacket": {
+      "rva": 15254,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersVerifyTidRechability": {
+      "rva": 30300,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentProcessorNumberEx": {
+      "rva": 70316,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 64624,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersShutdownProviderToDormant": {
+      "rva": 29100,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSizeofWorkItem": {
+      "rva": 63660,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpDeviceCreate": {
+      "rva": 4298,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTimeoutRoutine": {
+      "rva": 13644,
+      "size": 0,
+      "tag": 10
+    },
+    "NotificationsObjectQueue": {
+      "rva": 87792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcAsyncCancelCall": {
+      "rva": 70056,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcReceiveControlMessage": {
+      "rva": 14648,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserDequeueWriteIrp": {
+      "rva": 52888,
+      "size": 0,
+      "tag": 10
+    },
+    "TUNNEL_DEVICE_CLASS_GUID": {
+      "rva": 74588,
+      "size": 0,
+      "tag": 10
+    },
+    "MoveList": {
+      "rva": 30902,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsRequestChange": {
+      "rva": 6706,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListLibrary": {
+      "rva": 64756,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAcquireClassifyHandle0": {
+      "rva": 65308,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_q": {
+      "rva": 16004,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersCancelDataIo": {
+      "rva": 24430,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_IPV6_MODULEID": {
+      "rva": 74692,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 92418,
+      "size": 0,
+      "tag": 10
+    },
+    "TUNNEL_CP_DISPATCH_TABLE": {
+      "rva": 74288,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 77904,
+      "size": 0,
+      "tag": 10
+    },
+    "MIDL_user_free": {
+      "rva": 30754,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 63536,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcDispatch": {
+      "rva": 72376,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersSendBuffers": {
+      "rva": 29346,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmTransactionBegin0": {
+      "rva": 69984,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpEngineHandle": {
+      "rva": 86272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyMdlToMdl": {
+      "rva": 69904,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpClassifyRouteAuth": {
+      "rva": 62696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioUnInitializeNetBufferListLibrary": {
+      "rva": 69820,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsCalloutUnregisterById0": {
+      "rva": 69924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 70132,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingUnbind": {
+      "rva": 70044,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpUninitialize": {
+      "rva": 62438,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetCurrentAddress": {
+      "rva": 51008,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIsV4AddressAssociatedWithPhysicalInterface": {
+      "rva": 47904,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportCheckForHangEx": {
+      "rva": 41194,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenConfigurationEx": {
+      "rva": 69756,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelConvertInterfaceIndexToLuid": {
+      "rva": 51066,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelRemoveV4AddressAssociationForTunnel": {
+      "rva": 41938,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDeallocateBufferList": {
+      "rva": 24606,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCompleteClassify0": {
+      "rva": 65356,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoOffloadSendNbl": {
+      "rva": 52042,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationDeallocate": {
+      "rva": 30516,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCleanupInterfaceList": {
+      "rva": 60892,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitOpenNdisConfiguration": {
+      "rva": 43808,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 64193,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersAssignProviderTid": {
+      "rva": 27326,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcAsyncGetCallStatus": {
+      "rva": 65452,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpQueryDelegatedState": {
+      "rva": 36970,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportHaltEx": {
+      "rva": 46616,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_TUNNEL_TYPE": {
+      "rva": 70544,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioStackBlockProcessorAddHandler": {
+      "rva": 64660,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrAsyncClientCall": {
+      "rva": 70080,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersInitializationHelper": {
+      "rva": 24640,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallNeedWaitForProviders": {
+      "rva": 60014,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_NEXTHOP_TUNNEL_TYPE": {
+      "rva": 70512,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_PACKET_INTEGRITY_CHECK_FAILED": {
+      "rva": 70824,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersQueueIoRequest": {
+      "rva": 24830,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_teredoprefix_old": {
+      "rva": 74940,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutUnregisterByKey0": {
+      "rva": 65332,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 78696,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpInjectPacket": {
+      "rva": 35680,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpLocateOrCreateV6Flow": {
+      "rva": 12098,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpTryToOffloadFlow": {
+      "rva": 36732,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 64124,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProviderReachabilitySafeRpcCallInitiation": {
+      "rva": 25062,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpIdleNotificationRateLimitTick": {
+      "rva": 78048,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbFree": {
+      "rva": 64960,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelRemoveAllPotentialRoutersForTunnel": {
+      "rva": 42310,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingFree": {
+      "rva": 70040,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_V4COMPAT": {
+      "rva": 15620,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpDereferenceFlowContextImp": {
+      "rva": 33652,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 94308,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserQueryAcceptPacket": {
+      "rva": 51036,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCompletionRoutine": {
+      "rva": 31840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcAsyncInitializeHandle": {
+      "rva": 70068,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserAllocateNblForIndication": {
+      "rva": 54150,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFreeCloneNetBufferList0": {
+      "rva": 65128,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersAllocateInternalBufferWithSpace": {
+      "rva": 29664,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersControlIoReference": {
+      "rva": 25132,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerAdd0": {
+      "rva": 65224,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 70124,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 64446,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpDisallowProviderStateChangeNotifications": {
+      "rva": 59976,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelSetDirectInformation": {
+      "rva": 41204,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpInjectionWorker": {
+      "rva": 39416,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcCleanupNlProviderContext": {
+      "rva": 16198,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersInitializeProvider": {
+      "rva": 25176,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersFillProviderReceivePool": {
+      "rva": 30062,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 69656,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 70200,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDefaultDispatchDataIoRequestToProvider": {
+      "rva": 28938,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallRemoveFromSet": {
+      "rva": 31490,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallExecute": {
+      "rva": 61804,
+      "size": 0,
+      "tag": 10
+    },
+    "CpTimerThreadShouldExit": {
+      "rva": 78640,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallInsertInSet": {
+      "rva": 61058,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlMapInnerSourceToOuter": {
+      "rva": 22306,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlInitializeLocalAddressObject": {
+      "rva": 19000,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NDIS_MODULEID": {
+      "rva": 74740,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientDetachProviderComplete": {
+      "rva": 64864,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 49874,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallCancel": {
+      "rva": 31698,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_OP": {
+      "rva": 70984,
+      "size": 0,
+      "tag": 10
+    },
+    "IoInitializeWorkItem": {
+      "rva": 63648,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallMake": {
+      "rva": 31994,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmTransactionCommit0": {
+      "rva": 69976,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelRegisterDevice": {
+      "rva": 49578,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpPauseTunnel": {
+      "rva": 4124,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCalloutRegistrationHelper": {
+      "rva": 60500,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_NETIO": {
+      "rva": 72200,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCopyNetBufferListEx": {
+      "rva": 64804,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelLocateTunnelForDevice": {
+      "rva": 41400,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmInitialize": {
+      "rva": 64720,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTrimOffloadableSendNbls": {
+      "rva": 53218,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationEnabled": {
+      "rva": 86304,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersStartProviderIo": {
+      "rva": 30194,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 70136,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelStartEtwTrace": {
+      "rva": 92340,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleTransitionToActiveDormantIrp": {
+      "rva": 8536,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qqhh": {
+      "rva": 33400,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_IPV4_MODULEID": {
+      "rva": 74668,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpReturnNetBufferLists": {
+      "rva": 5226,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverDispatchDevControl": {
+      "rva": 47832,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitSetGeneralAttributes": {
+      "rva": 45214,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallDeallocate": {
+      "rva": 61180,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserIoCancelIrp": {
+      "rva": 56052,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpDereferenceSendContext": {
+      "rva": 5712,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelGetTunnelTypeParameters": {
+      "rva": 40254,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRaiseIrqlToDpcLevel": {
+      "rva": 69636,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 77840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 70244,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectionHandleCreate0": {
+      "rva": 65260,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDataIoDereference": {
+      "rva": 26788,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelReferenceDriver": {
+      "rva": 12860,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoUnregisterWithWfp": {
+      "rva": 33080,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelProcessorAddCallback": {
+      "rva": 12994,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoGetPhysicalInterface": {
+      "rva": 52270,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoInitializeSpecific": {
+      "rva": 53110,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 70192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiNetBufferListAssociateContextWithoutDevice0": {
+      "rva": 70012,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallFillInterfaceList": {
+      "rva": 61218,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationTraceActivityPayload": {
+      "rva": 86308,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersAllocateInternalBuffer": {
+      "rva": 26728,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpIndicateMediaConnect": {
+      "rva": 5848,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelReadStringFromRegistry": {
+      "rva": 50564,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDeallocateProvider": {
+      "rva": 24304,
+      "size": 0,
+      "tag": 10
+    },
+    "Ipv4AddressType": {
+      "rva": 15758,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMIndicateReceiveNetBufferLists": {
+      "rva": 69716,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__I_RpcExceptionFilter": {
+      "rva": 70048,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCopyNetBufferList": {
+      "rva": 15936,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUninitializeWfpModule": {
+      "rva": 10162,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 70272,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateMdl": {
+      "rva": 64828,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsCancelIrp": {
+      "rva": 4400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReadConfiguration": {
+      "rva": 69688,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_TEREDO_V6FLOW_CREATED": {
+      "rva": 71080,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpEnableOffload": {
+      "rva": 39740,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCountNbls": {
+      "rva": 51498,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpBufferWrapNblHelper": {
+      "rva": 6870,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelSetInitialize": {
+      "rva": 13164,
+      "size": 0,
+      "tag": 10
+    },
+    "TtDestroyTable": {
+      "rva": 30754,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmWriteEvent": {
+      "rva": 64912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 69652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioSqmTerminate": {
+      "rva": 69824,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpMapInnerSourceToOuterStub": {
+      "rva": 51056,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_MINIPORT_INITIALIZED": {
+      "rva": 70712,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsRequestDormant": {
+      "rva": 6788,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleDeregisterWfpIrp": {
+      "rva": 4360,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 70308,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpQueryMediaConnectStatus": {
+      "rva": 4124,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserServiceWriteRequest": {
+      "rva": 55712,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_TEREDO_V4FLOW_CREATED": {
+      "rva": 71048,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiTerminateSession": {
+      "rva": 23978,
+      "size": 0,
+      "tag": 10
+    },
+    "MS_TUNNEL_DRIVER_SQM_PROVIDER_ID": {
+      "rva": 71144,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_POWER_COMPLETE": {
+      "rva": 70920,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpInjectComplete": {
+      "rva": 35570,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_TEREDO": {
+      "rva": 33234,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_FAILED_COPY_BUFFER_TO_MDL": {
+      "rva": 70888,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpLocateOrCreateV4Flow": {
+      "rva": 11686,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelRegQueryDwordValue": {
+      "rva": 58876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingSetOption": {
+      "rva": 70072,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpPendCallHelper": {
+      "rva": 59254,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetIrpMetadata": {
+      "rva": 50182,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityTransfer": {
+      "rva": 75008,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpUninitializeControlDevice": {
+      "rva": 5688,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitNetworkAddress": {
+      "rva": 44968,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 77844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineClose0": {
+      "rva": 69928,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 87812,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetPhysicalInterface": {
+      "rva": 52366,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsQueryPacketInjectionState0": {
+      "rva": 69944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NsiGetParameter": {
+      "rva": 69860,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutAdd0": {
+      "rva": 65176,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_TEREDOWFP_REGISTRATION": {
+      "rva": 71064,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbDestroyPool": {
+      "rva": 64972,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 64232,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpDeviceControl": {
+      "rva": 9868,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverUnload": {
+      "rva": 91170,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFlowRemoveContext0": {
+      "rva": 65020,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpSpinLock": {
+      "rva": 86360,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportReturnNetBufferLists": {
+      "rva": 41112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferListPool": {
+      "rva": 69744,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 39990,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 39990,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmTransactionAbort0": {
+      "rva": 69972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 70152,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 64522,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsPendClassify0": {
+      "rva": 65296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 70168,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qq": {
+      "rva": 13088,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlDeregisterNlClient": {
+      "rva": 14290,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_OFFLOADED_SEND_NBL": {
+      "rva": 71112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRetreatNetBufferDataStart": {
+      "rva": 69696,
+      "size": 0,
+      "tag": 10
+    },
+    "fwpkclnt_NULL_THUNK_DATA": {
+      "rva": 70036,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineOpen0": {
+      "rva": 65248,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutRegister0": {
+      "rva": 65188,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSatisfyRead": {
+      "rva": 55218,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMPauseComplete": {
+      "rva": 69664,
+      "size": 0,
+      "tag": 10
+    },
+    "NDIS_NULL_THUNK_DATA": {
+      "rva": 69784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsCompleteClassify0": {
+      "rva": 70024,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportRestart": {
+      "rva": 47140,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 64218,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_READ_ERROR": {
+      "rva": 70952,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 64608,
+      "size": 0,
+      "tag": 10
+    },
+    "TEREDO_WFP_FLOW_ESTABLISHED_CALLOUT_V4": {
+      "rva": 73448,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 49962,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 64608,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 12740,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 78680,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcUnregisterCorrelationProviderEx": {
+      "rva": 49834,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 70276,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeStackBlock": {
+      "rva": 64708,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleStartStopIoIrp": {
+      "rva": 9266,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlMapIcmpStub": {
+      "rva": 15344,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_DIRECTION": {
+      "rva": 70560,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsReleaseClassifyHandle0": {
+      "rva": 65284,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleAssignAddressIrp": {
+      "rva": 8738,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateAndInitializeStackBlock": {
+      "rva": 69808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 70180,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2pPacketIntegrityCheck": {
+      "rva": 15334,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStop": {
+      "rva": 74992,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 63672,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpPowerTransition": {
+      "rva": 51056,
+      "size": 0,
+      "tag": 10
+    },
+    "TtFireTimerEx": {
+      "rva": 31016,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionAbort0": {
+      "rva": 65200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsbAllocate": {
+      "rva": 69896,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersIoRequestDeallocate": {
+      "rva": 28096,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDeallocateInternalBufferWithSpace": {
+      "rva": 28282,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmTerminate": {
+      "rva": 64672,
+      "size": 0,
+      "tag": 10
+    },
+    "NotificationsQueueSpinLock": {
+      "rva": 87808,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoSetCurrentAddress": {
+      "rva": 51278,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitializeWfpModule": {
+      "rva": 10162,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 70172,
+      "size": 0,
+      "tag": 10
+    },
+    "TwOffloadCounters": {
+      "rva": 78848,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlReferenceLocalAddressByDlAddress": {
+      "rva": 14526,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToBuffer": {
+      "rva": 64648,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlReferenceLocalAddressByArgs2": {
+      "rva": 14398,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 64616,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 70240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 70156,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_INTERFACE_TYPE": {
+      "rva": 70528,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportDevicePnPEventNotify": {
+      "rva": 92274,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWriteTransfer": {
+      "rva": 70268,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_NEXTHOP_INTERFACE_TYPE": {
+      "rva": 70496,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiSendData": {
+      "rva": 24194,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsReferenceNetBufferList0": {
+      "rva": 65164,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpTidRechabilityVerificationCompletion": {
+      "rva": 61756,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_ROUTE_V4": {
+      "rva": 70384,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_ROUTE_V6": {
+      "rva": 70400,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4_GS": {
+      "rva": 63684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsPendClassify0": {
+      "rva": 70004,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetIndexForLocalAddress": {
+      "rva": 18294,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 70296,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpOutboundTransportContextTag": {
+      "rva": 86264,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelQueryInformation": {
+      "rva": 40354,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 78692,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetAllParameters": {
+      "rva": 64996,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpNotificationDeallocate": {
+      "rva": 60198,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 70200,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersTransitionProviderToDormant": {
+      "rva": 26892,
+      "size": 0,
+      "tag": 10
+    },
+    "LwEnqueue": {
+      "rva": 14150,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlSendNetBufferList": {
+      "rva": 23678,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMOidRequestComplete": {
+      "rva": 69668,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersPostReceiveBuffersRequest": {
+      "rva": 29136,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersWorkItemRoutine": {
+      "rva": 24808,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersProviderDereference": {
+      "rva": 5202,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDispatchReceiveRequestCompletionToCaller": {
+      "rva": 28430,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetSourceAndDestinationV6": {
+      "rva": 14974,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionBegin0": {
+      "rva": 65236,
+      "size": 0,
+      "tag": 10
+    },
+    "CpTimerComputeCurrentTickCount": {
+      "rva": 10076,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlReferenceLocalAddressByArgs": {
+      "rva": 14462,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4_GS": {
+      "rva": 63756,
+      "size": 0,
+      "tag": 10
+    },
+    "CpMillisecondsToTicks": {
+      "rva": 10116,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelSqmContext": {
+      "rva": 87168,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_TEREDO_FLOW_FREED": {
+      "rva": 71000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsbDestroyPool": {
+      "rva": 69892,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpIndicationWorker": {
+      "rva": 34318,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallDereference": {
+      "rva": 61672,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpFilterRegistrationHelper": {
+      "rva": 59366,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcAsyncCompleteCall": {
+      "rva": 70052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferList": {
+      "rva": 69736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioFreeMdl": {
+      "rva": 69908,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersIoRequestPool": {
+      "rva": 78740,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterAdd0": {
+      "rva": 65068,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 78700,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpReturnNbl": {
+      "rva": 32592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisQueueIoWorkItem": {
+      "rva": 69676,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCompleteCopyNetBufferListChain": {
+      "rva": 64816,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersControlIoDereference": {
+      "rva": 26812,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpOffloadSendNbl": {
+      "rva": 35378,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDispatchSendRequestCompletionToCaller": {
+      "rva": 28362,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpAllowProviderStateChangeNotifications": {
+      "rva": 62652,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 32542,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcAsyncCancelCall": {
+      "rva": 65440,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 91340,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUpdateLinkSpeed": {
+      "rva": 16286,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 70144,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpParseAndValidateCallParameters": {
+      "rva": 59772,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 50006,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDetachProvider": {
+      "rva": 26836,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserDispatchIoControl": {
+      "rva": 51964,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoRegisterWithWfp": {
+      "rva": 39630,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpIdleNotificationTicks": {
+      "rva": 78044,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlHaltTunnel": {
+      "rva": 15408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 70112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateMemoryWithTag": {
+      "rva": 69752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsAllocateCloneNetBufferList0": {
+      "rva": 69948,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelServiceReadRequests": {
+      "rva": 55432,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioUnInitializeNetBufferListLibrary": {
+      "rva": 64684,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpProviderSendCompletionRoutine": {
+      "rva": 7666,
+      "size": 0,
+      "tag": 10
+    },
+    "SqmLoggedOnce": {
+      "rva": 78728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 70228,
+      "size": 0,
+      "tag": 10
+    },
+    "msrpc_NULL_THUNK_DATA": {
+      "rva": 70084,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelGetMostPreferredOuterSourceAddress": {
+      "rva": 42216,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterClient": {
+      "rva": 64768,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpStoreOffloadV4FlowParams": {
+      "rva": 32498,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NETIO": {
+      "rva": 94348,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetPhysicalInterface": {
+      "rva": 22594,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcAsyncGetCallStatus": {
+      "rva": 70060,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserPacketIntegrityCheck": {
+      "rva": 51046,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingFree": {
+      "rva": 65392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeMemory": {
+      "rva": 69748,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserCleanupFile": {
+      "rva": 53926,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpInterfaceIsIdleNotificationAllowed": {
+      "rva": 4666,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersInternalBufferPool": {
+      "rva": 78732,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportDirectOidRequest": {
+      "rva": 41280,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDataIoReference": {
+      "rva": 25104,
+      "size": 0,
+      "tag": 10
+    },
+    "cpprovider_v1_0_c_ifspec": {
+      "rva": 77848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLockAtDpcLevel": {
+      "rva": 70104,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsService": {
+      "rva": 6224,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpGetSourceAndDestination": {
+      "rva": 5326,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterClient": {
+      "rva": 64852,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpObtainEndpointLuidForNbl": {
+      "rva": 59198,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserBatchedWriteFile": {
+      "rva": 57114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRegisterDeviceEx": {
+      "rva": 69768,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 12352,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportCancelDirectOidRequest": {
+      "rva": 15522,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioUnRegisterProcessorAddCallback": {
+      "rva": 64696,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineClose0": {
+      "rva": 65092,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationId": {
+      "rva": 74960,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoWfpDereference": {
+      "rva": 52668,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_RECEIVES_DISABLED": {
+      "rva": 70808,
+      "size": 0,
+      "tag": 10
+    },
+    "Tunnel6to4PacketIntegrityCheck": {
+      "rva": 20570,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetPacketLength": {
+      "rva": 51846,
+      "size": 0,
+      "tag": 10
+    },
+    "MS_TUNNEL_DRIVER_PROVIDER_ID": {
+      "rva": 70696,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCancelPendedCalls": {
+      "rva": 62120,
+      "size": 0,
+      "tag": 10
+    },
+    "cpprovider_IfHandle": {
+      "rva": 87136,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 90944,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectionHandleDestroy0": {
+      "rva": 65080,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProviderDefaultSafeRpcCallCompletion": {
+      "rva": 24874,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSnapshotNblAndNbState": {
+      "rva": 52380,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersPoolsUninitialize": {
+      "rva": 24742,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsQueue": {
+      "rva": 6454,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2mpInitializeSpecific": {
+      "rva": 19220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 70140,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDereferenceDriver": {
+      "rva": 12878,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioStackBlockProcessorAddHandler": {
+      "rva": 69828,
+      "size": 0,
+      "tag": 10
+    },
+    "TtStopTimer": {
+      "rva": 30856,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpClassifyOutboundTransport": {
+      "rva": 60434,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIsPotentialRouterAssociatedWithTunnel": {
+      "rva": 48734,
+      "size": 0,
+      "tag": 10
+    },
+    "LwLockQueue": {
+      "rva": 13846,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpInitializeSendContext": {
+      "rva": 4184,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_fwpkclnt": {
+      "rva": 94368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 70216,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetSourceAndDestinationV4": {
+      "rva": 14884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioSqmInitialize": {
+      "rva": 69788,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersUninitializationHelper": {
+      "rva": 24702,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersTimeout": {
+      "rva": 24332,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverDispatchRead": {
+      "rva": 47760,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpNotificationSet": {
+      "rva": 86344,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 94213,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcRegisterCorrelationProviderEx": {
+      "rva": 49754,
+      "size": 0,
+      "tag": 10
+    },
+    "TwUdpHeaderPool": {
+      "rva": 78768,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallMarkNotReadyAsInvalid": {
+      "rva": 60330,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectTransportSendAsync0": {
+      "rva": 65140,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserUnlockUserTunnel": {
+      "rva": 50090,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisDeregisterDeviceEx": {
+      "rva": 69728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrClientAttachProvider": {
+      "rva": 69884,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpReclaimUnusedFlows": {
+      "rva": 11062,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpNotificationAllocate": {
+      "rva": 60146,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportSendNetBufferLists": {
+      "rva": 41142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryMaximumProcessorCountEx": {
+      "rva": 70336,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFlowAssociateContext0": {
+      "rva": 65152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmSubLayerAdd0": {
+      "rva": 69980,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsRequestActive": {
+      "rva": 6764,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMSendNetBufferListsComplete": {
+      "rva": 69724,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelGetDlAddressFromNblHelper": {
+      "rva": 41834,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersPostedReceiveCompletion": {
+      "rva": 28850,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 70252,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutRegisterWithoutDevice0": {
+      "rva": 65344,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserLockUserTunnelAtDpc": {
+      "rva": 50122,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_TUN_MODULEID": {
+      "rva": 74716,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetNextHopInterface": {
+      "rva": 22450,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlZeroNlProviderContext": {
+      "rva": 14322,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioUnRegisterProcessorAddCallback": {
+      "rva": 69816,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpCopyDataToCpBufferFromNb": {
+      "rva": 4230,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpRegister": {
+      "rva": 63084,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelQueueWorkItem": {
+      "rva": 41634,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 63776,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 90340,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpIndicateMediaDisconnect": {
+      "rva": 5992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReadNetworkAddress": {
+      "rva": 69760,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserTimeoutHandler": {
+      "rva": 56486,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 70092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 70160,
+      "size": 0,
+      "tag": 10
+    },
+    "TemplateEventDescriptor": {
+      "rva": 15968,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTimeoutTunnelSet": {
+      "rva": 13414,
+      "size": 0,
+      "tag": 10
+    },
+    "CpTimerTimeoutFire": {
+      "rva": 10168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrDeregisterClient": {
+      "rva": 69796,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterAdd0": {
+      "rva": 70032,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCompletePendingNdisAppSends": {
+      "rva": 53634,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 78688,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDispatchReachabilityRequestToProvider": {
+      "rva": 29824,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersGetProviderState": {
+      "rva": 27942,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiTransitionFromDormantToActive": {
+      "rva": 24014,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_NOT_FOUND_FOR_PACKET": {
+      "rva": 70792,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelSetInformation": {
+      "rva": 48890,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NETWORK_LAYER_ID": {
+      "rva": 74764,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpNotifyOnProviderActivation": {
+      "rva": 62954,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLockFromDpcLevel": {
+      "rva": 70100,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersPrepareAndPostReceiveRequest": {
+      "rva": 29992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 70088,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpSendNetBufferList": {
+      "rva": 9500,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 70212,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetImportanceDpc": {
+      "rva": 70260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferList": {
+      "rva": 69864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUninitializeWorkItem": {
+      "rva": 70220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsReleaseClassifyHandle0": {
+      "rva": 70000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 70164,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 77908,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallCancelHelper": {
+      "rva": 31344,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpInterfaceIsActiveNotificationAllowed": {
+      "rva": 4730,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildPartialMdl": {
+      "rva": 70288,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUninitializeTimer": {
+      "rva": 12818,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersIoRequestAllocate": {
+      "rva": 28022,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportPause": {
+      "rva": 46880,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qbb": {
+      "rva": 33304,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallRequestProvidersStatusChange": {
+      "rva": 60088,
+      "size": 0,
+      "tag": 10
+    },
+    "CpTickCount": {
+      "rva": 78632,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpProviderSendHelper": {
+      "rva": 7780,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersUninitializeProvider": {
+      "rva": 25962,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserLockUserTunnel": {
+      "rva": 50056,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleRegisterIrp": {
+      "rva": 8034,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCloseConfiguration": {
+      "rva": 69764,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcDetachNlProvider": {
+      "rva": 22914,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 91068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 69632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioFreeStackBlock": {
+      "rva": 69812,
+      "size": 0,
+      "tag": 10
+    },
+    "CP_WFP_ROUTE_AUTH_CALLOUT_KEY_V4": {
+      "rva": 74604,
+      "size": 0,
+      "tag": 10
+    },
+    "CP_WFP_ROUTE_AUTH_CALLOUT_KEY_V6": {
+      "rva": 74620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 69640,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserQueueReadIrp": {
+      "rva": 52724,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetNextWriteIrp": {
+      "rva": 52984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsInjectionHandleDestroy0": {
+      "rva": 69932,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelWorkQueueRoutine": {
+      "rva": 41476,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 70116,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingCreateW": {
+      "rva": 65500,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpQueryKernelOffloadStats": {
+      "rva": 32360,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlMatchRemoteDlAddress": {
+      "rva": 14840,
+      "size": 0,
+      "tag": 10
+    },
+    "CpEnabled": {
+      "rva": 78057,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpInitProviderTidFromAddress": {
+      "rva": 6812,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcAsyncCompleteCall": {
+      "rva": 65428,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcDeleteAddressNotification": {
+      "rva": 17412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioRegisterProcessorAddCallback": {
+      "rva": 69804,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSendNBLDpc": {
+      "rva": 57366,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAllocateCloneNetBufferList0": {
+      "rva": 65032,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserOffloadSendNbl": {
+      "rva": 52058,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelGlobal": {
+      "rva": 87200,
+      "size": 0,
+      "tag": 10
+    },
+    "LwDequeueAll": {
+      "rva": 14038,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateCloneNetBufferList": {
+      "rva": 69692,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelFindTunnelUnderLock": {
+      "rva": 41334,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserDestroyDevice": {
+      "rva": 50274,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpMapIcmpStub": {
+      "rva": 4134,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_ISATAP": {
+      "rva": 15890,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserIoCancelRead": {
+      "rva": 56158,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelConvertEthernetTypeToProtocol": {
+      "rva": 5136,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndInitializeStackBlock": {
+      "rva": 64732,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_ICMP_SOURCE_NOT_FOUND": {
+      "rva": 70872,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 12402,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMIndicateStatusEx": {
+      "rva": 69708,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlDereferenceNlBinding": {
+      "rva": 16242,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_SEND_FAILED_INVALID_DEVICE_STATE": {
+      "rva": 71128,
+      "size": 0,
+      "tag": 10
+    },
+    "IN4_IS_ADDR_6TO4ELIGIBLE": {
+      "rva": 15828,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelConvertProtocolToEthernetType": {
+      "rva": 5106,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 64474,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 70300,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpReferenceEvent": {
+      "rva": 86320,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallInsertInSet": {
+      "rva": 31412,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 94288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 70196,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportShutdownEx": {
+      "rva": 47368,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNblPoolUninitialize": {
+      "rva": 4866,
+      "size": 0,
+      "tag": 10
+    },
+    "PnpRecordIndex": {
+      "rva": 86364,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetNextReadIrp": {
+      "rva": 52936,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelRemoveAllPhysicalInterfaceAssociationForTunnel": {
+      "rva": 42004,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlPowerTransition": {
+      "rva": 15522,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallRemoveFromSet": {
+      "rva": 61136,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersProviderReference": {
+      "rva": 5174,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallCalculateAndSetCompleteAction": {
+      "rva": 60226,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlCompleteSendNetBufferListChain": {
+      "rva": 18638,
+      "size": 0,
+      "tag": 10
+    },
+    "TEREDO_WFP_SUBLAYER": {
+      "rva": 73464,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersControlIoDereferenceEx": {
+      "rva": 26612,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 63612,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferListChain": {
+      "rva": 69792,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_msrpc": {
+      "rva": 94388,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientAttachProvider": {
+      "rva": 64948,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserRestoreAndFreeNblAndNbState": {
+      "rva": 53440,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsInitialized": {
+      "rva": 78056,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDispatchReachabilityRequestCompletionToCaller": {
+      "rva": 28718,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_6to4prefix": {
+      "rva": 74908,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_PACKET_WITH_INCOMPLETE_INNER_IP_HEADER": {
+      "rva": 70776,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserValidateRwIrp": {
+      "rva": 51718,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsDereferenceNetBufferList0": {
+      "rva": 65056,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpDeviceCleanup": {
+      "rva": 5808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMSetMiniportAttributes": {
+      "rva": 69680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 70128,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDisabledComponent": {
+      "rva": 40122,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 64497,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoWfpReference": {
+      "rva": 52636,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserCancelPendingReads": {
+      "rva": 53726,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 69644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsReferenceNetBufferList0": {
+      "rva": 69960,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_SET_DWORD": {
+      "rva": 71160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 70248,
+      "size": 0,
+      "tag": 10
+    },
+    "NotificationsIrpQueue": {
+      "rva": 87800,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSendNetBufferList": {
+      "rva": 58020,
+      "size": 0,
+      "tag": 10
+    },
+    "RoReferenceEx": {
+      "rva": 5004,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiIsRemoteTransportIdReachable": {
+      "rva": 24158,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportInitializeEx": {
+      "rva": 45632,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbAllocate": {
+      "rva": 64984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeTestSpinLock": {
+      "rva": 70108,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpClassifyOutboundTransportNblNotify": {
+      "rva": 60372,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 70224,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIndicateStatus": {
+      "rva": 43480,
+      "size": 0,
+      "tag": 10
+    },
+    "HashTableUninitializedEvent": {
+      "rva": 78656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueueDpc": {
+      "rva": 70264,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpReferenceObject": {
+      "rva": 86336,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NsiGetAllParameters": {
+      "rva": 69900,
+      "size": 0,
+      "tag": 10
+    },
+    "TUNNEL_IPTLS_DISPATCH_TABLE": {
+      "rva": 74384,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_MEDIA_STATUS": {
+      "rva": 70936,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 94270,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTimeoutWorkItemRoutine": {
+      "rva": 13602,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserHaltTunnel": {
+      "rva": 56214,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpRemoveHashEntry": {
+      "rva": 11360,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserInsertNblListTail": {
+      "rva": 51534,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCloneNetBufferListEx": {
+      "rva": 64924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdvanceNetBufferDataStart": {
+      "rva": 69684,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersRevokeProviderTid": {
+      "rva": 27646,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlDereferenceLocalAddressObject": {
+      "rva": 14594,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelPnpLogRequestReceipt": {
+      "rva": 42402,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserPauseOrPowerDown": {
+      "rva": 56732,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersAllocateProvider": {
+      "rva": 24266,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelPnpGetNextRecordForLog": {
+      "rva": 42360,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlSendNetBufferListCalloutRoutine": {
+      "rva": 20192,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallTimeoutSet": {
+      "rva": 86280,
+      "size": 0,
+      "tag": 10
+    },
+    "LwUnlockQueue": {
+      "rva": 13888,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserAllocatePacketPools": {
+      "rva": 50392,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2pMapInnerSourceToOuter": {
+      "rva": 15380,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsNetBufferListRetrieveContext0": {
+      "rva": 65272,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpCompareIpv6Addresses": {
+      "rva": 10436,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcUninitialize": {
+      "rva": 10162,
+      "size": 0,
+      "tag": 10
+    },
+    "TwKernelOffloadV4FlowParams": {
+      "rva": 78976,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelReferenceLocalAddressByRequest": {
+      "rva": 14358,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrWaitForClientDeregisterComplete": {
+      "rva": 69848,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserPauseTunnel": {
+      "rva": 56806,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersInternalBufferWithSpacePool": {
+      "rva": 78736,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpNotificationsCleanup": {
+      "rva": 60972,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_TRANSPORT_V4": {
+      "rva": 70416,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_TRANSPORT_V6": {
+      "rva": 70432,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_NON_IPV6_PACKET": {
+      "rva": 70840,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProviderReceiveSafeRpcCallInitiaton": {
+      "rva": 25008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 70284,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIsPhysicalInterfaceAssociatedWithTunnel": {
+      "rva": 41880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyBufferToMdl": {
+      "rva": 69880,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiAddTransportId": {
+      "rva": 24086,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 70176,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserQueryMediaConnectStatus": {
+      "rva": 51684,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserCreateFile": {
+      "rva": 53806,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserIoCancelWrite": {
+      "rva": 56186,
+      "size": 0,
+      "tag": 10
+    },
+    "TEREDO_WFP_CALLOUT_V4": {
+      "rva": 73432,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpUninitialize": {
+      "rva": 7436,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHaltTunnel": {
+      "rva": 5460,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpTimeoutHandler": {
+      "rva": 7484,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcReceiveDatagrams": {
+      "rva": 22968,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersAttachProvider": {
+      "rva": 26210,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_SUBLAYER_INSPECTION": {
+      "rva": 70480,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_PAUSE_COMPLETE": {
+      "rva": 70904,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcNotify": {
+      "rva": 72304,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersPrepareSendBufferDescriptors": {
+      "rva": 24470,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_TEREDO_WFP_CLONE_LIST_NULL": {
+      "rva": 71016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineOpen0": {
+      "rva": 69988,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserReturnNetBufferLists": {
+      "rva": 53582,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserReadFile": {
+      "rva": 58478,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetCoalescableTimer": {
+      "rva": 70204,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpInitializeSpecific": {
+      "rva": 5580,
+      "size": 0,
+      "tag": 10
+    },
+    "CP_WFP_OUTBOUND_TRANSPORT_CALLOUT_KEY_V4": {
+      "rva": 74636,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpGetPhysicalInterface": {
+      "rva": 52366,
+      "size": 0,
+      "tag": 10
+    },
+    "CP_WFP_OUTBOUND_TRANSPORT_CALLOUT_KEY_V6": {
+      "rva": 74652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdjustNetBufferCurrentMdl": {
+      "rva": 69700,
+      "size": 0,
+      "tag": 10
+    },
+    "TtStartTimerEx": {
+      "rva": 30780,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_DATAGRAM_DATA_V4": {
+      "rva": 70448,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportCancelOidRequest": {
+      "rva": 46488,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_teredoprefix": {
+      "rva": 74924,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_V4ADDRESS_ASSOCIATED_WITH_INTERFACE": {
+      "rva": 71096,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNblPool": {
+      "rva": 78040,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcTimeout": {
+      "rva": 31540,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeMdl": {
+      "rva": 64792,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelPnpLogRequestCancellation": {
+      "rva": 42646,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallSetUninitialize": {
+      "rva": 31312,
+      "size": 0,
+      "tag": 10
+    },
+    "TtCreateTable": {
+      "rva": 30654,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiRemoveTransportId": {
+      "rva": 24122,
+      "size": 0,
+      "tag": 10
+    },
+    "PnpRecords": {
+      "rva": 86368,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 64548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioCompleteCopyNetBufferListChain": {
+      "rva": 69840,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingBind": {
+      "rva": 65464,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qqq": {
+      "rva": 42798,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsReceiveIrp": {
+      "rva": 6554,
+      "size": 0,
+      "tag": 10
+    },
+    "MS_TUNNEL_DRIVER_PROVIDER_ID_Context": {
+      "rva": 77992,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 63557,
+      "size": 0,
+      "tag": 10
+    },
+    "LwWorker": {
+      "rva": 14110,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlAddAddressNotificationHelper": {
+      "rva": 16486,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIsInterfacePaused": {
+      "rva": 42764,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 78684,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 63600,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoInitializeHashTable": {
+      "rva": 10494,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2pInitializeSpecific": {
+      "rva": 19064,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAcquireReadLock": {
+      "rva": 4974,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsbFree": {
+      "rva": 69888,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForClientDeregisterComplete": {
+      "rva": 64840,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIsNlLocalAddressAssociatedWithTunnel": {
+      "rva": 42126,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersTransitionProviderToActive": {
+      "rva": 26262,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSetCurrentAddress": {
+      "rva": 51422,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetParameter": {
+      "rva": 64876,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersStopProviderIo": {
+      "rva": 27220,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallSetDeallocate": {
+      "rva": 30516,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlInvalidateRoutingEpoch": {
+      "rva": 15552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioFreeCloneNetBufferList": {
+      "rva": 69868,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcAttachNlProvider": {
+      "rva": 22742,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 75024,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserMapInnerSourceToOuter": {
+      "rva": 51056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 70292,
+      "size": 0,
+      "tag": 10
+    },
+    "EtwEx_tidActivityInfoTransfer": {
+      "rva": 52456,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelPnpLogRequestCompletion": {
+      "rva": 42528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMRegisterMiniportDriver": {
+      "rva": 69776,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiParseIPv6Protocol0": {
+      "rva": 69920,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlRegisterNlClient": {
+      "rva": 16066,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingSetOption": {
+      "rva": 65488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedExchange": {
+      "rva": 70340,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserUnlockUserTunnelFromDpc": {
+      "rva": 50152,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserAllocateNblsForIrp": {
+      "rva": 54294,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferListChain": {
+      "rva": 64780,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpFillProviderSourceAndDestinationTid": {
+      "rva": 7876,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionCommit0": {
+      "rva": 65212,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 12312,
+      "size": 0,
+      "tag": 10
+    },
+    "TUNNEL_DEVICE_OBJECT_SDDL": {
+      "rva": 73752,
+      "size": 0,
+      "tag": 10
+    },
+    "IN4_IS_ADDR_RFC1918": {
+      "rva": 15702,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersDataIoDereferenceEx": {
+      "rva": 26670,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qqqqq": {
+      "rva": 42890,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersCancelControlIo": {
+      "rva": 24402,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpQueryAcceptPacketStub": {
+      "rva": 51036,
+      "size": 0,
+      "tag": 10
+    },
+    "CpTimerUninitialize": {
+      "rva": 10162,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 63624,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlMatchLocalDlAddress": {
+      "rva": 14796,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlUpdateBestTunnel": {
+      "rva": 18418,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsAcquireClassifyHandle0": {
+      "rva": 70008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsFreeCloneNetBufferList0": {
+      "rva": 69916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioInitializeNetBufferListLibrary": {
+      "rva": 69800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeExpandKernelStackAndCalloutEx": {
+      "rva": 70324,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersPrepareReceiveBufferWrapper": {
+      "rva": 28176,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverDispatchCreate": {
+      "rva": 47536,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpByteToProtocolHelper": {
+      "rva": 4778,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2mpQueryAcceptPacket": {
+      "rva": 15306,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSignalCloseComplete": {
+      "rva": 53032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 70312,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetUnconstrainedPreferredSourceAddressForSendHelper": {
+      "rva": 14710,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_v4mappedprefix": {
+      "rva": 74892,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferList": {
+      "rva": 64888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmCalloutAdd0": {
+      "rva": 69964,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoSupportsOffload": {
+      "rva": 52012,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_TunnelDriverHandle": {
+      "rva": 77984,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserAddToNdisSendQueue": {
+      "rva": 51582,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpActiveNotificationRateLimitTick": {
+      "rva": 78052,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverDispatchClose": {
+      "rva": 41440,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoUninitializeHashTable": {
+      "rva": 11156,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateAndReferenceCopyNetBufferListEx": {
+      "rva": 69836,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlReferenceNlBinding": {
+      "rva": 16214,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInsertPotentialRouterForTunnel": {
+      "rva": 48782,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpDeliverProviderStateChangeNotifications": {
+      "rva": 62468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 69648,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpDummyInterface": {
+      "rva": 78064,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpV6AddressTupleToHash": {
+      "rva": 10186,
+      "size": 0,
+      "tag": 10
+    },
+    "LwInitializeQueue": {
+      "rva": 13930,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserServiceBatchedReadRequests": {
+      "rva": 57558,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSizeofWorkItem": {
+      "rva": 70236,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUninitializeWorkQueue": {
+      "rva": 41808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsInjectionHandleCreate0": {
+      "rva": 69992,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpSetCurrentAddress": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetCurrentAddress": {
+      "rva": 15064,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 77912,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverDispatchWrite": {
+      "rva": 47796,
+      "size": 0,
+      "tag": 10
+    },
+    "PplpFreeOneLookasideList": {
+      "rva": 65511,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiNetBufferListAssociateContextWithoutDevice0": {
+      "rva": 65320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimerEx": {
+      "rva": 70208,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationAllocate": {
+      "rva": 30478,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoInitializeWorkItem": {
+      "rva": 70232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 70148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateAndReferenceCloneNetBufferListEx": {
+      "rva": 69876,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoDispatchIoControl": {
+      "rva": 54868,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingUnbind": {
+      "rva": 65404,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitializeTracing": {
+      "rva": 12946,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIpTlsInitializeSpecific": {
+      "rva": 50934,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiTransitionFromActiveToDormant": {
+      "rva": 24050,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 70256,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 75136,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutUnregisterById0": {
+      "rva": 65104,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRegisterProcessorAddCallback": {
+      "rva": 64744,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyBufferToMdl": {
+      "rva": 64936,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAcquireReadLockAtDpcLevel": {
+      "rva": 4892,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTagPriority": {
+      "rva": 70304,
+      "size": 0,
+      "tag": 10
+    },
+    "CpTimerThreadHandle": {
+      "rva": 78636,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpInitialize": {
+      "rva": 51056,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_FLOW_ESTABLISHED_V4": {
+      "rva": 70464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 70096,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_NON_TEREDO_FLOW_SKIPPED": {
+      "rva": 71032,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlMapIcmpv4ToIcmpv6": {
+      "rva": 20902,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpDeregister": {
+      "rva": 62236,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserSupportsOffload": {
+      "rva": 41194,
+      "size": 0,
+      "tag": 10
+    },
+    "PplDestroyLookasideList": {
+      "rva": 65537,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsCalloutUnregisterByKey0": {
+      "rva": 70016,
+      "size": 0,
+      "tag": 10
+    },
+    "NETIO_NULL_THUNK_DATA": {
+      "rva": 69912,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcAsyncInitializeHandle": {
+      "rva": 65476,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiEstablishSession": {
+      "rva": 23942,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderHandle": {
+      "rva": 86288,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleRegisterWfpIrp": {
+      "rva": 4320,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlReceiveHelper": {
+      "rva": 17744,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserUpdateCurrentTime": {
+      "rva": 51624,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_Correlation_EtwEnableCallback": {
+      "rva": 65626,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationHandle": {
+      "rva": 86296,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 32638,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserQueueWriteIrp": {
+      "rva": 52782,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_LINKLOCAL": {
+      "rva": 15582,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserReclaimInactiveFlows": {
+      "rva": 15530,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelGetTunnelSubType": {
+      "rva": 44028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeCloneNetBufferList": {
+      "rva": 69704,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallSetInitialize": {
+      "rva": 31232,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserDequeueReadIrp": {
+      "rva": 52840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingBind": {
+      "rva": 70064,
+      "size": 0,
+      "tag": 10
+    },
+    "CpSafeRpcCallDereference": {
+      "rva": 30544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingCreateW": {
+      "rva": 70076,
+      "size": 0,
+      "tag": 10
+    },
+    "TwCalloutIdV4": {
+      "rva": 78756,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitGetNdisTunnelType": {
+      "rva": 44268,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpPacketIntegrityCheck": {
+      "rva": 15334,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallExecuteAndDereferenceSet": {
+      "rva": 61900,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserWriteFile": {
+      "rva": 56822,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_SET_ADDR_V4MAPPED": {
+      "rva": 5048,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpExtractReadyCalls": {
+      "rva": 61584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrClientDetachProviderComplete": {
+      "rva": 69856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeIoWorkItem": {
+      "rva": 69780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioSqmWriteEvent": {
+      "rva": 69872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisMDeregisterMiniportDriver": {
+      "rva": 69712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteLookasideListEx": {
+      "rva": 70332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferAndNetBufferList": {
+      "rva": 69720,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_MINIPORT_INIT_FAILED": {
+      "rva": 70728,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsQueryPacketInjectionState0": {
+      "rva": 65044,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlQueryMediaConnectStatus": {
+      "rva": 15494,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsDereferenceNetBufferList0": {
+      "rva": 69940,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpInsertHashEntryInLockedBucket": {
+      "rva": 11268,
+      "size": 0,
+      "tag": 10
+    },
+    "LwUninitializeQueue": {
+      "rva": 13790,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelWaitForAllowUnloadEvent": {
+      "rva": 12922,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsCalloutRegisterWithoutDevice0": {
+      "rva": 70020,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUninitializeWorkItem": {
+      "rva": 63636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsFlowRemoveContext0": {
+      "rva": 69952,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpAddToNblChain": {
+      "rva": 4828,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlFindReceiver": {
+      "rva": 18490,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateMdl": {
+      "rva": 69844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsNetBufferListRetrieveContext0": {
+      "rva": 69996,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NDIS": {
+      "rva": 94328,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsNetBufferListGetTagForContext0": {
+      "rva": 70028,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStart": {
+      "rva": 74976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisGetDataBuffer": {
+      "rva": 69732,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpDereferenceEx": {
+      "rva": 60752,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitializeWorkItem": {
+      "rva": 41604,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelIsatapPacketIntegrityCheck": {
+      "rva": 20248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 70188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 70328,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlcAddAddressNotification": {
+      "rva": 17384,
+      "size": 0,
+      "tag": 10
+    },
+    "NdisAdjustNetBufferCurrentMdl": {
+      "rva": 64636,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleRevokeAddressIrp": {
+      "rva": 9002,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_INTERFACE_NOT_FOUND_FOR_ICMP": {
+      "rva": 70856,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitializeTimer": {
+      "rva": 13696,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrAsyncClientCall": {
+      "rva": 65380,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qqqbbq": {
+      "rva": 33510,
+      "size": 0,
+      "tag": 10
+    },
+    "TUNNEL_DEVICE_OBJECT_SDDL_buffer": {
+      "rva": 73648,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpReferenceSendContext": {
+      "rva": 4156,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlSendSingleNetBufferList": {
+      "rva": 19540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateIoWorkItem": {
+      "rva": 69672,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToMdl": {
+      "rva": 65008,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_UNKNOWN_INTERFACE": {
+      "rva": 70968,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpNotificationsUninitialize": {
+      "rva": 6132,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlGetSourceAddressForSend": {
+      "rva": 17440,
+      "size": 0,
+      "tag": 10
+    },
+    "TeredoWfpTerminateOffload": {
+      "rva": 36470,
+      "size": 0,
+      "tag": 10
+    },
+    "SpiReceiveData": {
+      "rva": 24230,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlDeleteAddressNotificationHelper": {
+      "rva": 16736,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelMiniportCancelSend": {
+      "rva": 15522,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProviderSendSafeRpcCallInitiaton": {
+      "rva": 24942,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelStopEtwTrace": {
+      "rva": 92386,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpIndicateReceivedBuffers": {
+      "rva": 7108,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelDriverDispatchCleanup": {
+      "rva": 47868,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetNextHopInterfaceV4": {
+      "rva": 51136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferListPool": {
+      "rva": 69740,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 70344,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelTeredoReclaimInactiveFlows": {
+      "rva": 52068,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserFreePacketPools": {
+      "rva": 50326,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_TUNNEL_DRIVER_ENTRY": {
+      "rva": 70744,
+      "size": 0,
+      "tag": 10
+    },
+    "I_RpcExceptionFilter": {
+      "rva": 65416,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlCloseNlClient": {
+      "rva": 16162,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlPauseTunnel": {
+      "rva": 15530,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserPowerTransition": {
+      "rva": 56778,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 70280,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelCpHandleDeregisterIrp": {
+      "rva": 8326,
+      "size": 0,
+      "tag": 10
+    },
+    "CpProvidersUninitialize": {
+      "rva": 25160,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpActiveRequestCount": {
+      "rva": 86340,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelNlReturnNetBufferLists": {
+      "rva": 15096,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInterfaceDereferenceExImp": {
+      "rva": 43012,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInsertPhysicalInterfaceAssociationForTunnel": {
+      "rva": 47962,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 70120,
+      "size": 0,
+      "tag": 10
+    },
+    "ConcatenateList": {
+      "rva": 30958,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetAndCreateDevice": {
+      "rva": 50678,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 64585,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 14244,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 64618,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitializeWorkQueue": {
+      "rva": 41738,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 64576,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpDeregistrationInProgress": {
+      "rva": 86276,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelRemovePhysicalInterfaceAssociationForTunnel": {
+      "rva": 48490,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 69660,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 90118,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 94408,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelUserGetSourceAndDestination": {
+      "rva": 51036,
+      "size": 0,
+      "tag": 10
+    },
+    "CpWfpCallNotifyHelper": {
+      "rva": 59896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 70184,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelInitSetMiniportAttributes": {
+      "rva": 40042,
+      "size": 0,
+      "tag": 10
+    },
+    "TunnelP2pGetPhysicalInterface": {
+      "rva": 15538,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

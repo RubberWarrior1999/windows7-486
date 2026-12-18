@@ -1,0 +1,8 @@
+{
+  "reader": "read_direct_driver_state.py",
+  "old_assertion": "Compared public import target to the internal PDB symbol named KeNumberProcessors",
+  "correction": "Use the original kernel PE export RVA 0x16080b; internal PDB count RVA is 0x1608dc",
+  "driver_binaries_changed_by_reader_correction": false,
+  "kernel_or_guest_memory_written": false,
+  "reason": "The Windows import loader resolves PE exports, not internal undecorated PDB variables"
+}

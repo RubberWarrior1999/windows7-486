@@ -1,0 +1,123 @@
+{
+  "originals": {
+    "source_components": "../inputs.json",
+    "bootmgr": "../bootmgr-input.json",
+    "source_wims": {
+      "generated_utc": "2026-11-30T01:36:33.043549+00:00",
+      "wims": [
+        {
+          "path": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\boot.wim",
+          "bytes": 144734333,
+          "sha256": "ba97ef3d61de9c8f9046c3bdd3dd4d55201b430830dfa69e4ab0b185762e3c7f",
+          "integrity": "pass"
+        },
+        {
+          "path": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\install.wim",
+          "bytes": 2249015826,
+          "sha256": "0a0a750bb4bb8874d938685d3f405df4d0d0419f5c92b395e782c83c79c23920",
+          "integrity": "pass"
+        }
+      ]
+    },
+    "integrated_wims": {
+      "generated_utc": "2026-11-30T02:59:11.281219+00:00",
+      "status": "final_wims_integrated_verified",
+      "wims": [
+        {
+          "wim": "winre",
+          "path": "<WORKSPACE>\\windows7-486\\r3\\media\\wims\\winre.wim",
+          "sha256": "cfd8b7c9c4977cea6ab7940a47b23515c55a4edf32ac54257224b73e49329913",
+          "bytes": 141655805,
+          "indices": [
+            1
+          ],
+          "full_verify": "pass",
+          "all_operations_and_preserved_paths_verified": true
+        },
+        {
+          "wim": "boot",
+          "path": "<WORKSPACE>\\windows7-486\\r3\\media\\wims\\boot.wim",
+          "sha256": "08456e4a4bc39a68ef18024d36357bd95890a043e63c27febb19d2241fd9d2a2",
+          "bytes": 146168838,
+          "indices": [
+            1,
+            2
+          ],
+          "full_verify": "pass",
+          "all_operations_and_preserved_paths_verified": true
+        },
+        {
+          "wim": "install",
+          "path": "<WORKSPACE>\\windows7-486\\r3\\media\\wims\\install.wim",
+          "sha256": "71c5e37bd2c9f3701f4389cd19a97b1e06f4291885aa3b241b7ba2ea82302533",
+          "bytes": 2099086333,
+          "indices": [
+            1
+          ],
+          "full_verify": "pass",
+          "all_operations_and_preserved_paths_verified": true
+        }
+      ],
+      "source_wims_modified": false,
+      "host_registry_modified": false,
+      "boot_index": 2,
+      "install_edition": "Ultimate",
+      "admission_patch_verified": true,
+      "embedded_winre_updated": true,
+      "installation_runtime_validated": false
+    },
+    "wimlib_path": "<WORKSPACE>\\vista-486-plan-20261026\\herramientas-etapa9\\wimlib-1.14.5\\wimlib-imagex.exe",
+    "wimlib_sha256": "34c0c4165591ad1f592837ed99d08273c58d6ed3fe0ed6360cf34e7b0739b353",
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "local_python_modules": "<WORKSPACE>\\windows7-overdrive-acpi\\tools\\python",
+    "bootstrap_sha256": "921091a08d49fd2b19dcb4a72e5a669dfe6a31aefb1b854154a41bdac0e0b0f4",
+    "requires_existing_workspace_inputs_and_tools": true
+  },
+  "rc4_wims": {
+    "generated_utc": "2026-11-30T13:46:16.211135+00:00",
+    "status": "final_wims_integrated_verified",
+    "wims": [
+      {
+        "wim": "winre",
+        "path": "<WORKSPACE>\\windows7-486\\r96\\media\\wims\\winre.wim",
+        "sha256": "0e8515cac06e77fcef7ecbeb5fbb96f753976e2fa6fc337a14c5b2bcbda48ced",
+        "bytes": 141656373,
+        "indices": [
+          1
+        ],
+        "full_verify": "pass",
+        "all_operations_and_preserved_paths_verified": true
+      },
+      {
+        "wim": "boot",
+        "path": "<WORKSPACE>\\windows7-486\\r96\\media\\wims\\boot.wim",
+        "sha256": "886b17f9e97881eaa68e1997e8305d4e4d7b738ab45ee1bcbb368ab7f22b8872",
+        "bytes": 146169682,
+        "indices": [
+          1,
+          2
+        ],
+        "full_verify": "pass",
+        "all_operations_and_preserved_paths_verified": true
+      },
+      {
+        "wim": "install",
+        "path": "<WORKSPACE>\\windows7-486\\r96\\media\\wims\\install.wim",
+        "sha256": "20132eb866272c4b8e6c963ceeea0f08fe659b458f5cb91c5248671c8bbdb06d",
+        "bytes": 2099087822,
+        "indices": [
+          1
+        ],
+        "full_verify": "pass",
+        "all_operations_and_preserved_paths_verified": true
+      }
+    ],
+    "source_wims_modified": false,
+    "embedded_winre_updated": true,
+    "installation_runtime_validated": false
+  },
+  "iso_recipe_source_bundle_sha256": "66deef7ed187688bd1f68201a7c6b901eb26827de1f9348e9c43b2a85dc85cff",
+  "parent_rc4_components": "tables/COMPONENTS.json",
+  "requires_retained_workspace_payloads": true,
+  "frozen_iso_sources_not_regenerated_for_new_documentation": true
+}

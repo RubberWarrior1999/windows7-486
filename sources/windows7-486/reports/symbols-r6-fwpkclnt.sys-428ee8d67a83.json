@@ -1,0 +1,6899 @@
+{
+  "generated_utc": "2026-11-30T20:26:22.252387+00:00",
+  "source_sha256": "428ee8d67a83db14309f835d28a07ef8e083bfe4b809cae8e689abe831eff3d9",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/fwpkclnt.pdb/FDE8223F22C54AEA8061EE56EA16A0251/fwpkclnt.pdb",
+  "pdb_guid": "fde8223f-22c5-4aea-8061-ee56ea16a025",
+  "pdb_age": 1,
+  "pdb_sha256": "74d0b33af73d3a3e1b1c0c8d41326c44c6c628a4d047ece1b585f3556a118289",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "fde8223f-22c5-4aea-8061-ee56ea16a025",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 33884,
+      "size": 70,
+      "tag": 5
+    },
+    "FWPM_CALLOUT_SET_OPTIONS_AUTH_CONNECT_LAYER_V4": {
+      "rva": 102532,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_SET_OPTIONS_AUTH_CONNECT_LAYER_V6": {
+      "rva": 102548,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_BYTE_ARRAY16": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetOwnerSecurityDescriptor": {
+      "rva": 49448,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 49520,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_PROVIDER_CONTEXT_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerGetSecurityInfoByKey0": {
+      "rva": 122090,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmIPsecTunnelAdd1": {
+      "rva": 129318,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerDestroyEnumHandle0": {
+      "rva": 121968,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmIPsecTunnelAdd0": {
+      "rva": 131855,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppIkeExtSaEnumAll": {
+      "rva": 132100,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 145224,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_IP_VERSION_SPECIFIC_COMMON_STATISTICS0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderId": {
+      "rva": 107440,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 162071,
+      "size": 0,
+      "tag": 10
+    },
+    "MIDL_user_allocate": {
+      "rva": 14042,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppFreeDeepCloneNetBufferList": {
+      "rva": 21467,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyMdlToBuffer": {
+      "rva": 49224,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_float": {
+      "rva": 134258,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_DETAILS0": {
+      "rva": 166806,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportError": {
+      "rva": 4795,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpComponentsStart": {
+      "rva": 42410,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterEnum": {
+      "rva": 11115,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAbsoluteToSelfRelativeSD": {
+      "rva": 49636,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 147316,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_POLICY_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 165382,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsNetBufferListGetTagForContext0": {
+      "rva": 26509,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetSaclSecurityDescriptor": {
+      "rva": 49476,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiParseIPv6Protocol0": {
+      "rva": 26961,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSizeTAdd": {
+      "rva": 34406,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_UINT8": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_SID": {
+      "rva": 15185,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_INT8": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_POLICY0": {
+      "rva": 154449,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDospStateDestroyEnumHandle": {
+      "rva": 12104,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_CLASSIFY_OPTION_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 107360,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_AGGREGATE_DROP_PACKET_STATISTICS0": {
+      "rva": 15420,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TUNNEL_ENDPOINTS0": {
+      "rva": 143037,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentProcessorNumberEx": {
+      "rva": 49408,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 34132,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IKEEXT_V6": {
+      "rva": 101812,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IKEEXT_V4": {
+      "rva": 101796,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecGetStatistics": {
+      "rva": 11287,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsPendOperation0": {
+      "rva": 18416,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 146697,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_INT64": {
+      "rva": 135467,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AGGREGATE_SA_STATISTICS0": {
+      "rva": 15489,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeReassembledNetBufferList": {
+      "rva": 49188,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAcquireClassifyHandle0": {
+      "rva": 27134,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoDestroyIfUnused": {
+      "rva": 47564,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_LISTEN_V6": {
+      "rva": 101620,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_FILTER0": {
+      "rva": 164726,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_SID_AND_ATTRIBUTES": {
+      "rva": 147141,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAssociateContextToFlow": {
+      "rva": 47540,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrMesTypeEncode2": {
+      "rva": 47336,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_SID_AND_ATTRIBUTES": {
+      "rva": 140017,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsAllocAndDeepCopyFromVerIndependent_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 167491,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 146256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcess": {
+      "rva": 49492,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_AUTHENTICATION_METHOD1": {
+      "rva": 150823,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 106504,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextGetByKey1": {
+      "rva": 118588,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextGetByKey0": {
+      "rva": 119789,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_SA_CONTEXT0": {
+      "rva": 168381,
+      "size": 0,
+      "tag": 10
+    },
+    "MIDL_user_free": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 33211,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDriverProcessClearTextResponse": {
+      "rva": 6203,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpmNetEventHeaderValidate": {
+      "rva": 19919,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CIPHER_ALGORITHM0": {
+      "rva": 137866,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_COMPONENTS": {
+      "rva": 58456,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_NTLM_V2_AUTH_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CREDENTIAL_PAIR0": {
+      "rva": 150442,
+      "size": 0,
+      "tag": 10
+    },
+    "gFwpTcpIp": {
+      "rva": 106544,
+      "size": 0,
+      "tag": 10
+    },
+    "__decimal_point": {
+      "rva": 106724,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_WSTR": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_BUILTIN_CALLOUTS": {
+      "rva": 50120,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventTrace": {
+      "rva": 47015,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutGetById": {
+      "rva": 10556,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDriverInitiateAcquire": {
+      "rva": 12929,
+      "size": 0,
+      "tag": 10
+    },
+    "DllUnload": {
+      "rva": 4646,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyEngineGetOption": {
+      "rva": 8578,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInjectTransportSendAsync": {
+      "rva": 30500,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBFE_v1_0_c_ifspec": {
+      "rva": 106512,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_TRAFFIC": {
+      "rva": 150744,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUINT32Add": {
+      "rva": 34485,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TRAFFIC_STATISTICS0": {
+      "rva": 15420,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_FWPM_FILTER0": {
+      "rva": 166686,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppGetPacketInfo": {
+      "rva": 17089,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_INT16": {
+      "rva": 135397,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDospStateEnum": {
+      "rva": 12061,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyEngineSetOption": {
+      "rva": 8621,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 136196,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCompleteClassify0": {
+      "rva": 27361,
+      "size": 0,
+      "tag": 10
+    },
+    "BFE_NET_EVENT_SCHEMA_V6": {
+      "rva": 100840,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_TRANSPORT_POLICY1": {
+      "rva": 162134,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_INT64": {
+      "rva": 135683,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 139283,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_IP_VERSION": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySessionEnum": {
+      "rva": 8793,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_CERTIFICATE_CREDENTIAL0": {
+      "rva": 136547,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 33357,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_SA_DETAILS0": {
+      "rva": 154691,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_LOCAL_ADDRESS": {
+      "rva": 101988,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_PROVIDER_CONTEXT1": {
+      "rva": 165551,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerGetByKey0": {
+      "rva": 121573,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_FILTER0": {
+      "rva": 163935,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioCopyNetBufferListInformation": {
+      "rva": 49272,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_POLICY1": {
+      "rva": 154510,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrAsyncClientCall": {
+      "rva": 49372,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_TEREDO_ALE_RESOURCE_ASSIGNMENT_V6": {
+      "rva": 102564,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySessionCreateEnumHandle": {
+      "rva": 8750,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_WFP_TRANSPORT_LAYER_V4_SILENT_DROP": {
+      "rva": 102436,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUnifiedTraceStart": {
+      "rva": 39456,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 138664,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyEngineClose": {
+      "rva": 8535,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppTcpIpWaitForIdle": {
+      "rva": 18098,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 49480,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutUnregisterByKey0": {
+      "rva": 114026,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_AUTH_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCompleteOperation0": {
+      "rva": 18540,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_CONTEXT0": {
+      "rva": 168174,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInit": {
+      "rva": 8412,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 106772,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_CONNECT_REDIRECT_V4": {
+      "rva": 101892,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_CONNECT_REDIRECT_V6": {
+      "rva": 101908,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextDestroyEnumHandle0": {
+      "rva": 126981,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 136856,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_FWPM_FILTER_CONDITION0": {
+      "rva": 164312,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_PROPOSAL0": {
+      "rva": 155290,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 33288,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPSEC_V4": {
+      "rva": 101764,
+      "size": 0,
+      "tag": 10
+    },
+    "gWfpMidlObject": {
+      "rva": 107408,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrClientCall2": {
+      "rva": 47360,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerInitialize": {
+      "rva": 43398,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCancelEndpointDeleteNotification0": {
+      "rva": 19279,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_RANGE0": {
+      "rva": 154411,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IKEEXT_CREDENTIAL_PAIR0": {
+      "rva": 16729,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CREDENTIAL0": {
+      "rva": 150325,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEventProviderIsNetEventTypeEnabled0": {
+      "rva": 6557,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutQuery": {
+      "rva": 5204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingFree": {
+      "rva": 49376,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrMesTypeDecode2": {
+      "rva": 47348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSemaphore": {
+      "rva": 49484,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextGetSecurityInfoByKey": {
+      "rva": 9696,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextDeleteById0": {
+      "rva": 125822,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 180324,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoSet": {
+      "rva": 47720,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpEventTraceHandle": {
+      "rva": 107296,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsAllocAndDeepCopyFromVerIndependent_IPSEC_SA_DETAILS0": {
+      "rva": 167890,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleEndpointGetSecurityInfo": {
+      "rva": 12800,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_FILTER_CONDITION0": {
+      "rva": 164232,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineGetOption0": {
+      "rva": 115329,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcAsyncInitializeHandle": {
+      "rva": 49356,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFreeCloneNetBufferList0": {
+      "rva": 22363,
+      "size": 0,
+      "tag": 10
+    },
+    "IKEEXT_SA_DETAILS0_MARSHAL_Decode": {
+      "rva": 14002,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyTransactionBegin": {
+      "rva": 8879,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_AUTHENTICATION_METHOD0": {
+      "rva": 150760,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsIPSecGetPacketListSecurityInformation": {
+      "rva": 17514,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeSidValidate": {
+      "rva": 169215,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerAdd0": {
+      "rva": 120222,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 49540,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 33954,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWPM_CLASSIFY_OPTION0": {
+      "rva": 155416,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_BUNDLE_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSessionDestroy": {
+      "rva": 133563,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSAGetById": {
+      "rva": 13273,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 164046,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_TRANSPORT_POLICY1": {
+      "rva": 164076,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextGetSecurityInfoByKey0": {
+      "rva": 119105,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_AUTHENTICATION_METHOD_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_TRANSPORT_V4": {
+      "rva": 101380,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventProviderFireNetEvent": {
+      "rva": 47122,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpWriteNeteventToUnifiedTrace": {
+      "rva": 39619,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_KEY_MODULE_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_UINT32": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListContextPrimitive": {
+      "rva": 47828,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_PFS_GROUP": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 49528,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 136234,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 159793,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsRequestEndpointDeleteNotification0": {
+      "rva": 19143,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaCreateEnumHandle0": {
+      "rva": 7048,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_CIPHER_CONFIG": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TRAFFIC_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_double": {
+      "rva": 134042,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextDeleteById": {
+      "rva": 11373,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseSemaphore": {
+      "rva": 49496,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsTcpIpDispatchTableClear0": {
+      "rva": 20568,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 149438,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaEnum1": {
+      "rva": 7151,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectDecode": {
+      "rva": 35196,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioUpdateNetBufferListContext": {
+      "rva": 47840,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 36245,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireGuardedMutex": {
+      "rva": 49504,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 148999,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_TEREDO_ALE_LISTEN_V6": {
+      "rva": 102596,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_TUNNEL_POLICY1": {
+      "rva": 164136,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_STATISTICS0": {
+      "rva": 141768,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextDestroyEnumHandle": {
+      "rva": 9653,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_CONTEXT0": {
+      "rva": 168292,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpComponentsExit": {
+      "rva": 42498,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutSetSecurityInfoByKey0": {
+      "rva": 123819,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 143294,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextCreateEnumHandle0": {
+      "rva": 118723,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_UINT64": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 49516,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventFieldGetValue": {
+      "rva": 45275,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_EM_POLICY0": {
+      "rva": 155098,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventTraceClassifyDropV4": {
+      "rva": 46187,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutCreateEnumHandle": {
+      "rva": 10642,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerGetSecurityInfoByKey0": {
+      "rva": 121048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetOwnerSecurityDescriptor": {
+      "rva": 49464,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsDiscardClonedStreamData0": {
+      "rva": 24607,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleEndpointCreateEnumHandle0": {
+      "rva": 129882,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_ULONG": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationEnabled": {
+      "rva": 107344,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpCreateLookasideListSimple": {
+      "rva": 34354,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_KEYMODULE_STATE0": {
+      "rva": 136272,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUnifiedTraceStop": {
+      "rva": 36182,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_LISTEN_V4": {
+      "rva": 101604,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TRAFFIC1": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_IP_VERSION_SPECIFIC_KEYMODULE_STATISTICS0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_DIRECTION": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderSetSecurityInfoByKey0": {
+      "rva": 117752,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_BYTE_ARRAY6": {
+      "rva": 134401,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventTraceClassifyDropV6": {
+      "rva": 46316,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRaiseIrqlToDpcLevel": {
+      "rva": 49164,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 106496,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextGetStatistics1": {
+      "rva": 6589,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 49404,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextGetStatistics0": {
+      "rva": 7993,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectionHandleCreate0": {
+      "rva": 27846,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIsUserAuthConfigured": {
+      "rva": 12886,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetSaclSecurityDescriptor": {
+      "rva": 49460,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWPM_PROVIDER_CONTEXT": {
+      "rva": 167695,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_SA_DETAILS0": {
+      "rva": 155224,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_EDGE_TRAVERSAL_ALE_LISTEN_V4": {
+      "rva": 102612,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationTraceActivityPayload": {
+      "rva": 107348,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutAdd": {
+      "rva": 10427,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KfdAddCalloutEntry": {
+      "rva": 49268,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCleanupNetBufferListInformation": {
+      "rva": 47648,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioReferenceNetBufferListChain": {
+      "rva": 47708,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutAdd": {
+      "rva": 112961,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_GUID": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutEnum": {
+      "rva": 10685,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__I_RpcExceptionFilter": {
+      "rva": 49384,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppRemoveTaggedContextFromNetBufferList": {
+      "rva": 25030,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerSetSecurityInfoByKey": {
+      "rva": 10384,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerCreateEnumHandle0": {
+      "rva": 121708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioReferenceNetBufferList": {
+      "rva": 49276,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 136670,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_VALUE0": {
+      "rva": 154206,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_IPSEC_SA_DETAILS0_ENUM_RESULT_MARSHAL_Encode": {
+      "rva": 13562,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_INT32": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateMdl": {
+      "rva": 47588,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpComponentDispatch": {
+      "rva": 42129,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerDestroyEnumHandle0": {
+      "rva": 120926,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpErrorToWindowsError": {
+      "rva": 4778,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IKEEXT_PROPOSAL0": {
+      "rva": 147513,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppFreeWfpNblInfo": {
+      "rva": 21042,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerGetById0": {
+      "rva": 121434,
+      "size": 0,
+      "tag": 10
+    },
+    "BFE_NET_EVENT_SCHEMA_V4": {
+      "rva": 100680,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbqzkqqqqqqx": {
+      "rva": 37943,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_DH_GROUP": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyEngineOpen": {
+      "rva": 8492,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutGetById0": {
+      "rva": 122834,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_NAME_CREDENTIAL0": {
+      "rva": 136610,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaEnum0": {
+      "rva": 7277,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 49168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FeReleaseClassifyHandle": {
+      "rva": 49300,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_BUNDLE1": {
+      "rva": 160013,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_CIPHER_TRANSFORM_ID0": {
+      "rva": 142673,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleEndpointDestroyEnumHandle0": {
+      "rva": 130142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 49580,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERT_AUTH_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerLock": {
+      "rva": 43248,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_STATISTICS0": {
+      "rva": 15420,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_WFP_TRANSPORT_LAYER_V6_SILENT_DROP": {
+      "rva": 102452,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_TUNNEL_POLICY0": {
+      "rva": 164106,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_FWP_BYTE_ARRAY6": {
+      "rva": 134438,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleExplicitCredentialsQuery0": {
+      "rva": 130644,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_ESP_DROP_PACKET_STATISTICS0": {
+      "rva": 15681,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_IP_VERSION_SPECIFIC_KEYMODULE_STATISTICS0": {
+      "rva": 140887,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppTcpIpShutdown": {
+      "rva": 17841,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMemShutdownIgnoreLeaks": {
+      "rva": 34151,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpDestroyNPagedLookasideList": {
+      "rva": 34389,
+      "size": 0,
+      "tag": 10
+    },
+    "FeApplyModifiedLayerData": {
+      "rva": 47804,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutShutdown": {
+      "rva": 111650,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_DATA_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TOKEN_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_NTLM_V2_AUTHENTICATION0": {
+      "rva": 137800,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbqzkzzqZRqZRqqqqqqbxx": {
+      "rva": 38372,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_EM_POLICY1": {
+      "rva": 155161,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingSetOption": {
+      "rva": 49392,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPSEC_V6": {
+      "rva": 101780,
+      "size": 0,
+      "tag": 10
+    },
+    "MICROSOFT_WFP_PROVIDER": {
+      "rva": 49836,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_double": {
+      "rva": 134008,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityTransfer": {
+      "rva": 102712,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsForceReclassifyLayer0": {
+      "rva": 19361,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 143385,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 106500,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventProviderDestroy": {
+      "rva": 45144,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutAdd0": {
+      "rva": 122476,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextDestroyEnumHandle0": {
+      "rva": 118983,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TRAFFIC0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_REMOTE_ADDRESS": {
+      "rva": 102004,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_IDLE_TIMEOUT0": {
+      "rva": 138755,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 33740,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFlowRemoveContext0": {
+      "rva": 17453,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDospGetStatistics0": {
+      "rva": 128387,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextDeleteByKey": {
+      "rva": 9438,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterGetSecurityInfoByKey0": {
+      "rva": 125172,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsConstructIpHeaderForTransportPacket0": {
+      "rva": 31930,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_TRAFFIC1": {
+      "rva": 137045,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDospStateCreateEnumHandle": {
+      "rva": 12018,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 136919,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_RECV_ACCEPT_V4": {
+      "rva": 101636,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_RECV_ACCEPT_V6": {
+      "rva": 101652,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CERTIFICATE_AUTHENTICATION0": {
+      "rva": 151356,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_hDDHH_FWP_BYTE_BLOB__sid_DDDIH": {
+      "rva": 44530,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA0": {
+      "rva": 151009,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 49556,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 149327,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sD": {
+      "rva": 4691,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sd": {
+      "rva": 4691,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySecureSocketAdd": {
+      "rva": 12362,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 107424,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppMemHandler": {
+      "rva": 8104,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 34030,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsPendClassify0": {
+      "rva": 27246,
+      "size": 0,
+      "tag": 10
+    },
+    "BFE_NET_EVENT_TYPES": {
+      "rva": 100520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 49552,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 145284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRetreatNetBufferDataStart": {
+      "rva": 49176,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 114266,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 142762,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_TRANSPORT_V6": {
+      "rva": 101396,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEventProviderCreate0": {
+      "rva": 133172,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_EDGE_TRAVERSAL_ALE_RESOURCE_ASSIGNMENT_V4": {
+      "rva": 102580,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableGetNext": {
+      "rva": 43896,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineOpen0": {
+      "rva": 115173,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPFORWARD_V4": {
+      "rva": 101348,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSessionGetBfeBinding": {
+      "rva": 133674,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextCreateEnumHandle0": {
+      "rva": 126721,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutRegister0": {
+      "rva": 113665,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutRegister1": {
+      "rva": 113798,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_UINT64": {
+      "rva": 135683,
+      "size": 0,
+      "tag": 10
+    },
+    "NDIS_NULL_THUNK_DATA": {
+      "rva": 49216,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSAEnum": {
+      "rva": 13144,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_IP_VERSION": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_NAME_CREDENTIAL0": {
+      "rva": 142275,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpComponentsDispatchReverse": {
+      "rva": 42364,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_POLICY_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecTunnelAddConditions": {
+      "rva": 12499,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 34116,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDospSetSecurityInfo": {
+      "rva": 12190,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 163137,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_INTEGRITY_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderEnum": {
+      "rva": 9180,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_SID": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 35593,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 34116,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 4490,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecGetStatistics0": {
+      "rva": 130782,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_DETAILS0": {
+      "rva": 166937,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 106756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MesDecodeBufferHandleCreate": {
+      "rva": 49396,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcUnregisterCorrelationProviderEx": {
+      "rva": 36034,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_PFS_GROUP": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleEndpointDestroyEnumHandle": {
+      "rva": 12757,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFWP_MARSHAL_INTERFACE_v0_0_c_ifspec": {
+      "rva": 106520,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TUNNEL_POLICY0": {
+      "rva": 163658,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSessionGetEngine": {
+      "rva": 133654,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_KEYMODULE_STATE0": {
+      "rva": 145524,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_IPSEC_DOSP_DROP_EVENT": {
+      "rva": 49936,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_TRAFFIC1": {
+      "rva": 145224,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppTcpIpHandler": {
+      "rva": 8350,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleExplicitCredentialsQuery": {
+      "rva": 12585,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsReleaseClassifyHandle0": {
+      "rva": 27213,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAcquireWritableLayerDataPointer0": {
+      "rva": 27400,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFreeMemory0": {
+      "rva": 5291,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AUTH_TRANSFORM_ID0": {
+      "rva": 142455,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppNetBufferListAssociateContext": {
+      "rva": 25133,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInjectSessionAbort": {
+      "rva": 27782,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_KEYING_POLICY0": {
+      "rva": 139011,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 49532,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 147034,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStop": {
+      "rva": 102696,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_FILTER_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IPSEC_PROPOSAL0": {
+      "rva": 159399,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 33276,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_PRESHARED_KEY_AUTHENTICATION0": {
+      "rva": 137415,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_STREAM_V6": {
+      "rva": 101460,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_STREAM_V4": {
+      "rva": 101444,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppUndoNetBufferListInjectionChanges": {
+      "rva": 28799,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidSid": {
+      "rva": 49432,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_BIND_REDIRECT_V6": {
+      "rva": 101940,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderAdd0": {
+      "rva": 116733,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionAbort0": {
+      "rva": 116597,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_CONTEXT0": {
+      "rva": 168064,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventTraceIPsecKernelDropV6": {
+      "rva": 46586,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteHashTable": {
+      "rva": 49632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseGuardedMutex": {
+      "rva": 49508,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDospSetSecurityInfo0": {
+      "rva": 129087,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutDeleteById": {
+      "rva": 10470,
+      "size": 0,
+      "tag": 10
+    },
+    "gPerProcessorContext": {
+      "rva": 107592,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TUNNEL_POLICY1": {
+      "rva": 17035,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmBfeStateGet0": {
+      "rva": 5280,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_DETAILS0": {
+      "rva": 167177,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutAlloc": {
+      "rva": 112325,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_V4_ADDR_AND_MASK": {
+      "rva": 137239,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_BUNDLE0": {
+      "rva": 154783,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERTIFICATE_AUTHENTICATION0": {
+      "rva": 152381,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpPoolAllocQualified": {
+      "rva": 34234,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 162041,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SS": {
+      "rva": 41929,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 49544,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineGetSecurityInfo0": {
+      "rva": 115583,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToBuffer": {
+      "rva": 47636,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableRemove": {
+      "rva": 43841,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_INT64": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_INT32": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_GUID": {
+      "rva": 134767,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_TRANSFORM0": {
+      "rva": 151857,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 145494,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 34124,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_TRANSPORT_V4": {
+      "rva": 102116,
+      "size": 0,
+      "tag": 10
+    },
+    "__lookuptable": {
+      "rva": 101192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 49564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 49548,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TRANSFORM_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_PROPOSAL0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUINT16Add": {
+      "rva": 34650,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_IPPACKET_V6": {
+      "rva": 101300,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_IPPACKET_V4": {
+      "rva": 101284,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_ESP_DROP_PACKET_STATISTICS0": {
+      "rva": 15420,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_IP_VERSION_SPECIFIC_COMMON_STATISTICS0": {
+      "rva": 141531,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsReferenceNetBufferList0": {
+      "rva": 23871,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_SA_DETAILS0": {
+      "rva": 167770,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoAlloc": {
+      "rva": 47576,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_RESOURCE_RELEASE_V4": {
+      "rva": 101828,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_ROUTE_V4": {
+      "rva": 102628,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_RESOURCE_RELEASE_V6": {
+      "rva": 101844,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 136011,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_ROUTE_V6": {
+      "rva": 102644,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeSecurityDescriptorEncode": {
+      "rva": 44205,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 49572,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_CIPHER_TRANSFORM_ID0": {
+      "rva": 138480,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecGetStatistics1": {
+      "rva": 125558,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleExplicitCredentialsAdd0": {
+      "rva": 18172,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSessionEnum0": {
+      "rva": 116082,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_IPSEC_KERNEL_DROP_EVENT": {
+      "rva": 49872,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbqzkqqqq": {
+      "rva": 39112,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_GUID": {
+      "rva": 135101,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerEnum": {
+      "rva": 9954,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_PROVIDER_CONTEXT0_MARSHAL_Encode": {
+      "rva": 13802,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_AUTH_TRANSFORM_ID0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 106768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 49528,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_PROPOSAL0": {
+      "rva": 157067,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateOnChange": {
+      "rva": 114573,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsDeepFree_IPSEC_SA_DETAILS0": {
+      "rva": 167711,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAddCalloutEntry": {
+      "rva": 47504,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppRpcBindingBind": {
+      "rva": 168693,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_V4_ADDR_AND_MASK": {
+      "rva": 145710,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWPM_FILTER0": {
+      "rva": 164166,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmIPsecTunnelDeleteByKey0": {
+      "rva": 129628,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_INTEGRITY_ALGORITHM0": {
+      "rva": 137974,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_IKEEXT_QM_FAILURE_EVENT": {
+      "rva": 49904,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupEntryHashTable": {
+      "rva": 49612,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_SID_AND_ATTRIBUTES": {
+      "rva": 137142,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpBufferCopy": {
+      "rva": 42529,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutRegister": {
+      "rva": 113125,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_IKEEXT_MM_FAILURE_EVENT": {
+      "rva": 49888,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_IKEEXT_EM_FAILURE_EVENT": {
+      "rva": 49920,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutEnum0": {
+      "rva": 123363,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionBegin0": {
+      "rva": 116345,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 164500,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_NTLM_V2_AUTHENTICATION0": {
+      "rva": 140499,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSetNblflag": {
+      "rva": 27545,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmNetEventDestroyEnumHandle0": {
+      "rva": 5584,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEventProviderFireNetEvent0": {
+      "rva": 6573,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataOutInit": {
+      "rva": 45352,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TRAFFIC_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportSysErrorAsWinError": {
+      "rva": 4951,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiIsConnectionEdgeTraversed0": {
+      "rva": 19665,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_UINT64": {
+      "rva": 135831,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppNetEventIsAuthIpFailure": {
+      "rva": 132392,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextSetSecurityInfoByKey": {
+      "rva": 9739,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextGetOrSetSpi": {
+      "rva": 11459,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInitInjectionHandleForInjectRawSend": {
+      "rva": 27574,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TUNNEL_POLICY0": {
+      "rva": 161971,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateUnlock": {
+      "rva": 114550,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_NAME_CREDENTIAL0": {
+      "rva": 148783,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT0_MARSHAL_Decode": {
+      "rva": 13762,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcAsyncCompleteCall": {
+      "rva": 49352,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineSetOption0": {
+      "rva": 115464,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleEndpointSetSecurityInfo": {
+      "rva": 12843,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IPSEC_SA0": {
+      "rva": 155966,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferList": {
+      "rva": 49180,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TOKEN0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioFreeMdl": {
+      "rva": 49228,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_BUNDLE0": {
+      "rva": 158949,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_GETSPI": {
+      "rva": 160043,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_BUNDLE1": {
+      "rva": 154783,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsGetPacketListSecurityInformation0": {
+      "rva": 20120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpNblInfoDestroyIfUnused": {
+      "rva": 49248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FeAcquireClassifyHandle": {
+      "rva": 49296,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterAdd0": {
+      "rva": 124012,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_KEYING_POLICY0": {
+      "rva": 146367,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 106776,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_IPPACKET_V6": {
+      "rva": 101332,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 139827,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutDeleteByKey0": {
+      "rva": 122970,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 49456,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TOKEN_PRINCIPAL": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TOKEN0": {
+      "rva": 143656,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_COMPONENT_ARRAY": {
+      "rva": 58416,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutDeleteById0": {
+      "rva": 122694,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsDeepFree_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 167003,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CERT_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_TUNNEL_POLICY0": {
+      "rva": 165267,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbhqqhxh": {
+      "rva": 35686,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_COOKIE_PAIR0": {
+      "rva": 142074,
+      "size": 0,
+      "tag": 10
+    },
+    "_fltused": {
+      "rva": 106708,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaDbSetSecurityInfo0": {
+      "rva": 7820,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableIteratorGetNext": {
+      "rva": 43950,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPFORWARD_V6": {
+      "rva": 101364,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_UINT16": {
+      "rva": 135397,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 139101,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 34740,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcCreateContextActivityId": {
+      "rva": 36074,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateSubscribeChanges": {
+      "rva": 114836,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_INT64": {
+      "rva": 135683,
+      "size": 0,
+      "tag": 10
+    },
+    "gFwppCallouts": {
+      "rva": 107552,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 4568,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportAppErrorAsNtStatus": {
+      "rva": 5027,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CERT_AUTH_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_UINT8": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_AUTHENTICATION_IMPERSONATION_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 35637,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDospGetSecurityInfo0": {
+      "rva": 128897,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_double": {
+      "rva": 134008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpNblInfoSet": {
+      "rva": 49288,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDriverExpire": {
+      "rva": 6084,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_DOSP_OPTIONS0": {
+      "rva": 137079,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecTunnelAdd": {
+      "rva": 12456,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_FWP_TOKEN_INFORMATION": {
+      "rva": 153416,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaCreateEnumHandle": {
+      "rva": 11760,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderDestroyEnumHandle0": {
+      "rva": 117437,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_DH_GROUP": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TOKEN_MODE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutUnregister": {
+      "rva": 113414,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpRemoveContextFromFlow": {
+      "rva": 49252,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_INTEGRITY_ALGORITHM0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_INT16": {
+      "rva": 135397,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateReassembledNetBufferList": {
+      "rva": 49200,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERTIFICATE_CREDENTIAL0": {
+      "rva": 142165,
+      "size": 0,
+      "tag": 10
+    },
+    "msrpc_NULL_THUNK_DATA": {
+      "rva": 49400,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_PROPOSAL0": {
+      "rva": 154741,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_PROVIDER_CONTEXT_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_CREDENTIAL_PAIR0": {
+      "rva": 150886,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NETIO": {
+      "rva": 180384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpAssociateContextToFlow": {
+      "rva": 49256,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TRAFFIC_STATISTICS0": {
+      "rva": 16192,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterGetById0": {
+      "rva": 124378,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_UINT64": {
+      "rva": 14805,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateInit": {
+      "rva": 114791,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventFreeMemoryForDataOut": {
+      "rva": 46018,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingFree": {
+      "rva": 47384,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AUTH_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_BIND_REDIRECT_V4": {
+      "rva": 101924,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaDestroyEnumHandle": {
+      "rva": 11846,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFwpGetPacketListSecurityInformation": {
+      "rva": 17807,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeGetStatistics": {
+      "rva": 13058,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventTraceIPsecKernelDropV4": {
+      "rva": 46444,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpByteBlobValidate": {
+      "rva": 169148,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_POLICY0": {
+      "rva": 159863,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AUTH_CONFIG": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterSetSecurityInfoByKey0": {
+      "rva": 125365,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 166877,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableInsert": {
+      "rva": 43754,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppNetBufferListRetrieveContext": {
+      "rva": 25491,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDospGetSecurityInfo": {
+      "rva": 12147,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_V6_ADDR_AND_MASK": {
+      "rva": 137328,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_PRESHARED_KEY_AUTHENTICATION0": {
+      "rva": 136424,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_DETAILS0": {
+      "rva": 167665,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectTransportSendAsync1": {
+      "rva": 31309,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CREDENTIALS0": {
+      "rva": 154651,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_STATISTICS0": {
+      "rva": 16367,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSACreateEnumHandle": {
+      "rva": 13101,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextEnum1": {
+      "rva": 126840,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableIteratorDestroy": {
+      "rva": 43993,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_TRANSPORT_V6": {
+      "rva": 102132,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppNetEventEnumAll": {
+      "rva": 132273,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerDeleteByKey": {
+      "rva": 9825,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineClose0": {
+      "rva": 115263,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 149549,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationId": {
+      "rva": 102664,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 140180,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDoesRecentAuthIpFailureExist": {
+      "rva": 132644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrMesTypeDecode2": {
+      "rva": 49364,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerGetSecurityInfoByKey": {
+      "rva": 10341,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IPSEC_TOKEN0": {
+      "rva": 147710,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_LIFETIME0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCopyNetBufferListInformation": {
+      "rva": 47672,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 161867,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDospGetStatistics": {
+      "rva": 11975,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TRANSPORT_POLICY1": {
+      "rva": 161919,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyNetEventEnum": {
+      "rva": 12276,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_PROPOSAL0": {
+      "rva": 140739,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_CONDITION_VALUE0": {
+      "rva": 161602,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_KEYING_POLICY0": {
+      "rva": 136796,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutAddPersistent": {
+      "rva": 112489,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoClone": {
+      "rva": 47660,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSecureSocketAddAsync0": {
+      "rva": 131310,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 111424,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDriverProcessClearTextResponse": {
+      "rva": 13015,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectionHandleDestroy0": {
+      "rva": 28204,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_REMOTE_PORT": {
+      "rva": 102052,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_KERBEROS_AUTHENTICATION0": {
+      "rva": 140433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectInit": {
+      "rva": 35504,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_WFPHandle": {
+      "rva": 106784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetDaclSecurityDescriptor": {
+      "rva": 49472,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterAdd": {
+      "rva": 10857,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_DISPLAY_DATA0": {
+      "rva": 136302,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_AUTH_AND_CIPHER_INFORMATION0": {
+      "rva": 143476,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 148563,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_TRAFFIC0": {
+      "rva": 141890,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_TUNNEL_POLICY0": {
+      "rva": 162197,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrMesTypeEncode2": {
+      "rva": 49360,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_ACTION0": {
+      "rva": 144210,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_V6_ADDR_AND_MASK": {
+      "rva": 145818,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateHashTable": {
+      "rva": 49600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioInitializeNetBufferListContext": {
+      "rva": 49320,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_IDLE_TIMEOUT0": {
+      "rva": 142948,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_RANGE0": {
+      "rva": 159833,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_TUNNEL_POLICY1": {
+      "rva": 162260,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerSetSecurityInfoByKey0": {
+      "rva": 121241,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaEnum0": {
+      "rva": 127746,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaEnum1": {
+      "rva": 127483,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutGetByKey": {
+      "rva": 10599,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_double": {
+      "rva": 134150,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IPSEC_PROPOSAL0": {
+      "rva": 160623,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderDeleteByKey": {
+      "rva": 9051,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_GUID": {
+      "rva": 14805,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSecureSocketAddNotify": {
+      "rva": 5706,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_IPSEC_SA_CONTEXT0_ENUM_RESULT_MARSHAL_Encode": {
+      "rva": 13482,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_POLICY1": {
+      "rva": 159893,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 146475,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_SA_DETAILS0": {
+      "rva": 159983,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectTransportReceiveAsync0": {
+      "rva": 32722,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_INT64": {
+      "rva": 135575,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWPM_PROVIDER_CONTEXT1": {
+      "rva": 166907,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 180229,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcRegisterCorrelationProviderEx": {
+      "rva": 35955,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_FWPKCLNT": {
+      "rva": 49804,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWPM_FILTER0": {
+      "rva": 165744,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterGetById": {
+      "rva": 10986,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_CIPHER_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderGetSecurityInfoByKey0": {
+      "rva": 117559,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectTransportSendAsync0": {
+      "rva": 31255,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_CERTIFICATE_CREDENTIAL0": {
+      "rva": 148672,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 169280,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_FWPM_CLASSIFY_OPTION0": {
+      "rva": 160820,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEventProviderDestroy0": {
+      "rva": 133272,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_IPPACKET_V4": {
+      "rva": 101316,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_TRANSFORM0": {
+      "rva": 150480,
+      "size": 0,
+      "tag": 10
+    },
+    "IpSecGetSecurityContext": {
+      "rva": 17158,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IKEEXT_AUTHENTICATION_METHOD0": {
+      "rva": 155594,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_PROVIDER_CONTEXT0_ENUM_RESULT_MARSHAL_Decode": {
+      "rva": 13442,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextEnum0": {
+      "rva": 127103,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryMaximumProcessorCountEx": {
+      "rva": 49428,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_ACTION0": {
+      "rva": 136347,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 145464,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFlowAssociateContext0": {
+      "rva": 17410,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_TOKEN_INFORMATION": {
+      "rva": 148181,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_ICMP_ERROR_V4": {
+      "rva": 101508,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_ICMP_ERROR_V6": {
+      "rva": 101524,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_CIPHER_CONFIG": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaDestroyEnumHandle0": {
+      "rva": 127624,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_TCP_CHIMNEY_CONNECT_LAYER_V4": {
+      "rva": 102468,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppRpcBindingCreateLocal": {
+      "rva": 168891,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderDestroyEnumHandle": {
+      "rva": 9223,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_IPSEC_SA_DETAILS0_ENUM_RESULT_MARSHAL_Decode": {
+      "rva": 13602,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_OUTBOUND_TUNNEL_V4": {
+      "rva": 102212,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutRegisterWithoutDevice0": {
+      "rva": 114139,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventProviderIsNetEventTypeEnabled": {
+      "rva": 45204,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderGetSecurityInfoByKey": {
+      "rva": 9266,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderCreateEnumHandle": {
+      "rva": 9137,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSetTaggedContextList": {
+      "rva": 24855,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_CONDITION_VALUE0": {
+      "rva": 162524,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_NAME_CREDENTIAL0": {
+      "rva": 135978,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 33392,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 110820,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 167376,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmNetEventEnum1": {
+      "rva": 5443,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_LIFETIME0": {
+      "rva": 138188,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmNetEventCreateEnumHandle0": {
+      "rva": 5324,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 49412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MesEncodeDynBufferHandleCreate": {
+      "rva": 49340,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpNblInfoClone": {
+      "rva": 49244,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsStreamInjectAsync0": {
+      "rva": 31679,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_PROPOSAL0": {
+      "rva": 158826,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_EM_POLICY0": {
+      "rva": 159923,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_COMMON_STATISTICS0": {
+      "rva": 141620,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 106764,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableCreateEx": {
+      "rva": 43680,
+      "size": 0,
+      "tag": 10
+    },
+    "MesDecodeBufferHandleCreate": {
+      "rva": 47480,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSADestroyEnumHandle": {
+      "rva": 13187,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutGetSecurityInfoByKey0": {
+      "rva": 123626,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaDbGetSecurityInfo": {
+      "rva": 11889,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_CIPHER_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TOKEN_MODE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetNextEntryHashTable": {
+      "rva": 49616,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_SA_DETAILS0": {
+      "rva": 158543,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_EM_POLICY1": {
+      "rva": 159953,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 149771,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsReassembleForwardFragmentGroup0": {
+      "rva": 22528,
+      "size": 0,
+      "tag": 10
+    },
+    "__mb_cur_max": {
+      "rva": 106720,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_BYTE_ARRAY16": {
+      "rva": 134547,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbqzkzzqZRqZRqqqqqqqbxx": {
+      "rva": 37173,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppNetBufferListEventNotify": {
+      "rva": 25996,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSaDbGetSecurityInfo": {
+      "rva": 13316,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_DISPLAY_DATA0": {
+      "rva": 139916,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_ID0": {
+      "rva": 153526,
+      "size": 0,
+      "tag": 10
+    },
+    "__fastflag": {
+      "rva": 107320,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_PRESHARED_KEY_AUTHENTICATION0": {
+      "rva": 140114,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpErrorToNtStatus": {
+      "rva": 4860,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextExpire": {
+      "rva": 11588,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutReleaseIfIdle": {
+      "rva": 112447,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferList": {
+      "rva": 49280,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 144510,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 49560,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 106508,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerSetSecurityInfoByKey0": {
+      "rva": 122283,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_CERTIFICATE_CREDENTIAL0": {
+      "rva": 145314,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_WSTR": {
+      "rva": 15362,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FePendClassify": {
+      "rva": 49304,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 145404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopySid": {
+      "rva": 49440,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_COOKIE_PAIR0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "MesHandleFree": {
+      "rva": 47456,
+      "size": 0,
+      "tag": 10
+    },
+    "gFwpProcessShutdown": {
+      "rva": 106844,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_CONNECT_V6": {
+      "rva": 101684,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerDeleteByKey0": {
+      "rva": 120392,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_AUTH_CONNECT_V4": {
+      "rva": 101668,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutDeleteByKey": {
+      "rva": 10513,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecDriverExpire": {
+      "rva": 12972,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 114407,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaDbGetSecurityInfo0": {
+      "rva": 128007,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 111548,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAcquireSpinLock": {
+      "rva": 17132,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AH_DROP_PACKET_STATISTICS0": {
+      "rva": 15827,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableDestroy": {
+      "rva": 44115,
+      "size": 0,
+      "tag": 10
+    },
+    "IPSEC_SA_CONTEXT0_MARSHAL_Decode": {
+      "rva": 13922,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_BYTE_BLOB": {
+      "rva": 14932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 49160,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterDeleteById0": {
+      "rva": 124236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 49500,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_KERBEROS_AUTHENTICATION0": {
+      "rva": 137734,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingCreateW": {
+      "rva": 47444,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 136670,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsAllocAndDeepCopyFromVerIndependent_IPSEC_SA_CONTEXT0": {
+      "rva": 168491,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSetPacketInfo": {
+      "rva": 20664,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerGetByKey": {
+      "rva": 10169,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRemoveContextFromFlow": {
+      "rva": 47552,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStringCombineStrArray": {
+      "rva": 42692,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcAsyncCompleteCall": {
+      "rva": 47312,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutDestroyEnumHandle": {
+      "rva": 10728,
+      "size": 0,
+      "tag": 10
+    },
+    "_ldused": {
+      "rva": 106712,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAllocateCloneNetBufferList0": {
+      "rva": 21865,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetGroupSecurityDescriptor": {
+      "rva": 49468,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataPushStr": {
+      "rva": 45499,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyTransactionAbort": {
+      "rva": 8965,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 145374,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterDestroyEnumHandle0": {
+      "rva": 125050,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 136196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateCloneNetBufferList": {
+      "rva": 49196,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERT_CREDENTIAL_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppIkeExtSaIsUserAuth": {
+      "rva": 132219,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_TOKEN_INFORMATION": {
+      "rva": 145101,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbqzkqqqxh": {
+      "rva": 36794,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextAddInbound": {
+      "rva": 11502,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_TUNNEL_ALE_ACCEPT_V6": {
+      "rva": 102356,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpEventTraceEnabled": {
+      "rva": 107304,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_UINT16": {
+      "rva": 135397,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FeCompleteClassify": {
+      "rva": 49312,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterDeleteByKey0": {
+      "rva": 124516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FeAcquireWritableLayerDataPointer": {
+      "rva": 49308,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_BYTE_BLOB": {
+      "rva": 15012,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerClose": {
+      "rva": 42970,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSADeleteById": {
+      "rva": 13230,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectEncode": {
+      "rva": 34979,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerDestroyEnumHandle": {
+      "rva": 9997,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_AH_DROP_PACKET_STATISTICS0": {
+      "rva": 15420,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 4152,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_ID0": {
+      "rva": 145647,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerCreateEnumHandle": {
+      "rva": 9911,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerGetSecurityInfoByKey": {
+      "rva": 10040,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaEnum": {
+      "rva": 11803,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_DATAGRAM_DATA_V6": {
+      "rva": 101492,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 33982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 49568,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutGetByKey0": {
+      "rva": 123109,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 180304,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_NET_EVENT_TYPE": {
+      "rva": 102100,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextEnum": {
+      "rva": 9610,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 49592,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_ALE_CONNECT_V6": {
+      "rva": 102388,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 166293,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_KERB_AUTH_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInjectPrologue": {
+      "rva": 28990,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsNetBufferListRemoveContext0": {
+      "rva": 26877,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextAdd": {
+      "rva": 9352,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_AUTHENTICATION_METHOD0": {
+      "rva": 150099,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNamedPoolFree": {
+      "rva": 34313,
+      "size": 0,
+      "tag": 10
+    },
+    "FWP_EVENT_LOGGER_NAME": {
+      "rva": 100396,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterGetByKey0": {
+      "rva": 124655,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_AUTHENTICATION_METHOD1": {
+      "rva": 150212,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateLock": {
+      "rva": 114494,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDospStateEnum0": {
+      "rva": 128634,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 4680,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoGet": {
+      "rva": 47528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferListChain": {
+      "rva": 49236,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_msrpc": {
+      "rva": 180344,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TRANSFORM_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAcquireClassifyHandle": {
+      "rva": 47744,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 144020,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_TUNNEL_V4": {
+      "rva": 102180,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_SA_DETAILS0": {
+      "rva": 161308,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_TUNNEL_V6": {
+      "rva": 102196,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsVirtualIfTunnelInfoGet0": {
+      "rva": 19753,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERT_CONFIG_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_BYTE_ARRAY16": {
+      "rva": 134767,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppFwpsCalloutValidate": {
+      "rva": 111687,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_ID0": {
+      "rva": 148303,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpPacketTagCountIncrement": {
+      "rva": 47732,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsVirtualIfTunnelInfoSet0": {
+      "rva": 19820,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_PRESHARED_KEY_AUTHENTICATION0": {
+      "rva": 148455,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaCreateEnumHandle0": {
+      "rva": 127364,
+      "size": 0,
+      "tag": 10
+    },
+    "IPSEC_SA_CONTEXT0_MARSHAL_Encode": {
+      "rva": 13882,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA0": {
+      "rva": 150555,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldvrm": {
+      "rva": 47856,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWP_V6_ADDR_AND_MASK": {
+      "rva": 137045,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWP_V4_ADDR_AND_MASK": {
+      "rva": 137045,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextCreateEnumHandle": {
+      "rva": 9567,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 136083,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_V6_ADDR_AND_MASK": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsDereferenceNetBufferList0": {
+      "rva": 24163,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_CIPHER_TRANSFORM_ID0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutDestroyEnumHandle0": {
+      "rva": 123504,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TOKEN_PRINCIPAL": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_TCP_CHIMNEY_CONNECT_LAYER_V6": {
+      "rva": 102484,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 34005,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeSecurityDescriptorStorageFree": {
+      "rva": 44402,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_IKEEXT_SA_DETAILS0_ENUM_RESULT_MARSHAL_Decode": {
+      "rva": 13682,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSessionCreate": {
+      "rva": 133693,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextAdd0": {
+      "rva": 119491,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_ID0": {
+      "rva": 150714,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_OUTBOUND_TUNNEL_V6": {
+      "rva": 102228,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_INTEGRITY_ALGORITHM0": {
+      "rva": 140673,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_AUTHENTICATION_IMPERSONATION_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_UINT64": {
+      "rva": 135723,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDriverInitiateAcquire": {
+      "rva": 5944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 49152,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_TOKEN0": {
+      "rva": 137045,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterDeleteByKey": {
+      "rva": 10943,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 137481,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsNetBufferListAssociateContext0": {
+      "rva": 26585,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_KERBEROS_AUTHENTICATION0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_CLASSIFY_DROP_MAC_EVENT": {
+      "rva": 49952,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmIPsecTunnelAddConditions0": {
+      "rva": 129503,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CERT_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListContext": {
+      "rva": 47816,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsQueryOutstandingNbls0": {
+      "rva": 24300,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_double": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_KEYMODULE_STATE0": {
+      "rva": 149660,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaDbSetSecurityInfo0": {
+      "rva": 128197,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderGetByKey": {
+      "rva": 9094,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventProviderCreate": {
+      "rva": 46724,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_POLICY0": {
+      "rva": 161197,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpNblInfoAlloc": {
+      "rva": 49332,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_SID_AND_ATTRIBUTES": {
+      "rva": 135978,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_SA_BUNDLE0": {
+      "rva": 160508,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAllocFromNPagedLookasideList": {
+      "rva": 34839,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_BYTE_ARRAY6": {
+      "rva": 14771,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleEndpointGetById0": {
+      "rva": 129744,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDospStateCreateEnumHandle0": {
+      "rva": 128515,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_IKEEXT_SA_DETAILS0_ENUM_RESULT_MARSHAL_Encode": {
+      "rva": 13642,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 180286,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsDeepFree_IKEEXT_SA_DETAILS0": {
+      "rva": 160119,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_AUTH_TRANSFORM_ID0": {
+      "rva": 138296,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmBfeStateSubscribeChangesWithoutDevice0": {
+      "rva": 115083,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CREDENTIAL0": {
+      "rva": 152882,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_TOKEN_INFORMATION": {
+      "rva": 147907,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderSetSecurityInfoByKey": {
+      "rva": 9309,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdvanceNetBufferDataStart": {
+      "rva": 49212,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextGetById0": {
+      "rva": 119614,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 163827,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataPush": {
+      "rva": 45384,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_V4_UDP_ENCAPSULATION0": {
+      "rva": 137045,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 160059,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_ALE_APP_ID": {
+      "rva": 102068,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_GUID": {
+      "rva": 134805,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_GUID": {
+      "rva": 134915,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_mqbqbqzkqqqqtxh": {
+      "rva": 36361,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TUNNEL_POLICY0": {
+      "rva": 163313,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_INTEGRITY_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpConvertCorrelationIdToGuid": {
+      "rva": 36111,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutReserve": {
+      "rva": 111967,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppRpcDestroyClientContext": {
+      "rva": 168760,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateShutdown": {
+      "rva": 114472,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsStreamContinue0": {
+      "rva": 18583,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsNetBufferListRetrieveContext0": {
+      "rva": 26793,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_TRAFFIC0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 49444,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_AUTHENTICATION_METHOD0": {
+      "rva": 151620,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_EM_POLICY0": {
+      "rva": 158346,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_PRESHARED_KEY_AUTHENTICATION1": {
+      "rva": 136011,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSessionDestroyEnumHandle0": {
+      "rva": 116223,
+      "size": 0,
+      "tag": 10
+    },
+    "IKEEXT_SA_DETAILS0_MARSHAL_Encode": {
+      "rva": 13962,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutFindById": {
+      "rva": 111811,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 138385,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUIntAdd": {
+      "rva": 5158,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppNetBufferListRemoveContext": {
+      "rva": 25706,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaDbSetSecurityInfo": {
+      "rva": 11932,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySessionDestroyEnumHandle": {
+      "rva": 8836,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_KEYING_POLICY0": {
+      "rva": 143204,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_TRANSPORT_V4": {
+      "rva": 101412,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA0": {
+      "rva": 152038,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutGetSecurityInfoByKey": {
+      "rva": 10771,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_TRANSPORT_V6": {
+      "rva": 101428,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_AGGREGATE_SA_STATISTICS0": {
+      "rva": 15420,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextCreate": {
+      "rva": 11330,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderEnum0": {
+      "rva": 117296,
+      "size": 0,
+      "tag": 10
+    },
+    "FWP_EVENT_LOGFILE_NAME": {
+      "rva": 100440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 49584,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmBfeStateUnsubscribeChanges0": {
+      "rva": 114668,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyBufferToMdl": {
+      "rva": 49232,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 165156,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcSsDestroyClientContext": {
+      "rva": 49388,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TOKEN0": {
+      "rva": 139463,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextExpire0": {
+      "rva": 126602,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_STATISTICS0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_DOSP_OPTIONS0": {
+      "rva": 15428,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDeleteCalloutEntry": {
+      "rva": 47516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 49536,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_VALUE0": {
+      "rva": 157640,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextAdd1": {
+      "rva": 117945,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_AUTH_CONFIG": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterDeleteById": {
+      "rva": 10900,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_LOCAL_PORT": {
+      "rva": 102036,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSessionIsInProcess": {
+      "rva": 14601,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IKEEXT_EM_POLICY0": {
+      "rva": 16926,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppIsUserAuthConfigured": {
+      "rva": 132019,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSessionCreateEnumHandle0": {
+      "rva": 115963,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 161107,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyNetEventCreateEnumHandle": {
+      "rva": 12233,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDispatchDevCtl0": {
+      "rva": 133303,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectNetworkSendAsync0": {
+      "rva": 29801,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_CLASSIFY_OPTION0": {
+      "rva": 159310,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_TUNNEL_POLICY0": {
+      "rva": 164611,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_GUID": {
+      "rva": 134767,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerGetByKey": {
+      "rva": 9868,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_BUNDLE1": {
+      "rva": 155353,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyNetEventDestroyEnumHandle": {
+      "rva": 12319,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CREDENTIALS0": {
+      "rva": 158453,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaGetById0": {
+      "rva": 6918,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_POLICY_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectDereference": {
+      "rva": 20770,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextSetSpi0": {
+      "rva": 126220,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_TUNNEL_ALE_ACCEPT_V4": {
+      "rva": 102340,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyToVerIndependent_IPSEC_SA_TRANSFORM0": {
+      "rva": 155791,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_KEYING_POLICY0": {
+      "rva": 136156,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TRANSPORT_POLICY0": {
+      "rva": 163482,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_PROVIDER_CONTEXT_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_TRANSFORM0": {
+      "rva": 16548,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsTcpIpDispatchTableSet0": {
+      "rva": 18020,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CIPHER_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IPSEC_SA_TRANSFORM0": {
+      "rva": 153834,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextAddOutbound1": {
+      "rva": 126480,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppRpcBindingDestroy": {
+      "rva": 168665,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 49640,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_ALE_USER_ID": {
+      "rva": 102084,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmBfeStateSubscribeChanges0": {
+      "rva": 114986,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_GUID": {
+      "rva": 135211,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 146038,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_KEYING_POLICY0": {
+      "rva": 149219,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdjustNetBufferCurrentMdl": {
+      "rva": 49204,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_GETSPI1": {
+      "rva": 151072,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppIsLastNotify": {
+      "rva": 25940,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_DATAGRAM_DATA_V4": {
+      "rva": 101476,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectCopy": {
+      "rva": 35408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlNtStatusToDosError": {
+      "rva": 49524,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextAddOutbound0": {
+      "rva": 6438,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextGetById": {
+      "rva": 9481,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeInitializeGuardedMutex": {
+      "rva": 49512,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 145929,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_ALE_CONNECT_V4": {
+      "rva": 102372,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextGetById1": {
+      "rva": 118311,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSecurityDescriptorSetInfo": {
+      "rva": 14402,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleEndpointSetSecurityInfo0": {
+      "rva": 130454,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeMdl": {
+      "rva": 47624,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleEndpointGetSecurityInfo0": {
+      "rva": 130264,
+      "size": 0,
+      "tag": 10
+    },
+    "ProxyWFP_MARSHAL_INTERFACE_v0_0_c_ifspec": {
+      "rva": 106704,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAllocateNetBufferAndNetBufferList0": {
+      "rva": 20809,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_GETSPI1": {
+      "rva": 154879,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_DOSP_FORWARD_V6": {
+      "rva": 102404,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_TCP_CHIMNEY_ACCEPT_LAYER_V6": {
+      "rva": 102516,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_DOSP_FORWARD_V4": {
+      "rva": 102420,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 34056,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_TCP_CHIMNEY_ACCEPT_LAYER_V4": {
+      "rva": 102500,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TRAFFIC0": {
+      "rva": 143783,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IKEEXT_PROPOSAL0": {
+      "rva": 144707,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingBind": {
+      "rva": 47396,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerGetByKey0": {
+      "rva": 120531,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetGroupSecurityDescriptor": {
+      "rva": 49452,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_UINT64": {
+      "rva": 135683,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_IPV6_CGA_AUTHENTICATION0": {
+      "rva": 140271,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_PRESHARED_KEY_AUTHENTICATION0": {
+      "rva": 136011,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_h_IPV6__IPV6_HHdsLIH": {
+      "rva": 45010,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_PROPOSAL0": {
+      "rva": 138040,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextSetSecurityInfoByKey0": {
+      "rva": 119298,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextAddOutbound": {
+      "rva": 11545,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 33232,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_BYTE_BLOB": {
+      "rva": 14839,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_TOKEN_INFORMATION": {
+      "rva": 151135,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 106760,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmCalloutCreateEnumHandle0": {
+      "rva": 123244,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_KEYMODULE_STATE0": {
+      "rva": 136982,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_KEYMODULE_STATE0": {
+      "rva": 143567,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDoesMmUserAuthSaExist": {
+      "rva": 132448,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerSetSecurityInfoByKey": {
+      "rva": 10083,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF__guid_L": {
+      "rva": 5058,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectShutdown": {
+      "rva": 34946,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpmClassifyOptionValidate": {
+      "rva": 17196,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderCreateEnumHandle0": {
+      "rva": 117177,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_BUNDLE0": {
+      "rva": 157190,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_POLICY0": {
+      "rva": 158145,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWP_V4_ADDR_AND_MASK": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_SID_AND_ATTRIBUTES": {
+      "rva": 144335,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 165774,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWPM_PROVIDER_CONTEXT1": {
+      "rva": 165837,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerCreateEnumHandle": {
+      "rva": 10212,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFreeNetBufferList0": {
+      "rva": 21168,
+      "size": 0,
+      "tag": 10
+    },
+    "MICROSOFT_WFP_PROVIDER_Context": {
+      "rva": 106792,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_INITIATE_SECURE_V6": {
+      "rva": 102324,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppGetTaggedContextList": {
+      "rva": 24817,
+      "size": 0,
+      "tag": 10
+    },
+    "BFE_PERSISTENT_OBJECT_MARSHAL_Decode": {
+      "rva": 13722,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TUNNEL_ENDPOINTS0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 148890,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_TUNNEL_ENDPOINTS1": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IKEEXT_EM_POLICY0": {
+      "rva": 160399,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IKEEXT_AUTHENTICATION_METHOD0": {
+      "rva": 153637,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextEnum1": {
+      "rva": 118842,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextEnum0": {
+      "rva": 119961,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_VALUE0": {
+      "rva": 156163,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_KEYMODULE_STATE0": {
+      "rva": 146808,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_STREAM_PACKET_V4": {
+      "rva": 101956,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectRemove": {
+      "rva": 43206,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 136856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioUpdateNetBufferListContext": {
+      "rva": 49328,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_NTLM_V2_AUTHENTICATION0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataPushStrArray": {
+      "rva": 45549,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 102728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 49420,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEnumerateEntryHashTable": {
+      "rva": 49624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FeApplyModifiedLayerData": {
+      "rva": 49316,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CIPHER_ALGORITHM0": {
+      "rva": 140565,
+      "size": 0,
+      "tag": 10
+    },
+    "FePendClassify": {
+      "rva": 47768,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingSetOption": {
+      "rva": 47432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedExchange": {
+      "rva": 49644,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIkeSaDbSetSecurityInfo": {
+      "rva": 13359,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextDeleteByKey0": {
+      "rva": 118449,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AGGREGATE_DROP_PACKET_STATISTICS0": {
+      "rva": 15954,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_BYTE_ARRAY16": {
+      "rva": 134767,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferListChain": {
+      "rva": 47600,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 149108,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CERT_CONFIG_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEndEnumerationHashTable": {
+      "rva": 49628,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionCommit0": {
+      "rva": 116461,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 41890,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInjectEpilogue": {
+      "rva": 32378,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_CONTEXT0": {
+      "rva": 168111,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataPushSubNets": {
+      "rva": 45677,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TRAFFIC0": {
+      "rva": 139590,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_SA_IDLE_TIMEOUT0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA_LIFETIME0": {
+      "rva": 142347,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataPushSid": {
+      "rva": 45642,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocateDelayedInjectionContext": {
+      "rva": 28896,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_IPSEC_SA_CONTEXT0_ENUM_RESULT_MARSHAL_Decode": {
+      "rva": 13522,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectInsert": {
+      "rva": 43465,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableFind": {
+      "rva": 43869,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterCreateEnumHandle0": {
+      "rva": 124790,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFreeToNPagedLookAsideList": {
+      "rva": 34911,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 4668,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextAddInbound0": {
+      "rva": 6319,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_NTLM_V2_AUTH_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_KEYMODULE_STATISTICS0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySubLayerAdd": {
+      "rva": 9782,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 162416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 49576,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUINT32Multiply": {
+      "rva": 34564,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferList": {
+      "rva": 47696,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleEndpointEnum0": {
+      "rva": 130001,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineSetSecurityInfo0": {
+      "rva": 115773,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectHandler": {
+      "rva": 8164,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPP_PROVIDER_CONTEXT0_ENUM_RESULT_MARSHAL_Encode": {
+      "rva": 13402,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 49156,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 138569,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CERTIFICATE_AUTHENTICATION0": {
+      "rva": 149878,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_TOKEN_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppValidatePacketForRawSend": {
+      "rva": 29712,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextGetByKey": {
+      "rva": 9524,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAcquireWritableLayerDataPointer": {
+      "rva": 47792,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStringCopy": {
+      "rva": 42608,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_ID0": {
+      "rva": 145160,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutInit": {
+      "rva": 112751,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextCreate1": {
+      "rva": 125686,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_V4_ADDR_AND_MASK": {
+      "rva": 145224,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppInjectComplete": {
+      "rva": 28331,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 106688,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_UINT32": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableCreate": {
+      "rva": 44070,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSecureSocketDeleteByKeyAsync0": {
+      "rva": 131617,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWP_RANGE0": {
+      "rva": 154909,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_CLASSIFY_OPTIONS0": {
+      "rva": 161017,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecTunnelDeleteByKey": {
+      "rva": 12542,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaGetById1": {
+      "rva": 6792,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiNetBufferListAssociateContextWithoutDevice0": {
+      "rva": 26696,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_hDDHHdsLIH": {
+      "rva": 44700,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_CERT_ROOT_CONFIG0": {
+      "rva": 136484,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_TRAFFIC0": {
+      "rva": 146919,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_BYTE_BLOB": {
+      "rva": 14884,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmDiagnoseNetFailure0": {
+      "rva": 132925,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 49416,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_PRESHARED_KEY_AUTHENTICATION0": {
+      "rva": 145254,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 146147,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcSsDestroyClientContext": {
+      "rva": 47420,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_GETSPI1": {
+      "rva": 150631,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IPSEC_SA0": {
+      "rva": 154009,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_SA_TRANSFORM0": {
+      "rva": 150949,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppShutdown": {
+      "rva": 8458,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 102848,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCalloutUnregisterById0": {
+      "rva": 113930,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 49436,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_POLICY_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyBufferToMdl": {
+      "rva": 47612,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_BUNDLE_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_CLASSIFY_OPTION0": {
+      "rva": 157551,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyIKE_v1_0_c_ifspec": {
+      "rva": 106516,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_FLOW_ESTABLISHED_V4": {
+      "rva": 101700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 49424,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_FLOW_ESTABLISHED_V6": {
+      "rva": 101716,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_ERROR_FREQ_TABLE": {
+      "rva": 135939,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_EM_POLICY0": {
+      "rva": 156960,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_IPV4_ADDRESS": {
+      "rva": 15113,
+      "size": 0,
+      "tag": 10
+    },
+    "FWP_EVENT_LOGGER_GUID": {
+      "rva": 100380,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpErrorToFwpErr": {
+      "rva": 14076,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderDeleteByKey0": {
+      "rva": 116903,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_float": {
+      "rva": 134258,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_KEYMODULE_STATE0": {
+      "rva": 139374,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCopyStreamDataToBuffer0": {
+      "rva": 18696,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_ICMP_ERROR_V4": {
+      "rva": 101540,
+      "size": 0,
+      "tag": 10
+    },
+    "NETIO_NULL_THUNK_DATA": {
+      "rva": 49336,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterGetByKey": {
+      "rva": 11029,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextCreateEnumHandle": {
+      "rva": 11631,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleEndpointGetById": {
+      "rva": 12628,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextAddInbound1": {
+      "rva": 126358,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcAsyncInitializeHandle": {
+      "rva": 47324,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsAleExplicitCredentialsDelete0": {
+      "rva": 18313,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 142544,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventConvertToData": {
+      "rva": 45753,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderHandle": {
+      "rva": 107328,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_KEYING_POLICY0": {
+      "rva": 145434,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_IPV6_CGA_AUTHENTICATION0": {
+      "rva": 137572,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_DATA_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitEnumerationHashTable": {
+      "rva": 49620,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyFromVerIndependent_FWP_BYTE_ARRAY16": {
+      "rva": 134657,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiGetConnectionLuid0": {
+      "rva": 19497,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlRemoveEntryHashTable": {
+      "rva": 49608,
+      "size": 0,
+      "tag": 10
+    },
+    "FeReleaseClassifyHandle": {
+      "rva": 47756,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_Correlation_EtwEnableCallback": {
+      "rva": 48010,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventHeaderToConditions": {
+      "rva": 46884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpPacketTagCountIncrement": {
+      "rva": 49292,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_FORWARD_OUTBOUND_TUNNEL_V6": {
+      "rva": 102292,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationHandle": {
+      "rva": 107336,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpEtwCallback": {
+      "rva": 36139,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderAdd": {
+      "rva": 9008,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 142857,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutHandler": {
+      "rva": 8288,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 34789,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CERTIFICATE_AUTHENTICATION1": {
+      "rva": 149984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeCloneNetBufferList": {
+      "rva": 49192,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_INT8": {
+      "rva": 142639,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMemInit": {
+      "rva": 34143,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_DOSP_OPTIONS0": {
+      "rva": 145554,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpComponentsDispatchForward": {
+      "rva": 42281,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaDbGetSecurityInfo0": {
+      "rva": 7647,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_RESOURCE_ASSIGNMENT_V6": {
+      "rva": 101588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingBind": {
+      "rva": 49380,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_COMMON_STATISTICS0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingCreateW": {
+      "rva": 49348,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextGetById1": {
+      "rva": 125941,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_PROTOCOL": {
+      "rva": 102020,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_INBOUND_INITIATE_SECURE_V4": {
+      "rva": 102308,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_PROPOSAL0": {
+      "rva": 137045,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_FORWARD_INBOUND_TUNNEL_V6": {
+      "rva": 102260,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppTaggedContextCleanupRoutine": {
+      "rva": 25000,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_FORWARD_INBOUND_TUNNEL_V4": {
+      "rva": 102244,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppPrepareNetBufferListForInjection": {
+      "rva": 28502,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaDeleteById0": {
+      "rva": 6689,
+      "size": 0,
+      "tag": 10
+    },
+    "DllInitialize": {
+      "rva": 4578,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_CREDENTIAL_PAIR0": {
+      "rva": 153123,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextGetById0": {
+      "rva": 131013,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 136733,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 139192,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeEventDataPushBlob": {
+      "rva": 45469,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmLayerEnum0": {
+      "rva": 121827,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsApplyModifiedLayerData0": {
+      "rva": 27500,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertEntryHashTable": {
+      "rva": 49604,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_KEYMODULE_STATISTICS0": {
+      "rva": 141332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WfpNblInfoGet": {
+      "rva": 49260,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextDestroyEnumHandle": {
+      "rva": 11717,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_BYTE_ARRAY6": {
+      "rva": 134292,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_KERB_AUTH_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_STREAM_PACKET_V6": {
+      "rva": 101972,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderContextDeleteById0": {
+      "rva": 118169,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_GETSPI0": {
+      "rva": 152240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferAndNetBufferList": {
+      "rva": 49184,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectForwardAsync0": {
+      "rva": 29309,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextGetSpi1": {
+      "rva": 126079,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportSysErrorAsNtStatus": {
+      "rva": 4877,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_PROVIDER_CONTEXT0_MARSHAL_Decode": {
+      "rva": 13842,
+      "size": 0,
+      "tag": 10
+    },
+    "__decimal_point_length": {
+      "rva": 106728,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsQueryPacketInjectionState0": {
+      "rva": 24647,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsAllocAndDeepCopyFromVerIndependent_IKEEXT_SA_DETAILS0": {
+      "rva": 161428,
+      "size": 0,
+      "tag": 10
+    },
+    "FeCompleteClassify": {
+      "rva": 47780,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUpdateHash": {
+      "rva": 44022,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_AUTH_AND_CIPHER_TRANSFORM0": {
+      "rva": 136118,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_CLASSIFY_OPTION0": {
+      "rva": 154849,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_BUNDLE": {
+      "rva": 162025,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppFreeDelayedInjectionContext": {
+      "rva": 28962,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CERTIFICATE_CREDENTIAL0": {
+      "rva": 136045,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_ID0": {
+      "rva": 151245,
+      "size": 0,
+      "tag": 10
+    },
+    "BFE_EVENT_PROVIDERS": {
+      "rva": 100616,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateMdl": {
+      "rva": 49240,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IKEEXT_AUTHENTICATION_METHOD0": {
+      "rva": 152645,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NDIS": {
+      "rva": 180364,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_FWPM_FILTER_CONDITION0": {
+      "rva": 162323,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStart": {
+      "rva": 102680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisGetDataBuffer": {
+      "rva": 49208,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_EM_POLICY1": {
+      "rva": 154611,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_FWPM_CLASSIFY_OPTION0": {
+      "rva": 159596,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextGetById": {
+      "rva": 11416,
+      "size": 0,
+      "tag": 10
+    },
+    "NdisAdjustNetBufferCurrentMdl": {
+      "rva": 47492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwEventEnabled": {
+      "rva": 49596,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWPM_FILTER_CONDITION0": {
+      "rva": 162353,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerCreateEnumHandle0": {
+      "rva": 120666,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_RANGE0": {
+      "rva": 156668,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MesHandleFree": {
+      "rva": 49344,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_EM_POLICY0": {
+      "rva": 154571,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrAsyncClientCall": {
+      "rva": 47372,
+      "size": 0,
+      "tag": 10
+    },
+    "GetUnifiedTraceHandle": {
+      "rva": 129277,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayAllocAndDeepCopyFromVerIndependent_IPSEC_TOKEN0": {
+      "rva": 144904,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerEnum": {
+      "rva": 10255,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IKEEXT_POLICY0": {
+      "rva": 160288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KfdDeleteCalloutEntry": {
+      "rva": 49264,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_CIPHER_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpPoolAllocNonPaged": {
+      "rva": 34157,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyCalloutSetSecurityInfoByKey": {
+      "rva": 10814,
+      "size": 0,
+      "tag": 10
+    },
+    "MesEncodeDynBufferHandleCreate": {
+      "rva": 47468,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 167062,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppStreamInjectPrologue": {
+      "rva": 31363,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsCloneStreamData0": {
+      "rva": 24311,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioInitializeNetBufferListContextPrimitive": {
+      "rva": 49324,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IKEEXT_NAME_CREDENTIAL0": {
+      "rva": 145344,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmProviderGetByKey0": {
+      "rva": 117042,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_IPV6_CGA_AUTHENTICATION0": {
+      "rva": 136302,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutDelete": {
+      "rva": 113067,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToUInt": {
+      "rva": 5108,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterCreateEnumHandle": {
+      "rva": 11072,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextCreate0": {
+      "rva": 130893,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectNetworkReceiveAsync0": {
+      "rva": 30154,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_AUTH_TRANSFORM0": {
+      "rva": 145374,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSessionGetIkeBinding": {
+      "rva": 14626,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_V6_ADDR_AND_MASK": {
+      "rva": 145224,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_h_IPV6__IPV6_HHL_FWP_BYTE_BLOB__sid_DDDIH": {
+      "rva": 44835,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_FWP_RANGE0": {
+      "rva": 160178,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyTransactionCommit": {
+      "rva": 8922,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableIteratorCreate": {
+      "rva": 43913,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerGetById": {
+      "rva": 10126,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_TUNNEL_ENDPOINTS0": {
+      "rva": 138844,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyEngineSetSecurityInfo": {
+      "rva": 8707,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_PROVIDER_CONTEXT_FLAGS": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_ULONG": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayOfPtrsDeepFree_IPSEC_SA_CONTEXT0": {
+      "rva": 168322,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyEngineGetSecurityInfo": {
+      "rva": 8664,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 49648,
+      "size": 0,
+      "tag": 10
+    },
+    "gFwppBfeState": {
+      "rva": 107488,
+      "size": 0,
+      "tag": 10
+    },
+    "gFwpNblInfo": {
+      "rva": 106864,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecSaContextGetSpi0": {
+      "rva": 131188,
+      "size": 0,
+      "tag": 10
+    },
+    "I_RpcExceptionFilter": {
+      "rva": 47408,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_ENDPOINT_CLOSURE_V6": {
+      "rva": 101876,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_ENDPOINT_CLOSURE_V4": {
+      "rva": 101860,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_ACTION_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 49488,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_POLICY0": {
+      "rva": 156759,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterEnum0": {
+      "rva": 124909,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPSEC_KM_DEMUX_V6": {
+      "rva": 101748,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPSEC_KM_DEMUX_V4": {
+      "rva": 101732,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerUnlock": {
+      "rva": 43302,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCloneNetBufferList": {
+      "rva": 21525,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 49588,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWPM_PROVIDER_CONTEXT0": {
+      "rva": 165900,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyBfeIPsecSaContextEnum": {
+      "rva": 11674,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyLayerDestroyEnumHandle": {
+      "rva": 10298,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_IPV6_ADDRESS": {
+      "rva": 15147,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_SID_AND_ATTRIBUTES": {
+      "rva": 136364,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSecurityDescriptorGetInfo": {
+      "rva": 14159,
+      "size": 0,
+      "tag": 10
+    },
+    "WfppObjectFind": {
+      "rva": 43003,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCalloutFindByKey": {
+      "rva": 111849,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_IPSEC_SA0": {
+      "rva": 153214,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_SA_CIPHER_INFORMATION0": {
+      "rva": 146586,
+      "size": 0,
+      "tag": 10
+    },
+    "IkeextSaDestroyEnumHandle0": {
+      "rva": 7538,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerIterateNext": {
+      "rva": 43349,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_FWP_BYTE_ARRAY6": {
+      "rva": 134401,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_FWP_TOKEN_INFORMATION": {
+      "rva": 145584,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_ICMP_ERROR_V6": {
+      "rva": 101556,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmSubLayerEnum0": {
+      "rva": 120785,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IKEEXT_AUTHENTICATION_METHOD_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleEndpointEnum": {
+      "rva": 12714,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWPM_DISPLAY_DATA0": {
+      "rva": 144109,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_FWP_TOKEN_INFORMATION": {
+      "rva": 150684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioReferenceNetBufferListChain": {
+      "rva": 49284,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppTcpIpInit": {
+      "rva": 20275,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFree_IPSEC_SA_AUTH_INFORMATION0": {
+      "rva": 145464,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterGetSecurityInfoByKey": {
+      "rva": 11201,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioReferenceNetBufferList": {
+      "rva": 47684,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_CLASSIFY_DROP_EVENT": {
+      "rva": 49856,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsClassifyOptionSet0": {
+      "rva": 18792,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 34093,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppBfeStateHandler": {
+      "rva": 8226,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyToVerIndependent_IPSEC_ID0": {
+      "rva": 148029,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 34126,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_POLICY0": {
+      "rva": 154972,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppArrayDeepFree_IKEEXT_POLICY1": {
+      "rva": 155035,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyProviderContextDeleteById": {
+      "rva": 9395,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterSetSecurityInfoByKey": {
+      "rva": 11244,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 34084,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyAleEndpointCreateEnumHandle": {
+      "rva": 12671,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_OUTBOUND_TRANSPORT_V4": {
+      "rva": 102148,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxyFilterDestroyEnumHandle": {
+      "rva": 11158,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_OUTBOUND_TRANSPORT_V6": {
+      "rva": 102164,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppSecureSocketDeleteNotify": {
+      "rva": 5832,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeNetEventTraceClassifyDropEther": {
+      "rva": 46065,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CALLOUT_IPSEC_FORWARD_OUTBOUND_TUNNEL_V4": {
+      "rva": 102276,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IPSEC_CIPHER_TRANSFORM0": {
+      "rva": 136083,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepFreeContentsOnly_IKEEXT_CIPHER_ALGORITHM0": {
+      "rva": 136037,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 49172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrClientCall2": {
+      "rva": 49368,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAllocAndDeepCopyToVerIndependent_IPSEC_GETSPI0": {
+      "rva": 155479,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 110598,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_H_MAC__MAC_hhDDHIIH": {
+      "rva": 44429,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 180404,
+      "size": 0,
+      "tag": 10
+    },
+    "IPsecDospStateDestroyEnumHandle0": {
+      "rva": 128775,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppDeepCopyFromVerIndependent_FWP_CLASSIFY_OPTION_TYPE": {
+      "rva": 135433,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppProxySecureSocketDeleteByKey": {
+      "rva": 12409,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioCleanupNetBufferListInformation": {
+      "rva": 49220,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_RESOURCE_ASSIGNMENT_V4": {
+      "rva": 101572,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

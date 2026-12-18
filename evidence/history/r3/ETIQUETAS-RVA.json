@@ -1,0 +1,1878 @@
+[
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "clock_update",
+    "rva": "0x29000",
+    "file_offset_r3": "0x1fe00"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "delta2_ok",
+    "rva": "0x29043",
+    "file_offset_r3": "0x1fe43"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "delta0_hal",
+    "rva": "0x2907e",
+    "file_offset_r3": "0x1fe7e"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "delta0_ok",
+    "rva": "0x29083",
+    "file_offset_r3": "0x1fe83"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "bounded_transition",
+    "rva": "0x2908f",
+    "file_offset_r3": "0x1fe8f"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "accumulate",
+    "rva": "0x29097",
+    "file_offset_r3": "0x1fe97"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "clock_init",
+    "rva": "0x290a3",
+    "file_offset_r3": "0x1fea3"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "clock_publish",
+    "rva": "0x290de",
+    "file_offset_r3": "0x1fede"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "clock_cached",
+    "rva": "0x29101",
+    "file_offset_r3": "0x1ff01"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "clock_done",
+    "rva": "0x2910c",
+    "file_offset_r3": "0x1ff0c"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "read_pair",
+    "rva": "0x29113",
+    "file_offset_r3": "0x1ff13"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "pair_retry",
+    "rva": "0x29118",
+    "file_offset_r3": "0x1ff18"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "pair_hal",
+    "rva": "0x291a3",
+    "file_offset_r3": "0x1ffa3"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "pair_mode3",
+    "rva": "0x291c6",
+    "file_offset_r3": "0x1ffc6"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "mode3_high",
+    "rva": "0x291f5",
+    "file_offset_r3": "0x1fff5"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "pair_null",
+    "rva": "0x291fb",
+    "file_offset_r3": "0x1fffb"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "clock_invalid",
+    "rva": "0x2b2f8",
+    "file_offset_r3": "0x220f8"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_reload",
+    "rva": "0x29204",
+    "file_offset_r3": "0x20004"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_poll",
+    "rva": "0x29224",
+    "file_offset_r3": "0x20024"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_mode2",
+    "rva": "0x29250",
+    "file_offset_r3": "0x20050"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_again",
+    "rva": "0x2925d",
+    "file_offset_r3": "0x2005d"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_found",
+    "rva": "0x2927d",
+    "file_offset_r3": "0x2007d"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_delta",
+    "rva": "0x2928d",
+    "file_offset_r3": "0x2008d"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_sum",
+    "rva": "0x29298",
+    "file_offset_r3": "0x20098"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_hal",
+    "rva": "0x292bc",
+    "file_offset_r3": "0x200bc"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "verify_done",
+    "rva": "0x292c7",
+    "file_offset_r3": "0x200c7"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "crt",
+    "rva": "0x2b282",
+    "file_offset_r3": "0x22082"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "crt_bios",
+    "rva": "0x2b2b1",
+    "file_offset_r3": "0x220b1"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "crt_hal",
+    "rva": "0x2b2c0",
+    "file_offset_r3": "0x220c0"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "crt_mod",
+    "rva": "0x2b2ca",
+    "file_offset_r3": "0x220ca"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "crt_positive",
+    "rva": "0x2b2e1",
+    "file_offset_r3": "0x220e1"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_verify",
+    "rva": "0x2b000",
+    "file_offset_r3": "0x21e00"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_poll",
+    "rva": "0x2b05d",
+    "file_offset_r3": "0x21e5d"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_delta2",
+    "rva": "0x2b07c",
+    "file_offset_r3": "0x21e7c"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_delta0",
+    "rva": "0x2b098",
+    "file_offset_r3": "0x21e98"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_mode2",
+    "rva": "0x2b0cb",
+    "file_offset_r3": "0x21ecb"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_edge",
+    "rva": "0x2b0d8",
+    "file_offset_r3": "0x21ed8"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_next",
+    "rva": "0x2b0ef",
+    "file_offset_r3": "0x21eef"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "period_check",
+    "rva": "0x2b113",
+    "file_offset_r3": "0x21f13"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_tolerant_crt",
+    "rva": "0x2b127",
+    "file_offset_r3": "0x21f27"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_bios_modulus",
+    "rva": "0x2b156",
+    "file_offset_r3": "0x21f56"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_hal_modulus",
+    "rva": "0x2b163",
+    "file_offset_r3": "0x21f63"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_candidates",
+    "rva": "0x2b16b",
+    "file_offset_r3": "0x21f6b"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_0",
+    "rva": "0x2b190",
+    "file_offset_r3": "0x21f90"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_0_keep",
+    "rva": "0x2b1ab",
+    "file_offset_r3": "0x21fab"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_1",
+    "rva": "0x2b1bb",
+    "file_offset_r3": "0x21fbb"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_1_keep",
+    "rva": "0x2b1d6",
+    "file_offset_r3": "0x21fd6"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_2",
+    "rva": "0x2b1d9",
+    "file_offset_r3": "0x21fd9"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_2_keep",
+    "rva": "0x2b1f4",
+    "file_offset_r3": "0x21ff4"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_3",
+    "rva": "0x2b208",
+    "file_offset_r3": "0x22008"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_3_keep",
+    "rva": "0x2b223",
+    "file_offset_r3": "0x22023"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_4",
+    "rva": "0x2b237",
+    "file_offset_r3": "0x22037"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_ready_4_keep",
+    "rva": "0x2b252",
+    "file_offset_r3": "0x22052"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_bios_bound",
+    "rva": "0x2b26b",
+    "file_offset_r3": "0x2206b"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "phase_bound",
+    "rva": "0x2b270",
+    "file_offset_r3": "0x22070"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "original_clock_invalid",
+    "rva": "0x29202",
+    "file_offset_r3": "0x20002"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "mode3_zero_guard",
+    "rva": "0x2d000",
+    "file_offset_r3": "0x23e00"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "pit2_boundary_retry",
+    "rva": "0x2d800",
+    "file_offset_r3": "0x24600"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "hal_pit0_boundary_retry",
+    "rva": "0x2d825",
+    "file_offset_r3": "0x24625"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "qpc",
+    "rva": "0x2d84a",
+    "file_offset_r3": "0x2464a"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "qpc_done",
+    "rva": "0x2d869",
+    "file_offset_r3": "0x24669"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "virtual_cycles",
+    "rva": "0x2d86d",
+    "file_offset_r3": "0x2466d"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "scale_cycles",
+    "rva": "0x2d87c",
+    "file_offset_r3": "0x2467c"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "pm_counter",
+    "rva": "0x2d8b8",
+    "file_offset_r3": "0x246b8"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "scale_pm",
+    "rva": "0x2d8cc",
+    "file_offset_r3": "0x246cc"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall",
+    "rva": "0x2d908",
+    "file_offset_r3": "0x24708"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall_admitted",
+    "rva": "0x2d923",
+    "file_offset_r3": "0x24723"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall_chunk",
+    "rva": "0x2d92e",
+    "file_offset_r3": "0x2472e"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall_size",
+    "rva": "0x2d940",
+    "file_offset_r3": "0x24740"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall_poll",
+    "rva": "0x2d962",
+    "file_offset_r3": "0x24762"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall_chunk_done",
+    "rva": "0x2d97c",
+    "file_offset_r3": "0x2477c"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "stall_done",
+    "rva": "0x2d984",
+    "file_offset_r3": "0x24784"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "no_hardware_tsc_write",
+    "rva": "0x2d989",
+    "file_offset_r3": "0x24789"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "synthetic_mhz",
+    "rva": "0x2d98a",
+    "file_offset_r3": "0x2478a"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "up_calibrate",
+    "rva": "0x2d9a0",
+    "file_offset_r3": "0x247a0"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "up_ok",
+    "rva": "0x2d9b1",
+    "file_offset_r3": "0x247b1"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "beep_off",
+    "rva": "0x2d9b7",
+    "file_offset_r3": "0x247b7"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "init_clock",
+    "rva": "0x2d9bc",
+    "file_offset_r3": "0x247bc"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "resume_clock",
+    "rva": "0x2da43",
+    "file_offset_r3": "0x24843"
+  },
+  {
+    "component": "halacpi.dll",
+    "origin": "labels",
+    "label": "fixed_interval",
+    "rva": "0x2da9f",
+    "file_offset_r3": "0x2489f"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "clock_update",
+    "rva": "0xaa000",
+    "file_offset_r3": "0x79a00"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "delta2_ok",
+    "rva": "0xaa043",
+    "file_offset_r3": "0x79a43"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "delta0_hal",
+    "rva": "0xaa07e",
+    "file_offset_r3": "0x79a7e"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "delta0_ok",
+    "rva": "0xaa083",
+    "file_offset_r3": "0x79a83"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "bounded_transition",
+    "rva": "0xaa08f",
+    "file_offset_r3": "0x79a8f"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "accumulate",
+    "rva": "0xaa097",
+    "file_offset_r3": "0x79a97"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "clock_init",
+    "rva": "0xaa0a3",
+    "file_offset_r3": "0x79aa3"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "clock_publish",
+    "rva": "0xaa0de",
+    "file_offset_r3": "0x79ade"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "clock_cached",
+    "rva": "0xaa101",
+    "file_offset_r3": "0x79b01"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "clock_done",
+    "rva": "0xaa10c",
+    "file_offset_r3": "0x79b0c"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "read_pair",
+    "rva": "0xaa113",
+    "file_offset_r3": "0x79b13"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "pair_retry",
+    "rva": "0xaa118",
+    "file_offset_r3": "0x79b18"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "pair_hal",
+    "rva": "0xaa1a3",
+    "file_offset_r3": "0x79ba3"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "pair_mode3",
+    "rva": "0xaa1c6",
+    "file_offset_r3": "0x79bc6"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "mode3_high",
+    "rva": "0xaa1f5",
+    "file_offset_r3": "0x79bf5"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "pair_null",
+    "rva": "0xaa1fb",
+    "file_offset_r3": "0x79bfb"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "clock_invalid",
+    "rva": "0xac2f8",
+    "file_offset_r3": "0x7bcf8"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_reload",
+    "rva": "0xaa204",
+    "file_offset_r3": "0x79c04"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_poll",
+    "rva": "0xaa224",
+    "file_offset_r3": "0x79c24"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_mode2",
+    "rva": "0xaa250",
+    "file_offset_r3": "0x79c50"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_again",
+    "rva": "0xaa25d",
+    "file_offset_r3": "0x79c5d"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_found",
+    "rva": "0xaa27d",
+    "file_offset_r3": "0x79c7d"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_delta",
+    "rva": "0xaa28d",
+    "file_offset_r3": "0x79c8d"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_sum",
+    "rva": "0xaa298",
+    "file_offset_r3": "0x79c98"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_hal",
+    "rva": "0xaa2bc",
+    "file_offset_r3": "0x79cbc"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "verify_done",
+    "rva": "0xaa2c7",
+    "file_offset_r3": "0x79cc7"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "crt",
+    "rva": "0xac282",
+    "file_offset_r3": "0x7bc82"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "crt_bios",
+    "rva": "0xac2b1",
+    "file_offset_r3": "0x7bcb1"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "crt_hal",
+    "rva": "0xac2c0",
+    "file_offset_r3": "0x7bcc0"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "crt_mod",
+    "rva": "0xac2ca",
+    "file_offset_r3": "0x7bcca"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "crt_positive",
+    "rva": "0xac2e1",
+    "file_offset_r3": "0x7bce1"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_verify",
+    "rva": "0xac000",
+    "file_offset_r3": "0x7ba00"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_poll",
+    "rva": "0xac05d",
+    "file_offset_r3": "0x7ba5d"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_delta2",
+    "rva": "0xac07c",
+    "file_offset_r3": "0x7ba7c"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_delta0",
+    "rva": "0xac098",
+    "file_offset_r3": "0x7ba98"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_mode2",
+    "rva": "0xac0cb",
+    "file_offset_r3": "0x7bacb"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_edge",
+    "rva": "0xac0d8",
+    "file_offset_r3": "0x7bad8"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_next",
+    "rva": "0xac0ef",
+    "file_offset_r3": "0x7baef"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "period_check",
+    "rva": "0xac113",
+    "file_offset_r3": "0x7bb13"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_tolerant_crt",
+    "rva": "0xac127",
+    "file_offset_r3": "0x7bb27"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_bios_modulus",
+    "rva": "0xac156",
+    "file_offset_r3": "0x7bb56"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_hal_modulus",
+    "rva": "0xac163",
+    "file_offset_r3": "0x7bb63"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_candidates",
+    "rva": "0xac16b",
+    "file_offset_r3": "0x7bb6b"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_0",
+    "rva": "0xac190",
+    "file_offset_r3": "0x7bb90"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_0_keep",
+    "rva": "0xac1ab",
+    "file_offset_r3": "0x7bbab"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_1",
+    "rva": "0xac1bb",
+    "file_offset_r3": "0x7bbbb"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_1_keep",
+    "rva": "0xac1d6",
+    "file_offset_r3": "0x7bbd6"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_2",
+    "rva": "0xac1d9",
+    "file_offset_r3": "0x7bbd9"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_2_keep",
+    "rva": "0xac1f4",
+    "file_offset_r3": "0x7bbf4"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_3",
+    "rva": "0xac208",
+    "file_offset_r3": "0x7bc08"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_3_keep",
+    "rva": "0xac223",
+    "file_offset_r3": "0x7bc23"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_4",
+    "rva": "0xac237",
+    "file_offset_r3": "0x7bc37"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_ready_4_keep",
+    "rva": "0xac252",
+    "file_offset_r3": "0x7bc52"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_bios_bound",
+    "rva": "0xac26b",
+    "file_offset_r3": "0x7bc6b"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "phase_bound",
+    "rva": "0xac270",
+    "file_offset_r3": "0x7bc70"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "original_clock_invalid",
+    "rva": "0xaa202",
+    "file_offset_r3": "0x79c02"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "mode3_zero_guard",
+    "rva": "0xae000",
+    "file_offset_r3": "0x7da00"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "pit2_boundary_retry",
+    "rva": "0xae800",
+    "file_offset_r3": "0x7e200"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "hal_pit0_boundary_retry",
+    "rva": "0xae825",
+    "file_offset_r3": "0x7e225"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "qpc",
+    "rva": "0xae84a",
+    "file_offset_r3": "0x7e24a"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "qpc_done",
+    "rva": "0xae869",
+    "file_offset_r3": "0x7e269"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "virtual_cycles",
+    "rva": "0xae86d",
+    "file_offset_r3": "0x7e26d"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "scale_cycles",
+    "rva": "0xae87c",
+    "file_offset_r3": "0x7e27c"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "pm_counter",
+    "rva": "0xae8b8",
+    "file_offset_r3": "0x7e2b8"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "scale_pm",
+    "rva": "0xae8ca",
+    "file_offset_r3": "0x7e2ca"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall",
+    "rva": "0xae906",
+    "file_offset_r3": "0x7e306"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall_admitted",
+    "rva": "0xae921",
+    "file_offset_r3": "0x7e321"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall_chunk",
+    "rva": "0xae92c",
+    "file_offset_r3": "0x7e32c"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall_size",
+    "rva": "0xae93e",
+    "file_offset_r3": "0x7e33e"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall_poll",
+    "rva": "0xae960",
+    "file_offset_r3": "0x7e360"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall_chunk_done",
+    "rva": "0xae97a",
+    "file_offset_r3": "0x7e37a"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "stall_done",
+    "rva": "0xae982",
+    "file_offset_r3": "0x7e382"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "bl_qpc",
+    "rva": "0xae987",
+    "file_offset_r3": "0x7e387"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "bl_qpc_read",
+    "rva": "0xae99c",
+    "file_offset_r3": "0x7e39c"
+  },
+  {
+    "component": "winload.exe",
+    "origin": "labels",
+    "label": "bl_init",
+    "rva": "0xae9a1",
+    "file_offset_r3": "0x7e3a1"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "labels",
+    "label": "virtual_cycles",
+    "rva": "0x41f000",
+    "file_offset_r3": "0x3d3000"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "labels",
+    "label": "scale_cycles",
+    "rva": "0x41f019",
+    "file_offset_r3": "0x3d3019"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "wrapper",
+    "rva": "0x439000",
+    "file_offset_r3": "0x3ec600"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "fallback",
+    "rva": "0x439013",
+    "file_offset_r3": "0x3ec613"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "worker",
+    "rva": "0x43901e",
+    "file_offset_r3": "0x3ec61e"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "operand_esi",
+    "rva": "0x439197",
+    "file_offset_r3": "0x3ec797"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "operand_edi",
+    "rva": "0x4391a6",
+    "file_offset_r3": "0x3ec7a6"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "admit",
+    "rva": "0x4391b0",
+    "file_offset_r3": "0x3ec7b0"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "allocate",
+    "rva": "0x4391ea",
+    "file_offset_r3": "0x3ec7ea"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "commit",
+    "rva": "0x439253",
+    "file_offset_r3": "0x3ec853"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "exception",
+    "rva": "0x43928f",
+    "file_offset_r3": "0x3ec88f"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cleanup",
+    "rva": "0x439292",
+    "file_offset_r3": "0x3ec892"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "unlock",
+    "rva": "0x4392b9",
+    "file_offset_r3": "0x3ec8b9"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "free",
+    "rva": "0x4392cb",
+    "file_offset_r3": "0x3ec8cb"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "done",
+    "rva": "0x4392d3",
+    "file_offset_r3": "0x3ec8d3"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel",
+    "rva": "0x4392ea",
+    "file_offset_r3": "0x3ec8ea"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_ebp",
+    "rva": "0x439387",
+    "file_offset_r3": "0x3ec987"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_esi",
+    "rva": "0x439396",
+    "file_offset_r3": "0x3ec996"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_edi",
+    "rva": "0x4393a5",
+    "file_offset_r3": "0x3ec9a5"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_pointer",
+    "rva": "0x4393b4",
+    "file_offset_r3": "0x3ec9b4"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_slow",
+    "rva": "0x43944b",
+    "file_offset_r3": "0x3eca4b"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "filter",
+    "rva": "0x43946c",
+    "file_offset_r3": "0x3eca6c"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "atomic",
+    "rva": "0x439472",
+    "file_offset_r3": "0x3eca72"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cpu_cpuid",
+    "rva": "0x4394ac",
+    "file_offset_r3": "0x3ecaac"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cpu_leaf0",
+    "rva": "0x4394ce",
+    "file_offset_r3": "0x3ecace"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cpu_leaf1",
+    "rva": "0x4394d8",
+    "file_offset_r3": "0x3ecad8"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cpu_store",
+    "rva": "0x4394e2",
+    "file_offset_r3": "0x3ecae2"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cpu_rdtsc",
+    "rva": "0x4394f3",
+    "file_offset_r3": "0x3ecaf3"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "cpu_done",
+    "rva": "0x439501",
+    "file_offset_r3": "0x3ecb01"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "user_nolock",
+    "rva": "0x439511",
+    "file_offset_r3": "0x3ecb11"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "nolock_esi",
+    "rva": "0x43955c",
+    "file_offset_r3": "0x3ecb5c"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "nolock_edi",
+    "rva": "0x43956b",
+    "file_offset_r3": "0x3ecb6b"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_nolock",
+    "rva": "0x43957a",
+    "file_offset_r3": "0x3ecb7a"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_nolock_esi",
+    "rva": "0x4395d3",
+    "file_offset_r3": "0x3ecbd3"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "origin": "global_ud.labels",
+    "label": "kernel_nolock_edi",
+    "rva": "0x4395e2",
+    "file_offset_r3": "0x3ecbe2"
+  },
+  {
+    "component": "ntdll.dll",
+    "origin": "labels",
+    "label": "virtual_cycles",
+    "rva": "0x13d000",
+    "file_offset_r3": "0x137200"
+  },
+  {
+    "component": "ntdll.dll",
+    "origin": "labels",
+    "label": "user_qpc_ok",
+    "rva": "0x13d01a",
+    "file_offset_r3": "0x13721a"
+  },
+  {
+    "component": "ntdll.dll",
+    "origin": "labels",
+    "label": "scale_cycles",
+    "rva": "0x13d02c",
+    "file_offset_r3": "0x13722c"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "clock_update",
+    "rva": "0xad000",
+    "file_offset_r3": "0x7e200"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "delta2_ok",
+    "rva": "0xad043",
+    "file_offset_r3": "0x7e243"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "delta0_hal",
+    "rva": "0xad07e",
+    "file_offset_r3": "0x7e27e"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "delta0_ok",
+    "rva": "0xad083",
+    "file_offset_r3": "0x7e283"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "bounded_transition",
+    "rva": "0xad08f",
+    "file_offset_r3": "0x7e28f"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "accumulate",
+    "rva": "0xad097",
+    "file_offset_r3": "0x7e297"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "clock_init",
+    "rva": "0xad0a3",
+    "file_offset_r3": "0x7e2a3"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "clock_publish",
+    "rva": "0xad0de",
+    "file_offset_r3": "0x7e2de"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "clock_cached",
+    "rva": "0xad101",
+    "file_offset_r3": "0x7e301"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "clock_done",
+    "rva": "0xad10c",
+    "file_offset_r3": "0x7e30c"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "read_pair",
+    "rva": "0xad113",
+    "file_offset_r3": "0x7e313"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "pair_retry",
+    "rva": "0xad118",
+    "file_offset_r3": "0x7e318"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "pair_hal",
+    "rva": "0xad1a3",
+    "file_offset_r3": "0x7e3a3"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "pair_mode3",
+    "rva": "0xad1c6",
+    "file_offset_r3": "0x7e3c6"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "mode3_high",
+    "rva": "0xad1f5",
+    "file_offset_r3": "0x7e3f5"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "pair_null",
+    "rva": "0xad1fb",
+    "file_offset_r3": "0x7e3fb"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "clock_invalid",
+    "rva": "0xaf2f8",
+    "file_offset_r3": "0x804f8"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_reload",
+    "rva": "0xad204",
+    "file_offset_r3": "0x7e404"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_poll",
+    "rva": "0xad224",
+    "file_offset_r3": "0x7e424"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_mode2",
+    "rva": "0xad250",
+    "file_offset_r3": "0x7e450"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_again",
+    "rva": "0xad25d",
+    "file_offset_r3": "0x7e45d"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_found",
+    "rva": "0xad27d",
+    "file_offset_r3": "0x7e47d"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_delta",
+    "rva": "0xad28d",
+    "file_offset_r3": "0x7e48d"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_sum",
+    "rva": "0xad298",
+    "file_offset_r3": "0x7e498"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_hal",
+    "rva": "0xad2bc",
+    "file_offset_r3": "0x7e4bc"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "verify_done",
+    "rva": "0xad2c7",
+    "file_offset_r3": "0x7e4c7"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "crt",
+    "rva": "0xaf282",
+    "file_offset_r3": "0x80482"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "crt_bios",
+    "rva": "0xaf2b1",
+    "file_offset_r3": "0x804b1"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "crt_hal",
+    "rva": "0xaf2c0",
+    "file_offset_r3": "0x804c0"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "crt_mod",
+    "rva": "0xaf2ca",
+    "file_offset_r3": "0x804ca"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "crt_positive",
+    "rva": "0xaf2e1",
+    "file_offset_r3": "0x804e1"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_verify",
+    "rva": "0xaf000",
+    "file_offset_r3": "0x80200"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_poll",
+    "rva": "0xaf05d",
+    "file_offset_r3": "0x8025d"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_delta2",
+    "rva": "0xaf07c",
+    "file_offset_r3": "0x8027c"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_delta0",
+    "rva": "0xaf098",
+    "file_offset_r3": "0x80298"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_mode2",
+    "rva": "0xaf0cb",
+    "file_offset_r3": "0x802cb"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_edge",
+    "rva": "0xaf0d8",
+    "file_offset_r3": "0x802d8"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_next",
+    "rva": "0xaf0ef",
+    "file_offset_r3": "0x802ef"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "period_check",
+    "rva": "0xaf113",
+    "file_offset_r3": "0x80313"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_tolerant_crt",
+    "rva": "0xaf127",
+    "file_offset_r3": "0x80327"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_bios_modulus",
+    "rva": "0xaf156",
+    "file_offset_r3": "0x80356"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_hal_modulus",
+    "rva": "0xaf163",
+    "file_offset_r3": "0x80363"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_candidates",
+    "rva": "0xaf16b",
+    "file_offset_r3": "0x8036b"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_0",
+    "rva": "0xaf190",
+    "file_offset_r3": "0x80390"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_0_keep",
+    "rva": "0xaf1ab",
+    "file_offset_r3": "0x803ab"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_1",
+    "rva": "0xaf1bb",
+    "file_offset_r3": "0x803bb"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_1_keep",
+    "rva": "0xaf1d6",
+    "file_offset_r3": "0x803d6"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_2",
+    "rva": "0xaf1d9",
+    "file_offset_r3": "0x803d9"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_2_keep",
+    "rva": "0xaf1f4",
+    "file_offset_r3": "0x803f4"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_3",
+    "rva": "0xaf208",
+    "file_offset_r3": "0x80408"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_3_keep",
+    "rva": "0xaf223",
+    "file_offset_r3": "0x80423"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_4",
+    "rva": "0xaf237",
+    "file_offset_r3": "0x80437"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_ready_4_keep",
+    "rva": "0xaf252",
+    "file_offset_r3": "0x80452"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_bios_bound",
+    "rva": "0xaf26b",
+    "file_offset_r3": "0x8046b"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "phase_bound",
+    "rva": "0xaf270",
+    "file_offset_r3": "0x80470"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "original_clock_invalid",
+    "rva": "0xad202",
+    "file_offset_r3": "0x7e402"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "mode3_zero_guard",
+    "rva": "0xb1000",
+    "file_offset_r3": "0x82200"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "pit2_boundary_retry",
+    "rva": "0xb1800",
+    "file_offset_r3": "0x82a00"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "hal_pit0_boundary_retry",
+    "rva": "0xb1825",
+    "file_offset_r3": "0x82a25"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "qpc",
+    "rva": "0xb184a",
+    "file_offset_r3": "0x82a4a"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "qpc_done",
+    "rva": "0xb1869",
+    "file_offset_r3": "0x82a69"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "virtual_cycles",
+    "rva": "0xb186d",
+    "file_offset_r3": "0x82a6d"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "scale_cycles",
+    "rva": "0xb187c",
+    "file_offset_r3": "0x82a7c"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "pm_counter",
+    "rva": "0xb18b8",
+    "file_offset_r3": "0x82ab8"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "scale_pm",
+    "rva": "0xb18ca",
+    "file_offset_r3": "0x82aca"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall",
+    "rva": "0xb1906",
+    "file_offset_r3": "0x82b06"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall_admitted",
+    "rva": "0xb1921",
+    "file_offset_r3": "0x82b21"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall_chunk",
+    "rva": "0xb192c",
+    "file_offset_r3": "0x82b2c"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall_size",
+    "rva": "0xb193e",
+    "file_offset_r3": "0x82b3e"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall_poll",
+    "rva": "0xb1960",
+    "file_offset_r3": "0x82b60"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall_chunk_done",
+    "rva": "0xb197a",
+    "file_offset_r3": "0x82b7a"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "stall_done",
+    "rva": "0xb1982",
+    "file_offset_r3": "0x82b82"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "bl_qpc",
+    "rva": "0xb1987",
+    "file_offset_r3": "0x82b87"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "bl_qpc_read",
+    "rva": "0xb199c",
+    "file_offset_r3": "0x82b9c"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "origin": "labels",
+    "label": "bl_init",
+    "rva": "0xb19a1",
+    "file_offset_r3": "0x82ba1"
+  }
+]

@@ -1,0 +1,190 @@
+{
+  ".gitignore": {
+    "bytes": 83,
+    "sha256": "cc7c663b70357c59eeb0c5334b9900267cf47aba0b001a5cf2d0b61e3f75d70f"
+  },
+  "Abrir-aplicacion.cmd": {
+    "bytes": 72,
+    "sha256": "f062f16fd9580d5991bbdcb00a09054fba7f619481df26e7b3f866b0bdda92d4"
+  },
+  "build_exe.py": {
+    "bytes": 3469,
+    "sha256": "11d424bc389096249e05a57c6002e0685b641de6a7999ee15ba6f21d51338c38"
+  },
+  "build_iso.py": {
+    "bytes": 4827,
+    "sha256": "ac7c4103485e2fdabcf6a20f66bab527fce0fb4120c03c03feecd0ae7e877350"
+  },
+  "EDITION-SUPPORT.md": {
+    "bytes": 5210,
+    "sha256": "6fcce92ca7d2c0917293cae16a90de73bec48fe154efb84a7e7cd3aae80b41ab"
+  },
+  "EDITION-VALIDATION.json": {
+    "bytes": 14638,
+    "sha256": "44d42afc6c4ccc7cfa672b7e615f97cd4964f47842cd12fb97bd7a1b45ab4635"
+  },
+  "EXECUTABLE-VALIDATION.json": {
+    "bytes": 3474,
+    "sha256": "9c66773a9a3736c825a0a280c4ff5186bf8ee2d04b48e1b954feb875d33e1af6"
+  },
+  "EXECUTABLE.md": {
+    "bytes": 5154,
+    "sha256": "3fe930d97dbed4eda597c8d5d6f696562738bd1b2802a99ec0f57b78fe5d0f7c"
+  },
+  "helper-sources/486boot.c": {
+    "bytes": 5347,
+    "sha256": "47eec2c56fb58cb2ff6a78745a94720ebebf0adc08a6d653c673d3fcfbd2a7b7"
+  },
+  "helper-sources/vista/486boot.c": {
+    "bytes": 5368,
+    "sha256": "1b2aace6081e18182019c2d1816f853ad99ad0d2d464cffaed2e9f3a0634abdf"
+  },
+  "helper-sources/vista/vistanat.c": {
+    "bytes": 6171,
+    "sha256": "4fe61d883894a985999e23d5cc613555243c6f124cc6ebe9337e30c2f4433042"
+  },
+  "helper-sources/w7native.c": {
+    "bytes": 6297,
+    "sha256": "a2db5eed822522cf0e717434be274d41736ddf9b8f36fc9583127df31b9f7b4d"
+  },
+  "legacy_iso/__init__.py": {
+    "bytes": 83,
+    "sha256": "475e14a956f61afcdcdf04d627203fc822c4e143b459ce859001a3a48ba5b482"
+  },
+  "legacy_iso/automatic.py": {
+    "bytes": 4408,
+    "sha256": "6b7b707c8087d34fad9202378b637b2e029c535f3c4e10d73f53e3a0c8c144d9"
+  },
+  "legacy_iso/delta.py": {
+    "bytes": 2304,
+    "sha256": "0fc858e4fbe281f160f498e4b1f234089d5e85c2da539de40864306982b0aae1"
+  },
+  "legacy_iso/editions.py": {
+    "bytes": 8138,
+    "sha256": "bd73b3a5153d9f39ceb2e82357f4ec818eaacb8b9838049759a6556f30ac6555"
+  },
+  "legacy_iso/engine.py": {
+    "bytes": 25800,
+    "sha256": "3c63d7768b9736d81321b10d3ed9b92131cea1680e8b6a855ea8a9ce93b0dbbf"
+  },
+  "legacy_iso/fixed_dates.py": {
+    "bytes": 1566,
+    "sha256": "e90e25b504b26894654e1a839a9701bb340f2a9bd44200f7046bacceb00ddcad"
+  },
+  "legacy_iso/gui.py": {
+    "bytes": 7228,
+    "sha256": "6967a4da9f1b583b50e5d5477f2ed80c86a67ebe3067d434248e92618ec5d177"
+  },
+  "legacy_iso/hive.py": {
+    "bytes": 5183,
+    "sha256": "3128e1543c693c4a329621373836eee93e42a81cb97855ad0fdd2897d3328b57"
+  },
+  "legacy_iso/media.py": {
+    "bytes": 7068,
+    "sha256": "6c2ddd401a822623a688ef7aa445e33516b45a61689a39675e971962086637a4"
+  },
+  "legacy_iso/profile.py": {
+    "bytes": 2818,
+    "sha256": "f5964de6c2addff712f0049e014cb7d87f08663c9caac7a69cb1f8a4113c4687"
+  },
+  "legacy_iso/standalone.py": {
+    "bytes": 3440,
+    "sha256": "23b1df87f411ae01c4740b1fc4c27908bec29ef7f335df463eb48a58d9e24891"
+  },
+  "legacy_iso/util.py": {
+    "bytes": 2855,
+    "sha256": "3a070bfc7e263fccf00ab31d23e195f69b346ffd8cd4f32d36c7e0b895196e33"
+  },
+  "legacy_iso/wim.py": {
+    "bytes": 6270,
+    "sha256": "f5cf0f6d23c7520597abbe7322bcfea17bc3561b7d8a0d4ec91d09dd8509eef6"
+  },
+  "LICENSE": {
+    "bytes": 1374,
+    "sha256": "3adad4541bbdc3aafc7e9f947f7bab8307bbd51a4e0fb4c6f090cca80ce1067f"
+  },
+  "patches/Vista-SP2-x86-r14-RC2-components.vpatch": {
+    "bytes": 5462424,
+    "sha256": "fb74f0187187743c998e8c293e275f27331dd59faebd0b53eea4ffe858171e5f"
+  },
+  "patches/Windows7-486-R5-native-components.w7p": {
+    "bytes": 690575,
+    "sha256": "6ddc4625d3e20cef087f9084a5e417184014456b3323a01789f3542709b02449"
+  },
+  "patches/Windows7-486-R6-driver-components.w7p": {
+    "bytes": 49636,
+    "sha256": "f143022cf6938f061c0797df50874742a9016accdb818ba35d8d72cf41d4515d"
+  },
+  "patches/Windows7-486-RC4-components.w7p": {
+    "bytes": 4349304,
+    "sha256": "e0e88cd13538f34b34b572b3de0d1bd800b10a5e4c4d47d4d8124bfe2d9ac7db"
+  },
+  "profiles/vista-editions.json": {
+    "bytes": 8831,
+    "sha256": "4074fe3cb2382ecae8c5da79b822709f198eaef19abee5fc62500d3fd6f1b837"
+  },
+  "profiles/vista-registry-defaults.json": {
+    "bytes": 1658,
+    "sha256": "b32c67ce92ff2795f15bc683eac7954caf2cb43cbef831a51446871fc0a8f588"
+  },
+  "profiles/vista.json": {
+    "bytes": 357825,
+    "sha256": "a282789653fcc9849789ad88b595ab97b92f84704f700e45884902cc8ea88477"
+  },
+  "profiles/windows7-editions.json": {
+    "bytes": 5948,
+    "sha256": "50896ae6d7e3626fba09420d85d749f968ac9f13c9d54042f4146ba528f968bf"
+  },
+  "profiles/windows7-registry-defaults.json": {
+    "bytes": 2204,
+    "sha256": "03e5d28bde74c0c723f58e8033deff829fbd0d3c87e98b4adc4dfcaa948ef2fb"
+  },
+  "profiles/windows7.json": {
+    "bytes": 350657,
+    "sha256": "79ac84214efdd55bf63590069cfcb4ea7bae6364557497e2a40bc5485fd1e352"
+  },
+  "README.md": {
+    "bytes": 9354,
+    "sha256": "f47cb2946e5aa3665697f3747f90bab4d8c322433616ddb1e6f063e6f828ab4f"
+  },
+  "requirements-build.txt": {
+    "bytes": 163,
+    "sha256": "a3f74cc773a951aea80ae0945e95de8f5bb2f263ea9eb7309041eb863c348cda"
+  },
+  "requirements.txt": {
+    "bytes": 16,
+    "sha256": "534257a111b3b8c04eaab948fafaa226576df1e7aed6796ec5f68bdf31b4a84c"
+  },
+  "STATUS.json": {
+    "bytes": 5196,
+    "sha256": "59fa09bca50e79083834ce96ecc410980cd6b9d65cc168a613180785baaa7d41"
+  },
+  "test_automatic.py": {
+    "bytes": 3758,
+    "sha256": "afa90df4e58ce9a1ab58334b1e0adf5c69b1dc6889d9c6b2b64a5352586c7a26"
+  },
+  "test_builder.py": {
+    "bytes": 10505,
+    "sha256": "cf6dd120172c44dfc1c501a2652af1a7a059b865423921043c477c4ce569a968"
+  },
+  "test_editions.py": {
+    "bytes": 6231,
+    "sha256": "18e350af892e523cd9097752cecb802ffe78cde3eeac3a495e5c30efc4afc735"
+  },
+  "test_vista_editions.py": {
+    "bytes": 6385,
+    "sha256": "17d90f47fa1f4d54d4c89df7b8f64d31ac558f42b57db76dc7c9420bc6ad0a1d"
+  },
+  "verify_delivery.py": {
+    "bytes": 1013,
+    "sha256": "dd579ff6fac1226fec3d9702c63a35867acc3d326dfbbb7f8a3862f1873e6f6d"
+  },
+  "VISTA-EDITION-VALIDATION.json": {
+    "bytes": 43966,
+    "sha256": "60f52bbbebccfc034b1df944b2bfa0401c51aeb5ba71f0e54142e35f483d53cc"
+  },
+  "VISTA-PROFILE.md": {
+    "bytes": 5656,
+    "sha256": "5e51e0e6cb8166188197418d854c187373e2f76f953e3e16a43162f01f41c269"
+  }
+}

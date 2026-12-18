@@ -1,0 +1,602 @@
+[
+  {
+    "path": "Create-NoTestMode-Shortcut.ps1",
+    "included": true,
+    "original_sha256": "adf7c434c248b3f2d6cded218378a3713ea5d245b48ddc6548f85ddc67246c95",
+    "published_sha256": "adf7c434c248b3f2d6cded218378a3713ea5d245b48ddc6548f85ddc67246c95"
+  },
+  {
+    "path": "Launch-NoTestMode.ps1",
+    "included": true,
+    "original_sha256": "53b1342de0a98d3d5c92c7a01f6775f19fb8d7aacd56d1510e4591d39afad32e",
+    "published_sha256": "53b1342de0a98d3d5c92c7a01f6775f19fb8d7aacd56d1510e4591d39afad32e"
+  },
+  {
+    "path": "Launch-VM.ps1",
+    "included": true,
+    "original_sha256": "c8712f4e1677ef65d32ac0889bd4a9ba41271699b8f4e4fdb2bd6073384bf070",
+    "published_sha256": "c8712f4e1677ef65d32ac0889bd4a9ba41271699b8f4e4fdb2bd6073384bf070"
+  },
+  {
+    "path": "activate_paging_trial.py",
+    "included": true,
+    "original_sha256": "94bc70d6b66b9c25b17dc27d4e7c60ff9869daa7bd69a7faca569149610bd477",
+    "published_sha256": "94bc70d6b66b9c25b17dc27d4e7c60ff9869daa7bd69a7faca569149610bd477"
+  },
+  {
+    "path": "analyze_hal.py",
+    "included": true,
+    "original_sha256": "6f7b104d1749a32229c1d69ba8e701cf09febabe2044097c79afe4c80b79a949",
+    "published_sha256": "6f7b104d1749a32229c1d69ba8e701cf09febabe2044097c79afe4c80b79a949"
+  },
+  {
+    "path": "apply_maintenance_native.py",
+    "included": true,
+    "original_sha256": "421d937687fcaf3a02d19057816a30909b1e7506c3941026bfaef298f0fc8c92",
+    "published_sha256": "421d937687fcaf3a02d19057816a30909b1e7506c3941026bfaef298f0fc8c92"
+  },
+  {
+    "path": "audit_components.py",
+    "included": true,
+    "original_sha256": "d819c13ef152c80bb0ac2ac8eba0528d48079741a8cd87ae63d1ea436c0e5bb9",
+    "published_sha256": "d819c13ef152c80bb0ac2ac8eba0528d48079741a8cd87ae63d1ea436c0e5bb9"
+  },
+  {
+    "path": "audit_installed_winlogon.py",
+    "included": true,
+    "original_sha256": "edd9084c66f82c0e9d509f32a859fcfe6013c05f9eeeb35bcfcd4c69cc2ca609",
+    "published_sha256": "edd9084c66f82c0e9d509f32a859fcfe6013c05f9eeeb35bcfcd4c69cc2ca609"
+  },
+  {
+    "path": "audit_loader_signature_path.py",
+    "included": true,
+    "original_sha256": "9f5e80fb6f8c11cdfda1fe32dfe114eb35c26460b54d06453311152ceb37148c",
+    "published_sha256": "9f5e80fb6f8c11cdfda1fe32dfe114eb35c26460b54d06453311152ceb37148c"
+  },
+  {
+    "path": "audit_winlogon_sources.py",
+    "included": true,
+    "original_sha256": "ce573905c39d4d04c2777fb7cccbab288531a53418f435f54165f1f22c57148c",
+    "published_sha256": "ce573905c39d4d04c2777fb7cccbab288531a53418f435f54165f1f22c57148c"
+  },
+  {
+    "path": "audit_winpe_integrity_runtime.py",
+    "included": true,
+    "original_sha256": "c1f44be89cf58b2cb3e0785c4f6e2c5b159ea102b095a8f6fce8338b753ce543",
+    "published_sha256": "c1f44be89cf58b2cb3e0785c4f6e2c5b159ea102b095a8f6fce8338b753ce543"
+  },
+  {
+    "path": "build_iso.py",
+    "included": true,
+    "original_sha256": "303ca4fcd86e52b013b70c1c32f11c8fb822ffeb69c69d46feb753ff35a5d04d",
+    "published_sha256": "303ca4fcd86e52b013b70c1c32f11c8fb822ffeb69c69d46feb753ff35a5d04d"
+  },
+  {
+    "path": "build_maintenance_iso.py",
+    "included": true,
+    "original_sha256": "1dbe445ee890880ff49671f6117bb470900572ce45357b6c142699ad6b6667be",
+    "published_sha256": "1dbe445ee890880ff49671f6117bb470900572ce45357b6c142699ad6b6667be"
+  },
+  {
+    "path": "build_no_testmode_probe.sh",
+    "included": true,
+    "original_sha256": "1fd6cceab61725223a27eb2bd5debfdb981ca7006251ae5f72b47ecdfeb1e9da",
+    "published_sha256": "1fd6cceab61725223a27eb2bd5debfdb981ca7006251ae5f72b47ecdfeb1e9da"
+  },
+  {
+    "path": "build_no_testmode_trial.py",
+    "included": true,
+    "original_sha256": "1387cfe98d60b9c6e057fcc5dfde45676154614f82a6241ca82b891dd2766d15",
+    "published_sha256": "1387cfe98d60b9c6e057fcc5dfde45676154614f82a6241ca82b891dd2766d15"
+  },
+  {
+    "path": "build_odboot.sh",
+    "included": true,
+    "original_sha256": "546937793b5dd9fa89dea9bb74921fb67ce0ba3f6291862e07ee62d607829aef",
+    "published_sha256": "546937793b5dd9fa89dea9bb74921fb67ce0ba3f6291862e07ee62d607829aef"
+  },
+  {
+    "path": "build_wims.sh",
+    "included": true,
+    "original_sha256": "f9dc502211a560401298383732efaefed76aca31aa1cac7dbd0b8d96eb11d454",
+    "published_sha256": "f9dc502211a560401298383732efaefed76aca31aa1cac7dbd0b8d96eb11d454"
+  },
+  {
+    "path": "build_winpe_repair.sh",
+    "included": true,
+    "original_sha256": "39a2d96c9a114872866697e58d8c5d8932dd0ff17841866ad7771c89e1c04a1b",
+    "published_sha256": "39a2d96c9a114872866697e58d8c5d8932dd0ff17841866ad7771c89e1c04a1b"
+  },
+  {
+    "path": "check_boot_contents.py",
+    "included": true,
+    "original_sha256": "4ace827404da5aae9f44b6ea44b35830066f79e9b8b29aaf4c4c574d68982a8a",
+    "published_sha256": "4ace827404da5aae9f44b6ea44b35830066f79e9b8b29aaf4c4c574d68982a8a"
+  },
+  {
+    "path": "check_install_contents.py",
+    "included": true,
+    "original_sha256": "4501cf5c400ead9ede6b9a9ab06e7834ad7beb48c014ac8f3a5cf564dcb00b16",
+    "published_sha256": "4501cf5c400ead9ede6b9a9ab06e7834ad7beb48c014ac8f3a5cf564dcb00b16"
+  },
+  {
+    "path": "commit_winpe_maintenance.py",
+    "included": true,
+    "original_sha256": "ee9c7d71fe4dd8bc2a0b8e81d47e5c8099a0881a9fb966208cd97654994103c5",
+    "published_sha256": "ee9c7d71fe4dd8bc2a0b8e81d47e5c8099a0881a9fb966208cd97654994103c5"
+  },
+  {
+    "path": "compare_win7_boot_times.py",
+    "included": true,
+    "original_sha256": "e9adedc6c7f53bc8abcee5f9fb36ce4038b6912f5b93fe977214aefbcf5c1a0c",
+    "published_sha256": "e9adedc6c7f53bc8abcee5f9fb36ce4038b6912f5b93fe977214aefbcf5c1a0c"
+  },
+  {
+    "path": "create_target.py",
+    "included": true,
+    "original_sha256": "32a6824b3afcebc11a2707073a075a01eaaf7260aa43c37daa0b38dadd6fbcb3",
+    "published_sha256": "32a6824b3afcebc11a2707073a075a01eaaf7260aa43c37daa0b38dadd6fbcb3"
+  },
+  {
+    "path": "disassemble.py",
+    "included": true,
+    "original_sha256": "222eb19d39dd0dfefe0307951932154561ba2b7a6362f5a6bac7d5af8dd5a25a",
+    "published_sha256": "222eb19d39dd0dfefe0307951932154561ba2b7a6362f5a6bac7d5af8dd5a25a"
+  },
+  {
+    "path": "export_maintenance_changes.py",
+    "included": true,
+    "original_sha256": "c1d730424527ef44763746aa26a89dbae6081f17ffc53ccc90f98e7b2d36df4c",
+    "published_sha256": "c1d730424527ef44763746aa26a89dbae6081f17ffc53ccc90f98e7b2d36df4c"
+  },
+  {
+    "path": "extract_loader_research.py",
+    "included": true,
+    "original_sha256": "6f89678ebfb309ba16514ba5ecaf1251b6566d92d780bd420ca37ac3cbe635e2",
+    "published_sha256": "6f89678ebfb309ba16514ba5ecaf1251b6566d92d780bd420ca37ac3cbe635e2"
+  },
+  {
+    "path": "extract_no_testmode_ci.py",
+    "included": true,
+    "original_sha256": "212400c31dadcf6ea00570bf2d7ae16108a05d664697b12ecd60bbfa2c70e452",
+    "published_sha256": "212400c31dadcf6ea00570bf2d7ae16108a05d664697b12ecd60bbfa2c70e452"
+  },
+  {
+    "path": "extract_oobe_diagnostics.py",
+    "included": true,
+    "original_sha256": "4214a3ae4f812260d21d549dfe51adb0a90fbc77aeea213dc62d7ae8b750c889",
+    "published_sha256": "4214a3ae4f812260d21d549dfe51adb0a90fbc77aeea213dc62d7ae8b750c889"
+  },
+  {
+    "path": "extract_oobe_diagnostics.sh",
+    "included": true,
+    "original_sha256": "92a6a484db84663824ebd5a40e3ad1c3524d00285ed2c0315bb175f8ef878625",
+    "published_sha256": "92a6a484db84663824ebd5a40e3ad1c3524d00285ed2c0315bb175f8ef878625"
+  },
+  {
+    "path": "extract_templates.sh",
+    "included": true,
+    "original_sha256": "6bbba973d381bc0db34ffffa0e1c1d930745f466b64c5d76d42fa2addbb369bd",
+    "published_sha256": "6bbba973d381bc0db34ffffa0e1c1d930745f466b64c5d76d42fa2addbb369bd"
+  },
+  {
+    "path": "fat_image.py",
+    "included": true,
+    "original_sha256": "27ee47fd91034f70f9d0cb97a962ff0366fc08872066eb8f3b7cef251b94cbb3",
+    "published_sha256": "27ee47fd91034f70f9d0cb97a962ff0366fc08872066eb8f3b7cef251b94cbb3"
+  },
+  {
+    "path": "finish_installed_no_testmode_helper.py",
+    "included": true,
+    "original_sha256": "c922584d4506f06b566e1ece964a9bda98ca526641957779ebb7c9f572f1af3e",
+    "published_sha256": "c922584d4506f06b566e1ece964a9bda98ca526641957779ebb7c9f572f1af3e"
+  },
+  {
+    "path": "finish_no_testmode_wim.py",
+    "included": true,
+    "original_sha256": "c929b1c54ca58cd08f6ab676097416f2223591524165b39e5a6ab1eca9caa890",
+    "published_sha256": "c929b1c54ca58cd08f6ab676097416f2223591524165b39e5a6ab1eca9caa890"
+  },
+  {
+    "path": "grub2-win7.cfg",
+    "included": true,
+    "original_sha256": "49f3d9ba61741d011ee0f904d02f71ee6faa47ed597a0d67be2e45a127c3f677",
+    "published_sha256": "49f3d9ba61741d011ee0f904d02f71ee6faa47ed597a0d67be2e45a127c3f677"
+  },
+  {
+    "path": "identify_recovery_header.py",
+    "included": true,
+    "original_sha256": "19a41207082481df99a359efbc8c81445a3f8c2059b02048ba9991e6d5d896c6",
+    "published_sha256": "19a41207082481df99a359efbc8c81445a3f8c2059b02048ba9991e6d5d896c6"
+  },
+  {
+    "path": "inspect_bcd.py",
+    "included": true,
+    "original_sha256": "2ec0c36d2275984db13d5820bd9c266a9c90d84f2579f969379221ffcd4ad77b",
+    "published_sha256": "2ec0c36d2275984db13d5820bd9c266a9c90d84f2579f969379221ffcd4ad77b"
+  },
+  {
+    "path": "inspect_boot_source.py",
+    "included": true,
+    "original_sha256": "ff7ffc6f0b8b890d9fd638f6e9d1f5a04f5387941113996ba943d6485202b598",
+    "published_sha256": "ff7ffc6f0b8b890d9fd638f6e9d1f5a04f5387941113996ba943d6485202b598"
+  },
+  {
+    "path": "inspect_media.py",
+    "included": true,
+    "original_sha256": "add2c9fc769acbf964c87f2bae469fc0f1b868368d20ac62ef8c7456d935d5f6",
+    "published_sha256": "add2c9fc769acbf964c87f2bae469fc0f1b868368d20ac62ef8c7456d935d5f6"
+  },
+  {
+    "path": "inspect_native_bcd.py",
+    "included": true,
+    "original_sha256": "668dc320306585de816d6096d90212441d0d6682054524aaa8c535e1c099e993",
+    "published_sha256": "668dc320306585de816d6096d90212441d0d6682054524aaa8c535e1c099e993"
+  },
+  {
+    "path": "inspect_spp_code.py",
+    "included": true,
+    "original_sha256": "474995e366f1a77b8ae58eeb675ab86abcfd1d42a7e87e9a29cf20417d79fb53",
+    "published_sha256": "474995e366f1a77b8ae58eeb675ab86abcfd1d42a7e87e9a29cf20417d79fb53"
+  },
+  {
+    "path": "inspect_wim.sh",
+    "included": true,
+    "original_sha256": "4e7e070c2bac6beb52afed45db05962d7dfd14ec0159b721bcb5c4e3a5fabf8f",
+    "published_sha256": "4e7e070c2bac6beb52afed45db05962d7dfd14ec0159b721bcb5c4e3a5fabf8f"
+  },
+  {
+    "path": "integrate_winlogon_wims.py",
+    "included": true,
+    "original_sha256": "c8823b569d01e871a0c7c0c69cab7f290789e456dfbed14294e7e17ea6b8040d",
+    "published_sha256": "c8823b569d01e871a0c7c0c69cab7f290789e456dfbed14294e7e17ea6b8040d"
+  },
+  {
+    "path": "kernel_types.py",
+    "included": true,
+    "original_sha256": "83ca254f073b9ddb39f1ab03a8be472bc3d60e784fa5ddc35c0635a27f312ef8",
+    "published_sha256": "83ca254f073b9ddb39f1ab03a8be472bc3d60e784fa5ddc35c0635a27f312ef8"
+  },
+  {
+    "path": "no_testmode_probe.c",
+    "included": true,
+    "original_sha256": "24d550520b11582b43e409cff3b960f1457fa090e844f229726a35deaae76b88",
+    "published_sha256": "24d550520b11582b43e409cff3b960f1457fa090e844f229726a35deaae76b88"
+  },
+  {
+    "path": "observe_installed_no_testmode.py",
+    "included": true,
+    "original_sha256": "b58665d11bb2a67310859deadc3f018f6e700d27ee183aeb8d25811fa36de271",
+    "published_sha256": "b58665d11bb2a67310859deadc3f018f6e700d27ee183aeb8d25811fa36de271"
+  },
+  {
+    "path": "observe_no_testmode_trial.py",
+    "included": true,
+    "original_sha256": "229774068a42b942cf36321b95fea84e45f3e1673dfa5e31932c6565299ea1a6",
+    "published_sha256": "229774068a42b942cf36321b95fea84e45f3e1673dfa5e31932c6565299ea1a6"
+  },
+  {
+    "path": "observe_ram.py",
+    "included": true,
+    "original_sha256": "3c8e34ec4fbf0d69283c64369d1542adb82900b445a549599910b2aff3e2d84f",
+    "published_sha256": "3c8e34ec4fbf0d69283c64369d1542adb82900b445a549599910b2aff3e2d84f"
+  },
+  {
+    "path": "odboot.c",
+    "included": true,
+    "original_sha256": "da8238a61a0d749c1c15baa30f8a1bd459e6712c857ef85ab4ddc8fd134ae3ff",
+    "published_sha256": "da8238a61a0d749c1c15baa30f8a1bd459e6712c857ef85ab4ddc8fd134ae3ff"
+  },
+  {
+    "path": "patch_hal.py",
+    "included": true,
+    "original_sha256": "ba1e93eddf5d1fe46da9babd09c1b8710d00b402a8df2815ca6078d47b07b077",
+    "published_sha256": "ba1e93eddf5d1fe46da9babd09c1b8710d00b402a8df2815ca6078d47b07b077"
+  },
+  {
+    "path": "patch_installed_winlogon.py",
+    "included": true,
+    "original_sha256": "ed9389bbdd0f8e101783fb5feef33e4692526f7062372dec9f39e18c2ed437ec",
+    "published_sha256": "ed9389bbdd0f8e101783fb5feef33e4692526f7062372dec9f39e18c2ed437ec"
+  },
+  {
+    "path": "patch_ram.py",
+    "included": true,
+    "original_sha256": "a3ad40780c0f7ce003c40dcda81f018bbb9f74156de25deaa1fcb27ca1dc5a5c",
+    "published_sha256": "a3ad40780c0f7ce003c40dcda81f018bbb9f74156de25deaa1fcb27ca1dc5a5c"
+  },
+  {
+    "path": "patch_templates.py",
+    "included": true,
+    "original_sha256": "6526569ea64422935c4d8ce67b65f504b9e759b7f8eff98b2a914924c7ac8e99",
+    "published_sha256": "6526569ea64422935c4d8ce67b65f504b9e759b7f8eff98b2a914924c7ac8e99"
+  },
+  {
+    "path": "patch_trial_winload.py",
+    "included": true,
+    "original_sha256": "fe7987284a35c5082c484670841dd2780022e8003160bf6ffc2c242375c05feb",
+    "published_sha256": "fe7987284a35c5082c484670841dd2780022e8003160bf6ffc2c242375c05feb"
+  },
+  {
+    "path": "patch_winlogon_timeout.py",
+    "included": true,
+    "original_sha256": "bbea761ed22d9dc7e43efee0add07e35eb55d8e8cdc4439b1df58dd86db0dd91",
+    "published_sha256": "bbea761ed22d9dc7e43efee0add07e35eb55d8e8cdc4439b1df58dd86db0dd91"
+  },
+  {
+    "path": "prepare_current.ps1",
+    "included": true,
+    "original_sha256": "5e687add81ea6403aa8464166656409e27886c0f007bd6705888f8dca3c08569",
+    "published_sha256": "5e687add81ea6403aa8464166656409e27886c0f007bd6705888f8dca3c08569"
+  },
+  {
+    "path": "prepare_hives.py",
+    "included": true,
+    "original_sha256": "21e513ab846cf63aeedbe57ca0cefd379e48fb38721ef925c3d468508c3c8aad",
+    "published_sha256": "21e513ab846cf63aeedbe57ca0cefd379e48fb38721ef925c3d468508c3c8aad"
+  },
+  {
+    "path": "prepare_installed_no_testmode.py",
+    "included": true,
+    "original_sha256": "449bb0111199bf2e47f7ede9cfacad32338a1147b909870b59b48986cb9b55c6",
+    "published_sha256": "449bb0111199bf2e47f7ede9cfacad32338a1147b909870b59b48986cb9b55c6"
+  },
+  {
+    "path": "prepare_installed_no_testmode_bcd.py",
+    "included": true,
+    "original_sha256": "827721fb35755fda1cb6c47b782d1b97a6a04000666f5adf0a386ec8409572cc",
+    "published_sha256": "827721fb35755fda1cb6c47b782d1b97a6a04000666f5adf0a386ec8409572cc"
+  },
+  {
+    "path": "prepare_no_testmode_wim.py",
+    "included": true,
+    "original_sha256": "40e7ab7be9f410de1fe897f78b413fc921b389d746ce4318b134a47f2951ffa2",
+    "published_sha256": "40e7ab7be9f410de1fe897f78b413fc921b389d746ce4318b134a47f2951ffa2"
+  },
+  {
+    "path": "prepare_paging_helper.py",
+    "included": true,
+    "original_sha256": "8d99c1b489e16abaf921cf1860b24b44480a250f65385c59267f9bd44c8349de",
+    "published_sha256": "8d99c1b489e16abaf921cf1860b24b44480a250f65385c59267f9bd44c8349de"
+  },
+  {
+    "path": "prepare_paging_wim.sh",
+    "included": true,
+    "original_sha256": "f2aca49f4e7999f03e93d42952ab1ad68351bd91f82aa1ae4d5dff63b6499de5",
+    "published_sha256": "f2aca49f4e7999f03e93d42952ab1ad68351bd91f82aa1ae4d5dff63b6499de5"
+  },
+  {
+    "path": "prepare_vm.py",
+    "included": true,
+    "original_sha256": "76c3069277f79210b695cac76275b068d9aa0ddcc6cbd596d9f8a4ae4c210c93",
+    "published_sha256": "76c3069277f79210b695cac76275b068d9aa0ddcc6cbd596d9f8a4ae4c210c93"
+  },
+  {
+    "path": "preserve_experiment.py",
+    "included": true,
+    "original_sha256": "4bbd97c75f21f2bd0feca5e1848b96553bfe8f9054e8a92b2d63e06efcc9f290",
+    "published_sha256": "4bbd97c75f21f2bd0feca5e1848b96553bfe8f9054e8a92b2d63e06efcc9f290"
+  },
+  {
+    "path": "preserve_oobe_diagnosis.py",
+    "included": true,
+    "original_sha256": "9c8f801186a1cce42c5fb9807b45ee2e7a73a3cbd51e04be4b10ee24ec06dbaa",
+    "published_sha256": "9c8f801186a1cce42c5fb9807b45ee2e7a73a3cbd51e04be4b10ee24ec06dbaa"
+  },
+  {
+    "path": "preserve_winlogon_candidate.py",
+    "included": true,
+    "original_sha256": "7226d45976f3b5d930fbdeb4c1f43223b1d1053be4dfd59c1b63b02afd91c2fe",
+    "published_sha256": "7226d45976f3b5d930fbdeb4c1f43223b1d1053be4dfd59c1b63b02afd91c2fe"
+  },
+  {
+    "path": "query_winpe_maintenance.py",
+    "included": true,
+    "original_sha256": "a8bb3fb27d84a1153d70251d066f0ae73fb38dec3b1e5bbe9ef3195f0a23385c",
+    "published_sha256": "a8bb3fb27d84a1153d70251d066f0ae73fb38dec3b1e5bbe9ef3195f0a23385c"
+  },
+  {
+    "path": "read_cpu_state.py",
+    "included": true,
+    "original_sha256": "f59c233d3192f8f16319b7243a9ae94cb4a6f40fbf34b8ce33ad3279afddbdfe",
+    "published_sha256": "f59c233d3192f8f16319b7243a9ae94cb4a6f40fbf34b8ce33ad3279afddbdfe"
+  },
+  {
+    "path": "read_guest_ui.py",
+    "included": true,
+    "original_sha256": "e3ff8a8994dab0e95edad4bf5a6ebfa934348d5aab751678c65bf0ea6043552e",
+    "published_sha256": "e3ff8a8994dab0e95edad4bf5a6ebfa934348d5aab751678c65bf0ea6043552e"
+  },
+  {
+    "path": "read_login_evidence.py",
+    "included": true,
+    "original_sha256": "e11201a3bd9531b93fd35da762000a81f3a975f0f92f11ac0f01722963a03048",
+    "published_sha256": "e11201a3bd9531b93fd35da762000a81f3a975f0f92f11ac0f01722963a03048"
+  },
+  {
+    "path": "read_maintenance_result.py",
+    "included": true,
+    "original_sha256": "0c4f9870dd2fe083c85dc0db4fc82d5bf65b19a980c0ebadeefa771bdde3fd70",
+    "published_sha256": "0c4f9870dd2fe083c85dc0db4fc82d5bf65b19a980c0ebadeefa771bdde3fd70"
+  },
+  {
+    "path": "read_night_logs.py",
+    "included": true,
+    "original_sha256": "4f43f59ee231944dc59918046d55f20ea780cc826f4d69400c89f5d0fc63d4f8",
+    "published_sha256": "4f43f59ee231944dc59918046d55f20ea780cc826f4d69400c89f5d0fc63d4f8"
+  },
+  {
+    "path": "record_installed_no_testmode_result.py",
+    "included": true,
+    "original_sha256": "db4f7da3d69484d3c7542843011a9e1674375c54db079315a3c3c1632c49279b",
+    "published_sha256": "db4f7da3d69484d3c7542843011a9e1674375c54db079315a3c3c1632c49279b"
+  },
+  {
+    "path": "record_installed_winlogon_result.py",
+    "included": true,
+    "original_sha256": "f2ca836190768b0e0e5e68967b9c1da4ee7c9289a4131d692712dc6ce70821d5",
+    "published_sha256": "f2ca836190768b0e0e5e68967b9c1da4ee7c9289a4131d692712dc6ce70821d5"
+  },
+  {
+    "path": "record_no_testmode_implementation.py",
+    "included": true,
+    "original_sha256": "b48cf7ac9a10804ff25f7ba6cc2653359c8ce7e32d63ab68dc49fd8067a1b3c4",
+    "published_sha256": "b48cf7ac9a10804ff25f7ba6cc2653359c8ce7e32d63ab68dc49fd8067a1b3c4"
+  },
+  {
+    "path": "record_no_testmode_research.py",
+    "included": true,
+    "original_sha256": "322fe1563d3b5a93335043630552fe3d9fceae629ba7fe80554980c303a8d790",
+    "published_sha256": "322fe1563d3b5a93335043630552fe3d9fceae629ba7fe80554980c303a8d790"
+  },
+  {
+    "path": "record_no_testmode_trial.py",
+    "included": true,
+    "original_sha256": "95b0f6bd3ccc3d18e77b13b729116976101486fce0aa6bfc5c44eee1c5635156",
+    "published_sha256": "95b0f6bd3ccc3d18e77b13b729116976101486fce0aa6bfc5c44eee1c5635156"
+  },
+  {
+    "path": "record_post_repair_desktop.py",
+    "included": true,
+    "original_sha256": "09d66e9f661a2b520958be54c1a43d2f585cb712afaa593bdfdd93b2002f0ad9",
+    "published_sha256": "09d66e9f661a2b520958be54c1a43d2f585cb712afaa593bdfdd93b2002f0ad9"
+  },
+  {
+    "path": "record_status.py",
+    "included": true,
+    "original_sha256": "27383500548bffe1c0b10b56f880465d4289a7e9e0cf81acc92fd9a2bc4e20b6",
+    "published_sha256": "27383500548bffe1c0b10b56f880465d4289a7e9e0cf81acc92fd9a2bc4e20b6"
+  },
+  {
+    "path": "record_testsigning_recovery.py",
+    "included": true,
+    "original_sha256": "a4a4d13b2a09922884aebb2649a9cf91c0a0ee15e2aca6daf185d32adf5c3387",
+    "published_sha256": "a4a4d13b2a09922884aebb2649a9cf91c0a0ee15e2aca6daf185d32adf5c3387"
+  },
+  {
+    "path": "record_testsigning_result.py",
+    "included": true,
+    "original_sha256": "bdb5c72f22bb5227cc6ab8a0e979daf5994ce91034d1f7c5adba05f080e5f601",
+    "published_sha256": "bdb5c72f22bb5227cc6ab8a0e979daf5994ce91034d1f7c5adba05f080e5f601"
+  },
+  {
+    "path": "record_testsigning_trial.py",
+    "included": true,
+    "original_sha256": "dff25ebedfa6a49f4683ed4c279c793156013de1d483c54eea0e3665eefb8100",
+    "published_sha256": "dff25ebedfa6a49f4683ed4c279c793156013de1d483c54eea0e3665eefb8100"
+  },
+  {
+    "path": "record_winlogon_boot_result.py",
+    "included": true,
+    "original_sha256": "8ed76f8331fd54a82fd7f71e78a89377cef4d37316eaf0e2eaf63a171c564712",
+    "published_sha256": "8ed76f8331fd54a82fd7f71e78a89377cef4d37316eaf0e2eaf63a171c564712"
+  },
+  {
+    "path": "record_winlogon_integration.py",
+    "included": true,
+    "original_sha256": "126f864a6c2a1a732c7b002a64f489f959ee3455b9b6cb2988ee34a1677dd2f8",
+    "published_sha256": "126f864a6c2a1a732c7b002a64f489f959ee3455b9b6cb2988ee34a1677dd2f8"
+  },
+  {
+    "path": "research_no_testmode_sources.py",
+    "included": true,
+    "original_sha256": "f4320e165a012ffc5fdc7f048b1146827df06d86d8d0b03b1e92a14f8e14d640",
+    "published_sha256": "f4320e165a012ffc5fdc7f048b1146827df06d86d8d0b03b1e92a14f8e14d640"
+  },
+  {
+    "path": "resolve_oobe_stacks.py",
+    "included": true,
+    "original_sha256": "310734052d47890e39444a25c59b72728e0d665b46fea958ab3f72633a51b0d2",
+    "published_sha256": "310734052d47890e39444a25c59b72728e0d665b46fea958ab3f72633a51b0d2"
+  },
+  {
+    "path": "restore_preserved_vm.py",
+    "included": true,
+    "original_sha256": "523f0e712a53f213d39d04731a37756de9a7764672a3af481c25c3295dd9490c",
+    "published_sha256": "523f0e712a53f213d39d04731a37756de9a7764672a3af481c25c3295dd9490c"
+  },
+  {
+    "path": "run_winpe_maintenance.py",
+    "included": true,
+    "original_sha256": "6b2d8862e64adadcf13ba1b45df51fe4d4a6ea3081b16ce02371452abbcd6654",
+    "published_sha256": "6b2d8862e64adadcf13ba1b45df51fe4d4a6ea3081b16ce02371452abbcd6654"
+  },
+  {
+    "path": "set_installed_testsigning.py",
+    "included": true,
+    "original_sha256": "6f3e0f01a5adb2544c7740b341c81cedee74299854c94845319cc420734e0f82",
+    "published_sha256": "6f3e0f01a5adb2544c7740b341c81cedee74299854c94845319cc420734e0f82"
+  },
+  {
+    "path": "test_winlogon_timeout.py",
+    "included": true,
+    "original_sha256": "9c5b4dc8e2960c760057765acf68d9d1c816aee894b9fb089890311e94be4620",
+    "published_sha256": "9c5b4dc8e2960c760057765acf68d9d1c816aee894b9fb089890311e94be4620"
+  },
+  {
+    "path": "validate_odboot.py",
+    "included": true,
+    "original_sha256": "572928789fdfe78279c00c7343e8e1879f34ae0f8ee6fd730a2c2c320c9bfc88",
+    "published_sha256": "572928789fdfe78279c00c7343e8e1879f34ae0f8ee6fd730a2c2c320c9bfc88"
+  },
+  {
+    "path": "validate_patches.py",
+    "included": true,
+    "original_sha256": "1768aa583b8acfe3462165de65bea2c9c9d5bf008de3bd56fd3290fb4306194a",
+    "published_sha256": "1768aa583b8acfe3462165de65bea2c9c9d5bf008de3bd56fd3290fb4306194a"
+  },
+  {
+    "path": "validate_signed_winlogon.py",
+    "included": true,
+    "original_sha256": "109851dd7a8143f654e9f9a534decd85decac0dc38db0ae68bdd8b0caa977dc3",
+    "published_sha256": "109851dd7a8143f654e9f9a534decd85decac0dc38db0ae68bdd8b0caa977dc3"
+  },
+  {
+    "path": "verify_boot_wim.sh",
+    "included": true,
+    "original_sha256": "1be4c9db4ce50fa449c1d2aa3be322fd7e9b230011e9af1ae6c3069d918e1004",
+    "published_sha256": "1be4c9db4ce50fa449c1d2aa3be322fd7e9b230011e9af1ae6c3069d918e1004"
+  },
+  {
+    "path": "verify_hives.py",
+    "included": true,
+    "original_sha256": "4d8e961f84ac7b172c03950018bf564750b3b7445c9bf92842cf74ac94ac98e6",
+    "published_sha256": "4d8e961f84ac7b172c03950018bf564750b3b7445c9bf92842cf74ac94ac98e6"
+  },
+  {
+    "path": "verify_install_wim.sh",
+    "included": true,
+    "original_sha256": "928aa9fc6c6326a718315db0e9b36dae9d508ac31df9e79c03279dee9c3de14f",
+    "published_sha256": "928aa9fc6c6326a718315db0e9b36dae9d508ac31df9e79c03279dee9c3de14f"
+  },
+  {
+    "path": "verify_installed_winlogon.py",
+    "included": true,
+    "original_sha256": "3cbb73c2d8002c127390ed373c2608798f5693ae59250bf2a5362919baae13f1",
+    "published_sha256": "3cbb73c2d8002c127390ed373c2608798f5693ae59250bf2a5362919baae13f1"
+  },
+  {
+    "path": "verify_loaded_winlogon_timeout.py",
+    "included": true,
+    "original_sha256": "d81dd9a1585fd553fec3def5c9ec09028b25b6c5e656eaa5652b7e8dcb6a3562",
+    "published_sha256": "d81dd9a1585fd553fec3def5c9ec09028b25b6c5e656eaa5652b7e8dcb6a3562"
+  },
+  {
+    "path": "verify_winlogon_candidate.py",
+    "included": true,
+    "original_sha256": "64be5525e6eb5b05ac01f3d511d1ead33a697197c6eb55c8a4e2635596440a59",
+    "published_sha256": "64be5525e6eb5b05ac01f3d511d1ead33a697197c6eb55c8a4e2635596440a59"
+  },
+  {
+    "path": "watch_logonui.py",
+    "included": true,
+    "original_sha256": "a2971cbc5f1037043800baf5f5388470504b1517bbef60efc75b41927afd6895",
+    "published_sha256": "a2971cbc5f1037043800baf5f5388470504b1517bbef60efc75b41927afd6895"
+  },
+  {
+    "path": "winpe_winlogon_repair.c",
+    "included": true,
+    "original_sha256": "5f0c82b5aed807882d328d4a3d6736e3f2c77e5609d2c55af1d05778eb8ebf1c",
+    "published_sha256": "5f0c82b5aed807882d328d4a3d6736e3f2c77e5609d2c55af1d05778eb8ebf1c"
+  }
+]

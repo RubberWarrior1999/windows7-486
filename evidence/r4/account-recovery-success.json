@@ -1,0 +1,39 @@
+{
+  "utc": "2026-11-30T17:24:46.812703+00:00",
+  "status": "account_created_and_queried_through_native_windows_api",
+  "current_cpu": "AMD Am5x86 160 MHz interpreter, selected by user before this boot",
+  "prior_failed_probe_cpu": "Intel DX4 100 MHz interpreter",
+  "same_cpu_ab_comparison": false,
+  "service_log_sha256": "6a2cea36106c83d56001062435ca947e0eda531b3f8dded75c814c3fd2b860e7",
+  "sam_hive_sha256": "465b3e73ef6e21d18739ad36bea441200293ef4e8d4b279b29a6d604cb6285ab",
+  "sam_names_and_rids_only": {
+    "Administrator": 500,
+    "Guest": 501,
+    "<LOCAL-USER>": 1000
+  },
+  "status_codes": {
+    "local_system": 1,
+    "system_setup_in_progress": 0,
+    "epmapper_listening": 0,
+    "samss_listening": 0,
+    "get_user": 2221,
+    "add_user": 0,
+    "parameter_error": 0,
+    "add_users_group": 0,
+    "add_administrators_group": 0,
+    "final_get_user": 0,
+    "disable_service": 0,
+    "delete_service": 0
+  },
+  "blank_password_requested_by_user": true,
+  "existing_passwords_not_reset": true,
+  "credentials_or_sam_password_fields_read": false,
+  "direct_sam_writes": false,
+  "repair": "two stock NPFS named-pipe aliases restored, then native NetUserAdd",
+  "service_disabled_and_removed": true,
+  "service_did_not_request_reboot": true,
+  "iso_contains_hardcoded_account_or_helper": false,
+  "generic_clean_checkpoint_test_not_yet_run": true,
+  "desktop_manual_validation_pending": true,
+  "full_clean_install_validated": false
+}

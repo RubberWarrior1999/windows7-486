@@ -1,0 +1,1744 @@
+{
+  "generated_utc": "2026-11-30T20:27:02.779581+00:00",
+  "source_sha256": "c2c9fd1f61302997117b1cd0835e8234405bb80084065ed05363b77868397304",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/msdsm.pdb/F3347A9E42DF4A5FBD8B71A13A2E0C9A1/msdsm.pdb",
+  "pdb_guid": "f3347a9e-42df-4a5f-bd8b-71a13a2e0c9a",
+  "pdb_age": 1,
+  "pdb_sha256": "cd00aae8a34d10b780dbf93a229a0a478e4157b1dd2f7e9b5d0db6cd56602f97",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "f3347a9e-42df-4a5f-bd8b-71a13a2e0c9a",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "RtlStringCopyWorkerW": {
+      "rva": 53460,
+      "size": 83,
+      "tag": 5
+    },
+    "RtlStringValidateDestAndLengthW": {
+      "rva": 53376,
+      "size": 79,
+      "tag": 5
+    },
+    "RtlStringValidateDestW": {
+      "rva": 53346,
+      "size": 25,
+      "tag": 5
+    },
+    "_imp__DsmNotification": {
+      "rva": 90156,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 90312,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpShouldRetryPassThroughRequest": {
+      "rva": 28638,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__strncmp": {
+      "rva": 90192,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpCopyLoadBalancePolicies": {
+      "rva": 64382,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 94656,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 86736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlWriteRegistryValue": {
+      "rva": 90276,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmQueryData": {
+      "rva": 78928,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmSetCompletion": {
+      "rva": 10282,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDx": {
+      "rva": 73716,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 94552,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 85704,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 106582,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmSendTUR": {
+      "rva": 85828,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 90256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDS": {
+      "rva": 49988,
+      "size": 0,
+      "tag": 10
+    },
+    "DoAssert": {
+      "rva": 94216,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_wppCtlGuid": {
+      "rva": 90412,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRegCopyTree": {
+      "rva": 65106,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryDeviceLBPolicyFromRegistry": {
+      "rva": 59072,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeStallExecutionProcessor": {
+      "rva": 90116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 90180,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 94608,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDD": {
+      "rva": 20314,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdddd": {
+      "rva": 20314,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpHexStringToUlong": {
+      "rva": 57482,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGetVersion": {
+      "rva": 85876,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetStandardInquiryData": {
+      "rva": 50686,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongSub": {
+      "rva": 13050,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGetContextFromSrb": {
+      "rva": 85840,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdqq": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqd": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqD": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 112424,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpIsDeviceBelongsToController": {
+      "rva": 35926,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 90336,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDSM_WMI_METHODSGUID": {
+      "rva": 94436,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFreeDSMResources": {
+      "rva": 41674,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForVidPidPolicyAdjustment": {
+      "rva": 43228,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForPathArrival": {
+      "rva": 30598,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 90120,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 90204,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpShouldRetryPersistentReserveCommand": {
+      "rva": 28894,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildTargetPortListEntry": {
+      "rva": 21626,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryDevicePerf": {
+      "rva": 77846,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRemoveFailPathDevInfoEntry": {
+      "rva": 34120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 90264,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmSetDeviceInfo": {
+      "rva": 18326,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 90280,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 90260,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmPathVerify": {
+      "rva": 6360,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmSendDeviceIoControlSynchronous": {
+      "rva": 85816,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetStatsGatheringChoice": {
+      "rva": 69500,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 94208,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmRemovePath": {
+      "rva": 8240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 90320,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpApplyDeviceNameCorrection": {
+      "rva": 104458,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDq": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDD": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdd": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "MmGetSystemRoutineAddress": {
+      "rva": 85792,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 112354,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetTargetPortGroupsAsync": {
+      "rva": 54878,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetSubKeyByIndex": {
+      "rva": 101912,
+      "size": 0,
+      "tag": 10
+    },
+    "DontLoad": {
+      "rva": 94616,
+      "size": 0,
+      "tag": 10
+    },
+    "gMPIOControlObjectRefd": {
+      "rva": 94618,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindFOGroup": {
+      "rva": 23582,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 94212,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCopyNW": {
+      "rva": 18194,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteKey": {
+      "rva": 90292,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 90352,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SD": {
+      "rva": 20046,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 90348,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpShouldRetryTPGRequest": {
+      "rva": 37228,
+      "size": 0,
+      "tag": 10
+    },
+    "PsGetVersion": {
+      "rva": 86026,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 4656,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 94592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 90248,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmSrbDeviceControl": {
+      "rva": 9982,
+      "size": 0,
+      "tag": 10
+    },
+    "DSM_QueryLBPolicyGUID": {
+      "rva": 94340,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdDD": {
+      "rva": 20314,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 90324,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqD": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqq": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpAddDeviceEntry": {
+      "rva": 22182,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpReservationCommand": {
+      "rva": 27694,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dc": {
+      "rva": 49936,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpPersistentReserveCompletion": {
+      "rva": 34272,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SS": {
+      "rva": 49402,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qS": {
+      "rva": 50116,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qs": {
+      "rva": 50232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 90340,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCatW": {
+      "rva": 58840,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDSD": {
+      "rva": 73588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 90344,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpPhase2ProcessPathFailingALUA": {
+      "rva": 43892,
+      "size": 0,
+      "tag": 10
+    },
+    "DSM_QuerySupportedLBPoliciesV2GUID": {
+      "rva": 94404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmGetVersion": {
+      "rva": 90140,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 90216,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindDevice": {
+      "rva": 20646,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 94604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 90204,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpPhase1ProcessPathFailingALUA": {
+      "rva": 46986,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmNotification": {
+      "rva": 85900,
+      "size": 0,
+      "tag": 10
+    },
+    "MPIO_NULL_THUNK_DATA": {
+      "rva": 90160,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRestorePreviousDeviceState": {
+      "rva": 77352,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetVidPidLBPolicyInRegistry": {
+      "rva": 62078,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForPathArrivalALUA": {
+      "rva": 31474,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedPushEntrySList": {
+      "rva": 90188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 94612,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeStrings": {
+      "rva": 90308,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpPersistentReserveIn": {
+      "rva": 40082,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 90212,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpMpioPassThroughPathCommand": {
+      "rva": 27842,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpClearPerfCounters": {
+      "rva": 78250,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 4604,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDSM_DEVICE_PERFGUID": {
+      "rva": 94420,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Sddd": {
+      "rva": 49808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDD": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddD": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 110598,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForDsmPolicyAdjustment": {
+      "rva": 42898,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetTargetPortGroups": {
+      "rva": 63826,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 90224,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 90288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmSendTUR": {
+      "rva": 90132,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDSD": {
+      "rva": 73454,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_MPIO": {
+      "rva": 112444,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpOpenLoadBalanceSettingsKey": {
+      "rva": 100028,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildTargetPortGroupEntry": {
+      "rva": 35068,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmLBGetPath": {
+      "rva": 8698,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmInterpretError": {
+      "rva": 10642,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetSerialNumber": {
+      "rva": 51460,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpCheckScsiCompliance": {
+      "rva": 51104,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetStatsGatheringChoice": {
+      "rva": 69816,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dq": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sq": {
+      "rva": 20464,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 4216,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryDsmDefaultPolicy": {
+      "rva": 78506,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBinaryToAscii": {
+      "rva": 51212,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmBroadcastRequest": {
+      "rva": 9854,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 99136,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmExecuteMethod": {
+      "rva": 84854,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpClearLoadBalancePolicy": {
+      "rva": 75258,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDsmGuidList": {
+      "rva": 94288,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRegisterPersistentReservationKeys": {
+      "rva": 99362,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpAllocateAlignedPool": {
+      "rva": 57688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 90196,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbCatW": {
+      "rva": 58906,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpWmiInitialize": {
+      "rva": 85438,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetAsciiForBinary": {
+      "rva": 54112,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetDeviceList": {
+      "rva": 70018,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildFailPathDevInfoEntry": {
+      "rva": 33894,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 13004,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 112253,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildDeviceName": {
+      "rva": 103568,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qSx": {
+      "rva": 73896,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRegDeleteTree": {
+      "rva": 66848,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindStandbyPathToActivate": {
+      "rva": 29784,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetMaxPRRetryTime": {
+      "rva": 67696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmSendDeviceIoControlSynchronous": {
+      "rva": 90136,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmUnload": {
+      "rva": 12840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryKey": {
+      "rva": 90300,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetNewDefaultLBPolicy": {
+      "rva": 37500,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 90272,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 98532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitAnsiString": {
+      "rva": 90236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 90364,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGuidList": {
+      "rva": 94456,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 94600,
+      "size": 0,
+      "tag": 10
+    },
+    "DSM_LBOperationsGUID": {
+      "rva": 94324,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFreeControllerEntry": {
+      "rva": 23280,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 90356,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 94556,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFreePool": {
+      "rva": 50562,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGetScsiAddress": {
+      "rva": 85864,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbCopyNW": {
+      "rva": 58756,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindFailPathDevInfoEntry": {
+      "rva": 33730,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 99260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 90112,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmInquire": {
+      "rva": 13200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 90200,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQuerySupportedLBPolicies": {
+      "rva": 74888,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindDevInfoFromGroupAndFOGroup": {
+      "rva": 23418,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryLoadBalancePolicy": {
+      "rva": 74082,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateKey": {
+      "rva": 90268,
+      "size": 0,
+      "tag": 10
+    },
+    "gDsmInitData": {
+      "rva": 94720,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 90244,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCopyA": {
+      "rva": 13096,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 90184,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetDriverVersion": {
+      "rva": 68184,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SDD": {
+      "rva": 49280,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildHardwareId": {
+      "rva": 52688,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmCompareDevices": {
+      "rva": 4808,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmRemoveDevice": {
+      "rva": 7956,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpIsDeviceRemoved": {
+      "rva": 27500,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 4266,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 90172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAnsiStringToUnicodeString": {
+      "rva": 90232,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 112404,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForPathFailing": {
+      "rva": 33602,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbPrintfW": {
+      "rva": 58976,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpDeviceSupported": {
+      "rva": 72844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsicmp": {
+      "rva": 90304,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 94920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmGetAssociatedDevice": {
+      "rva": 90152,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 85780,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDSM_DEFAULT_LOAD_BALANCE_POLICYGUID": {
+      "rva": 94272,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindStandbyPathInAlternateTpgALUA": {
+      "rva": 30322,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindTargetPortListEntry": {
+      "rva": 21450,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLoadBalancePolicy": {
+      "rva": 79552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 90208,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmSendRequest": {
+      "rva": 85888,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpOpenDsmServicesParametersKey": {
+      "rva": 101368,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxdd": {
+      "rva": 74018,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindControllerEntry": {
+      "rva": 22454,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 90360,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRemoveGroupEntry": {
+      "rva": 24710,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRemoveDeviceFailGroup": {
+      "rva": 24420,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetNewPath": {
+      "rva": 37062,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpAllocatePool": {
+      "rva": 50418,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchLengthW": {
+      "rva": 81678,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 90252,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 112310,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGlobalQueryData": {
+      "rva": 83874,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDSM_TARGETS_DEFAULT_LOAD_BALANCE_POLICYGUID": {
+      "rva": 94256,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRequestComplete": {
+      "rva": 27996,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetDeviceALUAState": {
+      "rva": 64788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 90284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 90332,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibRtlIsNtDdiVersionAvailable": {
+      "rva": 85912,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindSupportedDevice": {
+      "rva": 70498,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForPathRemovalALUA": {
+      "rva": 32842,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmCategorizeRequest": {
+      "rva": 9630,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpOpenTargetsLoadBalanceSettingKey": {
+      "rva": 100666,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetActivePathToBeUsed": {
+      "rva": 29524,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGlobalSetData": {
+      "rva": 84120,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildFOGroup": {
+      "rva": 23780,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryTargetLBPolicyFromRegistry": {
+      "rva": 60180,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpAllowStandbyPathsToRest": {
+      "rva": 29108,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmDriverUnload": {
+      "rva": 4734,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpUpdateDesiredStateAndWeight": {
+      "rva": 77516,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDs": {
+      "rva": 20162,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 85725,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmIsPathActive": {
+      "rva": 5474,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_x": {
+      "rva": 50372,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ql": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 94596,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDq": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdq": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "DSM_QuerySupportedLBPoliciesGUID": {
+      "rva": 94356,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpPersistLBSettings": {
+      "rva": 70854,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedPopEntrySList": {
+      "rva": 90328,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryDsmLBPolicyFromRegistry": {
+      "rva": 61064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmSendRequest": {
+      "rva": 90144,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqD": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 49194,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 90316,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindTargetPortGroup": {
+      "rva": 21826,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpUpdateTargetPortGroupDevicesStates": {
+      "rva": 25212,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 90220,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetPathForIoRetryALUA": {
+      "rva": 45338,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 85768,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpParseDeviceID": {
+      "rva": 57928,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpDsmWmiInitialize": {
+      "rva": 85172,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForPathRemoval": {
+      "rva": 32282,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetPathIdFromPassThroughPath": {
+      "rva": 27148,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetDsmLBPolicyInRegistry": {
+      "rva": 61634,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetVersion": {
+      "rva": 90368,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetDeviceIdList": {
+      "rva": 54254,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpUpdateTargetPortGroupEntry": {
+      "rva": 34422,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildGroupEntry": {
+      "rva": 21022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateValueKey": {
+      "rva": 90296,
+      "size": 0,
+      "tag": 10
+    },
+    "DSM_QueryLBPolicyV2GUID": {
+      "rva": 94388,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmInvalidatePath": {
+      "rva": 6894,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryTargetsDefaultPolicy": {
+      "rva": 82256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 90228,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitUnicodeString": {
+      "rva": 85804,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 90240,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindTargetPort": {
+      "rva": 22004,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmGetContextFromSrb": {
+      "rva": 90148,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpDisableImplicitStateTransition": {
+      "rva": 51946,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGetAssociatedDevice": {
+      "rva": 85852,
+      "size": 0,
+      "tag": 10
+    },
+    "gServer2008AndAbove": {
+      "rva": 94617,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpUpdateFOGroup": {
+      "rva": 24124,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetDSMPathKeyName": {
+      "rva": 63512,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmRemovePending": {
+      "rva": 7770,
+      "size": 0,
+      "tag": 10
+    },
+    "gMPIOControlObject": {
+      "rva": 94620,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 20968,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpReportTargetPortGroupsAsync": {
+      "rva": 53548,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpParseTargetPortGroupsInformation": {
+      "rva": 42164,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetPath": {
+      "rva": 25506,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetVersion": {
+      "rva": 90176,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetLBForPathFailingALUA": {
+      "rva": 47714,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qSD": {
+      "rva": 73774,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qSd": {
+      "rva": 73774,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SSD": {
+      "rva": 49602,
+      "size": 0,
+      "tag": 10
+    },
+    "gDsmDriverObject": {
+      "rva": 94624,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmMoveDevice": {
+      "rva": 7472,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpPersistentReserveOut": {
+      "rva": 37738,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryCacheInformationFromRegistry": {
+      "rva": 67958,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSaveDeviceState": {
+      "rva": 77188,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpAdjustDeviceStatesALUA": {
+      "rva": 55430,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpRemoveDeviceEntry": {
+      "rva": 36364,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpValidateSetLBPolicyInput": {
+      "rva": 76068,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildControllerEntry": {
+      "rva": 22810,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetValuePartialInfo": {
+      "rva": 102364,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindStandbyPathToActivateALUA": {
+      "rva": 29994,
+      "size": 0,
+      "tag": 10
+    },
+    "DSM_QueryDsmUniqueIdGUID": {
+      "rva": 94372,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqq": {
+      "rva": 20256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sqq": {
+      "rva": 20552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DsmGetScsiAddress": {
+      "rva": 90128,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpSetDeviceALUAState": {
+      "rva": 72528,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQueryLBPolicyForDevice": {
+      "rva": 105206,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpFindTargetPortGroupEntry": {
+      "rva": 21256,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCopyW": {
+      "rva": 79494,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 90372,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmGetControllerInfo": {
+      "rva": 5048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 90168,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpReportTargetPortGroups": {
+      "rva": 62690,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpQuerySupportedDevicesList": {
+      "rva": 81780,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpBuildDeviceNameLegacy": {
+      "rva": 102654,
+      "size": 0,
+      "tag": 10
+    },
+    "DsmpGetAnyActivePath": {
+      "rva": 29324,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 90164,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 49234,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 49234,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qx": {
+      "rva": 50320,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 19936,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_s": {
+      "rva": 20382,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 49234,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 90124,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 98310,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 112464,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDSM_SUPPORTED_DEVICES_LISTGUID": {
+      "rva": 94240,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

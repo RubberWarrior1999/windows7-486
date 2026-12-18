@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "components": 9,
+  "exact_roundtrip": true,
+  "wrong_source_rejected_before_output": true,
+  "existing_directory_rejected": true,
+  "delta_sha256": "e0e88cd13538f34b34b572b3de0d1bd800b10a5e4c4d47d4d8124bfe2d9ac7db"
+}

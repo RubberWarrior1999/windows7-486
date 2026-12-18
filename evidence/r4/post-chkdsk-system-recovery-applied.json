@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T15:21:53.825586+00:00",
+  "guest_path": "/Windows/System32/config/SYSTEM",
+  "sha256": "0a489eadb3b335bd06d0ac3656ff2858acf8db201eee5d1dc1e4d9e32e81c0b2",
+  "bytes": 8310784,
+  "logs_preserved": [
+    {
+      "old": "SYSTEM.LOG1",
+      "preserved": "SYSTEM.LOG1.before-post-chkdsk-restore",
+      "sha256": "3bf19c58af85d577ee9493894dbf24bb408cd295e533f8081723ff8ff5656b8d",
+      "bytes": 262144
+    },
+    {
+      "old": "SYSTEM.LOG2",
+      "preserved": "SYSTEM.LOG2.before-post-chkdsk-restore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "cleanly_unmounted": true,
+  "independent_read_only_readback_verified": true,
+  "host_registry_modified": false,
+  "r3_written": false,
+  "kernel_or_bcd_written": false,
+  "completion_3_not_written": true
+}

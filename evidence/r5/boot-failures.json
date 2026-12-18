@@ -1,0 +1,33 @@
+{
+  "failures": [
+    {
+      "candidate": "r5 RC1",
+      "stage": "GRUB4DOS default installed-OS entry",
+      "message": "Error 15: File not found",
+      "trigger": "No installed OS disk is attached to the isolated probe",
+      "fix": "Automatic entry ignores an absent installed BOOTMGR then selects the installer"
+    },
+    {
+      "candidate": "r5 RC2",
+      "stage": "BOOTMGR first-stage image validation; no Winload/kernel PE observed",
+      "message": "The file is possibly corrupt. The file header checksum does not match the computed checksum.",
+      "raw_file_checksums_matched_ImageHlp": true,
+      "diagnosis": "Cleared certificate directory retained unmapped certificate tail in bootmgr/winload and certificate gap in native HAL",
+      "fix": "Strip certificate tail and normalize raw gaps, then rebuild and check actual boot"
+    },
+    {
+      "candidate": "r5 RC3",
+      "stage": "Windows Boot Manager after checksum passed",
+      "status": "0xC0000098",
+      "native_kernel_not_yet_observed": true,
+      "BCD_path_and_physical_ISO_placement_under_investigation": true
+    }
+  ],
+  "resolved_C0000098_diagnosis": {
+    "function": "BmFwVerifySelfIntegrity",
+    "reject_rva": "0x42a2",
+    "reason": "Modified BOOTMGR has no original certificate; self-check ran when bootmgr BCD NoIntegrityChecks was false",
+    "evidence": "Default-path control also failed; same WIM with boot-library load policy advanced to native kernel and user mode",
+    "ISO_size_and_private_BCD_path_were_not_the_demonstrated_cause": true
+  }
+}

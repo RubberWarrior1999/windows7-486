@@ -1,0 +1,2179 @@
+{
+  "generated_utc": "2026-11-30T20:26:55.934515+00:00",
+  "source_sha256": "c83511685ee1ce85a5adf9b5be96c375a521601f66024bdc3ee044c0b6e85d69",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/dmvsc.pdb/93757EBD533A4C72BFF28A29BF21111F1/dmvsc.pdb",
+  "pdb_guid": "93757ebd-533a-4c72-bff2-8a29bf21111f",
+  "pdb_age": 1,
+  "pdb_sha256": "76f9f493d937f6a05a5b1eb8e39e0eea92cadf5cb13c756afb7bc4b1710c25d3",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "93757ebd-533a-4c72-bff2-8a29bf21111f",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "DmcEvtWorkerDestroy": {
+      "rva": 26948,
+      "size": 74,
+      "tag": 5
+    },
+    "DmcEvtCommSend": {
+      "rva": 5006,
+      "size": 187,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 33100,
+      "size": 70,
+      "tag": 5
+    },
+    "DmcNegotiateProtocol": {
+      "rva": 61342,
+      "size": 632,
+      "tag": 5
+    },
+    "DmcEvtChannelClosed": {
+      "rva": 46806,
+      "size": 83,
+      "tag": 5
+    },
+    "DmcProcessHotAddRequest": {
+      "rva": 27332,
+      "size": 680,
+      "tag": 5
+    },
+    "DmcChannelIsr": {
+      "rva": 4654,
+      "size": 32,
+      "tag": 5
+    },
+    "DmcIsBootFinished": {
+      "rva": 27092,
+      "size": 168,
+      "tag": 5
+    },
+    "DmcProcessBalloonRequest": {
+      "rva": 28152,
+      "size": 422,
+      "tag": 5
+    },
+    "PkUpdateMaskingHistogram": {
+      "rva": 10119,
+      "size": 90,
+      "tag": 5
+    },
+    "DmcChannelDestroy": {
+      "rva": 46894,
+      "size": 68,
+      "tag": 5
+    },
+    "DmcEvtWorkerFailed": {
+      "rva": 46520,
+      "size": 190,
+      "tag": 5
+    },
+    "DmcEvtWorkerCleanup": {
+      "rva": 26892,
+      "size": 51,
+      "tag": 5
+    },
+    "DmcSendMessage": {
+      "rva": 27266,
+      "size": 60,
+      "tag": 5
+    },
+    "DmcInitializeResponseHeader": {
+      "rva": 26772,
+      "size": 30,
+      "tag": 5
+    },
+    "DmcEvtDriverCleanup": {
+      "rva": 46112,
+      "size": 30,
+      "tag": 5
+    },
+    "DmcEvtTimer": {
+      "rva": 27028,
+      "size": 59,
+      "tag": 5
+    },
+    "DmcEvtChannelOpened": {
+      "rva": 46716,
+      "size": 84,
+      "tag": 5
+    },
+    "DmcEvtDeviceSelfManagedIoInit": {
+      "rva": 46148,
+      "size": 208,
+      "tag": 5
+    },
+    "DmcWaitForIo": {
+      "rva": 26858,
+      "size": 28,
+      "tag": 5
+    },
+    "IncomingNPagedLookasideAllocate": {
+      "rva": 18556,
+      "size": 23,
+      "tag": 5
+    },
+    "DmcSendStatus": {
+      "rva": 28970,
+      "size": 216,
+      "tag": 5
+    },
+    "DmcEvtDeviceWorkerDestroy": {
+      "rva": 46968,
+      "size": 39,
+      "tag": 5
+    },
+    "DmcInitializeHeader": {
+      "rva": 26734,
+      "size": 32,
+      "tag": 5
+    },
+    "DmcEventLoop": {
+      "rva": 28730,
+      "size": 235,
+      "tag": 5
+    },
+    "DmcProcessRead": {
+      "rva": 28580,
+      "size": 145,
+      "tag": 5
+    },
+    "DmcChannelCreate": {
+      "rva": 47012,
+      "size": 360,
+      "tag": 5
+    },
+    "DmcEvtDeviceSelfManagedIoFlush": {
+      "rva": 46362,
+      "size": 153,
+      "tag": 5
+    },
+    "DmcEvtTimerWorkItem": {
+      "rva": 29192,
+      "size": 120,
+      "tag": 5
+    },
+    "DmcEvtDeviceAdd": {
+      "rva": 47378,
+      "size": 662,
+      "tag": 5
+    },
+    "DmcProcessUnballoonRequest": {
+      "rva": 28018,
+      "size": 128,
+      "tag": 5
+    },
+    "DmcThread": {
+      "rva": 29318,
+      "size": 263,
+      "tag": 5
+    },
+    "DmcReadMessageSynchronously": {
+      "rva": 61152,
+      "size": 185,
+      "tag": 5
+    },
+    "DmcEvtCommReceive": {
+      "rva": 4692,
+      "size": 308,
+      "tag": 5
+    },
+    "DmcWorkerStart": {
+      "rva": 62952,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendPacketSimple": {
+      "rva": 5704,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 36960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterPlugPlayNotification": {
+      "rva": 37052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshr": {
+      "rva": 36952,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelCloseComplete": {
+      "rva": 48267,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfDriverGlobals": {
+      "rva": 43416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseFastMutex": {
+      "rva": 36888,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelCloseComplete": {
+      "rva": 53813,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 43968,
+      "size": 0,
+      "tag": 10
+    },
+    "IcShutdownDeviceName": {
+      "rva": 38712,
+      "size": 0,
+      "tag": 10
+    },
+    "PicDeviceName": {
+      "rva": 37456,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 33348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 37056,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerWaitForActionCompletion": {
+      "rva": 23038,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCollectStatistics": {
+      "rva": 32465,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerCreated": {
+      "rva": 50908,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 41008,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 5198,
+      "size": 0,
+      "tag": 10
+    },
+    "PkRegisterMonitorTriggerAddress": {
+      "rva": 32334,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingAllocateBuffers": {
+      "rva": 19564,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 32569,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCleanup": {
+      "rva": 32246,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSendControlPacket": {
+      "rva": 16416,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingRelease": {
+      "rva": 18649,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientWaitForActionCompletion": {
+      "rva": 24203,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionBind": {
+      "rva": 36904,
+      "size": 0,
+      "tag": 10
+    },
+    "VideoMonitorName": {
+      "rva": 38908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateErrorLogEntry": {
+      "rva": 36916,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 41840,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledClosed": {
+      "rva": 51104,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 32500,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCancellingSentPacketTrusted": {
+      "rva": 18062,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpAcquireRundown": {
+      "rva": 13744,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledOpen": {
+      "rva": 54076,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientChannelCloseComplete": {
+      "rva": 56553,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 65788,
+      "size": 0,
+      "tag": 10
+    },
+    "IcKvpExchangeDeviceName": {
+      "rva": 38624,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcDetectMemoryCapabilities": {
+      "rva": 63274,
+      "size": 0,
+      "tag": 10
+    },
+    "RtcDeviceName": {
+      "rva": 37712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 37128,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 33170,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpResetRundown": {
+      "rva": 13728,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusSendInterfaceQuery": {
+      "rva": 59039,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 36872,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjMarkCancelable": {
+      "rva": 24811,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 36924,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetWdfObject": {
+      "rva": 12970,
+      "size": 0,
+      "tag": 10
+    },
+    "SerialControllerDeviceName": {
+      "rva": 38320,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_WDFLDR": {
+      "rva": 65808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__InitSafeBootMode": {
+      "rva": 36920,
+      "size": 0,
+      "tag": 10
+    },
+    "PkFreeDoubleMappedBuffer": {
+      "rva": 32187,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingCleanup": {
+      "rva": 50547,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_DMC_WORKER_CONTEXT_TYPE_INFO": {
+      "rva": 41760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 37184,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 40960,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSaveAction": {
+      "rva": 41592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 36928,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendPacketGpaDirect": {
+      "rva": 8173,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 36964,
+      "size": 0,
+      "tag": 10
+    },
+    "IcTimesyncDeviceName": {
+      "rva": 38776,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCleanup": {
+      "rva": 14979,
+      "size": 0,
+      "tag": 10
+    },
+    "LookupHandle": {
+      "rva": 26436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 36956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSpinLock": {
+      "rva": 36996,
+      "size": 0,
+      "tag": 10
+    },
+    "MmGetSystemRoutineAddress": {
+      "rva": 5286,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 36880,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetVMBusInterface": {
+      "rva": 13016,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcWorkerCreate": {
+      "rva": 61980,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingValidatePacket": {
+      "rva": 21951,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerEnabledOffered": {
+      "rva": 51000,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcUnballoonPageRanges": {
+      "rva": 29930,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStartIo": {
+      "rva": 49993,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 37180,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 40964,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRemoveFromWaitingList": {
+      "rva": 24964,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPkSendBasedOnTransferMode": {
+      "rva": 16272,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateOpenFunc": {
+      "rva": 55410,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 32956,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingFreeCompletionContext": {
+      "rva": 22334,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceNotification": {
+      "rva": 59619,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleFreePool": {
+      "rva": 14951,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LD": {
+      "rva": 26620,
+      "size": 0,
+      "tag": 10
+    },
+    "PollingTimer": {
+      "rva": 14188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 26620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 37140,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 12919,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 12919,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 33246,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 37136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedIncrement": {
+      "rva": 36948,
+      "size": 0,
+      "tag": 10
+    },
+    "PsGetVersion": {
+      "rva": 32488,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateEnabledClosed": {
+      "rva": 56038,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientIsr": {
+      "rva": 24026,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 31978,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 33332,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 33332,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 4576,
+      "size": 0,
+      "tag": 10
+    },
+    "IcVssDeviceName": {
+      "rva": 38860,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 41824,
+      "size": 0,
+      "tag": 10
+    },
+    "SynthMouseDeviceName": {
+      "rva": 38120,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 33488,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpWaitForRundown": {
+      "rva": 13885,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 36936,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 31990,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcWorkerStop": {
+      "rva": 61060,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerEnabledDisabling": {
+      "rva": 51457,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEventObjectType": {
+      "rva": 37068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 37172,
+      "size": 0,
+      "tag": 10
+    },
+    "WDFLDR_NULL_THUNK_DATA": {
+      "rva": 36908,
+      "size": 0,
+      "tag": 10
+    },
+    "InitSafeBootMode": {
+      "rva": 36920,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q_guid_": {
+      "rva": 22988,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendCompletion": {
+      "rva": 10214,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 37132,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 33340,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 37188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 37152,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCancelAfterFailure": {
+      "rva": 16159,
+      "size": 0,
+      "tag": 10
+    },
+    "PkReceivePacket": {
+      "rva": 11386,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 37012,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 41836,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSendCancelPacketUntrusted": {
+      "rva": 18237,
+      "size": 0,
+      "tag": 10
+    },
+    "IcHeartbeatDeviceName": {
+      "rva": 38564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 36924,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelCreate": {
+      "rva": 49822,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotification": {
+      "rva": 37044,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionBind": {
+      "rva": 32062,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjUnmarkCancelable": {
+      "rva": 24862,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedPushEntrySList": {
+      "rva": 37004,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 64298,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelOfferCompletion": {
+      "rva": 23686,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRetryOpenChannel": {
+      "rva": 25416,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 41844,
+      "size": 0,
+      "tag": 10
+    },
+    "typeWDF_IFR_HEADER": {
+      "rva": 43396,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceInit": {
+      "rva": 60365,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerIsr": {
+      "rva": 24026,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 36984,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusDropInterface": {
+      "rva": 59453,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_KMODE_CLIENT_CONTEXT_TYPE_INFO": {
+      "rva": 41048,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubInitTypes": {
+      "rva": 5643,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjChannelNotOpen": {
+      "rva": 25071,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientWaitForActionWorker": {
+      "rva": 57154,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 18393,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_VMBUS_INTERFACE_STANDARD": {
+      "rva": 37276,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_SERVER_WORK_ITEM_CONTEXT_TYPE_INFO": {
+      "rva": 41700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenEvent": {
+      "rva": 37072,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 65542,
+      "size": 0,
+      "tag": 10
+    },
+    "EnqueuePollingWorker": {
+      "rva": 13979,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledClosing": {
+      "rva": 51502,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 37116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 37168,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcLastTrimTime": {
+      "rva": 43952,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleTableInit": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 37020,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcCheckOsSKU": {
+      "rva": 63176,
+      "size": 0,
+      "tag": 10
+    },
+    "PollingWorker": {
+      "rva": 48399,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpInitializeRundown": {
+      "rva": 13697,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerSendWaitforAction": {
+      "rva": 23334,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientTeardown": {
+      "rva": 55530,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q_guid_d": {
+      "rva": 23970,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientChannelEnable": {
+      "rva": 56652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireFastMutex": {
+      "rva": 36868,
+      "size": 0,
+      "tag": 10
+    },
+    "DmaControllerDeviceName": {
+      "rva": 37960,
+      "size": 0,
+      "tag": 10
+    },
+    "CalibrateTsc": {
+      "rva": 13283,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 12919,
+      "size": 0,
+      "tag": 10
+    },
+    "PollingDpcRoutine": {
+      "rva": 14560,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAddPhysicalMemory": {
+      "rva": 37096,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LdLd": {
+      "rva": 26672,
+      "size": 0,
+      "tag": 10
+    },
+    "VideoS3DeviceName": {
+      "rva": 37784,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfClassExtensionList": {
+      "rva": 43944,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelCleanup": {
+      "rva": 48045,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateHandle": {
+      "rva": 26075,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 45888,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetPacketLibHandle": {
+      "rva": 12993,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateChannel": {
+      "rva": 48550,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshr": {
+      "rva": 31966,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRetrySendControlPacket": {
+      "rva": 25454,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionUnbind": {
+      "rva": 32050,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingRestoringSentCancelled": {
+      "rva": 16813,
+      "size": 0,
+      "tag": 10
+    },
+    "PkGetIncomingRingAvailableBytes": {
+      "rva": 12670,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelEnable": {
+      "rva": 53951,
+      "size": 0,
+      "tag": 10
+    },
+    "PitDeviceName": {
+      "rva": 37840,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpReleaseRundown": {
+      "rva": 13805,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 36992,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientSendWaitforAction": {
+      "rva": 24433,
+      "size": 0,
+      "tag": 10
+    },
+    "IoApicName": {
+      "rva": 37504,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingAcquire": {
+      "rva": 18584,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjectInit": {
+      "rva": 58740,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStateTable": {
+      "rva": 41088,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingStateMachine": {
+      "rva": 22393,
+      "size": 0,
+      "tag": 10
+    },
+    "DiscountOldDpcCycles": {
+      "rva": 13441,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingReleaseLockFromDpc": {
+      "rva": 18025,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerIoTargetQueryRemove": {
+      "rva": 51091,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 65692,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVICE_INTERFACE_ARRIVAL": {
+      "rva": 39148,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleAllocPool": {
+      "rva": 14921,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeHandle": {
+      "rva": 26289,
+      "size": 0,
+      "tag": 10
+    },
+    "SuperIoDeviceName": {
+      "rva": 38248,
+      "size": 0,
+      "tag": 10
+    },
+    "DYNMEM_DEVICE_ID": {
+      "rva": 39048,
+      "size": 0,
+      "tag": 10
+    },
+    "SpeakerDeviceName": {
+      "rva": 38176,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerWaitForActionWorker": {
+      "rva": 54174,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjCompleteCancelled": {
+      "rva": 25045,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingCompletePacket": {
+      "rva": 18700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedCompareExchange": {
+      "rva": 36944,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullshr": {
+      "rva": 32026,
+      "size": 0,
+      "tag": 10
+    },
+    "EnqueuePollingDpc": {
+      "rva": 13247,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 32608,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 45284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 37148,
+      "size": 0,
+      "tag": 10
+    },
+    "I8042DeviceName": {
+      "rva": 37888,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 41832,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerInit": {
+      "rva": 54451,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 36988,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NtQuerySystemInformation": {
+      "rva": 37124,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingParseGpaDirect": {
+      "rva": 19734,
+      "size": 0,
+      "tag": 10
+    },
+    "BiosLoaderName": {
+      "rva": 37296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 37144,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 41012,
+      "size": 0,
+      "tag": 10
+    },
+    "_allrem": {
+      "rva": 32038,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingInsertInWaitingForResourceList": {
+      "rva": 15173,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbpExceededWatchdogLimit": {
+      "rva": 13092,
+      "size": 0,
+      "tag": 10
+    },
+    "FloppyControllerDeviceName": {
+      "rva": 37560,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelSetPointer": {
+      "rva": 13648,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendCancel": {
+      "rva": 9246,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 46020,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWriteErrorLogEntry": {
+      "rva": 36912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 36876,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjOpenChannelCheck": {
+      "rva": 25197,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPollForTimeouts": {
+      "rva": 17732,
+      "size": 0,
+      "tag": 10
+    },
+    "EnqueuePollingTimer": {
+      "rva": 13158,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceTargetQueryRemove": {
+      "rva": 51091,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 36864,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingReceivePacket": {
+      "rva": 21997,
+      "size": 0,
+      "tag": 10
+    },
+    "PciBusName": {
+      "rva": 37344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 36968,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingQueueInit": {
+      "rva": 49855,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSendPacketTransferPage": {
+      "rva": 6703,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetSystemInformation": {
+      "rva": 37112,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshl": {
+      "rva": 32014,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerEnabledClosed": {
+      "rva": 52708,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcTrimWorkingSets": {
+      "rva": 30344,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStateMachineInsertEvent": {
+      "rva": 15565,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingInsertInWaitingForTimeoutList": {
+      "rva": 15289,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 18499,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsThreadType": {
+      "rva": 37088,
+      "size": 0,
+      "tag": 10
+    },
+    "PkSetThresholds": {
+      "rva": 32305,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 4238,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CLIENT_WORK_ITEM_CONTEXT_TYPE_INFO": {
+      "rva": 41720,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 33198,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingQueueInit": {
+      "rva": 50170,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 37156,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 65768,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientInit": {
+      "rva": 57244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreePagesFromMdl": {
+      "rva": 37108,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjExternalDataPacketsSent": {
+      "rva": 25160,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbPacketIdleEnqueue": {
+      "rva": 24769,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcWorkerIoReady": {
+      "rva": 26808,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 5262,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 37160,
+      "size": 0,
+      "tag": 10
+    },
+    "FxDriverEntry": {
+      "rva": 5416,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 33221,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingReleaseResources": {
+      "rva": 15012,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_DmVscTraceGuid": {
+      "rva": 39064,
+      "size": 0,
+      "tag": 10
+    },
+    "IsaBusName": {
+      "rva": 37400,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcGeneratePressureReport": {
+      "rva": 31216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 37092,
+      "size": 0,
+      "tag": 10
+    },
+    "PowerManagementDeviceName": {
+      "rva": 38032,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingProcessPacketList": {
+      "rva": 21450,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientVmbusInterfaceDeparture": {
+      "rva": 57012,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 37024,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjRetryAllocateHandle": {
+      "rva": 25383,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueueDpc": {
+      "rva": 36972,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCalculateGpaRangesSize": {
+      "rva": 7806,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 65749,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionUnbind": {
+      "rva": 36900,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjCompletionPacketArrived": {
+      "rva": 25123,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabledOpenCloseComplete": {
+      "rva": 53723,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPacketCompleteBatch": {
+      "rva": 16951,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateOpenFailedFunc": {
+      "rva": 55802,
+      "size": 0,
+      "tag": 10
+    },
+    "DynMemDeviceName": {
+      "rva": 38960,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPollForResources": {
+      "rva": 17333,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingBuildMdls": {
+      "rva": 20233,
+      "size": 0,
+      "tag": 10
+    },
+    "PkChargeIncomingTransactionQuota": {
+      "rva": 12750,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingPollForWork": {
+      "rva": 22785,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_DMC_DEVICE_WORKER_CONTEXT_TYPE_INFO": {
+      "rva": 40988,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelEnable": {
+      "rva": 48115,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 37008,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibRtlIsNtDdiVersionAvailable": {
+      "rva": 32074,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceUnregister": {
+      "rva": 59278,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingFlushPacketPump": {
+      "rva": 50809,
+      "size": 0,
+      "tag": 10
+    },
+    "ExEventObjectType": {
+      "rva": 37068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryPerformanceCounter": {
+      "rva": 36892,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusWakeUpOppositeEndpoint": {
+      "rva": 26587,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjWaitForCompletionTrusted": {
+      "rva": 25516,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingStopIo": {
+      "rva": 50886,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcHotAddMemory": {
+      "rva": 29586,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingPacketComplete": {
+      "rva": 16838,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjSendCompleteSimple": {
+      "rva": 25492,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelOpening": {
+      "rva": 51679,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 33272,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 5219,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjStop": {
+      "rva": 25541,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qL": {
+      "rva": 12919,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingRemoveFromWaitingForTimeoutList": {
+      "rva": 15414,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 41828,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 32002,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStopIo": {
+      "rva": 50049,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedPopEntrySList": {
+      "rva": 37000,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcBalloonPages": {
+      "rva": 30608,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocatePagesForMdlEx": {
+      "rva": 37120,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjSendComplete": {
+      "rva": 24914,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjWaitingForRingSpace": {
+      "rva": 25321,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 36932,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverUnloadCommon": {
+      "rva": 5309,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsTerminateSystemThread": {
+      "rva": 37080,
+      "size": 0,
+      "tag": 10
+    },
+    "CommonIsrCode": {
+      "rva": 14304,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerDisabling": {
+      "rva": 51194,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 39864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 37176,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullshr": {
+      "rva": 37076,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingDefaultParseOtherPacketBatch": {
+      "rva": 22268,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_KMCL_TIMER_CONTEXT_TYPE_INFO": {
+      "rva": 41068,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelSetAllowableDpcCpuUsage": {
+      "rva": 48309,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_TARGET_CONTEXT_TYPE_INFO": {
+      "rva": 41740,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingCompletedCancelSent": {
+      "rva": 16237,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 36940,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 5274,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingAllocateHandle": {
+      "rva": 15955,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverUnload": {
+      "rva": 5363,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelGetPointer": {
+      "rva": 13674,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReadStateEvent": {
+      "rva": 37060,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfFunctions": {
+      "rva": 41848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetVersion": {
+      "rva": 37164,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverMiniportUnload": {
+      "rva": 5403,
+      "size": 0,
+      "tag": 10
+    },
+    "PkInterruptArrived": {
+      "rva": 12865,
+      "size": 0,
+      "tag": 10
+    },
+    "VideoSynthDeviceName": {
+      "rva": 38480,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 41788,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientVmbusInterfaceArrival": {
+      "rva": 57750,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingStateMachineLoop": {
+      "rva": 15512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 37048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildSynchronousFsdRequest": {
+      "rva": 37036,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 36976,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitUnicodeString": {
+      "rva": 5298,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 37064,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqL": {
+      "rva": 18499,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 39984,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_TYPE_INIT_START": {
+      "rva": 41804,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 37016,
+      "size": 0,
+      "tag": 10
+    },
+    "PkCreateGpaRanges": {
+      "rva": 7959,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetPhysicalAddress": {
+      "rva": 37100,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbusInterfaceTargetRemoved": {
+      "rva": 58997,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateCloseCompleteFunc": {
+      "rva": 56449,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 18445,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshl": {
+      "rva": 37028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allrem": {
+      "rva": 37104,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfRaiseIrql": {
+      "rva": 36884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetVersion": {
+      "rva": 37084,
+      "size": 0,
+      "tag": 10
+    },
+    "IncomingParsePackets": {
+      "rva": 20741,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientChannelDisable": {
+      "rva": 56883,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_TYPE_INIT_END": {
+      "rva": 41808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qId": {
+      "rva": 14864,
+      "size": 0,
+      "tag": 10
+    },
+    "IdeControllerDeviceName": {
+      "rva": 37640,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateClosedFunc": {
+      "rva": 56349,
+      "size": 0,
+      "tag": 10
+    },
+    "PsThreadType": {
+      "rva": 37088,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjWaitForCompletionUntrusted": {
+      "rva": 25516,
+      "size": 0,
+      "tag": 10
+    },
+    "PkDoubleMapBuffer": {
+      "rva": 63550,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerCleanup": {
+      "rva": 55053,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingSendVtfPacket": {
+      "rva": 16262,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateClosingFunc": {
+      "rva": 56773,
+      "size": 0,
+      "tag": 10
+    },
+    "VMBusDeviceName": {
+      "rva": 38532,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_DMC_DEVICE_CONTEXT_TYPE_INFO": {
+      "rva": 40968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDeviceReference": {
+      "rva": 37040,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientCleanup": {
+      "rva": 24070,
+      "size": 0,
+      "tag": 10
+    },
+    "VmbChannelDisable": {
+      "rva": 48225,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 37192,
+      "size": 0,
+      "tag": 10
+    },
+    "EthernetDeviceName": {
+      "rva": 38400,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketObjParseCompletion": {
+      "rva": 25238,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 37032,
+      "size": 0,
+      "tag": 10
+    },
+    "OutgoingAllocateHandleFailed": {
+      "rva": 16097,
+      "size": 0,
+      "tag": 10
+    },
+    "DmcBuildRangesFromPages": {
+      "rva": 31026,
+      "size": 0,
+      "tag": 10
+    },
+    "ClientStateDisablingClosedFunc": {
+      "rva": 55884,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerChannelDisable": {
+      "rva": 55256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 36980,
+      "size": 0,
+      "tag": 10
+    },
+    "PkGetIncomingRingSize": {
+      "rva": 12641,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 33309,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 4142,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 14819,
+      "size": 0,
+      "tag": 10
+    },
+    "RaiseAndDeleteWdfObject": {
+      "rva": 26538,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 33342,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 33300,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 14819,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 36896,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 45062,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 65828,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleTableFree": {
+      "rva": 58945,
+      "size": 0,
+      "tag": 10
+    },
+    "PkInit": {
+      "rva": 63945,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

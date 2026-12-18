@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-10-22T01:22:20.6068914Z",
+  "host_pid": 26176,
+  "window_id": 112724822,
+  "desktop_observed": true,
+  "recycle_bin_visible": true,
+  "start_menu_visible": true,
+  "taskbar_visible": true,
+  "test_mode_watermark_visible": false,
+  "authentication_automated": false,
+  "runtime_memory_patch_used": false,
+  "source": "Actual selected 86Box guest screen observed through Sky; complete guest canvas visible",
+  "native_screenshot": "desktop-no-testmode.png",
+  "native_screenshot_sha256": "e64f0b49c4ab239c9cde9702ccd6ef4fe7ca35b6564c34161b94dbfd7e11cff1",
+  "first_observed_no_later_than_utc": "2026-10-22T01:21:00.3450747Z"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "two_complete_ISO_masters_bit_identical",
+  "primary": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-Pentium-ACPI-r5-rc4-cpu-auto.iso",
+    "bytes": 4698847232,
+    "sha256": "b44c10234fcd14a47756d40610d12a00755680cb7aaf331fd024efa8d3002953"
+  },
+  "secondary": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-Pentium-ACPI-r5-rc4-cpu-auto-check.iso",
+    "bytes": 4698847232,
+    "sha256": "b44c10234fcd14a47756d40610d12a00755680cb7aaf331fd024efa8d3002953"
+  },
+  "source_date_epoch": 1298505600,
+  "files_read_back_per_ISO": 886,
+  "native_and_486_payloads_frozen_not_recompiled_for_second_master": true,
+  "full_clean_install_validated": false,
+  "tested_primary_boot_proof": "native-boot-validation.json"
+}

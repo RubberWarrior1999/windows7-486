@@ -1,0 +1,806 @@
+{
+  "included": [
+    {
+      "source": "activate_clean_checkpoint_trial.py",
+      "path": "sources/windows7-486/activate_clean_checkpoint_trial.py",
+      "sha256": "e77535023ed7131b4266f113131a471010a2b49d9483a91cb13b120f3a461028"
+    },
+    {
+      "source": "analyze_failure.py",
+      "path": "sources/windows7-486/analyze_failure.py",
+      "sha256": "4406082b340bdac7d3ca3f08a0f3906007e6ed0cbb47850769b1c97cc1a54c89"
+    },
+    {
+      "source": "analyze_ndis_references.py",
+      "path": "sources/windows7-486/analyze_ndis_references.py",
+      "sha256": "9cbff2ed822b28a161d751c0c9e9ed32a7467597fe1852ab3893589f264547ee"
+    },
+    {
+      "source": "analyze_ndis_rpc.py",
+      "path": "sources/windows7-486/analyze_ndis_rpc.py",
+      "sha256": "d47088337303eeccbaef35b097fd07ebc02337a0c9acab0c68ab61e4663e72d3"
+    },
+    {
+      "source": "analyze_pnp_snapshot.py",
+      "path": "sources/windows7-486/analyze_pnp_snapshot.py",
+      "sha256": "fd1825c853eab85e6ba8243eba7df7abe390de30f019b344de9cac8a080c3d22"
+    },
+    {
+      "source": "apply_cas4_recovery_wsl.py",
+      "path": "sources/windows7-486/apply_cas4_recovery_wsl.py",
+      "sha256": "9e13f75a77cdcb8f73263e4081d74ae522b686cc4da9db583c2ece57ac87614a"
+    },
+    {
+      "source": "apply_clean_checkpoint_wsl.py",
+      "path": "sources/windows7-486/apply_clean_checkpoint_wsl.py",
+      "sha256": "4e24aa9464db36c357391c6b8b2bf97dd536f8770ddf315e08948a93ed500518"
+    },
+    {
+      "source": "apply_patch.py",
+      "path": "sources/windows7-486/apply_patch.py",
+      "sha256": "1b633913896279b902ebac9d41b5e91787212fe9d18e4b1d0a42b68aad5c6574"
+    },
+    {
+      "source": "apply_r4_offline_wsl.py",
+      "path": "sources/windows7-486/apply_r4_offline_wsl.py",
+      "sha256": "a6fada9a8f45efcadff516947aa4ad807b9ad15b547f188ef9860a7a18daa57d"
+    },
+    {
+      "source": "apply_setup_retry0_wsl.py",
+      "path": "sources/windows7-486/apply_setup_retry0_wsl.py",
+      "sha256": "7714f300b50208caf9819ae954565348a5972dc71c8c70950e47c4c55c63d03a"
+    },
+    {
+      "source": "apply_system_after_chkdsk_wsl.py",
+      "path": "sources/windows7-486/apply_system_after_chkdsk_wsl.py",
+      "sha256": "5a00c8faa8ee232fe404505dcd964ab536dd2efd8c574b96b53153e04d23fa1c"
+    },
+    {
+      "source": "audit.py",
+      "path": "sources/windows7-486/audit.py",
+      "sha256": "4bd9d9d98b4f522bb5c47bdd4c02bbc6a93f50a2047f2157c8d101cd5320d027"
+    },
+    {
+      "source": "audit_all_cas_components.py",
+      "path": "sources/windows7-486/audit_all_cas_components.py",
+      "sha256": "8711789d22b0edef3b401d582bbc800f263444456dc52d79b3f95060ce38d00a"
+    },
+    {
+      "source": "bridge.py",
+      "path": "sources/windows7-486/bridge.py",
+      "sha256": "186cd42254ba34c6338dd9e97b9f9cdfa41a106a38af1b40425b5d815336b210"
+    },
+    {
+      "source": "build.py",
+      "path": "sources/windows7-486/build.py",
+      "sha256": "d0a8d9009a348d28b6f340f24b35180f6de33c292833018ea55d47b3581ef048"
+    },
+    {
+      "source": "build_cas_benchmark_driver.py",
+      "path": "sources/windows7-486/build_cas_benchmark_driver.py",
+      "sha256": "6ab0429da16b8e6cfb3d455bb140972928cc120840aec85a9456283338d324d8"
+    },
+    {
+      "source": "build_cas_benchmark_media.py",
+      "path": "sources/windows7-486/build_cas_benchmark_media.py",
+      "sha256": "1675a2a527b96021a89bcffd79524595f39c389e35eddc31e45768e487b371d5"
+    },
+    {
+      "source": "build_cpu_auto_iso.py",
+      "path": "sources/windows7-486/build_cpu_auto_iso.py",
+      "sha256": "509741e384e84dc760fae7a35a9a340933c95af29899574acb77233d78b84f97"
+    },
+    {
+      "source": "build_cpu_native_profile.py",
+      "path": "sources/windows7-486/build_cpu_native_profile.py",
+      "sha256": "d79f51ba8f472c4493df1787f152c77bc0c897e7270ef71aa1317ee19d40f137"
+    },
+    {
+      "source": "build_direct_driver_media.py",
+      "path": "sources/windows7-486/build_direct_driver_media.py",
+      "sha256": "83aa3803cebf4e1393688927a7dcaa0843259a50817247072a13a635c8d23c10"
+    },
+    {
+      "source": "build_native_boot_control_iso.py",
+      "path": "sources/windows7-486/build_native_boot_control_iso.py",
+      "sha256": "c9ad5dc5a1361738c9d4f5a7a00690dbc3d13818f31d6da1f83cd3f173eeaae9"
+    },
+    {
+      "source": "build_r4_rc4.py",
+      "path": "sources/windows7-486/build_r4_rc4.py",
+      "sha256": "14020327f929370574db3cada45998671cea3fcea1c85bc3cb2a49b63cfe2eb4"
+    },
+    {
+      "source": "build_reproducible_rc4.py",
+      "path": "sources/windows7-486/build_reproducible_rc4.py",
+      "sha256": "298fc5555fbb896417e1a4f2e6ef8e551a429b1711bb6c22717f7d9807d6f323"
+    },
+    {
+      "source": "build_wims.py",
+      "path": "sources/windows7-486/build_wims.py",
+      "sha256": "ce8744433de1ea7399b1dda1fe7be5b030f112324e86481c6f9768494082ec7c"
+    },
+    {
+      "source": "check_installed_bcd.py",
+      "path": "sources/windows7-486/check_installed_bcd.py",
+      "sha256": "e703a8f6b9ea6d2f21f829f29345dccb8b0504eeec9a796e35911f8a39a5b077"
+    },
+    {
+      "source": "classify_cas_audit.py",
+      "path": "sources/windows7-486/classify_cas_audit.py",
+      "sha256": "9e23b470ed8f83755c6023b9d04032353d958280867494ed54dd9820aa4b7cd6"
+    },
+    {
+      "source": "cli_regions.py",
+      "path": "sources/windows7-486/cli_regions.py",
+      "sha256": "bc341c41f235fd37321bea4728f93bca0d8533fe5dd6a29d60322e421984f6b1"
+    },
+    {
+      "source": "clock_port.py",
+      "path": "sources/windows7-486/clock_port.py",
+      "sha256": "e0442764759d8404ab706cca48b47ed99a3d9eecc4c170939ae7a2392f46ae7e"
+    },
+    {
+      "source": "clone_clean_checkpoint.py",
+      "path": "sources/windows7-486/clone_clean_checkpoint.py",
+      "sha256": "bc1d4a34d2082f3a83035f2ca3414171867399b2417ea61920f74bcb47b27555"
+    },
+    {
+      "source": "collect_diagnostic_symbols.py",
+      "path": "sources/windows7-486/collect_diagnostic_symbols.py",
+      "sha256": "176cc2b4a8bed0d992590bc2e31486ab1f4718577489d5aec9f6ef082ca016ad"
+    },
+    {
+      "source": "common.py",
+      "path": "sources/windows7-486/common.py",
+      "sha256": "0ea26795ef64861273ed04b7c9bce01565d3cc1418be79c4cd9af00cdb342b14"
+    },
+    {
+      "source": "compare_recovered_system.py",
+      "path": "sources/windows7-486/compare_recovered_system.py",
+      "sha256": "9a02881d625bbee0b0463da32694322c12e998119c6c86c4e011fa19ef965791"
+    },
+    {
+      "source": "consolidate_documentation.py",
+      "path": "sources/windows7-486/consolidate_documentation.py",
+      "sha256": "23011a746238bd2d62a6586844be3b0abb348cb1906f02660b946c517d3a5b87",
+      "historical_public_sha256": "eef895dcb674d6a959df69669c7209d338ee56e01273c09d9bce2d410e3a4db4",
+      "privacy_derivative": true
+    },
+    {
+      "source": "cpu.py",
+      "path": "sources/windows7-486/cpu.py",
+      "sha256": "957a0eebcad3c1b4cd5afa8a9fb69ec7918753899e7eac9566cd33bf87ccfbe0"
+    },
+    {
+      "source": "cpu_route.py",
+      "path": "sources/windows7-486/cpu_route.py",
+      "sha256": "7bd2d999b150113125159bbad5f603efe39a84d98c75266a2438ff2770b8dbb0"
+    },
+    {
+      "source": "cx8_primitive.py",
+      "path": "sources/windows7-486/cx8_primitive.py",
+      "sha256": "d9f7b98774d2138a7a075cbd8062e8f44ee170242421a91303145d48b14a4735"
+    },
+    {
+      "source": "cx8_primitive_v2.py",
+      "path": "sources/windows7-486/cx8_primitive_v2.py",
+      "sha256": "95d29cc5fca08026b3744ee89ad727a0a049d1e0f6e41bb440684cff90b928b4"
+    },
+    {
+      "source": "cycle_scale.py",
+      "path": "sources/windows7-486/cycle_scale.py",
+      "sha256": "d7aa146037176535ac2a198ddc963ae77378037218234b0ea146a518963d8c8e"
+    },
+    {
+      "source": "direct_driver_cas.py",
+      "path": "sources/windows7-486/direct_driver_cas.py",
+      "sha256": "59375ec89c9d0e0f61a038718e831e1f46cdb0ab10c94ec64aebc5470c35b835"
+    },
+    {
+      "source": "disassemble.py",
+      "path": "sources/windows7-486/disassemble.py",
+      "sha256": "1b69f2ba44c166cd5f04bf1deeb26f9d04067969f2c5aad976be059afc2596d9"
+    },
+    {
+      "source": "disassemble_private.py",
+      "path": "sources/windows7-486/disassemble_private.py",
+      "sha256": "ee984c12272bad5c5b106088c91bb17bab86b8a2df89167c104edc9415a81c9b"
+    },
+    {
+      "source": "documentation_redirect.py",
+      "path": "sources/windows7-486/documentation_redirect.py",
+      "sha256": "7ab55e4516585d2083469ed369694d66adab63446526e004ed802bf2483a0731"
+    },
+    {
+      "source": "find_temp_cluster_owners.py",
+      "path": "sources/windows7-486/find_temp_cluster_owners.py",
+      "sha256": "d17cc2c79e54f200cd6fdd6262e36175c2a21ffa4069d399de1a2c7044cea544"
+    },
+    {
+      "source": "finish_components.py",
+      "path": "sources/windows7-486/finish_components.py",
+      "sha256": "18652a81935d1f0a02a92eb384df12281e3e87a92c7280edb785ddf5e1124f59"
+    },
+    {
+      "source": "GENERAR-ISO-PRIMERA-ETAPA-R3.ps1",
+      "path": "sources/windows7-486/GENERAR-ISO-PRIMERA-ETAPA-R3.ps1",
+      "sha256": "bc4325b693387b4572d3698f5c7779e68491326df608d18622b7dd90cfb3c7e1"
+    },
+    {
+      "source": "global_ud.py",
+      "path": "sources/windows7-486/global_ud.py",
+      "sha256": "4423f300eb60dc7570e7b4eb21df0134ce12b6329e11469947a3936a26eef81a"
+    },
+    {
+      "source": "grub_cpu_selector.py",
+      "path": "sources/windows7-486/grub_cpu_selector.py",
+      "sha256": "dd620594e8002f62928b8fa0360c66677852d3ee22f5d8533ebda206b392c521"
+    },
+    {
+      "source": "guest_hive.py",
+      "path": "sources/windows7-486/guest_hive.py",
+      "sha256": "b6d90dbac3ac1bada70df34abaddf662e0ed4edd38f533e22ea9b9db2c890cd7"
+    },
+    {
+      "source": "inspect_desktop_identity.py",
+      "path": "sources/windows7-486/inspect_desktop_identity.py",
+      "sha256": "ae8864b3cc20bc45c35a006b27f484ef7cf7704c2bccb2a97eb3c472d65eb44c"
+    },
+    {
+      "source": "inspect_first_logon_workers.py",
+      "path": "sources/windows7-486/inspect_first_logon_workers.py",
+      "sha256": "d57a08068be5278763643a0ed811af6d573a55ad398e41112f32030b066a656d"
+    },
+    {
+      "source": "inspect_grub_selector.py",
+      "path": "sources/windows7-486/inspect_grub_selector.py",
+      "sha256": "7268d4e614dc6ec9716a07611efb57b504e2998164079eefdb01fe495912a9e7"
+    },
+    {
+      "source": "inspect_ntfs_index_raw.py",
+      "path": "sources/windows7-486/inspect_ntfs_index_raw.py",
+      "sha256": "0dd342ad931467ee394b43138391de8e0057f14edf3bef972812942940656329"
+    },
+    {
+      "source": "inspect_rpc_ports.py",
+      "path": "sources/windows7-486/inspect_rpc_ports.py",
+      "sha256": "ff99a5a0313bc39cb27a9ba352d1f5a459b4535aaa584d0fcebc6667bdfe37ee"
+    },
+    {
+      "source": "inspect_temp_ntfs_wsl.py",
+      "path": "sources/windows7-486/inspect_temp_ntfs_wsl.py",
+      "sha256": "3c25b7e9c3fba7ed669d93a0ba395ba1cfe3d26b764e881aa77cf7f718129f64"
+    },
+    {
+      "source": "iso_reproducible.py",
+      "path": "sources/windows7-486/iso_reproducible.py",
+      "sha256": "7b13b8a287f6943b6bc497a1397900d58c62be805024a8fea13f5e741bc5b8a1"
+    },
+    {
+      "source": "launch_trial.py",
+      "path": "sources/windows7-486/launch_trial.py",
+      "sha256": "4342ed7c3ac44daaac707869e4c2be01d47e6f57f0e197b7f9c5bba0c22066ac"
+    },
+    {
+      "source": "locate_86box_cpuid_gate.py",
+      "path": "sources/windows7-486/locate_86box_cpuid_gate.py",
+      "sha256": "e1ff12ec321d364bcc3d8bb76133c8011c28730177015d5ea601984557b6f39d"
+    },
+    {
+      "source": "master_iso.py",
+      "path": "sources/windows7-486/master_iso.py",
+      "sha256": "4f74e1a34c693193e7d619ac2ef93e5791101ce6e828aa2b8cff9ca53de56f33"
+    },
+    {
+      "source": "media_common.py",
+      "path": "sources/windows7-486/media_common.py",
+      "sha256": "9ed6de1a95f8c1341e85e71d7744333de94fa6ead183d3253d378d29eaa02494"
+    },
+    {
+      "source": "media_plan.py",
+      "path": "sources/windows7-486/media_plan.py",
+      "sha256": "18c15707d755b94f3714516307bca2434aa28450179c9dc5562017ed8b84ebf4"
+    },
+    {
+      "source": "native_pm_hal.py",
+      "path": "sources/windows7-486/native_pm_hal.py",
+      "sha256": "f14e3a6b4a4807fc2795487811b540c9dbcf9d0b24a4c72d91658dcc41f362b7"
+    },
+    {
+      "source": "observe_trial.py",
+      "path": "sources/windows7-486/observe_trial.py",
+      "sha256": "dd798a5f4952e01326105f22f6b3d0286fed819aa141b52abe1c2f8a0dbe16bc"
+    },
+    {
+      "source": "package.py",
+      "path": "sources/windows7-486/package.py",
+      "sha256": "39ffca7fc63273fbacb87b59a4c2c376813e95b4d2e552d9f3dac9a9a60e4b11"
+    },
+    {
+      "source": "patch_admission.py",
+      "path": "sources/windows7-486/patch_admission.py",
+      "sha256": "77663016f651ed0f0771008cbeba454de7a85d3d592f70be9b502db736b22d69"
+    },
+    {
+      "source": "patch_ci_policy.py",
+      "path": "sources/windows7-486/patch_ci_policy.py",
+      "sha256": "2eda427a5b800693e04cfb4edd4d56d73fa631eb7c5df0a8ffd74ac272298951"
+    },
+    {
+      "source": "patch_user_cas_alignment.py",
+      "path": "sources/windows7-486/patch_user_cas_alignment.py",
+      "sha256": "849c9e7a00165830698f564903e6fd85315bee4aaf762c6e5a414dc6b8066a0a"
+    },
+    {
+      "source": "pe_overlay.py",
+      "path": "sources/windows7-486/pe_overlay.py",
+      "sha256": "19bc18a538763116a1556ff1645cbf47db51123d31f3c635451f207773110fd8"
+    },
+    {
+      "source": "port_helpers.py",
+      "path": "sources/windows7-486/port_helpers.py",
+      "sha256": "02495ea8c02e88caa82e47aa0d48ee0c6ccdc3f35a9b4280f9a6954a7b832a4b"
+    },
+    {
+      "source": "port_tests.py",
+      "path": "sources/windows7-486/port_tests.py",
+      "sha256": "08046a05b4e2e9264501aa42e0ecdb2ae0828147f04a651a74a7a35e5292b0e1"
+    },
+    {
+      "source": "port_ud.py",
+      "path": "sources/windows7-486/port_ud.py",
+      "sha256": "f3f4467e66f3cce711ef75c46a9e6b257567fdaab87bf91ae1d8905e2125ad61"
+    },
+    {
+      "source": "prepare_bootstrap.py",
+      "path": "sources/windows7-486/prepare_bootstrap.py",
+      "sha256": "1e70d78c100f80cb99a6e2525025070dee06f0caa1cdffcdd16bc8c5c837e4e8"
+    },
+    {
+      "source": "prepare_cas4_recovery.py",
+      "path": "sources/windows7-486/prepare_cas4_recovery.py",
+      "sha256": "d0f7e86615cbd683210856ff97078bec37552747e9d4a506d29b4331abbc8051"
+    },
+    {
+      "source": "prepare_clean_checkpoint_test.py",
+      "path": "sources/windows7-486/prepare_clean_checkpoint_test.py",
+      "sha256": "62ff8438dc14f86844b3021224fd9ca2347ec77e49b84e912bcbface5b88eb22"
+    },
+    {
+      "source": "prepare_inputs.py",
+      "path": "sources/windows7-486/prepare_inputs.py",
+      "sha256": "22f133852af2a88587bfd4912e1609ee6927fcea79b19c50ac805dddd58dcd6e"
+    },
+    {
+      "source": "prepare_media_helpers.py",
+      "path": "sources/windows7-486/prepare_media_helpers.py",
+      "sha256": "02ea204663e623ca379c487aeb7d93a851e466c0226eccdbae043ac760d9144c"
+    },
+    {
+      "source": "prepare_native_cx8_comparison.py",
+      "path": "sources/windows7-486/prepare_native_cx8_comparison.py",
+      "sha256": "a3b2d67f671ff02139fadd0e25568747923dd2c40db665ec0c60908a02d546de"
+    },
+    {
+      "source": "prepare_nsi_trace_trial.py",
+      "path": "sources/windows7-486/prepare_nsi_trace_trial.py",
+      "sha256": "c2a6b2acc4f54768992d8e737c0657dd5e3a6d09e93ddd63066d2d492d91cab8"
+    },
+    {
+      "source": "prepare_r4_bcd.py",
+      "path": "sources/windows7-486/prepare_r4_bcd.py",
+      "sha256": "ba90eb7dd7f7fa04fb48739fbffc3c408c0a2211a017ba5ce95be3ef177dbd5f"
+    },
+    {
+      "source": "prepare_r4_installed_bcd.py",
+      "path": "sources/windows7-486/prepare_r4_installed_bcd.py",
+      "sha256": "54fa71b3b92d1ac034483f8572cb85e134bee103b94d193ea5daff81568a59b1"
+    },
+    {
+      "source": "prepare_r5_boot_probe.py",
+      "path": "sources/windows7-486/prepare_r5_boot_probe.py",
+      "sha256": "40b62de7fcef56f6fa3cba4cffc52033fed8864569505b161174bc5abfed1046"
+    },
+    {
+      "source": "prepare_r6_driver_probe.py",
+      "path": "sources/windows7-486/prepare_r6_driver_probe.py",
+      "sha256": "de924a82372e36b11d6b11fdd8b34d9ea5b98d339a1535af6dea7f1ba5a87a66"
+    },
+    {
+      "source": "prepare_revision3.py",
+      "path": "sources/windows7-486/prepare_revision3.py",
+      "sha256": "1685afb9878da048c616c74360cfd48204038923ee4a4cf03c9be24bc5078eb7"
+    },
+    {
+      "source": "prepare_revision4.py",
+      "path": "sources/windows7-486/prepare_revision4.py",
+      "sha256": "1e1991dd72b379a75930597eae5d535a2a32aa85458b7060019cbb40a0520640"
+    },
+    {
+      "source": "prepare_revision4_trial.py",
+      "path": "sources/windows7-486/prepare_revision4_trial.py",
+      "sha256": "0cf79a225113a9f807a3f2e0c331a8ffb11ccc7cfdc3556f58cb8fd1a0c2a35f"
+    },
+    {
+      "source": "prepare_setup_retry0.py",
+      "path": "sources/windows7-486/prepare_setup_retry0.py",
+      "sha256": "8fbe6393d55748017a844a0a4bf5490ed656d42d40566c04a609c125df1501ad"
+    },
+    {
+      "source": "prepare_system_after_chkdsk.py",
+      "path": "sources/windows7-486/prepare_system_after_chkdsk.py",
+      "sha256": "9fdea274db0c44da6c5b0b9f3a925cada936024aeab234e08a5af5cf20a36e42"
+    },
+    {
+      "source": "prepare_trial.py",
+      "path": "sources/windows7-486/prepare_trial.py",
+      "sha256": "325c8d594716b2037c2840b225834b0fad3808a8c7201ccdc4b0e4e4203be307"
+    },
+    {
+      "source": "preserve_corrupt_trial.py",
+      "path": "sources/windows7-486/preserve_corrupt_trial.py",
+      "sha256": "e87f6ce23341151ed4fa5ee12d83c8b44e185e414601d18b08ed1b77c99a68cf",
+      "historical_public_sha256": "8a81383e2f275e4ab6a7809b03c18139cf74a8312b84b20cb319f5c6a190af53",
+      "privacy_derivative": true
+    },
+    {
+      "source": "preserve_stopped_disk.py",
+      "path": "sources/windows7-486/preserve_stopped_disk.py",
+      "sha256": "87b9d914a6ef5692d9f9eb90d82a1a44593b0538f66b6a4179e4d8e2b7526f6d"
+    },
+    {
+      "source": "ram_snapshot.py",
+      "path": "sources/windows7-486/ram_snapshot.py",
+      "sha256": "7830f7a2e5ef9a5e1d3b5d79d98581d9ac13b8793ca7d84c6050cc6621500d4b"
+    },
+    {
+      "source": "read_cas_benchmark_result.py",
+      "path": "sources/windows7-486/read_cas_benchmark_result.py",
+      "sha256": "7ce599aba7211cd72e4a454bc760415cb065d2bfb3bc46fd8346bf5758255de5"
+    },
+    {
+      "source": "read_cpu_control.py",
+      "path": "sources/windows7-486/read_cpu_control.py",
+      "sha256": "ee692cdd44c8f68b39a6b3505b8ac0bf07d91bf8a7075bba094ea43878888b7a"
+    },
+    {
+      "source": "read_direct_driver_state.py",
+      "path": "sources/windows7-486/read_direct_driver_state.py",
+      "sha256": "d2ef56a627980a599000e8997728010d281e1dfd045524a95b403f51232baa31"
+    },
+    {
+      "source": "read_installation_wsl.py",
+      "path": "sources/windows7-486/read_installation_wsl.py",
+      "sha256": "76b01c370373059311adfa8fd62a43a927de351eb70c2a14c030d7e322a22625",
+      "historical_public_sha256": "1765884c4efc6247156769d11e5a559b997bceb28ee50076e30c9f3cf290dec3",
+      "privacy_derivative": true
+    },
+    {
+      "source": "read_native_cpuid_gate.py",
+      "path": "sources/windows7-486/read_native_cpuid_gate.py",
+      "sha256": "d0a04e76b00f836dc2555974ae3ff61a6ab2897a88520775785e6fee2cf75ffa"
+    },
+    {
+      "source": "read_native_profile_state.py",
+      "path": "sources/windows7-486/read_native_profile_state.py",
+      "sha256": "02646d519077743adec24c2eec5d8f18611d8df9e73709cff5e8cb14556bf3f0"
+    },
+    {
+      "source": "read_progress.py",
+      "path": "sources/windows7-486/read_progress.py",
+      "sha256": "0bbc862c03b8b305b52411239957f8bedac3ceae70e2118355c6ba1b55adf8d2"
+    },
+    {
+      "source": "read_runtime.py",
+      "path": "sources/windows7-486/read_runtime.py",
+      "sha256": "1325f75059f1b59a6999d11d2051b607d2ed84f4ca142defdc198be928fbf184"
+    },
+    {
+      "source": "read_second_phase_checkpoint_wsl.py",
+      "path": "sources/windows7-486/read_second_phase_checkpoint_wsl.py",
+      "sha256": "6211bc3fd4b76b76644b0f543a7fd1e8a6ca40f057b5654a53dbaf6f63f910f2"
+    },
+    {
+      "source": "rebuild_first_stage_iso.py",
+      "path": "sources/windows7-486/rebuild_first_stage_iso.py",
+      "sha256": "f02cf7707b2640945fc6e7ccf79377ac471fe2b219627487299d480d76367926"
+    },
+    {
+      "source": "rebuild_hal.py",
+      "path": "sources/windows7-486/rebuild_hal.py",
+      "sha256": "720fa88841f8c7cef4e61e1fbfa2d27ccb9faee020c06cadc841b2019021aec4"
+    },
+    {
+      "source": "record_first_desktop_search_wait.py",
+      "path": "sources/windows7-486/record_first_desktop_search_wait.py",
+      "sha256": "3ce5ae72a2341f94bd433dfca439648f9cb676b4aa473eb9685a628ed8e7ac7c"
+    },
+    {
+      "source": "record_sam_alias_diagnosis.py",
+      "path": "sources/windows7-486/record_sam_alias_diagnosis.py",
+      "sha256": "848aff7235b68981e4616f06299bf8b4cd0c642b605fc1471bb99f8c18bd4582"
+    },
+    {
+      "source": "release.py",
+      "path": "sources/windows7-486/release.py",
+      "sha256": "a43f528ddce16508eafd46fa4ff6c4b5e06a85fc2e58150ad0f80883c0c12b2e"
+    },
+    {
+      "source": "repair_native_container_checksums.py",
+      "path": "sources/windows7-486/repair_native_container_checksums.py",
+      "sha256": "26661adb7b1a7f687da28c7ff20cd3afaf2963c228c15acf608728ca26eb97fe"
+    },
+    {
+      "source": "reset_r4_pristine_trial.py",
+      "path": "sources/windows7-486/reset_r4_pristine_trial.py",
+      "sha256": "ce2238d697d6deff8d22d8b7b7cbf527bc272b5313f5fdb8588c5139340a06b3"
+    },
+    {
+      "source": "restore_r3_components.py",
+      "path": "sources/windows7-486/restore_r3_components.py",
+      "sha256": "b090dca07f795e4797de5ef562a8dc876b7967944ce554856ff7247ea9f2b60f"
+    },
+    {
+      "source": "restore_repaired_working_vm.py",
+      "path": "sources/windows7-486/restore_repaired_working_vm.py",
+      "sha256": "6d96383cbed9a9dfb150df3d16346320ba1595b6c680591495e1765182ada334"
+    },
+    {
+      "source": "reuse_r6_probe_rc2.py",
+      "path": "sources/windows7-486/reuse_r6_probe_rc2.py",
+      "sha256": "55774fc386baaafc750742057de1e93d063a52c4963e9a74f0fe4df2d3afd0cc"
+    },
+    {
+      "source": "sites.py",
+      "path": "sources/windows7-486/sites.py",
+      "sha256": "5100042e22d3dd4c2a2b65dd8ce12a73f0323a270515a0ecfd8c0fc66e586f35"
+    },
+    {
+      "source": "stage2_prepare.py",
+      "path": "sources/windows7-486/stage2_prepare.py",
+      "sha256": "30a428226b07f34217e8f86c88ee4f149d34bb5b6c6b74ee6fa7b80364877b0e"
+    },
+    {
+      "source": "stage2lib.py",
+      "path": "sources/windows7-486/stage2lib.py",
+      "sha256": "92d9aed53b3935e9d7e9bdf358e038c9ae22df16328c6e4e21a04b13a7bea8d9"
+    },
+    {
+      "source": "stop_trial.py",
+      "path": "sources/windows7-486/stop_trial.py",
+      "sha256": "909542a015a7b89466dc993ddddc8a6cd97c281bfe88d83d746c22f2627f54e6"
+    },
+    {
+      "source": "symbols.py",
+      "path": "sources/windows7-486/symbols.py",
+      "sha256": "a0c16182865775b885e6d502d70dff9db15dd8b21d573b2fd743933b0a2760b3"
+    },
+    {
+      "source": "test_bridge.py",
+      "path": "sources/windows7-486/test_bridge.py",
+      "sha256": "f4892a9d1673fb501135fbf6d509cb969232f4231af736c965787d12564e65ca"
+    },
+    {
+      "source": "test_cas_benchmark_driver.py",
+      "path": "sources/windows7-486/test_cas_benchmark_driver.py",
+      "sha256": "08696fc46fa88e6b1e99fe99ba6c8e1abe22f474120051c198ce48d038523df1"
+    },
+    {
+      "source": "test_ci_policy.py",
+      "path": "sources/windows7-486/test_ci_policy.py",
+      "sha256": "603bc8ec6a1ecf741e424078c69b9b77b7c3bc0ed512b3c0a92121d8ef0f22f5"
+    },
+    {
+      "source": "test_cpu.py",
+      "path": "sources/windows7-486/test_cpu.py",
+      "sha256": "e8816155772033c43db867dab3f7d4c90d508eb210f571279c5435c0ee216548"
+    },
+    {
+      "source": "test_cpu_route_native_hal.py",
+      "path": "sources/windows7-486/test_cpu_route_native_hal.py",
+      "sha256": "196ef9ac6e5ae9cce257d4486651315cecbee4a45ebf90e6d6ee75139e706fe1"
+    },
+    {
+      "source": "test_direct_driver_cas.py",
+      "path": "sources/windows7-486/test_direct_driver_cas.py",
+      "sha256": "a93eb7993aaa3f38ee723c2ffeb0100194e668b33f90ed5a77e6214e7f36b728"
+    },
+    {
+      "source": "test_grub_cpu_selector.py",
+      "path": "sources/windows7-486/test_grub_cpu_selector.py",
+      "sha256": "f53fdc1931b8dc240165a591241eff1f48ef3f59196c0a997c251309f7944985"
+    },
+    {
+      "source": "test_hal_tsc.py",
+      "path": "sources/windows7-486/test_hal_tsc.py",
+      "sha256": "22fb57ad88d8124bd678b82eaadd7580559cc7d0e0fdd74a5e2597d4bd5cabc3"
+    },
+    {
+      "source": "test_kernel.py",
+      "path": "sources/windows7-486/test_kernel.py",
+      "sha256": "239993817df88d65b8d6602268e1520e67b6d77f0180021bb60d7b8dd13e926e"
+    },
+    {
+      "source": "test_nsi_lock_trace.py",
+      "path": "sources/windows7-486/test_nsi_lock_trace.py",
+      "sha256": "1a587b51ac5f40df8e1c2e4169565754d5a88c9bd4a699f5090af1f1088ae76b"
+    },
+    {
+      "source": "test_package.py",
+      "path": "sources/windows7-486/test_package.py",
+      "sha256": "d4f47faa1e25fc65e3a717207a159a5a5649cff37caf38b62d3f09c48affa8d5"
+    },
+    {
+      "source": "test_setup_child_branches.py",
+      "path": "sources/windows7-486/test_setup_child_branches.py",
+      "sha256": "003914d51749a604038afaf1565ef5717b41ea0c8509b16ae48bec79c9ca57fe"
+    },
+    {
+      "source": "test_stage2.py",
+      "path": "sources/windows7-486/test_stage2.py",
+      "sha256": "3a921cea593bb9e74b28f145d9cf0b6b659654a7a9db5ba6326747cdd003f8fc"
+    },
+    {
+      "source": "test_tlb.py",
+      "path": "sources/windows7-486/test_tlb.py",
+      "sha256": "255228154d9ab0f484f8b4b5f005e9520187826cf4bdc5140467a8db94607413"
+    },
+    {
+      "source": "test_user_cas_alignment.py",
+      "path": "sources/windows7-486/test_user_cas_alignment.py",
+      "sha256": "abd1533017903a9a62a64b6cb4a50625b3648de25861781c1731682e293abc57"
+    },
+    {
+      "source": "timer_boundary.py",
+      "path": "sources/windows7-486/timer_boundary.py",
+      "sha256": "7b3b7ea0ac96e2edd2a801db37805d84f82495e8213a799adaf503d07b830040"
+    },
+    {
+      "source": "timer_dual.py",
+      "path": "sources/windows7-486/timer_dual.py",
+      "sha256": "c84074ff7439506a0409cfc4e484cf245c95f83636915a77843a486ed1aa874e"
+    },
+    {
+      "source": "timer_models.py",
+      "path": "sources/windows7-486/timer_models.py",
+      "sha256": "af8053743b6eca7db52638ace3845567f6e309a0fdcd550f9a05ef2bc279ff37"
+    },
+    {
+      "source": "timer_reload.py",
+      "path": "sources/windows7-486/timer_reload.py",
+      "sha256": "a152b715b0a5816842bfd5facfd43429d6e5deda745ef258c0f0deda3e62f466"
+    },
+    {
+      "source": "trace_nsi_lock.py",
+      "path": "sources/windows7-486/trace_nsi_lock.py",
+      "sha256": "ba9b67826b972686860d1e5143aa92daddd3b2165c83fb7e193bdff276c5d941"
+    },
+    {
+      "source": "update_admission_wims.py",
+      "path": "sources/windows7-486/update_admission_wims.py",
+      "sha256": "585dbe8ff456871f86eb304e29aed51541ed8b0805e1b98abc69627c0d6e41ae"
+    },
+    {
+      "source": "update_native_loader_policy.py",
+      "path": "sources/windows7-486/update_native_loader_policy.py",
+      "sha256": "0a8abfbf745aa0de7bdf6c4dfa1af59a75fdb83831edf615432d5241a959ef59"
+    },
+    {
+      "source": "validate.py",
+      "path": "sources/windows7-486/validate.py",
+      "sha256": "810de270f9bf5fb9b3f6b27d987028cf5bce16bb96a40dd9945e6b15de7c7624"
+    },
+    {
+      "source": "verify_installer_registry.py",
+      "path": "sources/windows7-486/verify_installer_registry.py",
+      "sha256": "a60857ee3593fb6ad75c4bd9f27d7b13d96a651766051ad175984856425e6a06"
+    },
+    {
+      "source": "verify_iso_sam_aliases.py",
+      "path": "sources/windows7-486/verify_iso_sam_aliases.py",
+      "sha256": "f10c74fc9c248d51a06f50524d31ad9b502206443df5911ed2f21a8a0231c738"
+    },
+    {
+      "source": "verify_r5_remaster.py",
+      "path": "sources/windows7-486/verify_r5_remaster.py",
+      "sha256": "669dced8d887d96f89f98e503894b607ee9bcc7d789944014cfaff430547527d"
+    },
+    {
+      "source": "verify_r6_remaster.py",
+      "path": "sources/windows7-486/verify_r6_remaster.py",
+      "sha256": "c6a2462a748fac95e0e5f6bc5aa5f4b065ceb85b731fc21af55487158c7059c5"
+    },
+    {
+      "source": "verify_rc4_reproducibility.py",
+      "path": "sources/windows7-486/verify_rc4_reproducibility.py",
+      "sha256": "4b414a7882bf354ee7244e75d254ad36287559c0bdbc98d47ee8f2495cda1d86"
+    },
+    {
+      "source": "watch_nsi_trace.py",
+      "path": "sources/windows7-486/watch_nsi_trace.py",
+      "sha256": "e250313ad04e22397f42cceeec9a50f1753b772fb4a0c5bcc41aa3651b24e34d"
+    },
+    {
+      "source": "watch_setup_progress.py",
+      "path": "sources/windows7-486/watch_setup_progress.py",
+      "sha256": "79687dd3a0c718872488456c3b8a3adc4a820e93a85e47c4f423e1760bd3d81a"
+    },
+    {
+      "source": "watch_trial.py",
+      "path": "sources/windows7-486/watch_trial.py",
+      "sha256": "bb57e013d53507598c4f52e03328057bb4bc2c51ddd15b945396c3c93beae4c1"
+    },
+    {
+      "source": "wim_read.py",
+      "path": "sources/windows7-486/wim_read.py",
+      "sha256": "5490d0a9ab3c820b40b30b68ec2026111fd9bd5154b845b92633a857a15e8e32"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "apply_account_recovery_wsl.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "build_w7account.sh",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "build_w7account_service.sh",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "document_first_stage_r3.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_account_recovery.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_dx2_no_cpuid.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_rc4.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_recovered_desktop.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_release.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_revision3.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "finalize_revision4.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "prepare_account_recovery.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "prepare_account_recovery2.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "prepare_account_service.py",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "w7account.c",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    },
+    {
+      "source": "w7account_service.c",
+      "reason": "Local account-specific helper or superseded local documentary generator; retained privately"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "generated_utc": "2026-11-30T01:23:48.792745+00:00",
+  "status": "isolated_development_stage_pass",
+  "isolated_cases": 872,
+  "components": [
+    {
+      "path": "<WORKSPACE>\\windows7-486\\candidates\\nt486krn.cx8.experimental.exe",
+      "sha256": "f8745cd4a9686a18b03fa92345f798d76fcf70db0c132f8124adf48661c9f4a9",
+      "bytes": 3913216,
+      "imagehlp_and_pefile_checksum": 3934516,
+      "relocations": 47644,
+      "pass": true
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\candidates\\nt486krn.cpu.experimental.exe",
+      "sha256": "3be8aa9d31b2de7919b903233a217b633038afc5ef8c362fa56bb19c5a1a64f4",
+      "bytes": 4017152,
+      "imagehlp_and_pefile_checksum": 4064238,
+      "relocations": 47644,
+      "pass": true
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\candidates\\hal486.cpu.experimental.dll",
+      "sha256": "aee279c523f00d419bf2adf3bfee54bfd8701559419a924979b92ae0a9ac19d7",
+      "bytes": 137728,
+      "imagehlp_and_pefile_checksum": 179424,
+      "relocations": 2731,
+      "pass": true
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\candidates\\wl486.cpu.experimental.exe",
+      "sha256": "fc2924e1761f37224a82f0e31aa0e3ac5d42669a82622f74740ac893693a1cc3",
+      "bytes": 509440,
+      "imagehlp_and_pefile_checksum": 562862,
+      "relocations": 5013,
+      "pass": true
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\candidates\\ntdll486.cpu.experimental.dll",
+      "sha256": "25b397ab22e1397e372352b8291d6e7e13e42898301d084d5471d47963a9044d",
+      "bytes": 1289216,
+      "imagehlp_and_pefile_checksum": 1341030,
+      "relocations": 8896,
+      "pass": true
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\candidates\\ci486.cpu.experimental.dll",
+      "sha256": "358be18084c28a5e7f0833060ead45b1f96df22bb5c15a8a591b0e210abe5992",
+      "bytes": 691200,
+      "imagehlp_and_pefile_checksum": 754955,
+      "relocations": 3658,
+      "pass": true
+    }
+  ],
+  "original_sources_unchanged": true,
+  "all_original_kernel_rdtsc_sites_preserved": 96,
+  "interrupt_template_window": {
+    "start_rva": 204627,
+    "end_rva": 204894,
+    "byte_identical": true
+  },
+  "all_cpuid_cr4_inventory_sites_patched_or_proved_unreachable_in_profile": true,
+  "bootmgr_patched": false,
+  "rdtsc_clock_port_complete": false,
+  "boot_validated": false,
+  "clean_install_validated": false,
+  "bootable_release": false,
+  "test_scope": "CPU hardware transitions, CPUID features and MM APIs modeled; native Win7 trap, IRETD, SEH3 and emitted code executed on Unicorn 486. No whole OS/hardware claim."
+}

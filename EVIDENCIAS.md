@@ -1,0 +1,156 @@
+# Índice de evidencias
+
+El informe vigente es [DOCUMENTACION-ES.md](DOCUMENTACION-ES.md). Los JSON son registros de su momento: un campo pending de una captura antigua no invalida una comprobación posterior. Los derivados públicos y originales locales tienen hashes distintos si hubo sustitución de identificadores.
+
+- [r5/selector-native-tests.json](evidence/r5/selector-native-tests.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/grub-selector-tests.json](evidence/r5/grub-selector-tests.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-hal.json](evidence/r5/native-hal.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/boot-failures.json](evidence/r5/boot-failures.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-normalization-repair.json](evidence/r5/native-normalization-repair.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-loader-policy-fix.json](evidence/r5/native-loader-policy-fix.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-runtime-state-control.json](evidence/r5/native-runtime-state-control.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-runtime-state.json](evidence/r5/native-runtime-state.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-runtime-reader-correction.json](evidence/r5/native-runtime-reader-correction.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-installer-registry-check.json](evidence/r5/native-installer-registry-check.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-setup-screenshot.json](evidence/r5/native-setup-screenshot.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-setup-image-source-proof.json](evidence/r5/native-setup-image-source-proof.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/r5-reproducibility-proof.json](evidence/r5/r5-reproducibility-proof.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/cpu-auto-release.json](evidence/r5/cpu-auto-release.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native-boot-validation.json](evidence/r5/native-boot-validation.json): r5 candidate-specific result; consult current R5-STATUS.json.
+- [r5/native/native-profile.json](evidence/r5/native-profile.json): Native CPU profile, exact WIM identities and integration plans.
+- [r6/direct-driver-release.json](tables/R6-STATUS.json): r6 current direct-driver release and validation limits.
+- [r6/direct-driver-components.json](evidence/r6/direct-driver-components.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/direct-driver-tests.json](evidence/r6/direct-driver-tests.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/driver-wim-build.json](evidence/r6/driver-wim-build.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/direct-driver-runtime-proof.json](evidence/r6/direct-driver-runtime-proof.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/driver-probe-validation.json](evidence/r6/driver-probe-validation.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/driver-probe-history.json](evidence/r6/driver-probe-history.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/r6-reproducibility-proof.json](evidence/r6/r6-reproducibility-proof.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/rc1-D1-diagnosis.json](evidence/r6/rc1-D1-diagnosis.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/rc2-fix-verification.json](evidence/r6/rc2-fix-verification.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/runtime-reader-correction.json](evidence/r6/runtime-reader-correction.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [r6/rc2-setup-screenshot.json](evidence/r6/rc2-setup-screenshot.json): r6 direct-driver construction, tests or bounded runtime evidence.
+- [reports/symbols-r6-netvsc60.sys-d91dcef02d28.json](sources/windows7-486/reports/symbols-r6-netvsc60.sys-d91dcef02d28.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-volsnap.sys-dae544ed99d2.json](sources/windows7-486/reports/symbols-r6-volsnap.sys-dae544ed99d2.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-vhdmp.sys-2721d0659aa8.json](sources/windows7-486/reports/symbols-r6-vhdmp.sys-2721d0659aa8.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-fwpkclnt.sys-428ee8d67a83.json](sources/windows7-486/reports/symbols-r6-fwpkclnt.sys-428ee8d67a83.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-tcpip.sys-fdda99b7501c.json](sources/windows7-486/reports/symbols-r6-tcpip.sys-fdda99b7501c.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-mrxsmb20.sys-4014a1f0720f.json](sources/windows7-486/reports/symbols-r6-mrxsmb20.sys-4014a1f0720f.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-wanarp.sys-35284174a420.json](sources/windows7-486/reports/symbols-r6-wanarp.sys-35284174a420.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-ntfs.sys-de46c7a53c36.json](sources/windows7-486/reports/symbols-r6-ntfs.sys-de46c7a53c36.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-netio.sys-1892542e5a2a.json](sources/windows7-486/reports/symbols-r6-netio.sys-1892542e5a2a.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-cng.sys-a55c41b2b343.json](sources/windows7-486/reports/symbols-r6-cng.sys-a55c41b2b343.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-fltmgr.sys-6ec65511b483.json](sources/windows7-486/reports/symbols-r6-fltmgr.sys-6ec65511b483.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-fileinfo.sys-f65f35324a2f.json](sources/windows7-486/reports/symbols-r6-fileinfo.sys-f65f35324a2f.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-dfsc.sys-7ef1e241892e.json](sources/windows7-486/reports/symbols-r6-dfsc.sys-7ef1e241892e.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-dmvsc.sys-c83511685ee1.json](sources/windows7-486/reports/symbols-r6-dmvsc.sys-c83511685ee1.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-tsusbhub.sys-c1cddf7dabae.json](sources/windows7-486/reports/symbols-r6-tsusbhub.sys-c1cddf7dabae.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-synth3dvsc.sys-fac91e940d37.json](sources/windows7-486/reports/symbols-r6-synth3dvsc.sys-fac91e940d37.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-rdvgkmd.sys-b4dd0ac69604.json](sources/windows7-486/reports/symbols-r6-rdvgkmd.sys-b4dd0ac69604.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-msdsm.sys-c2c9fd1f6130.json](sources/windows7-486/reports/symbols-r6-msdsm.sys-c2c9fd1f6130.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-usbrpm.sys-84a04e669bca.json](sources/windows7-486/reports/symbols-r6-usbrpm.sys-84a04e669bca.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-tunnel.sys-0146931b733c.json](sources/windows7-486/reports/symbols-r6-tunnel.sys-0146931b733c.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-discache.sys-79d74f4679a2.json](sources/windows7-486/reports/symbols-r6-discache.sys-79d74f4679a2.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-srvnet.sys-25a68a6f943f.json](sources/windows7-486/reports/symbols-r6-srvnet.sys-25a68a6f943f.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-rmcast.sys-b6fd3fd29ce3.json](sources/windows7-486/reports/symbols-r6-rmcast.sys-b6fd3fd29ce3.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-pacer.sys-463209cbaf1b.json](sources/windows7-486/reports/symbols-r6-pacer.sys-463209cbaf1b.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-csc.sys-98575cbd0664.json](sources/windows7-486/reports/symbols-r6-csc.sys-98575cbd0664.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-dxgmms1.sys-0655202d1c6e.json](sources/windows7-486/reports/symbols-r6-dxgmms1.sys-0655202d1c6e.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-ipnat.sys-edb828d596e4.json](sources/windows7-486/reports/symbols-r6-ipnat.sys-edb828d596e4.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [reports/symbols-r6-http.sys-30c702008d0e.json](sources/windows7-486/reports/symbols-r6-http.sys-30c702008d0e.json): Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included.
+- [r6/benchmark/results.json](evidence/r6/benchmark/results.json): CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance.
+- [r6/benchmark/harness-tests.json](evidence/r6/benchmark/harness-tests.json): CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance.
+- [r6/benchmark/driver.json](evidence/r6/benchmark/driver.json): CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance.
+- [r6/benchmark/media.json](evidence/r6/benchmark/media.json): CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance.
+- [r6/benchmark/memory-cost.json](evidence/r6/benchmark/memory-cost.json): CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance.
+- [r6/benchmark-full/results.json](evidence/r6/benchmark-full/results.json): Real DX4 comparison including representative site detour and register-preservation cost.
+- [r6/benchmark-full/harness-tests.json](evidence/r6/benchmark-full/harness-tests.json): Real DX4 comparison including representative site detour and register-preservation cost.
+- [r6/benchmark-full/driver.json](evidence/r6/benchmark-full/driver.json): Real DX4 comparison including representative site detour and register-preservation cost.
+- [r6/benchmark-full/media.json](evidence/r6/benchmark-full/media.json): Real DX4 comparison including representative site detour and register-preservation cost.
+- [documentacion-r3-primera-etapa/ARCHIVOS-INSTALADOS-r3.json](evidence/history/r3/ARCHIVOS-INSTALADOS-r3.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/BCD-INSTALADO-r3.json](evidence/history/r3/BCD-INSTALADO-r3.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/CAMBIOS-RVA.json](evidence/history/r3/CAMBIOS-RVA.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/COMPONENTES-HASHES.json](evidence/history/r3/COMPONENTES-HASHES.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/CONSTRUCCION-ENTRADAS.json](evidence/history/r3/CONSTRUCCION-ENTRADAS.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/COPIAS-INTEGRADAS.json](evidence/history/r3/COPIAS-INTEGRADAS.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/DELTA-VERIFICACION.json](evidence/history/r3/DELTA-VERIFICACION.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/DOCUMENTACION-VERIFICACION.json](evidence/history/r3/DOCUMENTACION-VERIFICACION.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/ESTADO-CIERRE-r3.json](evidence/history/r3/ESTADO-CIERRE-r3.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/ESTRUCTURAS-OFFSETS.json](evidence/history/r3/ESTRUCTURAS-OFFSETS.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/ETIQUETAS-RVA.json](evidence/history/r3/ETIQUETAS-RVA.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/FALLO-0x78-r2.json](evidence/history/r3/FALLO-0x78-r2.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/FALLO-PROCESS1-r3.json](evidence/history/r3/FALLO-PROCESS1-r3.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/OFFSETS-CLAVE.json](evidence/history/r3/OFFSETS-CLAVE.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/PIT-ACARREO-r3.json](evidence/history/r3/PIT-ACARREO-r3.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/R90-RECONSTRUCCION-VERIFICADA.json](evidence/history/r3/R90-RECONSTRUCCION-VERIFICADA.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/R91-RECONSTRUCCION-VERIFICADA.json](evidence/history/r3/R91-RECONSTRUCCION-VERIFICADA.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/SCRIPTS-INVENTARIO.json](evidence/history/r3/SCRIPTS-INVENTARIO.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [documentacion-r3-primera-etapa/SECCIONES-PE.json](evidence/history/r3/SECCIONES-PE.json): Frozen r3 first-stage record; later progress is in the consolidated report.
+- [r4/rc4-offsets.json](evidence/r4/rc4-offsets.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/ci-policy-correction.json](evidence/r4/ci-policy-correction.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/ci-policy-offsets.json](evidence/r4/ci-policy-offsets.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/kernel-byte-diff-vs-r3.json](evidence/r4/kernel-byte-diff-vs-r3.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/ci-policy-runtime-evidence.json](evidence/r4/ci-policy-runtime-evidence.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/process1-correction-runtime-proof.json](evidence/r4/process1-correction-runtime-proof.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/rc3-specialize-bcd-success.json](evidence/r4/rc3-specialize-bcd-success.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/rc3-native-loader-paths.json](evidence/r4/rc3-native-loader-paths.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/pnp-ndis-remove-wait.json](evidence/r4/pnp-ndis-remove-wait.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/pnp-continuation-analysis.json](evidence/r4/pnp-continuation-analysis.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/cpu-control-outcome.json](evidence/r4/cpu-control-outcome.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/setup-child-retry0.json](evidence/r4/setup-child-retry0.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/setup-child-retry-tests.json](evidence/r4/setup-child-retry-tests.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/nsi-cas-fault-context.json](evidence/r4/nsi-cas-fault-context.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/nsi-orphan-lock-analysis.json](evidence/r4/nsi-orphan-lock-analysis.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/retry0-pptp-rpc-owner.json](evidence/r4/retry0-pptp-rpc-owner.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/user-cas-alignment-candidate-tests.json](evidence/r4/user-cas-alignment-candidate-tests.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/ci-policy-tests-cas4.json](evidence/r4/ci-policy-tests-cas4.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/all-components-cas-classified.json](evidence/r4/all-components-cas-classified.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/all-components-cas-audit.json](evidence/r4/all-components-cas-audit.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/temp-corruption-diagnosis.json](evidence/r4/temp-corruption-diagnosis.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/temp-corruption-cluster-owners.json](evidence/r4/temp-corruption-cluster-owners.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/temp-corruption-raw-index-comparison.json](evidence/r4/temp-corruption-raw-index-comparison.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/post-chkdsk-system-recovery-plan.json](evidence/r4/post-chkdsk-system-recovery-plan.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/post-chkdsk-system-recovery-applied.json](evidence/r4/post-chkdsk-system-recovery-applied.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/sam-alias-recovery-diagnosis.json](evidence/r4/sam-alias-recovery-diagnosis.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/account-recovery-success.json](evidence/r4/account-recovery-success.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/iso-sam-alias-baseline.json](evidence/r4/iso-sam-alias-baseline.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/after-alias-check-reboot-proof.json](evidence/r4/after-alias-check-reboot-proof.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/first-desktop-search-wait.json](evidence/r4/first-desktop-search-wait.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/first-logon-worker-command-lines.json](evidence/r4/first-logon-worker-command-lines.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/current-vm-desktop-validated.json](evidence/r4/current-vm-desktop-validated.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/dx2-native-cpuid-gate.json](evidence/r4/dx2-native-cpuid-gate.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/86box-cpuid-gate-location.json](evidence/r4/86box-cpuid-gate-location.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/dx2-no-cpuid-desktop-proof.json](evidence/r4/dx2-no-cpuid-desktop-proof.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/desktop-session-identity-dx2-no-cpuid-explorer.json](evidence/r4/desktop-session-identity-dx2-no-cpuid-explorer.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/system-properties-screenshot.json](evidence/r4/system-properties-screenshot.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/dx2-system-properties-screenshot.json](evidence/r4/dx2-system-properties-screenshot.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/rc4-reproducibility-proof.json](evidence/r4/rc4-reproducibility-proof.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/clean-checkpoint-cloned.json](evidence/r4/clean-checkpoint-cloned.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/clean-checkpoint-applied.json](evidence/r4/clean-checkpoint-applied.json): Time-specific observation; later observations may supersede pending flags.
+- [r4/clean-checkpoint-test-plan.json](evidence/r4/clean-checkpoint-test-plan.json): Time-specific observation; later observations may supersede pending flags.
+- [r3/process1-failure-analysis.json](evidence/r3/process1-failure-analysis.json): Historical revision evidence.
+- [reports/validation.json](evidence/reports/validation.json): Historical revision evidence.
+- [inputs.json](sources/windows7-486/inputs.json): Original input identities; public path markers are informational.
+- [bootmgr-input.json](sources/windows7-486/bootmgr-input.json): Original input identities; public path markers are informational.
+- [installer-registry-defaults.json](sources/windows7-486/installer-registry-defaults.json): Original input identities; public path markers are informational.
+- [r2/components.json](sources/windows7-486/r2/components.json): Historical build manifest; requires retained original payloads.
+- [r2/bootstrap.json](sources/windows7-486/r2/bootstrap.json): Historical build manifest; requires retained original payloads.
+- [r2/media-plan.json](sources/windows7-486/r2/media-plan.json): Historical build manifest; requires retained original payloads.
+- [r2/final-media-plan.json](sources/windows7-486/r2/final-media-plan.json): Historical build manifest; requires retained original payloads.
+- [r2/source-wims.json](sources/windows7-486/r2/source-wims.json): Historical build manifest; requires retained original payloads.
+- [r2/wim-build.json](sources/windows7-486/r2/wim-build.json): Historical build manifest; requires retained original payloads.
+- [r2/admission-tests.json](sources/windows7-486/r2/admission-tests.json): Historical build manifest; requires retained original payloads.
+- [r3/components.json](sources/windows7-486/r3/components.json): Historical build manifest; requires retained original payloads.
+- [r3/bootstrap.json](sources/windows7-486/r3/bootstrap.json): Historical build manifest; requires retained original payloads.
+- [r3/media-plan.json](sources/windows7-486/r3/media-plan.json): Historical build manifest; requires retained original payloads.
+- [r3/final-media-plan.json](sources/windows7-486/r3/final-media-plan.json): Historical build manifest; requires retained original payloads.
+- [r3/source-wims.json](sources/windows7-486/r3/source-wims.json): Historical build manifest; requires retained original payloads.
+- [r3/wim-build.json](sources/windows7-486/r3/wim-build.json): Historical build manifest; requires retained original payloads.
+- [r3/admission-tests.json](sources/windows7-486/r3/admission-tests.json): Historical build manifest; requires retained original payloads.
+- [r4/components.json](sources/windows7-486/r4/components.json): Historical build manifest; requires retained original payloads.
+- [r4/bootstrap.json](sources/windows7-486/r4/bootstrap.json): Historical build manifest; requires retained original payloads.
+- [r4/media-plan.json](sources/windows7-486/r4/media-plan.json): Historical build manifest; requires retained original payloads.
+- [r4/final-media-plan.json](sources/windows7-486/r4/final-media-plan.json): Historical build manifest; requires retained original payloads.
+- [r4/source-wims.json](sources/windows7-486/r4/source-wims.json): Historical build manifest; requires retained original payloads.
+- [r4/wim-build.json](sources/windows7-486/r4/wim-build.json): Historical build manifest; requires retained original payloads.
+- [r4/admission-tests.json](sources/windows7-486/r4/admission-tests.json): Historical build manifest; requires retained original payloads.

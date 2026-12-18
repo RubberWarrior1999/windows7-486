@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "driver_sha256": "5ce1c84dd71ceb470c1605bf3b24339f95daf0681f8aaa73b44358f98a016291",
+  "samples": 40,
+  "modeled_qpc_calls": 80,
+  "trap_stub_calls": 40000,
+  "software_dispatch_calls": 40000,
+  "actual_driver_entry_executed": true,
+  "performance_result": false,
+  "note": "Native CMPXCHG8B is used only to validate harness semantics in Unicorn; real VM comparison must trap #UD."
+}

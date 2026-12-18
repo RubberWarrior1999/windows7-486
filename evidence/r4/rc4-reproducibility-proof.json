@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T18:19:24.625473+00:00",
+  "status": "two_independent_iso_builds_bit_identical",
+  "primary": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-ACPI-r4-rc4-reproducible.iso",
+    "bytes": 2472192000,
+    "sha256": "3f0ac8bdef18eff0dc6760a1a1d217f11909a0011027b11c31b5624c43fce46d"
+  },
+  "secondary": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-ACPI-r4-rc4-reproducible-check.iso",
+    "bytes": 2472192000,
+    "sha256": "3f0ac8bdef18eff0dc6760a1a1d217f11909a0011027b11c31b5624c43fce46d"
+  },
+  "workspaces": [
+    "r97",
+    "r98"
+  ],
+  "source_date_epoch": 1298505600,
+  "source_bundle_sha256": "66deef7ed187688bd1f68201a7c6b901eb26827de1f9348e9c43b2a85dc85cff",
+  "files_read_back_per_iso": 883,
+  "namespaces_per_iso": [
+    "ISO9660",
+    "Joliet",
+    "UDF"
+  ],
+  "required_registry_values_verified": 8,
+  "service_dlls_verified": 5,
+  "parent_rc4_payloads_unchanged": true,
+  "precreated_accounts_or_passwords": false,
+  "current_vm_was_not_captured": true,
+  "generic_runtime_oobe_patch_added": false,
+  "recovered_current_vm_desktop_validated_separately": true,
+  "independent_checkpoint_oobe_test_pending_user_finishing_vm_review": true,
+  "clean_install_validated": false
+}

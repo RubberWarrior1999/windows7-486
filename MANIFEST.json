@@ -1,0 +1,2198 @@
+{
+  "format": "windows7-486-publication-sha256-v1",
+  "scope": "Public research tree, privacy-redacted screenshots and portable Vista/Windows 7 builder source; compiled executable is a separate release asset",
+  "files": {
+    ".gitattributes": {
+      "bytes": 114,
+      "sha256": "e6b8dcdd2c2c60211bbcbab002870da0893f1ba7f3bccb2839269f5f095a10f4"
+    },
+    ".gitignore": {
+      "bytes": 68,
+      "sha256": "287d06736320283699ff4e19b7a2d1cca74211b9f3a8f7df90324c264a8fb719"
+    },
+    "BENCHMARK-CAS64.md": {
+      "bytes": 6322,
+      "sha256": "2420ad3cdfced27ad6e0efba095afadb1184fa297f9e59473ece039e1b0afc66"
+    },
+    "CONSERVACION-DE-MEDIOS.md": {
+      "bytes": 2534,
+      "sha256": "a2029c2a08e079de1e602f8e35849ddb1dda1ac420937be3ebf7f5523226cea6"
+    },
+    "CURRENT-STATE.md": {
+      "bytes": 10123,
+      "sha256": "87485ec581d5cdc624b53fb8b3554615c92f47b6900fe80c2a89e98c8c0a7e62"
+    },
+    "CX8-ATOMICITY.md": {
+      "bytes": 3271,
+      "sha256": "0398e2b9a525caed09efc5e12bcaa54439796272d7a35b666a87a816fc230cc3"
+    },
+    "DOCUMENTACION-ES.md": {
+      "bytes": 33240,
+      "sha256": "e9acd013ec68915751ba50a8d5ad01fc98ffcf0190767cb9470aea5a64e10674"
+    },
+    "evidence/history/r3/ARCHIVOS-INSTALADOS-r3.json": {
+      "bytes": 17447,
+      "sha256": "eb7437ddc7ca4164253a5b0cc6c93c7d7c97d3af82d9916a951b5b70e58d7c34"
+    },
+    "evidence/history/r3/BCD-INSTALADO-r3.json": {
+      "bytes": 4529,
+      "sha256": "f99b6a53064e012917492fd80623ddc8f6cb835c61f1e22d5bcca3296d18169f"
+    },
+    "evidence/history/r3/CAMBIOS-RVA.csv": {
+      "bytes": 42721,
+      "sha256": "ae0208ca7f6af39875399c695431c217d88da7098a0c093444eb50c1d5b88507"
+    },
+    "evidence/history/r3/CAMBIOS-RVA.json": {
+      "bytes": 159791,
+      "sha256": "d4e013bbb15f44c264be9d6403f87bfa861fe1151d5e0003bcd78c3a0109e5db"
+    },
+    "evidence/history/r3/COMPONENTES-HASHES.json": {
+      "bytes": 3426,
+      "sha256": "40148518dd8f656f10a69f23127c17887dd95a72f05177bd9f7ad494a92e4347"
+    },
+    "evidence/history/r3/CONSTRUCCION-ENTRADAS.json": {
+      "bytes": 2708,
+      "sha256": "782316358d9018d27d9e6671b858d98a2d8208bcef804e20d1e73ed12aa16cec"
+    },
+    "evidence/history/r3/COPIAS-INTEGRADAS.json": {
+      "bytes": 53227,
+      "sha256": "f69b0ecc076406266e12bca6e21f1199848e133578b4bd3ba134cf6e7a4a57d5"
+    },
+    "evidence/history/r3/DELTA-VERIFICACION.json": {
+      "bytes": 325,
+      "sha256": "18758d9742e7c029a1881243827cf969bcda4c3a38a024e67de13a93557a916c"
+    },
+    "evidence/history/r3/DOCUMENTACION-VERIFICACION.json": {
+      "bytes": 3943,
+      "sha256": "644fcae66912e09958925ad7a90ea19a70f1b66664d072bc7809f73be690bcf9"
+    },
+    "evidence/history/r3/ESTADO-CIERRE-r3.json": {
+      "bytes": 1873,
+      "sha256": "b3a6887ab793e3a4c20e722e3afed54be0acfef2c08d7367746a6cdb0ece7c1b"
+    },
+    "evidence/history/r3/ESTRUCTURAS-OFFSETS.json": {
+      "bytes": 57964,
+      "sha256": "5ee3078a89bafc59e67055ffd21dae27b7e322bb8376e515dbba722674ac8fa0"
+    },
+    "evidence/history/r3/ETIQUETAS-RVA.csv": {
+      "bytes": 13839,
+      "sha256": "496036b9a8cb7fca95627d42ac417d2f8e8a74548e9860e0e9fafef89698a50f"
+    },
+    "evidence/history/r3/ETIQUETAS-RVA.json": {
+      "bytes": 40328,
+      "sha256": "374d42764508785042faae1d911ed6a2d2bc1fd5cdf1238e41d1a6f8fc5e5718"
+    },
+    "evidence/history/r3/FALLO-0x78-r2.json": {
+      "bytes": 7870,
+      "sha256": "91c08ffcea2e3fb6cd3bca531948367e15b04a1e9b27fdbf0b26e411b95f7531"
+    },
+    "evidence/history/r3/FALLO-PROCESS1-r3.json": {
+      "bytes": 1589,
+      "sha256": "350b5f4a3c73c95da0346628bf5a31ae2e50740c7273aff6b1e0d6207249cd60"
+    },
+    "evidence/history/r3/OFFSETS-CLAVE.csv": {
+      "bytes": 1308,
+      "sha256": "7425a0d2fa0a90c5b187f25f28f6e62a05156f5c7591fa4dd7dca5c968e2b375"
+    },
+    "evidence/history/r3/OFFSETS-CLAVE.json": {
+      "bytes": 3280,
+      "sha256": "aee26419765dc820dd97477ecb1a069c660ea171a4716267019db4c361f94248"
+    },
+    "evidence/history/r3/PIT-ACARREO-r3.json": {
+      "bytes": 3557,
+      "sha256": "b1e5906382004d621a46d6456824ee7370e485c774889abd321359d7ecffe183"
+    },
+    "evidence/history/r3/R90-RECONSTRUCCION-VERIFICADA.json": {
+      "bytes": 578,
+      "sha256": "e90e488c77dbaf0539764e6b6d923af9d8daaf51c31f5d2d67a67f902f9e84c2"
+    },
+    "evidence/history/r3/R91-RECONSTRUCCION-VERIFICADA.json": {
+      "bytes": 578,
+      "sha256": "039fcab318c1308a0bb868e955617c67df9e83f51aa8bb89c2ef3d2894f2ecf8"
+    },
+    "evidence/history/r3/SCRIPTS-INVENTARIO.json": {
+      "bytes": 9703,
+      "sha256": "1eafc4d6783f05e328cbe60adafe11e5d4568b9ac4837aea36769398f48b91ea"
+    },
+    "evidence/history/r3/SECCIONES-PE.json": {
+      "bytes": 29170,
+      "sha256": "a70633546d31a60ea2869a7ccb9746e0d36defca4b45f5283d0870fd2744db84"
+    },
+    "evidence/public-package-status-20261130.json": {
+      "bytes": 753,
+      "sha256": "679d108672e19f30f44b796108b123bda5769a4ef6086290ba837964c983fc43"
+    },
+    "evidence/r3/process1-failure-analysis.json": {
+      "bytes": 1589,
+      "sha256": "350b5f4a3c73c95da0346628bf5a31ae2e50740c7273aff6b1e0d6207249cd60"
+    },
+    "evidence/r4/86box-cpuid-gate-location.json": {
+      "bytes": 4509,
+      "sha256": "a40bc8a74448bebd83bb5179cde0ff842e35a4cba02f9e0bb49762ce43325ada"
+    },
+    "evidence/r4/account-recovery-success.json": {
+      "bytes": 1449,
+      "sha256": "09dded42632644c306dac1f8242c6ef42ea738540c830a0dfc3b9aaea4682c9d"
+    },
+    "evidence/r4/after-alias-check-reboot-proof.json": {
+      "bytes": 607,
+      "sha256": "b56c7f3bb8c2e7cf6d8c43d3c7fd6e9f2110952b3b4b9db7260949dbc9251cfc"
+    },
+    "evidence/r4/all-components-cas-audit.json": {
+      "bytes": 5364543,
+      "sha256": "fd76f57c0b3d87f0fc616a092b405b7021a6a23b365c7e128cb1f26856c7fd3b"
+    },
+    "evidence/r4/all-components-cas-classified.json": {
+      "bytes": 59300,
+      "sha256": "916421a867ceb717025571620792f130ac17a5793a07a7c144cb5df97e966483"
+    },
+    "evidence/r4/ci-policy-correction.json": {
+      "bytes": 1257,
+      "sha256": "1302d08617caf821909d7bdf74f9ef7794dc482d8f25021054fad2dcda5a9aa5"
+    },
+    "evidence/r4/ci-policy-offsets.json": {
+      "bytes": 897,
+      "sha256": "4bc991283cc9343f3aa56a26f66724f79683a5364bd544373c148652d582b122"
+    },
+    "evidence/r4/ci-policy-runtime-evidence.json": {
+      "bytes": 1762,
+      "sha256": "711715c7271f05034ffb8183d79d42dc52a5c912c20ef6b7895e2e69fa602027"
+    },
+    "evidence/r4/ci-policy-tests-cas4.json": {
+      "bytes": 29767,
+      "sha256": "2535e2e6dbd2c033729047fcf415888c3b22798ab8adc0fc43217ff317518207"
+    },
+    "evidence/r4/clean-checkpoint-applied.json": {
+      "bytes": 870,
+      "sha256": "82257e2586377b811d1a72b904047175e9ea1a8ab23803257fc15430896fb146"
+    },
+    "evidence/r4/clean-checkpoint-cloned.json": {
+      "bytes": 537,
+      "sha256": "082034c2bab7a3448bc9aef39b6c01a0fe9a067395e653215191d6af5953ed67"
+    },
+    "evidence/r4/clean-checkpoint-test-plan.json": {
+      "bytes": 1405,
+      "sha256": "5d3a92b37079ab9777cb909834b899ae604066c4f6fda7acc094a9f90a450dd5"
+    },
+    "evidence/r4/cpu-control-outcome.json": {
+      "bytes": 15662,
+      "sha256": "a9a77fba84aad2037b0be9c16e98c8faffcbda19b16e6b3fc73188346e138c93"
+    },
+    "evidence/r4/current-vm-desktop-validated.json": {
+      "bytes": 899,
+      "sha256": "69fafa3eec142c6e12f59be2e59069e8a7a1e3a6641691c24e8d265510de144b"
+    },
+    "evidence/r4/desktop-session-identity-dx2-no-cpuid-explorer.json": {
+      "bytes": 596,
+      "sha256": "51628a94149c0343184e5e6ad9e87f85c9bdcfdb569592dab198a09fb268e9f5"
+    },
+    "evidence/r4/dx2-native-cpuid-gate.json": {
+      "bytes": 838,
+      "sha256": "226d5ab691f4088b9c3c3c969992cb99cab66e382e086ab24f1fccf40c17538f"
+    },
+    "evidence/r4/dx2-no-cpuid-desktop-proof.json": {
+      "bytes": 1514,
+      "sha256": "a7ffa5e740c530f0d8d612f41b31e2553e35dcafd8bbeb8ccd296547669fd4e1"
+    },
+    "evidence/r4/dx2-system-properties-screenshot.json": {
+      "bytes": 638,
+      "sha256": "d7d2eb9f7ac3e1e9841a432d1940f1c45331a9bdcedaae0841abab834dd26834"
+    },
+    "evidence/r4/first-desktop-search-wait.json": {
+      "bytes": 5834,
+      "sha256": "9319db632808aad7e2eeef0caf7791f080ec5dd1cd7fd944bae99202690f6536"
+    },
+    "evidence/r4/first-logon-worker-command-lines.json": {
+      "bytes": 1567,
+      "sha256": "3a1ff5e3d749ce8980022c1d50c24d646839bff6f66144e7aefa6ae9c6948653"
+    },
+    "evidence/r4/iso-sam-alias-baseline.json": {
+      "bytes": 812,
+      "sha256": "5a10cedf78ab0a8f4c5a8eb48773449f6680fd48f4037ce93e00aa59fed92b6a"
+    },
+    "evidence/r4/kernel-byte-diff-vs-r3.json": {
+      "bytes": 4489,
+      "sha256": "9f292dccf52eddc08a60bda07bb8dc317ad51a99a3d974346f6119e7de339586"
+    },
+    "evidence/r4/nsi-cas-fault-context.json": {
+      "bytes": 937,
+      "sha256": "d8094f947698461694250daa20d63d0ec4a2deb4cb4fd54d554349f93af5dfcf"
+    },
+    "evidence/r4/nsi-orphan-lock-analysis.json": {
+      "bytes": 1615,
+      "sha256": "bca68c10f7dc34665b95fc16ed30b40fd6ff83e002ac9d68ee3de9e6edb8e2ae"
+    },
+    "evidence/r4/pnp-continuation-analysis.json": {
+      "bytes": 2110,
+      "sha256": "1b3731c7829369bfa498d81b682561acac7ff41cdced5d46dba3cd52b5a26483"
+    },
+    "evidence/r4/pnp-ndis-remove-wait.json": {
+      "bytes": 279179,
+      "sha256": "47778b8cbc5a121c95196ffa3b72de58905ad1b7ea759f2a6a66bbb601298e0d"
+    },
+    "evidence/r4/post-chkdsk-system-recovery-applied.json": {
+      "bytes": 844,
+      "sha256": "8e8dd4e9522b9808ff1297951a12363833e27edd2f549de1d44263409f13714a"
+    },
+    "evidence/r4/post-chkdsk-system-recovery-plan.json": {
+      "bytes": 1182,
+      "sha256": "c5397190c4205eef30ab55187af1f5a32f8310187fb7dbb69fa077aa2b2d4e48"
+    },
+    "evidence/r4/process1-correction-runtime-proof.json": {
+      "bytes": 12542,
+      "sha256": "c4e12e4e52af1e4bc3500f3c70f1ad551c3fab143e6825a0cbe7d9043a61be2e"
+    },
+    "evidence/r4/rc3-native-loader-paths.json": {
+      "bytes": 2127,
+      "sha256": "2f34494c4f98948545093717bbe35422887a87a90a2dc5dc1816d18dbe9b7cbb"
+    },
+    "evidence/r4/rc3-specialize-bcd-success.json": {
+      "bytes": 3356,
+      "sha256": "818cd6bf46ed8dcc33c73fbaac0c1ed2f8aba9086d01cba0fde68498f14ca0d8"
+    },
+    "evidence/r4/rc4-offsets.json": {
+      "bytes": 1217,
+      "sha256": "095ceeec9485efd0e69507fb24e95611e93c8fdbedab5dec8fb87a9c99bc3353"
+    },
+    "evidence/r4/rc4-reproducibility-proof.json": {
+      "bytes": 1213,
+      "sha256": "a47ad4146aa1fdb9bd3102385d6e1d5d02cd1c6ba7f9d96d39c7c7075bf8c343"
+    },
+    "evidence/r4/retry0-pptp-rpc-owner.json": {
+      "bytes": 2070,
+      "sha256": "eed1b6ffcf4ffe12d706132d8d8e4f0a02c341c49bbe4f38f51882111e60c9a6"
+    },
+    "evidence/r4/sam-alias-recovery-diagnosis.json": {
+      "bytes": 1734,
+      "sha256": "2e55b4bc2c0a582cb572168b2b45348942d8ac5ae962cb7c88492b7136b8502f"
+    },
+    "evidence/r4/setup-child-retry-tests.json": {
+      "bytes": 1754,
+      "sha256": "dca7f3ed62f2419f7eb8bdf9de3d2944ba4844fa5992d0d9597622d09f76bca9"
+    },
+    "evidence/r4/setup-child-retry0.json": {
+      "bytes": 858,
+      "sha256": "944f3ce3f1102b14a874dd7ee05c19d473c8c931cb928a5944c427fd72d8b7e1"
+    },
+    "evidence/r4/system-properties-screenshot.json": {
+      "bytes": 688,
+      "sha256": "5a06a6e525fa7ecae7920158afff5c9f96977d16a15807e6d3c8c0e3d8f647c1"
+    },
+    "evidence/r4/temp-corruption-cluster-owners.json": {
+      "bytes": 4697,
+      "sha256": "911139f0f689f583f7c6f53d766cdf35b3c9c4d81db7c713356ecf62899d5be6"
+    },
+    "evidence/r4/temp-corruption-diagnosis.json": {
+      "bytes": 1997,
+      "sha256": "333816140366cdb26c33dc32a8a173765f06e85e97ae774206f736b1052cbcd7"
+    },
+    "evidence/r4/temp-corruption-raw-index-comparison.json": {
+      "bytes": 49708,
+      "sha256": "8214de50b171a4864af62bde0a5e0a59a00fd7e6cf7cc1e3bbdb299596a67135"
+    },
+    "evidence/r4/user-cas-alignment-candidate-tests.json": {
+      "bytes": 21749,
+      "sha256": "c5cef0bead2b90d39fc4a7b42c41361f23e90001ac2f1833260eefadee224648"
+    },
+    "evidence/r5/boot-failures.json": {
+      "bytes": 1551,
+      "sha256": "d38efa5f99e6825f81f745021be84a7cf5ecc13bfc4c37f4ebe884f86cb7949d"
+    },
+    "evidence/r5/cpu-auto-release.json": {
+      "bytes": 2189,
+      "sha256": "6715cba8e61e0047b2ce0bec873baa3e37b3a7601de12f3e672eafbaf533ac08"
+    },
+    "evidence/r5/grub-selector-tests.json": {
+      "bytes": 3111,
+      "sha256": "4aadc2d11a7de98b52a91d7d5d0bf57bcb2e49e018567e0430683af981c8fdc9"
+    },
+    "evidence/r5/native-boot-validation.json": {
+      "bytes": 2076,
+      "sha256": "8b5002a2cd811cf2b2430f5361a9d81d8f0371e3617097e99ad126e12eeddcbf"
+    },
+    "evidence/r5/native-hal.json": {
+      "bytes": 1456,
+      "sha256": "a18a390ccb077c4753ba67b38135cdeb5f959422c0a4aeaf5bebfed7dd63613a"
+    },
+    "evidence/r5/native-installer-registry-check.json": {
+      "bytes": 3867,
+      "sha256": "215ee8a32aa94246bdadc9ffa3d2ac383f59ceb9caac530ec45755b1ee2dbbff"
+    },
+    "evidence/r5/native-loader-policy-fix.json": {
+      "bytes": 1013,
+      "sha256": "74128c1ed9a349f98a0a4a205d4bb070d144143705d6c56773136bc927b65549"
+    },
+    "evidence/r5/native-normalization-repair.json": {
+      "bytes": 696,
+      "sha256": "ee7700210a24e963852a1a471f3065d865c0625a214bed57df1eb6dc6e5bcf5c"
+    },
+    "evidence/r5/native-profile.json": {
+      "bytes": 29842,
+      "sha256": "9ad46ed4e5e1189d89c10af534247ae0b0a235fc1b2ec339bd2c4258d75b8d02"
+    },
+    "evidence/r5/native-runtime-reader-correction.json": {
+      "bytes": 473,
+      "sha256": "b60beb04c818a4ad7051b5ed6c8b17cfc8cfe4efbe571a27a41a2edf5a26dd84"
+    },
+    "evidence/r5/native-runtime-state-control.json": {
+      "bytes": 686,
+      "sha256": "bdd1e8d49ce93edd88930d2f1760241c28814a311296cb90393fca2e86a6accb"
+    },
+    "evidence/r5/native-runtime-state.json": {
+      "bytes": 761,
+      "sha256": "738ce3b019197af31e3ab5b3343e8e5b18ed08c7d1e1454d51e34e3c35053217"
+    },
+    "evidence/r5/native-setup-image-source-proof.json": {
+      "bytes": 751,
+      "sha256": "40776081c2c0c53a5071bac34343418ed1de9bf27aa93155c57d57213b3ca014"
+    },
+    "evidence/r5/native-setup-screenshot.json": {
+      "bytes": 585,
+      "sha256": "82d8ec6e068b9a04e23c17d69e1e8bb0f9bf5325f16cb3be4464dfad6671ee59"
+    },
+    "evidence/r5/r5-reproducibility-proof.json": {
+      "bytes": 728,
+      "sha256": "e95bd9b00c811a77202d242c8c9d2954227adc3da1468e7abd834f570896ee57"
+    },
+    "evidence/r5/selector-native-tests.json": {
+      "bytes": 44013,
+      "sha256": "eeff168375d72dc7d2a2bda3a2cf5ccbfcb86ce96f8604f907c4244c1b399971"
+    },
+    "evidence/r6/benchmark/driver.json": {
+      "bytes": 7488,
+      "sha256": "5e2977a35a365a7773096a9f3d8c5b2d96ae93b901a5a701928845c5066d7a9f"
+    },
+    "evidence/r6/benchmark/harness-tests.json": {
+      "bytes": 408,
+      "sha256": "62ced5d22099c16b3f4f6c37a79e75ad742fb6dc8268882c8853a09410c8e427"
+    },
+    "evidence/r6/benchmark/media.json": {
+      "bytes": 1753,
+      "sha256": "4b4fae618ca54149ebf6665cde0d6fe252cd011f2ec09101d4dbebab597e8677"
+    },
+    "evidence/r6/benchmark/memory-cost.json": {
+      "bytes": 5238,
+      "sha256": "55f992f25eeadda66ad499aad889584b4f4ff259b5e6350dee2da97da5d35d61"
+    },
+    "evidence/r6/benchmark/results.json": {
+      "bytes": 21221,
+      "sha256": "74458189cb1b1140770509c636e97a8f748ff7a9d13af35afbe6b5eba4cbbc5c"
+    },
+    "evidence/r6/benchmark-full/driver.json": {
+      "bytes": 7576,
+      "sha256": "d91d4e5a3d54e7cb93b492d9c703886dd9f59c7b6ac8b3e3659b48f0fbc2dd21"
+    },
+    "evidence/r6/benchmark-full/harness-tests.json": {
+      "bytes": 408,
+      "sha256": "8817b8d29e85bf9a4aa716c6a24742c54b1731bcd577a4e37a3bd27c91fc5a05"
+    },
+    "evidence/r6/benchmark-full/media.json": {
+      "bytes": 1763,
+      "sha256": "f991bc0187d89e2913100f1b9252af3a0a6938ba57e0f882e1453961cac53256"
+    },
+    "evidence/r6/benchmark-full/results.json": {
+      "bytes": 21231,
+      "sha256": "a4c66d112f83f086a208298aa156dd00ca887b0320897764b7dbd2ab051f60e5"
+    },
+    "evidence/r6/direct-driver-components.json": {
+      "bytes": 173799,
+      "sha256": "25f5ea876b9d40e625734938c4db778c67834fe53985aed1b53e613b0ee52b07"
+    },
+    "evidence/r6/direct-driver-runtime-proof.json": {
+      "bytes": 4033,
+      "sha256": "941f58529e1274595308d0f4a1c17d6b082225b0c78bb51df804674fe4fbc0a4"
+    },
+    "evidence/r6/direct-driver-tests.json": {
+      "bytes": 230453,
+      "sha256": "7ed84f65396d02cfab79c092a551ff700ec84eecbf776f28a039f4a9271e42b5"
+    },
+    "evidence/r6/driver-probe-history.json": {
+      "bytes": 272,
+      "sha256": "3e9f321765fd1c50c27b4f8aab22425591118195d534974cc98d464b0a218773"
+    },
+    "evidence/r6/driver-probe-validation.json": {
+      "bytes": 1149,
+      "sha256": "558e77afc16b37a63c5ae4510d05df9fca91fe26df8ede438bae3c0e3c047500"
+    },
+    "evidence/r6/driver-wim-build.json": {
+      "bytes": 53367,
+      "sha256": "17602b66c152f99190c7cd6edba09147351c24240873ba339fab2ad222b00937"
+    },
+    "evidence/r6/r6-reproducibility-proof.json": {
+      "bytes": 658,
+      "sha256": "0d8988aa9fa95466b958d9939d2ee13753ee90e4db4e38a96122afbdab0776ff"
+    },
+    "evidence/r6/rc1-D1-diagnosis.json": {
+      "bytes": 1321,
+      "sha256": "ddc0747c46d939d50ea978bad9fd256dc6f928134782520c58635f910b9f4679"
+    },
+    "evidence/r6/rc2-fix-verification.json": {
+      "bytes": 234,
+      "sha256": "d193cd62bdde94c801f7adfaf518e66ab8fa823b5dea7a85aec217851b29949b"
+    },
+    "evidence/r6/rc2-setup-screenshot.json": {
+      "bytes": 288,
+      "sha256": "94099d774de7575a350d7b080860646e4999c2cc4f6e613ebc9dcf39bab25702"
+    },
+    "evidence/r6/runtime-reader-correction.json": {
+      "bytes": 453,
+      "sha256": "9d55fc1dd05dfa036d261ae539e7ebe48c6692b2f7f2c2a341cf91f2b550c3db"
+    },
+    "evidence/reports/validation.json": {
+      "bytes": 2563,
+      "sha256": "0f437cb2c979b07a8415f84d6cffbde3a31a39585badb9005060e3cef1523f1a"
+    },
+    "EVIDENCE-INDEX.json": {
+      "bytes": 61284,
+      "sha256": "c2dd9311c773b1ff2f6194e3715609b97f7ec4dbfdeba418b9e8720aa3e02a4a"
+    },
+    "EVIDENCIAS.md": {
+      "bytes": 25426,
+      "sha256": "95235c0c49195dea1790d3b2120a5b42c2cadb4d21ac03faeb63dd6bddb6a573"
+    },
+    "frozen-iso-recipe/486-BUILD-SOURCES.ZIP": {
+      "bytes": 58064,
+      "sha256": "66deef7ed187688bd1f68201a7c6b901eb26827de1f9348e9c43b2a85dc85cff"
+    },
+    "INTERRUPTIONS.md": {
+      "bytes": 1064,
+      "sha256": "6e292179c28e4b368b9543c264511b047588f73f563fd3149c0a8d8b4ee259c0"
+    },
+    "legacy-overdrive/evidence/boot-time-comparison.json": {
+      "bytes": 1711,
+      "sha256": "a0290f81dffc5ce1b0ce6af3f13893c0a6f8ed91bc029870fba67f2bb8687949"
+    },
+    "legacy-overdrive/evidence/desktop-visual.json": {
+      "bytes": 667,
+      "sha256": "ec0d052e5541c28390d148721996d6afd0a16eb4066bbd88ac3d75ce981e1082"
+    },
+    "legacy-overdrive/evidence/hal-component-store-audit.json": {
+      "bytes": 684,
+      "sha256": "1bd3fe171ae67c5524a7a7262ad55a18c8280a7e1b545c0e4d20dc284230ad19"
+    },
+    "legacy-overdrive/evidence/hal-port-calls.json": {
+      "bytes": 14522,
+      "sha256": "19519cfb99b966be4831ae64c726cfcf1b59ef4209f268aab7700efdc159af81"
+    },
+    "legacy-overdrive/evidence/hal-tsc-patch.json": {
+      "bytes": 1261,
+      "sha256": "1ca62948562782c9e6fe86ecdb8423cc402436a71ead042ca82f2cbe3873d982"
+    },
+    "legacy-overdrive/evidence/launcher-guard-test.json": {
+      "bytes": 190,
+      "sha256": "ccc661db398a2174e69c6c24d337078f4ef3fe420d6c2ffea81b6803f50228bb"
+    },
+    "legacy-overdrive/evidence/loaded-winlogon.json": {
+      "bytes": 431,
+      "sha256": "72b438112d263c76ac684c1ffd7bde02c75b2507460468732cd55ba8b71a4e4c"
+    },
+    "legacy-overdrive/evidence/odboot-validation.json": {
+      "bytes": 864,
+      "sha256": "38c62bb5b714dbb8e9637226da8793f1ec7c48b2b6ebd557ec91d63aee2bdcd3"
+    },
+    "legacy-overdrive/evidence/restart-deferred.json": {
+      "bytes": 452,
+      "sha256": "70e48ecd23baa73cda50aff620515f9d07195c5de028a9c79c69e29804dd4ec6"
+    },
+    "legacy-overdrive/evidence/runtime-validation.json": {
+      "bytes": 2005,
+      "sha256": "1243be36929583e1df9e171f1c14b6352878d85d3b6a743865e24240a2d4fd44"
+    },
+    "legacy-overdrive/historical-reports/BOOT-TIME-COMPARISON-20261021.md": {
+      "bytes": 3272,
+      "sha256": "6db665864dbe3dfd6ad5659669c04599fecfb2109ead17b3e63f080c2584d1c7"
+    },
+    "legacy-overdrive/historical-reports/DOCUMENTATION-EN-20261021.md": {
+      "bytes": 32714,
+      "sha256": "c87e155eeaae6dc6569a4a738ee83c5445924ae80b31ab9115295168efc466db"
+    },
+    "legacy-overdrive/historical-reports/DOCUMENTATION-ES-20261021.md": {
+      "bytes": 35775,
+      "sha256": "d3abcf127257baf75e9b7affed4d3564d175d456edf0d9b4d71bdce12ea8d9bf"
+    },
+    "legacy-overdrive/historical-reports/HAL-CLOCK-PORTABILITY-20261021.md": {
+      "bytes": 3963,
+      "sha256": "718b9b71a891fe322c38aa1c7804439203a19c0e2f241e8f9dd6024af9476e70"
+    },
+    "legacy-overdrive/historical-reports/NO-TESTMODE-IMPLEMENTATION-20261021.md": {
+      "bytes": 12766,
+      "sha256": "a5a4e2beec85cd77f82e77480e5851f583394903af01728a467f4665953479bb"
+    },
+    "legacy-overdrive/historical-reports/NO-TESTMODE-RESEARCH-20261021.md": {
+      "bytes": 8157,
+      "sha256": "d713762eb040efdf02c0fd908ffdbf0be2be9ad77b2bf701bc4530e361c4dd89"
+    },
+    "legacy-overdrive/historical-reports/WINLOGON-INTEGRATION-20261021.md": {
+      "bytes": 14336,
+      "sha256": "a8f695a80cdf57f681e07eefa9887af8eb6895ddb9fcec4c59117c485d55af0b"
+    },
+    "legacy-overdrive/historical-reports/WINLOGON-STARTUP-TIMEOUT-20261021.md": {
+      "bytes": 10907,
+      "sha256": "f983ebff8343b1b6aece1775ffc4b8d8c38aa2fe265540c602b1f76fd411a230"
+    },
+    "legacy-overdrive/README.md": {
+      "bytes": 2140,
+      "sha256": "11dd06f30b82a5de0484f58fbbfa331ae4a8e2c9616d0e757571226070a26b94"
+    },
+    "legacy-overdrive/SOURCE-PROVENANCE.json": {
+      "bytes": 25210,
+      "sha256": "41427e6f62023eeaf572f29f68e7f2b239fefb985175cb8909b75ac89e067a77"
+    },
+    "legacy-overdrive/sources/activate_paging_trial.py": {
+      "bytes": 1801,
+      "sha256": "94bc70d6b66b9c25b17dc27d4e7c60ff9869daa7bd69a7faca569149610bd477"
+    },
+    "legacy-overdrive/sources/analyze_hal.py": {
+      "bytes": 1276,
+      "sha256": "6f7b104d1749a32229c1d69ba8e701cf09febabe2044097c79afe4c80b79a949"
+    },
+    "legacy-overdrive/sources/apply_maintenance_native.py": {
+      "bytes": 3303,
+      "sha256": "421d937687fcaf3a02d19057816a30909b1e7506c3941026bfaef298f0fc8c92"
+    },
+    "legacy-overdrive/sources/audit_components.py": {
+      "bytes": 3166,
+      "sha256": "d819c13ef152c80bb0ac2ac8eba0528d48079741a8cd87ae63d1ea436c0e5bb9"
+    },
+    "legacy-overdrive/sources/audit_installed_winlogon.py": {
+      "bytes": 2479,
+      "sha256": "edd9084c66f82c0e9d509f32a859fcfe6013c05f9eeeb35bcfcd4c69cc2ca609"
+    },
+    "legacy-overdrive/sources/audit_loader_signature_path.py": {
+      "bytes": 2818,
+      "sha256": "9f5e80fb6f8c11cdfda1fe32dfe114eb35c26460b54d06453311152ceb37148c"
+    },
+    "legacy-overdrive/sources/audit_winlogon_sources.py": {
+      "bytes": 2074,
+      "sha256": "ce573905c39d4d04c2777fb7cccbab288531a53418f435f54165f1f22c57148c"
+    },
+    "legacy-overdrive/sources/audit_winpe_integrity_runtime.py": {
+      "bytes": 7928,
+      "sha256": "c1f44be89cf58b2cb3e0785c4f6e2c5b159ea102b095a8f6fce8338b753ce543"
+    },
+    "legacy-overdrive/sources/build_iso.py": {
+      "bytes": 8805,
+      "sha256": "303ca4fcd86e52b013b70c1c32f11c8fb822ffeb69c69d46feb753ff35a5d04d"
+    },
+    "legacy-overdrive/sources/build_maintenance_iso.py": {
+      "bytes": 3725,
+      "sha256": "1dbe445ee890880ff49671f6117bb470900572ce45357b6c142699ad6b6667be"
+    },
+    "legacy-overdrive/sources/build_no_testmode_probe.sh": {
+      "bytes": 1047,
+      "sha256": "1fd6cceab61725223a27eb2bd5debfdb981ca7006251ae5f72b47ecdfeb1e9da"
+    },
+    "legacy-overdrive/sources/build_no_testmode_trial.py": {
+      "bytes": 4704,
+      "sha256": "1387cfe98d60b9c6e057fcc5dfde45676154614f82a6241ca82b891dd2766d15"
+    },
+    "legacy-overdrive/sources/build_odboot.sh": {
+      "bytes": 1051,
+      "sha256": "546937793b5dd9fa89dea9bb74921fb67ce0ba3f6291862e07ee62d607829aef"
+    },
+    "legacy-overdrive/sources/build_wims.sh": {
+      "bytes": 2230,
+      "sha256": "f9dc502211a560401298383732efaefed76aca31aa1cac7dbd0b8d96eb11d454"
+    },
+    "legacy-overdrive/sources/build_winpe_repair.sh": {
+      "bytes": 2041,
+      "sha256": "39a2d96c9a114872866697e58d8c5d8932dd0ff17841866ad7771c89e1c04a1b"
+    },
+    "legacy-overdrive/sources/check_boot_contents.py": {
+      "bytes": 1386,
+      "sha256": "4ace827404da5aae9f44b6ea44b35830066f79e9b8b29aaf4c4c574d68982a8a"
+    },
+    "legacy-overdrive/sources/check_install_contents.py": {
+      "bytes": 1178,
+      "sha256": "4501cf5c400ead9ede6b9a9ab06e7834ad7beb48c014ac8f3a5cf564dcb00b16"
+    },
+    "legacy-overdrive/sources/commit_winpe_maintenance.py": {
+      "bytes": 4583,
+      "sha256": "ee9c7d71fe4dd8bc2a0b8e81d47e5c8099a0881a9fb966208cd97654994103c5"
+    },
+    "legacy-overdrive/sources/compare_win7_boot_times.py": {
+      "bytes": 6455,
+      "sha256": "e9adedc6c7f53bc8abcee5f9fb36ce4038b6912f5b93fe977214aefbcf5c1a0c"
+    },
+    "legacy-overdrive/sources/Create-NoTestMode-Shortcut.ps1": {
+      "bytes": 1927,
+      "sha256": "adf7c434c248b3f2d6cded218378a3713ea5d245b48ddc6548f85ddc67246c95"
+    },
+    "legacy-overdrive/sources/create_target.py": {
+      "bytes": 1974,
+      "sha256": "32a6824b3afcebc11a2707073a075a01eaaf7260aa43c37daa0b38dadd6fbcb3"
+    },
+    "legacy-overdrive/sources/disassemble.py": {
+      "bytes": 413,
+      "sha256": "222eb19d39dd0dfefe0307951932154561ba2b7a6362f5a6bac7d5af8dd5a25a"
+    },
+    "legacy-overdrive/sources/export_maintenance_changes.py": {
+      "bytes": 1943,
+      "sha256": "c1d730424527ef44763746aa26a89dbae6081f17ffc53ccc90f98e7b2d36df4c"
+    },
+    "legacy-overdrive/sources/extract_loader_research.py": {
+      "bytes": 1264,
+      "sha256": "6f89678ebfb309ba16514ba5ecaf1251b6566d92d780bd420ca37ac3cbe635e2"
+    },
+    "legacy-overdrive/sources/extract_no_testmode_ci.py": {
+      "bytes": 1044,
+      "sha256": "212400c31dadcf6ea00570bf2d7ae16108a05d664697b12ecd60bbfa2c70e452"
+    },
+    "legacy-overdrive/sources/extract_oobe_diagnostics.py": {
+      "bytes": 1094,
+      "sha256": "4214a3ae4f812260d21d549dfe51adb0a90fbc77aeea213dc62d7ae8b750c889"
+    },
+    "legacy-overdrive/sources/extract_oobe_diagnostics.sh": {
+      "bytes": 155,
+      "sha256": "92a6a484db84663824ebd5a40e3ad1c3524d00285ed2c0315bb175f8ef878625"
+    },
+    "legacy-overdrive/sources/extract_templates.sh": {
+      "bytes": 604,
+      "sha256": "6bbba973d381bc0db34ffffa0e1c1d930745f466b64c5d76d42fa2addbb369bd"
+    },
+    "legacy-overdrive/sources/fat_image.py": {
+      "bytes": 6754,
+      "sha256": "27ee47fd91034f70f9d0cb97a962ff0366fc08872066eb8f3b7cef251b94cbb3"
+    },
+    "legacy-overdrive/sources/finish_installed_no_testmode_helper.py": {
+      "bytes": 4693,
+      "sha256": "c922584d4506f06b566e1ece964a9bda98ca526641957779ebb7c9f572f1af3e"
+    },
+    "legacy-overdrive/sources/finish_no_testmode_wim.py": {
+      "bytes": 3158,
+      "sha256": "c929b1c54ca58cd08f6ab676097416f2223591524165b39e5a6ab1eca9caa890"
+    },
+    "legacy-overdrive/sources/grub2-win7.cfg": {
+      "bytes": 8765,
+      "sha256": "49f3d9ba61741d011ee0f904d02f71ee6faa47ed597a0d67be2e45a127c3f677"
+    },
+    "legacy-overdrive/sources/identify_recovery_header.py": {
+      "bytes": 1804,
+      "sha256": "19a41207082481df99a359efbc8c81445a3f8c2059b02048ba9991e6d5d896c6"
+    },
+    "legacy-overdrive/sources/inspect_bcd.py": {
+      "bytes": 493,
+      "sha256": "2ec0c36d2275984db13d5820bd9c266a9c90d84f2579f969379221ffcd4ad77b"
+    },
+    "legacy-overdrive/sources/inspect_boot_source.py": {
+      "bytes": 2055,
+      "sha256": "ff7ffc6f0b8b890d9fd638f6e9d1f5a04f5387941113996ba943d6485202b598"
+    },
+    "legacy-overdrive/sources/inspect_media.py": {
+      "bytes": 2090,
+      "sha256": "add2c9fc769acbf964c87f2bae469fc0f1b868368d20ac62ef8c7456d935d5f6"
+    },
+    "legacy-overdrive/sources/inspect_native_bcd.py": {
+      "bytes": 1419,
+      "sha256": "668dc320306585de816d6096d90212441d0d6682054524aaa8c535e1c099e993"
+    },
+    "legacy-overdrive/sources/inspect_spp_code.py": {
+      "bytes": 2224,
+      "sha256": "474995e366f1a77b8ae58eeb675ab86abcfd1d42a7e87e9a29cf20417d79fb53"
+    },
+    "legacy-overdrive/sources/inspect_wim.sh": {
+      "bytes": 1728,
+      "sha256": "4e7e070c2bac6beb52afed45db05962d7dfd14ec0159b721bcb5c4e3a5fabf8f"
+    },
+    "legacy-overdrive/sources/integrate_winlogon_wims.py": {
+      "bytes": 3747,
+      "sha256": "c8823b569d01e871a0c7c0c69cab7f290789e456dfbed14294e7e17ea6b8040d"
+    },
+    "legacy-overdrive/sources/kernel_types.py": {
+      "bytes": 8893,
+      "sha256": "83ca254f073b9ddb39f1ab03a8be472bc3d60e784fa5ddc35c0635a27f312ef8"
+    },
+    "legacy-overdrive/sources/Launch-NoTestMode.ps1": {
+      "bytes": 2061,
+      "sha256": "53b1342de0a98d3d5c92c7a01f6775f19fb8d7aacd56d1510e4591d39afad32e"
+    },
+    "legacy-overdrive/sources/Launch-VM.ps1": {
+      "bytes": 1161,
+      "sha256": "c8712f4e1677ef65d32ac0889bd4a9ba41271699b8f4e4fdb2bd6073384bf070"
+    },
+    "legacy-overdrive/sources/no_testmode_probe.c": {
+      "bytes": 4392,
+      "sha256": "24d550520b11582b43e409cff3b960f1457fa090e844f229726a35deaae76b88"
+    },
+    "legacy-overdrive/sources/observe_installed_no_testmode.py": {
+      "bytes": 5257,
+      "sha256": "b58665d11bb2a67310859deadc3f018f6e700d27ee183aeb8d25811fa36de271"
+    },
+    "legacy-overdrive/sources/observe_no_testmode_trial.py": {
+      "bytes": 5555,
+      "sha256": "229774068a42b942cf36321b95fea84e45f3e1673dfa5e31932c6565299ea1a6"
+    },
+    "legacy-overdrive/sources/observe_ram.py": {
+      "bytes": 39761,
+      "sha256": "3c8e34ec4fbf0d69283c64369d1542adb82900b445a549599910b2aff3e2d84f"
+    },
+    "legacy-overdrive/sources/odboot.c": {
+      "bytes": 5313,
+      "sha256": "da8238a61a0d749c1c15baa30f8a1bd459e6712c857ef85ab4ddc8fd134ae3ff"
+    },
+    "legacy-overdrive/sources/patch_hal.py": {
+      "bytes": 3776,
+      "sha256": "ba1e93eddf5d1fe46da9babd09c1b8710d00b402a8df2815ca6078d47b07b077"
+    },
+    "legacy-overdrive/sources/patch_installed_winlogon.py": {
+      "bytes": 6457,
+      "sha256": "ed9389bbdd0f8e101783fb5feef33e4692526f7062372dec9f39e18c2ed437ec"
+    },
+    "legacy-overdrive/sources/patch_ram.py": {
+      "bytes": 5668,
+      "sha256": "a3ad40780c0f7ce003c40dcda81f018bbb9f74156de25deaa1fcb27ca1dc5a5c"
+    },
+    "legacy-overdrive/sources/patch_templates.py": {
+      "bytes": 1268,
+      "sha256": "6526569ea64422935c4d8ce67b65f504b9e759b7f8eff98b2a914924c7ac8e99"
+    },
+    "legacy-overdrive/sources/patch_trial_winload.py": {
+      "bytes": 3782,
+      "sha256": "fe7987284a35c5082c484670841dd2780022e8003160bf6ffc2c242375c05feb"
+    },
+    "legacy-overdrive/sources/patch_winlogon_timeout.py": {
+      "bytes": 5803,
+      "sha256": "bbea761ed22d9dc7e43efee0add07e35eb55d8e8cdc4439b1df58dd86db0dd91"
+    },
+    "legacy-overdrive/sources/prepare_current.ps1": {
+      "bytes": 2339,
+      "sha256": "5e687add81ea6403aa8464166656409e27886c0f007bd6705888f8dca3c08569"
+    },
+    "legacy-overdrive/sources/prepare_hives.py": {
+      "bytes": 5857,
+      "sha256": "21e513ab846cf63aeedbe57ca0cefd379e48fb38721ef925c3d468508c3c8aad"
+    },
+    "legacy-overdrive/sources/prepare_installed_no_testmode.py": {
+      "bytes": 3867,
+      "sha256": "449bb0111199bf2e47f7ede9cfacad32338a1147b909870b59b48986cb9b55c6"
+    },
+    "legacy-overdrive/sources/prepare_installed_no_testmode_bcd.py": {
+      "bytes": 4665,
+      "sha256": "827721fb35755fda1cb6c47b782d1b97a6a04000666f5adf0a386ec8409572cc"
+    },
+    "legacy-overdrive/sources/prepare_no_testmode_wim.py": {
+      "bytes": 1248,
+      "sha256": "40e7ab7be9f410de1fe897f78b413fc921b389d746ce4318b134a47f2951ffa2"
+    },
+    "legacy-overdrive/sources/prepare_paging_helper.py": {
+      "bytes": 1525,
+      "sha256": "8d99c1b489e16abaf921cf1860b24b44480a250f65385c59267f9bd44c8349de"
+    },
+    "legacy-overdrive/sources/prepare_paging_wim.sh": {
+      "bytes": 1262,
+      "sha256": "f2aca49f4e7999f03e93d42952ab1ad68351bd91f82aa1ae4d5dff63b6499de5"
+    },
+    "legacy-overdrive/sources/prepare_vm.py": {
+      "bytes": 3251,
+      "sha256": "76c3069277f79210b695cac76275b068d9aa0ddcc6cbd596d9f8a4ae4c210c93"
+    },
+    "legacy-overdrive/sources/preserve_experiment.py": {
+      "bytes": 11339,
+      "sha256": "4bbd97c75f21f2bd0feca5e1848b96553bfe8f9054e8a92b2d63e06efcc9f290"
+    },
+    "legacy-overdrive/sources/preserve_oobe_diagnosis.py": {
+      "bytes": 3140,
+      "sha256": "9c8f801186a1cce42c5fb9807b45ee2e7a73a3cbd51e04be4b10ee24ec06dbaa"
+    },
+    "legacy-overdrive/sources/preserve_winlogon_candidate.py": {
+      "bytes": 18161,
+      "sha256": "7226d45976f3b5d930fbdeb4c1f43223b1d1053be4dfd59c1b63b02afd91c2fe"
+    },
+    "legacy-overdrive/sources/query_winpe_maintenance.py": {
+      "bytes": 989,
+      "sha256": "a8bb3fb27d84a1153d70251d066f0ae73fb38dec3b1e5bbe9ef3195f0a23385c"
+    },
+    "legacy-overdrive/sources/read_cpu_state.py": {
+      "bytes": 7645,
+      "sha256": "f59c233d3192f8f16319b7243a9ae94cb4a6f40fbf34b8ce33ad3279afddbdfe"
+    },
+    "legacy-overdrive/sources/read_guest_ui.py": {
+      "bytes": 7578,
+      "sha256": "e3ff8a8994dab0e95edad4bf5a6ebfa934348d5aab751678c65bf0ea6043552e"
+    },
+    "legacy-overdrive/sources/read_login_evidence.py": {
+      "bytes": 2342,
+      "sha256": "e11201a3bd9531b93fd35da762000a81f3a975f0f92f11ac0f01722963a03048"
+    },
+    "legacy-overdrive/sources/read_maintenance_result.py": {
+      "bytes": 940,
+      "sha256": "0c4f9870dd2fe083c85dc0db4fc82d5bf65b19a980c0ebadeefa771bdde3fd70"
+    },
+    "legacy-overdrive/sources/read_night_logs.py": {
+      "bytes": 3621,
+      "sha256": "4f43f59ee231944dc59918046d55f20ea780cc826f4d69400c89f5d0fc63d4f8"
+    },
+    "legacy-overdrive/sources/record_installed_no_testmode_result.py": {
+      "bytes": 6978,
+      "sha256": "db4f7da3d69484d3c7542843011a9e1674375c54db079315a3c3c1632c49279b"
+    },
+    "legacy-overdrive/sources/record_installed_winlogon_result.py": {
+      "bytes": 10642,
+      "sha256": "f2ca836190768b0e0e5e68967b9c1da4ee7c9289a4131d692712dc6ce70821d5"
+    },
+    "legacy-overdrive/sources/record_no_testmode_implementation.py": {
+      "bytes": 17545,
+      "sha256": "b48cf7ac9a10804ff25f7ba6cc2653359c8ce7e32d63ab68dc49fd8067a1b3c4"
+    },
+    "legacy-overdrive/sources/record_no_testmode_research.py": {
+      "bytes": 3194,
+      "sha256": "322fe1563d3b5a93335043630552fe3d9fceae629ba7fe80554980c303a8d790"
+    },
+    "legacy-overdrive/sources/record_no_testmode_trial.py": {
+      "bytes": 7343,
+      "sha256": "95b0f6bd3ccc3d18e77b13b729116976101486fce0aa6bfc5c44eee1c5635156"
+    },
+    "legacy-overdrive/sources/record_post_repair_desktop.py": {
+      "bytes": 6505,
+      "sha256": "09d66e9f661a2b520958be54c1a43d2f585cb712afaa593bdfdd93b2002f0ad9"
+    },
+    "legacy-overdrive/sources/record_status.py": {
+      "bytes": 3419,
+      "sha256": "27383500548bffe1c0b10b56f880465d4289a7e9e0cf81acc92fd9a2bc4e20b6"
+    },
+    "legacy-overdrive/sources/record_testsigning_recovery.py": {
+      "bytes": 3907,
+      "sha256": "a4a4d13b2a09922884aebb2649a9cf91c0a0ee15e2aca6daf185d32adf5c3387"
+    },
+    "legacy-overdrive/sources/record_testsigning_result.py": {
+      "bytes": 2951,
+      "sha256": "bdb5c72f22bb5227cc6ab8a0e979daf5994ce91034d1f7c5adba05f080e5f601"
+    },
+    "legacy-overdrive/sources/record_testsigning_trial.py": {
+      "bytes": 4438,
+      "sha256": "dff25ebedfa6a49f4683ed4c279c793156013de1d483c54eea0e3665eefb8100"
+    },
+    "legacy-overdrive/sources/record_winlogon_boot_result.py": {
+      "bytes": 3510,
+      "sha256": "8ed76f8331fd54a82fd7f71e78a89377cef4d37316eaf0e2eaf63a171c564712"
+    },
+    "legacy-overdrive/sources/record_winlogon_integration.py": {
+      "bytes": 5836,
+      "sha256": "126f864a6c2a1a732c7b002a64f489f959ee3455b9b6cb2988ee34a1677dd2f8"
+    },
+    "legacy-overdrive/sources/research_no_testmode_sources.py": {
+      "bytes": 1463,
+      "sha256": "f4320e165a012ffc5fdc7f048b1146827df06d86d8d0b03b1e92a14f8e14d640"
+    },
+    "legacy-overdrive/sources/resolve_oobe_stacks.py": {
+      "bytes": 4018,
+      "sha256": "310734052d47890e39444a25c59b72728e0d665b46fea958ab3f72633a51b0d2"
+    },
+    "legacy-overdrive/sources/restore_preserved_vm.py": {
+      "bytes": 4540,
+      "sha256": "523f0e712a53f213d39d04731a37756de9a7764672a3af481c25c3295dd9490c"
+    },
+    "legacy-overdrive/sources/run_winpe_maintenance.py": {
+      "bytes": 2969,
+      "sha256": "6b2d8862e64adadcf13ba1b45df51fe4d4a6ea3081b16ce02371452abbcd6654"
+    },
+    "legacy-overdrive/sources/set_installed_testsigning.py": {
+      "bytes": 9891,
+      "sha256": "6f3e0f01a5adb2544c7740b341c81cedee74299854c94845319cc420734e0f82"
+    },
+    "legacy-overdrive/sources/test_winlogon_timeout.py": {
+      "bytes": 6421,
+      "sha256": "9c5b4dc8e2960c760057765acf68d9d1c816aee894b9fb089890311e94be4620"
+    },
+    "legacy-overdrive/sources/validate_odboot.py": {
+      "bytes": 6327,
+      "sha256": "572928789fdfe78279c00c7343e8e1879f34ae0f8ee6fd730a2c2c320c9bfc88"
+    },
+    "legacy-overdrive/sources/validate_patches.py": {
+      "bytes": 3012,
+      "sha256": "1768aa583b8acfe3462165de65bea2c9c9d5bf008de3bd56fd3290fb4306194a"
+    },
+    "legacy-overdrive/sources/validate_signed_winlogon.py": {
+      "bytes": 2293,
+      "sha256": "109851dd7a8143f654e9f9a534decd85decac0dc38db0ae68bdd8b0caa977dc3"
+    },
+    "legacy-overdrive/sources/verify_boot_wim.sh": {
+      "bytes": 795,
+      "sha256": "1be4c9db4ce50fa449c1d2aa3be322fd7e9b230011e9af1ae6c3069d918e1004"
+    },
+    "legacy-overdrive/sources/verify_hives.py": {
+      "bytes": 814,
+      "sha256": "4d8e961f84ac7b172c03950018bf564750b3b7445c9bf92842cf74ac94ac98e6"
+    },
+    "legacy-overdrive/sources/verify_install_wim.sh": {
+      "bytes": 971,
+      "sha256": "928aa9fc6c6326a718315db0e9b36dae9d508ac31df9e79c03279dee9c3de14f"
+    },
+    "legacy-overdrive/sources/verify_installed_winlogon.py": {
+      "bytes": 2874,
+      "sha256": "3cbb73c2d8002c127390ed373c2608798f5693ae59250bf2a5362919baae13f1"
+    },
+    "legacy-overdrive/sources/verify_loaded_winlogon_timeout.py": {
+      "bytes": 4792,
+      "sha256": "d81dd9a1585fd553fec3def5c9ec09028b25b6c5e656eaa5652b7e8dcb6a3562"
+    },
+    "legacy-overdrive/sources/verify_winlogon_candidate.py": {
+      "bytes": 3808,
+      "sha256": "64be5525e6eb5b05ac01f3d511d1ead33a697197c6eb55c8a4e2635596440a59"
+    },
+    "legacy-overdrive/sources/watch_logonui.py": {
+      "bytes": 4554,
+      "sha256": "a2971cbc5f1037043800baf5f5388470504b1517bbef60efc75b41927afd6895"
+    },
+    "legacy-overdrive/sources/winpe_winlogon_repair.c": {
+      "bytes": 7826,
+      "sha256": "5f0c82b5aed807882d328d4a3d6736e3f2c77e5609d2c55af1d05778eb8ebf1c"
+    },
+    "NO-CPUID.md": {
+      "bytes": 7555,
+      "sha256": "e791d2e5489254512a68ae0b4d6e52691b45efbe4b05461de39544cf4bdc1d0c"
+    },
+    "PARA-FOROS.md": {
+      "bytes": 4206,
+      "sha256": "4d477ebe2299b8e5c29be762620525abbdfdd19f324e5cd05ce17d312a3bad35"
+    },
+    "PROCEDENCIA.md": {
+      "bytes": 3879,
+      "sha256": "544231b0b2c0289a2285df4d9cef59c7e2ccfb1df8edb0ce726f4748f78f14fb"
+    },
+    "PUBLIC-SOURCE-REDACTIONS.json": {
+      "bytes": 1055,
+      "sha256": "15b28a58cfcca9133fd1be5fd98db11b11911f8416e4a9b5df01d0e25927394a"
+    },
+    "R5-CPU-AUTO.md": {
+      "bytes": 9910,
+      "sha256": "9ba304174cc1befd32558a1e952be6c0df81cc0dfe42d97fe49036f6b472fd9b"
+    },
+    "R6-DIRECT-DRIVERS.md": {
+      "bytes": 7381,
+      "sha256": "5c8d9a2bafde4f4da13eb9fd5e0c54c1578afb8d7523255eecf1627b18a9d115"
+    },
+    "README.md": {
+      "bytes": 8276,
+      "sha256": "d940a0a3c9a4d44648e900f9e3c5fe0062e36de34c57fc0563c4c1d271837ea3"
+    },
+    "RECONSTRUCTION-INPUTS.json": {
+      "bytes": 4516,
+      "sha256": "3c28eefcb52b48059884317e99c85737c91dd45b3689361c5c4fea9a39b32d34"
+    },
+    "REPRODUCCION.md": {
+      "bytes": 12051,
+      "sha256": "4e352d5ab82372e8cbd461b651300635c0e23206ccc689878f5fa2f8697bee6a"
+    },
+    "restore_components.py": {
+      "bytes": 2655,
+      "sha256": "f9140be159de77b68ae141f8af1d4fcb6f8d1d46b13249a55b4dec6095011850"
+    },
+    "screenshots/486-system-properties.png": {
+      "bytes": 362460,
+      "sha256": "a4d92b3a64514ca2c13d81c0ccf067e4902ee9224c43192fd5f38cb2a2d49362"
+    },
+    "screenshots/am5x86-system-properties.png": {
+      "bytes": 452439,
+      "sha256": "41e78496964d83529fbfc13fa8736058a51b90a70a88580635c8d7a5e8605096"
+    },
+    "screenshots/dx2-sin-cpuid.png": {
+      "bytes": 451233,
+      "sha256": "2c723c5a68804319d0402e81b29a8df910302adc8216997940d0650776c7cedc"
+    },
+    "screenshots/overdrive-desktop-no-testmode.png": {
+      "bytes": 475524,
+      "sha256": "e64f0b49c4ab239c9cde9702ccd6ef4fe7ca35b6564c34161b94dbfd7e11cff1"
+    },
+    "screenshots/overdrive-system-properties.png": {
+      "bytes": 375408,
+      "sha256": "010c6619870ea1d6571d3610665d5f1c089e8aea23a6d3e3f1b66b2133c76635"
+    },
+    "screenshots/PROVENANCE.json": {
+      "bytes": 2547,
+      "sha256": "6f479bece731b7c2e64fa94e606d4ee366aa90bec3acf60e597d0e4109fcd478"
+    },
+    "screenshots/r5-overdrive-native-setup.jpg": {
+      "bytes": 47880,
+      "sha256": "8f6c3fea53dea6bbc27075d99d62a560ba424198615941ecbd3b2d912cc2999e"
+    },
+    "screenshots/r6-rc2-setup-language.jpg": {
+      "bytes": 67103,
+      "sha256": "4e47a6480f7776c514bdbda005b9d3bd4c737fc7d75e8d4d2c1c960d10bcbac5"
+    },
+    "screenshots/README.md": {
+      "bytes": 2651,
+      "sha256": "a4ac7e534a4def2a7456cc49c1585a1a042b30035ee477de9ccee9e0355bd7be"
+    },
+    "screenshots/redactar_capturas.ps1": {
+      "bytes": 6462,
+      "sha256": "bae1a28dc29d0117720662a3344fb5a73ab5059d6312e683a73e311c24577826"
+    },
+    "screenshots/redaction-plan.json": {
+      "bytes": 2296,
+      "sha256": "e294a0096806b48696e0e0353699cb581984f24e7386d21cc82dd0a6f2ce761a"
+    },
+    "screenshots/REDACTION-REPORT.json": {
+      "bytes": 5045,
+      "sha256": "98e2cb36cb23f8f06509abc52b49d640f5d922f04d9603c7426ed9de3e49f480"
+    },
+    "SOURCE-INDEX.json": {
+      "bytes": 31790,
+      "sha256": "4e7c5a4824fdfb86bb1ecf444e17d9aa1f27dd26e1d42f60a655e0261c029633"
+    },
+    "sources/windows7-486/activate_clean_checkpoint_trial.py": {
+      "bytes": 4921,
+      "sha256": "e77535023ed7131b4266f113131a471010a2b49d9483a91cb13b120f3a461028"
+    },
+    "sources/windows7-486/analyze_failure.py": {
+      "bytes": 1747,
+      "sha256": "4406082b340bdac7d3ca3f08a0f3906007e6ed0cbb47850769b1c97cc1a54c89"
+    },
+    "sources/windows7-486/analyze_ndis_references.py": {
+      "bytes": 2531,
+      "sha256": "9cbff2ed822b28a161d751c0c9e9ed32a7467597fe1852ab3893589f264547ee"
+    },
+    "sources/windows7-486/analyze_ndis_rpc.py": {
+      "bytes": 2252,
+      "sha256": "d47088337303eeccbaef35b097fd07ebc02337a0c9acab0c68ab61e4663e72d3"
+    },
+    "sources/windows7-486/analyze_pnp_snapshot.py": {
+      "bytes": 4665,
+      "sha256": "fd1825c853eab85e6ba8243eba7df7abe390de30f019b344de9cac8a080c3d22"
+    },
+    "sources/windows7-486/apply_cas4_recovery_wsl.py": {
+      "bytes": 3527,
+      "sha256": "9e13f75a77cdcb8f73263e4081d74ae522b686cc4da9db583c2ece57ac87614a"
+    },
+    "sources/windows7-486/apply_clean_checkpoint_wsl.py": {
+      "bytes": 4731,
+      "sha256": "4e24aa9464db36c357391c6b8b2bf97dd536f8770ddf315e08948a93ed500518"
+    },
+    "sources/windows7-486/apply_patch.py": {
+      "bytes": 2765,
+      "sha256": "1b633913896279b902ebac9d41b5e91787212fe9d18e4b1d0a42b68aad5c6574"
+    },
+    "sources/windows7-486/apply_r4_offline_wsl.py": {
+      "bytes": 5549,
+      "sha256": "a6fada9a8f45efcadff516947aa4ad807b9ad15b547f188ef9860a7a18daa57d"
+    },
+    "sources/windows7-486/apply_setup_retry0_wsl.py": {
+      "bytes": 3192,
+      "sha256": "7714f300b50208caf9819ae954565348a5972dc71c8c70950e47c4c55c63d03a"
+    },
+    "sources/windows7-486/apply_system_after_chkdsk_wsl.py": {
+      "bytes": 4934,
+      "sha256": "5a00c8faa8ee232fe404505dcd964ab536dd2efd8c574b96b53153e04d23fa1c"
+    },
+    "sources/windows7-486/audit.py": {
+      "bytes": 2336,
+      "sha256": "4bd9d9d98b4f522bb5c47bdd4c02bbc6a93f50a2047f2157c8d101cd5320d027"
+    },
+    "sources/windows7-486/audit_all_cas_components.py": {
+      "bytes": 4536,
+      "sha256": "8711789d22b0edef3b401d582bbc800f263444456dc52d79b3f95060ce38d00a"
+    },
+    "sources/windows7-486/bootmgr-input.json": {
+      "bytes": 426,
+      "sha256": "4e412bd3e516ce942425bfcc210763ca6be8032d5f8f0f4120edbb5eb3843123"
+    },
+    "sources/windows7-486/bridge.py": {
+      "bytes": 8185,
+      "sha256": "186cd42254ba34c6338dd9e97b9f9cdfa41a106a38af1b40425b5d815336b210"
+    },
+    "sources/windows7-486/build.py": {
+      "bytes": 1668,
+      "sha256": "d0a8d9009a348d28b6f340f24b35180f6de33c292833018ea55d47b3581ef048"
+    },
+    "sources/windows7-486/build_cas_benchmark_driver.py": {
+      "bytes": 6602,
+      "sha256": "6ab0429da16b8e6cfb3d455bb140972928cc120840aec85a9456283338d324d8"
+    },
+    "sources/windows7-486/build_cas_benchmark_media.py": {
+      "bytes": 6458,
+      "sha256": "1675a2a527b96021a89bcffd79524595f39c389e35eddc31e45768e487b371d5"
+    },
+    "sources/windows7-486/build_cpu_auto_iso.py": {
+      "bytes": 8335,
+      "sha256": "509741e384e84dc760fae7a35a9a340933c95af29899574acb77233d78b84f97"
+    },
+    "sources/windows7-486/build_cpu_native_profile.py": {
+      "bytes": 13774,
+      "sha256": "d79f51ba8f472c4493df1787f152c77bc0c897e7270ef71aa1317ee19d40f137"
+    },
+    "sources/windows7-486/build_direct_driver_media.py": {
+      "bytes": 8163,
+      "sha256": "83aa3803cebf4e1393688927a7dcaa0843259a50817247072a13a635c8d23c10"
+    },
+    "sources/windows7-486/build_native_boot_control_iso.py": {
+      "bytes": 4939,
+      "sha256": "c9ad5dc5a1361738c9d4f5a7a00690dbc3d13818f31d6da1f83cd3f173eeaae9"
+    },
+    "sources/windows7-486/build_r4_rc4.py": {
+      "bytes": 5998,
+      "sha256": "14020327f929370574db3cada45998671cea3fcea1c85bc3cb2a49b63cfe2eb4"
+    },
+    "sources/windows7-486/build_reproducible_rc4.py": {
+      "bytes": 10797,
+      "sha256": "298fc5555fbb896417e1a4f2e6ef8e551a429b1711bb6c22717f7d9807d6f323"
+    },
+    "sources/windows7-486/build_wims.py": {
+      "bytes": 5292,
+      "sha256": "ce8744433de1ea7399b1dda1fe7be5b030f112324e86481c6f9768494082ec7c"
+    },
+    "sources/windows7-486/check_installed_bcd.py": {
+      "bytes": 1916,
+      "sha256": "e703a8f6b9ea6d2f21f829f29345dccb8b0504eeec9a796e35911f8a39a5b077"
+    },
+    "sources/windows7-486/classify_cas_audit.py": {
+      "bytes": 4660,
+      "sha256": "9e23b470ed8f83755c6023b9d04032353d958280867494ed54dd9820aa4b7cd6"
+    },
+    "sources/windows7-486/cli_regions.py": {
+      "bytes": 2642,
+      "sha256": "bc341c41f235fd37321bea4728f93bca0d8533fe5dd6a29d60322e421984f6b1"
+    },
+    "sources/windows7-486/clock_port.py": {
+      "bytes": 10322,
+      "sha256": "e0442764759d8404ab706cca48b47ed99a3d9eecc4c170939ae7a2392f46ae7e"
+    },
+    "sources/windows7-486/clone_clean_checkpoint.py": {
+      "bytes": 2016,
+      "sha256": "bc1d4a34d2082f3a83035f2ca3414171867399b2417ea61920f74bcb47b27555"
+    },
+    "sources/windows7-486/collect_diagnostic_symbols.py": {
+      "bytes": 1127,
+      "sha256": "176cc2b4a8bed0d992590bc2e31486ab1f4718577489d5aec9f6ef082ca016ad"
+    },
+    "sources/windows7-486/common.py": {
+      "bytes": 2229,
+      "sha256": "0ea26795ef64861273ed04b7c9bce01565d3cc1418be79c4cd9af00cdb342b14"
+    },
+    "sources/windows7-486/compare_recovered_system.py": {
+      "bytes": 1376,
+      "sha256": "9a02881d625bbee0b0463da32694322c12e998119c6c86c4e011fa19ef965791"
+    },
+    "sources/windows7-486/consolidate_documentation.py": {
+      "bytes": 40270,
+      "sha256": "23011a746238bd2d62a6586844be3b0abb348cb1906f02660b946c517d3a5b87"
+    },
+    "sources/windows7-486/cpu.py": {
+      "bytes": 5245,
+      "sha256": "957a0eebcad3c1b4cd5afa8a9fb69ec7918753899e7eac9566cd33bf87ccfbe0"
+    },
+    "sources/windows7-486/cpu_route.py": {
+      "bytes": 2557,
+      "sha256": "7bd2d999b150113125159bbad5f603efe39a84d98c75266a2438ff2770b8dbb0"
+    },
+    "sources/windows7-486/cx8_primitive.py": {
+      "bytes": 2426,
+      "sha256": "d9f7b98774d2138a7a075cbd8062e8f44ee170242421a91303145d48b14a4735"
+    },
+    "sources/windows7-486/cx8_primitive_v2.py": {
+      "bytes": 1255,
+      "sha256": "95d29cc5fca08026b3744ee89ad727a0a049d1e0f6e41bb440684cff90b928b4"
+    },
+    "sources/windows7-486/cycle_scale.py": {
+      "bytes": 604,
+      "sha256": "d7aa146037176535ac2a198ddc963ae77378037218234b0ea146a518963d8c8e"
+    },
+    "sources/windows7-486/direct_driver_cas.py": {
+      "bytes": 13340,
+      "sha256": "59375ec89c9d0e0f61a038718e831e1f46cdb0ab10c94ec64aebc5470c35b835"
+    },
+    "sources/windows7-486/disassemble.py": {
+      "bytes": 627,
+      "sha256": "1b69f2ba44c166cd5f04bf1deeb26f9d04067969f2c5aad976be059afc2596d9"
+    },
+    "sources/windows7-486/disassemble_private.py": {
+      "bytes": 1390,
+      "sha256": "ee984c12272bad5c5b106088c91bb17bab86b8a2df89167c104edc9415a81c9b"
+    },
+    "sources/windows7-486/documentation-templates/BENCHMARK-CAS64.md": {
+      "bytes": 5689,
+      "sha256": "c6dd85be1410eb8c4121ed63b0533164a0bd6305a02f2a2bb34119d317146966"
+    },
+    "sources/windows7-486/documentation-templates/DOCUMENTACION-ES.md": {
+      "bytes": 32782,
+      "sha256": "786df78b5451b789faa791bb6bfb4b491cedb6d761ef6f6aa4e6e69df5f07f05"
+    },
+    "sources/windows7-486/documentation-templates/PARA-FOROS.md": {
+      "bytes": 3877,
+      "sha256": "6c72cfc941d015174fecdef3580b0c5e5188f2e1eb97812305a35c6bf8911970"
+    },
+    "sources/windows7-486/documentation-templates/PROCEDENCIA.md": {
+      "bytes": 3722,
+      "sha256": "4170b3c650f489a785a2939f639fa95dce9603fda17006eccaa69aaf294ce0a1"
+    },
+    "sources/windows7-486/documentation-templates/R5-CPU-AUTO.md": {
+      "bytes": 9819,
+      "sha256": "0127a9ce0bd33eed0552b0dcd4009a5e9e07f8e0a1f845f552a0c979714c8442"
+    },
+    "sources/windows7-486/documentation-templates/R6-DIRECT-DRIVERS.md": {
+      "bytes": 7284,
+      "sha256": "7a96449f72eb75681f9164e994cfa385234e116cddb32dc993f07402e01be97c"
+    },
+    "sources/windows7-486/documentation-templates/README.md": {
+      "bytes": 5405,
+      "sha256": "afbea0873d9e3f131d191d44e8b820d86c1b921b5f1c6f1efe27e6af15dd1d4e"
+    },
+    "sources/windows7-486/documentation-templates/REPRODUCCION.md": {
+      "bytes": 11663,
+      "sha256": "80105b310b27312244df71f4502219141515a0281250c2191ef0d49552c96de0"
+    },
+    "sources/windows7-486/documentation-templates/restore_components.py": {
+      "bytes": 2655,
+      "sha256": "f9140be159de77b68ae141f8af1d4fcb6f8d1d46b13249a55b4dec6095011850"
+    },
+    "sources/windows7-486/documentation-templates/verify_package.py": {
+      "bytes": 1736,
+      "sha256": "5f8ab8a05e5784822c0dfb0cad07b111f0051456c196b2e2b5708384da67d5f5"
+    },
+    "sources/windows7-486/documentation_redirect.py": {
+      "bytes": 397,
+      "sha256": "7ab55e4516585d2083469ed369694d66adab63446526e004ed802bf2483a0731"
+    },
+    "sources/windows7-486/find_temp_cluster_owners.py": {
+      "bytes": 6743,
+      "sha256": "d17cc2c79e54f200cd6fdd6262e36175c2a21ffa4069d399de1a2c7044cea544"
+    },
+    "sources/windows7-486/finish_components.py": {
+      "bytes": 8388,
+      "sha256": "18652a81935d1f0a02a92eb384df12281e3e87a92c7280edb785ddf5e1124f59"
+    },
+    "sources/windows7-486/GENERAR-ISO-PRIMERA-ETAPA-R3.ps1": {
+      "bytes": 557,
+      "sha256": "bc4325b693387b4572d3698f5c7779e68491326df608d18622b7dd90cfb3c7e1"
+    },
+    "sources/windows7-486/global_ud.py": {
+      "bytes": 6392,
+      "sha256": "4423f300eb60dc7570e7b4eb21df0134ce12b6329e11469947a3936a26eef81a"
+    },
+    "sources/windows7-486/grub_cpu_selector.py": {
+      "bytes": 2246,
+      "sha256": "dd620594e8002f62928b8fa0360c66677852d3ee22f5d8533ebda206b392c521"
+    },
+    "sources/windows7-486/guest_hive.py": {
+      "bytes": 3557,
+      "sha256": "b6d90dbac3ac1bada70df34abaddf662e0ed4edd38f533e22ea9b9db2c890cd7"
+    },
+    "sources/windows7-486/inputs.json": {
+      "bytes": 2069,
+      "sha256": "6dc8e96007ddcb502791e14cfb46c76ebdeb3abb620506c49c8bc1ee8b5265ef"
+    },
+    "sources/windows7-486/inspect_desktop_identity.py": {
+      "bytes": 1843,
+      "sha256": "ae8864b3cc20bc45c35a006b27f484ef7cf7704c2bccb2a97eb3c472d65eb44c"
+    },
+    "sources/windows7-486/inspect_first_logon_workers.py": {
+      "bytes": 1671,
+      "sha256": "d57a08068be5278763643a0ed811af6d573a55ad398e41112f32030b066a656d"
+    },
+    "sources/windows7-486/inspect_grub_selector.py": {
+      "bytes": 1726,
+      "sha256": "7268d4e614dc6ec9716a07611efb57b504e2998164079eefdb01fe495912a9e7"
+    },
+    "sources/windows7-486/inspect_ntfs_index_raw.py": {
+      "bytes": 3949,
+      "sha256": "0dd342ad931467ee394b43138391de8e0057f14edf3bef972812942940656329"
+    },
+    "sources/windows7-486/inspect_rpc_ports.py": {
+      "bytes": 3450,
+      "sha256": "ff99a5a0313bc39cb27a9ba352d1f5a459b4535aaa584d0fcebc6667bdfe37ee"
+    },
+    "sources/windows7-486/inspect_temp_ntfs_wsl.py": {
+      "bytes": 2900,
+      "sha256": "3c25b7e9c3fba7ed669d93a0ba395ba1cfe3d26b764e881aa77cf7f718129f64"
+    },
+    "sources/windows7-486/installer-registry-defaults.json": {
+      "bytes": 2204,
+      "sha256": "03e5d28bde74c0c723f58e8033deff829fbd0d3c87e98b4adc4dfcaa948ef2fb"
+    },
+    "sources/windows7-486/iso_reproducible.py": {
+      "bytes": 1454,
+      "sha256": "7b13b8a287f6943b6bc497a1397900d58c62be805024a8fea13f5e741bc5b8a1"
+    },
+    "sources/windows7-486/launch_trial.py": {
+      "bytes": 3663,
+      "sha256": "4342ed7c3ac44daaac707869e4c2be01d47e6f57f0e197b7f9c5bba0c22066ac"
+    },
+    "sources/windows7-486/locate_86box_cpuid_gate.py": {
+      "bytes": 3837,
+      "sha256": "e1ff12ec321d364bcc3d8bb76133c8011c28730177015d5ea601984557b6f39d"
+    },
+    "sources/windows7-486/master_iso.py": {
+      "bytes": 8207,
+      "sha256": "4f74e1a34c693193e7d619ac2ef93e5791101ce6e828aa2b8cff9ca53de56f33"
+    },
+    "sources/windows7-486/media_common.py": {
+      "bytes": 1412,
+      "sha256": "9ed6de1a95f8c1341e85e71d7744333de94fa6ead183d3253d378d29eaa02494"
+    },
+    "sources/windows7-486/media_plan.py": {
+      "bytes": 8257,
+      "sha256": "18c15707d755b94f3714516307bca2434aa28450179c9dc5562017ed8b84ebf4"
+    },
+    "sources/windows7-486/native_pm_hal.py": {
+      "bytes": 4269,
+      "sha256": "f14e3a6b4a4807fc2795487811b540c9dbcf9d0b24a4c72d91658dcc41f362b7"
+    },
+    "sources/windows7-486/observe_trial.py": {
+      "bytes": 2141,
+      "sha256": "dd798a5f4952e01326105f22f6b3d0286fed819aa141b52abe1c2f8a0dbe16bc"
+    },
+    "sources/windows7-486/package.py": {
+      "bytes": 2996,
+      "sha256": "39ffca7fc63273fbacb87b59a4c2c376813e95b4d2e552d9f3dac9a9a60e4b11"
+    },
+    "sources/windows7-486/patch_admission.py": {
+      "bytes": 2658,
+      "sha256": "77663016f651ed0f0771008cbeba454de7a85d3d592f70be9b502db736b22d69"
+    },
+    "sources/windows7-486/patch_ci_policy.py": {
+      "bytes": 3717,
+      "sha256": "2eda427a5b800693e04cfb4edd4d56d73fa631eb7c5df0a8ffd74ac272298951"
+    },
+    "sources/windows7-486/patch_user_cas_alignment.py": {
+      "bytes": 2208,
+      "sha256": "849c9e7a00165830698f564903e6fd85315bee4aaf762c6e5a414dc6b8066a0a"
+    },
+    "sources/windows7-486/pe_overlay.py": {
+      "bytes": 10383,
+      "sha256": "19bc18a538763116a1556ff1645cbf47db51123d31f3c635451f207773110fd8"
+    },
+    "sources/windows7-486/port_helpers.py": {
+      "bytes": 4403,
+      "sha256": "02495ea8c02e88caa82e47aa0d48ee0c6ccdc3f35a9b4280f9a6954a7b832a4b"
+    },
+    "sources/windows7-486/port_tests.py": {
+      "bytes": 1958,
+      "sha256": "08046a05b4e2e9264501aa42e0ecdb2ae0828147f04a651a74a7a35e5292b0e1"
+    },
+    "sources/windows7-486/port_ud.py": {
+      "bytes": 1273,
+      "sha256": "f3f4467e66f3cce711ef75c46a9e6b257567fdaab87bf91ae1d8905e2125ad61"
+    },
+    "sources/windows7-486/prepare_bootstrap.py": {
+      "bytes": 4167,
+      "sha256": "1e70d78c100f80cb99a6e2525025070dee06f0caa1cdffcdd16bc8c5c837e4e8"
+    },
+    "sources/windows7-486/prepare_cas4_recovery.py": {
+      "bytes": 3051,
+      "sha256": "d0f7e86615cbd683210856ff97078bec37552747e9d4a506d29b4331abbc8051"
+    },
+    "sources/windows7-486/prepare_clean_checkpoint_test.py": {
+      "bytes": 3653,
+      "sha256": "62ff8438dc14f86844b3021224fd9ca2347ec77e49b84e912bcbface5b88eb22"
+    },
+    "sources/windows7-486/prepare_inputs.py": {
+      "bytes": 1596,
+      "sha256": "22f133852af2a88587bfd4912e1609ee6927fcea79b19c50ac805dddd58dcd6e"
+    },
+    "sources/windows7-486/prepare_media_helpers.py": {
+      "bytes": 2593,
+      "sha256": "02ea204663e623ca379c487aeb7d93a851e466c0226eccdbae043ac760d9144c"
+    },
+    "sources/windows7-486/prepare_native_cx8_comparison.py": {
+      "bytes": 3666,
+      "sha256": "a3b2d67f671ff02139fadd0e25568747923dd2c40db665ec0c60908a02d546de"
+    },
+    "sources/windows7-486/prepare_nsi_trace_trial.py": {
+      "bytes": 3489,
+      "sha256": "c2a6b2acc4f54768992d8e737c0657dd5e3a6d09e93ddd63066d2d492d91cab8"
+    },
+    "sources/windows7-486/prepare_r4_bcd.py": {
+      "bytes": 2618,
+      "sha256": "ba90eb7dd7f7fa04fb48739fbffc3c408c0a2211a017ba5ce95be3ef177dbd5f"
+    },
+    "sources/windows7-486/prepare_r4_installed_bcd.py": {
+      "bytes": 1829,
+      "sha256": "54fa71b3b92d1ac034483f8572cb85e134bee103b94d193ea5daff81568a59b1"
+    },
+    "sources/windows7-486/prepare_r5_boot_probe.py": {
+      "bytes": 2499,
+      "sha256": "40b62de7fcef56f6fa3cba4cffc52033fed8864569505b161174bc5abfed1046"
+    },
+    "sources/windows7-486/prepare_r6_driver_probe.py": {
+      "bytes": 1936,
+      "sha256": "de924a82372e36b11d6b11fdd8b34d9ea5b98d339a1535af6dea7f1ba5a87a66"
+    },
+    "sources/windows7-486/prepare_revision3.py": {
+      "bytes": 1688,
+      "sha256": "1685afb9878da048c616c74360cfd48204038923ee4a4cf03c9be24bc5078eb7"
+    },
+    "sources/windows7-486/prepare_revision4.py": {
+      "bytes": 1816,
+      "sha256": "1e1991dd72b379a75930597eae5d535a2a32aa85458b7060019cbb40a0520640"
+    },
+    "sources/windows7-486/prepare_revision4_trial.py": {
+      "bytes": 3073,
+      "sha256": "0cf79a225113a9f807a3f2e0c331a8ffb11ccc7cfdc3556f58cb8fd1a0c2a35f"
+    },
+    "sources/windows7-486/prepare_setup_retry0.py": {
+      "bytes": 4221,
+      "sha256": "8fbe6393d55748017a844a0a4bf5490ed656d42d40566c04a609c125df1501ad"
+    },
+    "sources/windows7-486/prepare_system_after_chkdsk.py": {
+      "bytes": 2608,
+      "sha256": "9fdea274db0c44da6c5b0b9f3a925cada936024aeab234e08a5af5cf20a36e42"
+    },
+    "sources/windows7-486/prepare_trial.py": {
+      "bytes": 3000,
+      "sha256": "325c8d594716b2037c2840b225834b0fad3808a8c7201ccdc4b0e4e4203be307"
+    },
+    "sources/windows7-486/preserve_corrupt_trial.py": {
+      "bytes": 3449,
+      "sha256": "e87f6ce23341151ed4fa5ee12d83c8b44e185e414601d18b08ed1b77c99a68cf"
+    },
+    "sources/windows7-486/preserve_stopped_disk.py": {
+      "bytes": 2516,
+      "sha256": "87b9d914a6ef5692d9f9eb90d82a1a44593b0538f66b6a4179e4d8e2b7526f6d"
+    },
+    "sources/windows7-486/r2/486boot.c": {
+      "bytes": 5347,
+      "sha256": "47eec2c56fb58cb2ff6a78745a94720ebebf0adc08a6d653c673d3fcfbd2a7b7"
+    },
+    "sources/windows7-486/r2/admission-tests.json": {
+      "bytes": 518,
+      "sha256": "20999beeea702b7a85ed256c839edada868adc83d52a58919105ba41a78272b4"
+    },
+    "sources/windows7-486/r2/bootstrap.json": {
+      "bytes": 10537,
+      "sha256": "bcb08e7ad82f1649eb857c73f67497f59a4e253a79f273137a956df672220b7f"
+    },
+    "sources/windows7-486/r2/build-bootstrap.sh": {
+      "bytes": 1042,
+      "sha256": "bfea05c9090ab0a3c324641f00a8d7fda1ab537680dbc3c8be4ba4a6e8e9155d"
+    },
+    "sources/windows7-486/r2/components.json": {
+      "bytes": 90949,
+      "sha256": "a72fa0903d23a452e2520b9273e9d983fff9b5335a06e88b237e58f40833a3d3"
+    },
+    "sources/windows7-486/r2/final-media-plan.json": {
+      "bytes": 80211,
+      "sha256": "0e9a97b91d2e7ea6ad85e34ffeac0b2225d103c5804618ddd6558c57c02edb1b"
+    },
+    "sources/windows7-486/r2/media-plan.json": {
+      "bytes": 79375,
+      "sha256": "cad486e6a74e7635449ae5b0b6995198cfdc8975133f6af2eeab0ec63709f879"
+    },
+    "sources/windows7-486/r2/source-wims.json": {
+      "bytes": 550,
+      "sha256": "450af94ced5f1188e41c36eca52c0a012da5110fad0aa509379f4af6d4663a32"
+    },
+    "sources/windows7-486/r2/wim-build.json": {
+      "bytes": 1390,
+      "sha256": "bb860e1cf7b641c3789eba33d92dfaf8b8e6e79f7ae2bd686ab2d7cf8bc77ee6"
+    },
+    "sources/windows7-486/r3/486boot.c": {
+      "bytes": 5347,
+      "sha256": "47eec2c56fb58cb2ff6a78745a94720ebebf0adc08a6d653c673d3fcfbd2a7b7"
+    },
+    "sources/windows7-486/r3/admission-tests.json": {
+      "bytes": 518,
+      "sha256": "20999beeea702b7a85ed256c839edada868adc83d52a58919105ba41a78272b4"
+    },
+    "sources/windows7-486/r3/bootstrap.json": {
+      "bytes": 10537,
+      "sha256": "bcb08e7ad82f1649eb857c73f67497f59a4e253a79f273137a956df672220b7f"
+    },
+    "sources/windows7-486/r3/build-bootstrap.sh": {
+      "bytes": 1042,
+      "sha256": "bfea05c9090ab0a3c324641f00a8d7fda1ab537680dbc3c8be4ba4a6e8e9155d"
+    },
+    "sources/windows7-486/r3/components.json": {
+      "bytes": 91644,
+      "sha256": "f9844005ac9befea047011152fffbb008bf8f97e1fbc1774277720ec534b283e"
+    },
+    "sources/windows7-486/r3/final-media-plan.json": {
+      "bytes": 80211,
+      "sha256": "6362dfbb3a7da60038831c0f086e7af1e15d956e6a69897f5f3df47089e327e1"
+    },
+    "sources/windows7-486/r3/media-plan.json": {
+      "bytes": 79375,
+      "sha256": "b8a3485e550f02711f3434e666fd041a5a1096d0a66cdc02e7fefd24784461fd"
+    },
+    "sources/windows7-486/r3/source-wims.json": {
+      "bytes": 550,
+      "sha256": "450af94ced5f1188e41c36eca52c0a012da5110fad0aa509379f4af6d4663a32"
+    },
+    "sources/windows7-486/r3/wim-build.json": {
+      "bytes": 1390,
+      "sha256": "2e78ec3e957f97b9f5176426a1aa4844d5f647d2976f109521be25dc0fc0a579"
+    },
+    "sources/windows7-486/r4/486boot.c": {
+      "bytes": 5347,
+      "sha256": "47eec2c56fb58cb2ff6a78745a94720ebebf0adc08a6d653c673d3fcfbd2a7b7"
+    },
+    "sources/windows7-486/r4/admission-tests.json": {
+      "bytes": 518,
+      "sha256": "20999beeea702b7a85ed256c839edada868adc83d52a58919105ba41a78272b4"
+    },
+    "sources/windows7-486/r4/bootstrap.json": {
+      "bytes": 10537,
+      "sha256": "bcb08e7ad82f1649eb857c73f67497f59a4e253a79f273137a956df672220b7f"
+    },
+    "sources/windows7-486/r4/build-bootstrap.sh": {
+      "bytes": 1042,
+      "sha256": "bfea05c9090ab0a3c324641f00a8d7fda1ab537680dbc3c8be4ba4a6e8e9155d"
+    },
+    "sources/windows7-486/r4/components.json": {
+      "bytes": 92496,
+      "sha256": "b2f3e010fe6114bcbf21e751eb970c9b85f2b4631dbe88eb5ab51dfa86183d45"
+    },
+    "sources/windows7-486/r4/final-media-plan.json": {
+      "bytes": 80234,
+      "sha256": "8447bff19a12b93b626799ee687d6f90efeda2cba803ead317e36c61e5088e8e"
+    },
+    "sources/windows7-486/r4/media-plan.json": {
+      "bytes": 79398,
+      "sha256": "dd74d2953c3d23f146bf82c9f598cb96cb482005709e05773fb40e34413e87c3"
+    },
+    "sources/windows7-486/r4/source-wims.json": {
+      "bytes": 550,
+      "sha256": "450af94ced5f1188e41c36eca52c0a012da5110fad0aa509379f4af6d4663a32"
+    },
+    "sources/windows7-486/r4/wim-build.json": {
+      "bytes": 1390,
+      "sha256": "5cfabe7dba294e46a9227aa0b5f8d2c358efd80c9eeedd275d2f079e1ef12929"
+    },
+    "sources/windows7-486/r5/486boot.c": {
+      "bytes": 6297,
+      "sha256": "a2db5eed822522cf0e717434be274d41736ddf9b8f36fc9583127df31b9f7b4d"
+    },
+    "sources/windows7-486/r5/build-native-bootstrap.sh": {
+      "bytes": 1042,
+      "sha256": "190971570cb5541da29709949c5f56f841aefb3fc7250f816bd2b346fb5b454a"
+    },
+    "sources/windows7-486/ram_snapshot.py": {
+      "bytes": 2240,
+      "sha256": "7830f7a2e5ef9a5e1d3b5d79d98581d9ac13b8793ca7d84c6050cc6621500d4b"
+    },
+    "sources/windows7-486/read_cas_benchmark_result.py": {
+      "bytes": 6627,
+      "sha256": "7ce599aba7211cd72e4a454bc760415cb065d2bfb3bc46fd8346bf5758255de5"
+    },
+    "sources/windows7-486/read_cpu_control.py": {
+      "bytes": 6254,
+      "sha256": "ee692cdd44c8f68b39a6b3505b8ac0bf07d91bf8a7075bba094ea43878888b7a"
+    },
+    "sources/windows7-486/read_direct_driver_state.py": {
+      "bytes": 6285,
+      "sha256": "d2ef56a627980a599000e8997728010d281e1dfd045524a95b403f51232baa31"
+    },
+    "sources/windows7-486/read_installation_wsl.py": {
+      "bytes": 10009,
+      "sha256": "76b01c370373059311adfa8fd62a43a927de351eb70c2a14c030d7e322a22625"
+    },
+    "sources/windows7-486/read_native_cpuid_gate.py": {
+      "bytes": 4169,
+      "sha256": "d0a04e76b00f836dc2555974ae3ff61a6ab2897a88520775785e6fee2cf75ffa"
+    },
+    "sources/windows7-486/read_native_profile_state.py": {
+      "bytes": 5220,
+      "sha256": "02646d519077743adec24c2eec5d8f18611d8df9e73709cff5e8cb14556bf3f0"
+    },
+    "sources/windows7-486/read_progress.py": {
+      "bytes": 27268,
+      "sha256": "0bbc862c03b8b305b52411239957f8bedac3ceae70e2118355c6ba1b55adf8d2"
+    },
+    "sources/windows7-486/read_runtime.py": {
+      "bytes": 12600,
+      "sha256": "1325f75059f1b59a6999d11d2051b607d2ed84f4ca142defdc198be928fbf184"
+    },
+    "sources/windows7-486/read_second_phase_checkpoint_wsl.py": {
+      "bytes": 2347,
+      "sha256": "6211bc3fd4b76b76644b0f543a7fd1e8a6ca40f057b5654a53dbaf6f63f910f2"
+    },
+    "sources/windows7-486/rebuild_first_stage_iso.py": {
+      "bytes": 5138,
+      "sha256": "f02cf7707b2640945fc6e7ccf79377ac471fe2b219627487299d480d76367926"
+    },
+    "sources/windows7-486/rebuild_hal.py": {
+      "bytes": 1654,
+      "sha256": "720fa88841f8c7cef4e61e1fbfa2d27ccb9faee020c06cadc841b2019021aec4"
+    },
+    "sources/windows7-486/record_first_desktop_search_wait.py": {
+      "bytes": 3015,
+      "sha256": "3ce5ae72a2341f94bd433dfca439648f9cb676b4aa473eb9685a628ed8e7ac7c"
+    },
+    "sources/windows7-486/record_sam_alias_diagnosis.py": {
+      "bytes": 2262,
+      "sha256": "848aff7235b68981e4616f06299bf8b4cd0c642b605fc1471bb99f8c18bd4582"
+    },
+    "sources/windows7-486/release.py": {
+      "bytes": 1958,
+      "sha256": "a43f528ddce16508eafd46fa4ff6c4b5e06a85fc2e58150ad0f80883c0c12b2e"
+    },
+    "sources/windows7-486/repair_native_container_checksums.py": {
+      "bytes": 4827,
+      "sha256": "26661adb7b1a7f687da28c7ff20cd3afaf2963c228c15acf608728ca26eb97fe"
+    },
+    "sources/windows7-486/reports/symbols-r6-cng.sys-a55c41b2b343.json": {
+      "bytes": 121985,
+      "sha256": "f898d3fd6036f678735b88275c8d3cd7830dceec3a4be8a877b7bd195967f922"
+    },
+    "sources/windows7-486/reports/symbols-r6-csc.sys-98575cbd0664.json": {
+      "bytes": 181255,
+      "sha256": "184233995ddc2effdbcab57cc326cf181f98800a37d394bd31e75ca1a369d995"
+    },
+    "sources/windows7-486/reports/symbols-r6-dfsc.sys-7ef1e241892e.json": {
+      "bytes": 48667,
+      "sha256": "6e1e757c0199feceae7560339d44223828d990e7383322871e34a15f108e82d1"
+    },
+    "sources/windows7-486/reports/symbols-r6-discache.sys-79d74f4679a2.json": {
+      "bytes": 27746,
+      "sha256": "5216b6dc7f9bdc22eb9b7d6dcdb58c963379aa9a9fa838715f87f40b54dfc348"
+    },
+    "sources/windows7-486/reports/symbols-r6-dmvsc.sys-c83511685ee1.json": {
+      "bytes": 39819,
+      "sha256": "6dfe7aaae0fd44a62f70e9eedb27c6c435ed1c5edc3c61b84698afd854a3e841"
+    },
+    "sources/windows7-486/reports/symbols-r6-dxgmms1.sys-0655202d1c6e.json": {
+      "bytes": 113630,
+      "sha256": "495787c7358493751bd5d04c214be36a47851dbeb7eb9c0f59b798bdbe22aef5"
+    },
+    "sources/windows7-486/reports/symbols-r6-fileinfo.sys-f65f35324a2f.json": {
+      "bytes": 40741,
+      "sha256": "9a7ff7187506a1eb3fe8e780ba793c3604409c08e5fb0d3782b0a3b9154a6d1a"
+    },
+    "sources/windows7-486/reports/symbols-r6-fltmgr.sys-6ec65511b483.json": {
+      "bytes": 106145,
+      "sha256": "149c6a033c7a6f8477b2eecfc4b34ce4f42f40e9d51567c79a06fef70f792e39"
+    },
+    "sources/windows7-486/reports/symbols-r6-fwpkclnt.sys-428ee8d67a83.json": {
+      "bytes": 144022,
+      "sha256": "c70099339ef6e7fbaa9701ea96e06b5bf0a4ea21a1cb42fa6dde790b543a824f"
+    },
+    "sources/windows7-486/reports/symbols-r6-http.sys-30c702008d0e.json": {
+      "bytes": 231566,
+      "sha256": "3652ffce032e386093b208c1f8e7f1834f136cc70052d539436f49a0ec75ab92"
+    },
+    "sources/windows7-486/reports/symbols-r6-ipnat.sys-edb828d596e4.json": {
+      "bytes": 65355,
+      "sha256": "658a736c6ae680185e82e29bbea7ea25225c2e029f35263ab1372f1da4fb8654"
+    },
+    "sources/windows7-486/reports/symbols-r6-mrxsmb20.sys-4014a1f0720f.json": {
+      "bytes": 74260,
+      "sha256": "78f4d9f472a900567ad9f49d06abc8027c05fa5e3c5379e16cd793ec0ffe34d2"
+    },
+    "sources/windows7-486/reports/symbols-r6-msdsm.sys-c2c9fd1f6130.json": {
+      "bytes": 31933,
+      "sha256": "049fa3d7f6e24fd0f51813a103a5bf430cc101ef32b7826d42afd71a2a59449a"
+    },
+    "sources/windows7-486/reports/symbols-r6-netio.sys-1892542e5a2a.json": {
+      "bytes": 158530,
+      "sha256": "bf3bfb79e5f50a596a34396f028a57f68285e47307dd41e064179d9365d31452"
+    },
+    "sources/windows7-486/reports/symbols-r6-netvsc60.sys-d91dcef02d28.json": {
+      "bytes": 73718,
+      "sha256": "7609169c6dabc7b6c1535676bfb7a0716be839d3ecac692e96c0ab2708b10ef4"
+    },
+    "sources/windows7-486/reports/symbols-r6-ntfs.sys-de46c7a53c36.json": {
+      "bytes": 248784,
+      "sha256": "e72a72413a6ee5725fe62739d0cf9614e03c047f38662c76ba29d68b736460a3"
+    },
+    "sources/windows7-486/reports/symbols-r6-pacer.sys-463209cbaf1b.json": {
+      "bytes": 61763,
+      "sha256": "7e6e08552ff19dce9dd3b9b8751fe8bf4631c09a4767383031964312881ec618"
+    },
+    "sources/windows7-486/reports/symbols-r6-rdvgkmd.sys-b4dd0ac69604.json": {
+      "bytes": 49125,
+      "sha256": "2d01b4105636d30ee66104ceb82de22927e27e2da388191866dd1a402e1293c0"
+    },
+    "sources/windows7-486/reports/symbols-r6-rmcast.sys-b6fd3fd29ce3.json": {
+      "bytes": 45295,
+      "sha256": "176fb568b1c00bd2399b7854141a3bfa0e4984797d258264956e103b4aa520a4"
+    },
+    "sources/windows7-486/reports/symbols-r6-srvnet.sys-25a68a6f943f.json": {
+      "bytes": 75004,
+      "sha256": "b9588d31fb6e9dc4fb6203de92a5e266919a5e7d2aa23836b4512f07ffde4394"
+    },
+    "sources/windows7-486/reports/symbols-r6-synth3dvsc.sys-fac91e940d37.json": {
+      "bytes": 38085,
+      "sha256": "6df177e0d73e8185e1ce5561d278bbc7dadd1e8f07c7a2bc2c951d4e0dbaacb4"
+    },
+    "sources/windows7-486/reports/symbols-r6-tcpip.sys-fdda99b7501c.json": {
+      "bytes": 668682,
+      "sha256": "803df04e3349b76dce1a48ed74cc1e7473e1edb9ff8252d293a3e179e4e11329"
+    },
+    "sources/windows7-486/reports/symbols-r6-tsusbhub.sys-c1cddf7dabae.json": {
+      "bytes": 109196,
+      "sha256": "28b386c1b88ccda3617a1bcd36f5732ed607dd500454e752ae4575f5a9395251"
+    },
+    "sources/windows7-486/reports/symbols-r6-tunnel.sys-0146931b733c.json": {
+      "bytes": 90136,
+      "sha256": "b460d8813b4d4a1559cfd13b9f21893a2c120dbafeffaa45cf83080d2bbcc508"
+    },
+    "sources/windows7-486/reports/symbols-r6-usbrpm.sys-84a04e669bca.json": {
+      "bytes": 17031,
+      "sha256": "a5e270fce12cbe250af37f7ce55f1e6b035a29c91a01dcff19b3c8693500599f"
+    },
+    "sources/windows7-486/reports/symbols-r6-vhdmp.sys-2721d0659aa8.json": {
+      "bytes": 80009,
+      "sha256": "cd457a70074a737803d3b00ef08889b103c260b786dc3fb69b0d1be2d5194106"
+    },
+    "sources/windows7-486/reports/symbols-r6-volsnap.sys-dae544ed99d2.json": {
+      "bytes": 76385,
+      "sha256": "c343d63f0c568671d67bf43846c091f784c1a951d300c45337bdd3dd7c54349b"
+    },
+    "sources/windows7-486/reports/symbols-r6-wanarp.sys-35284174a420.json": {
+      "bytes": 43345,
+      "sha256": "6503f09f1f0008ca9af089fc4c91e72a549a2c7123bc44203da71fd45ed1fa00"
+    },
+    "sources/windows7-486/reset_r4_pristine_trial.py": {
+      "bytes": 4509,
+      "sha256": "ce2238d697d6deff8d22d8b7b7cbf527bc272b5313f5fdb8588c5139340a06b3"
+    },
+    "sources/windows7-486/restore_r3_components.py": {
+      "bytes": 2205,
+      "sha256": "b090dca07f795e4797de5ef562a8dc876b7967944ce554856ff7247ea9f2b60f"
+    },
+    "sources/windows7-486/restore_repaired_working_vm.py": {
+      "bytes": 2457,
+      "sha256": "6d96383cbed9a9dfb150df3d16346320ba1595b6c680591495e1765182ada334"
+    },
+    "sources/windows7-486/reuse_r6_probe_rc2.py": {
+      "bytes": 1334,
+      "sha256": "55774fc386baaafc750742057de1e93d063a52c4963e9a74f0fe4df2d3afd0cc"
+    },
+    "sources/windows7-486/sites.py": {
+      "bytes": 785,
+      "sha256": "5100042e22d3dd4c2a2b65dd8ce12a73f0323a270515a0ecfd8c0fc66e586f35"
+    },
+    "sources/windows7-486/stage2_prepare.py": {
+      "bytes": 2575,
+      "sha256": "30a428226b07f34217e8f86c88ee4f149d34bb5b6c6b74ee6fa7b80364877b0e"
+    },
+    "sources/windows7-486/stage2lib.py": {
+      "bytes": 6646,
+      "sha256": "92d9aed53b3935e9d7e9bdf358e038c9ae22df16328c6e4e21a04b13a7bea8d9"
+    },
+    "sources/windows7-486/stop_trial.py": {
+      "bytes": 1466,
+      "sha256": "909542a015a7b89466dc993ddddc8a6cd97c281bfe88d83d746c22f2627f54e6"
+    },
+    "sources/windows7-486/symbols.py": {
+      "bytes": 8712,
+      "sha256": "a0c16182865775b885e6d502d70dff9db15dd8b21d573b2fd743933b0a2760b3"
+    },
+    "sources/windows7-486/test_bridge.py": {
+      "bytes": 15517,
+      "sha256": "f4892a9d1673fb501135fbf6d509cb969232f4231af736c965787d12564e65ca"
+    },
+    "sources/windows7-486/test_cas_benchmark_driver.py": {
+      "bytes": 3531,
+      "sha256": "08696fc46fa88e6b1e99fe99ba6c8e1abe22f474120051c198ce48d038523df1"
+    },
+    "sources/windows7-486/test_ci_policy.py": {
+      "bytes": 7720,
+      "sha256": "603bc8ec6a1ecf741e424078c69b9b77b7c3bc0ed512b3c0a92121d8ef0f22f5"
+    },
+    "sources/windows7-486/test_cpu.py": {
+      "bytes": 4166,
+      "sha256": "e8816155772033c43db867dab3f7d4c90d508eb210f571279c5435c0ee216548"
+    },
+    "sources/windows7-486/test_cpu_route_native_hal.py": {
+      "bytes": 8167,
+      "sha256": "196ef9ac6e5ae9cce257d4486651315cecbee4a45ebf90e6d6ee75139e706fe1"
+    },
+    "sources/windows7-486/test_direct_driver_cas.py": {
+      "bytes": 7149,
+      "sha256": "a93eb7993aaa3f38ee723c2ffeb0100194e668b33f90ed5a77e6214e7f36b728"
+    },
+    "sources/windows7-486/test_grub_cpu_selector.py": {
+      "bytes": 2960,
+      "sha256": "f53fdc1931b8dc240165a591241eff1f48ef3f59196c0a997c251309f7944985"
+    },
+    "sources/windows7-486/test_hal_tsc.py": {
+      "bytes": 3499,
+      "sha256": "22fb57ad88d8124bd678b82eaadd7580559cc7d0e0fdd74a5e2597d4bd5cabc3"
+    },
+    "sources/windows7-486/test_kernel.py": {
+      "bytes": 6312,
+      "sha256": "239993817df88d65b8d6602268e1520e67b6d77f0180021bb60d7b8dd13e926e"
+    },
+    "sources/windows7-486/test_nsi_lock_trace.py": {
+      "bytes": 3121,
+      "sha256": "1a587b51ac5f40df8e1c2e4169565754d5a88c9bd4a699f5090af1f1088ae76b"
+    },
+    "sources/windows7-486/test_package.py": {
+      "bytes": 1323,
+      "sha256": "d4f47faa1e25fc65e3a717207a159a5a5649cff37caf38b62d3f09c48affa8d5"
+    },
+    "sources/windows7-486/test_setup_child_branches.py": {
+      "bytes": 2239,
+      "sha256": "003914d51749a604038afaf1565ef5717b41ea0c8509b16ae48bec79c9ca57fe"
+    },
+    "sources/windows7-486/test_stage2.py": {
+      "bytes": 10360,
+      "sha256": "3a921cea593bb9e74b28f145d9cf0b6b659654a7a9db5ba6326747cdd003f8fc"
+    },
+    "sources/windows7-486/test_tlb.py": {
+      "bytes": 2041,
+      "sha256": "255228154d9ab0f484f8b4b5f005e9520187826cf4bdc5140467a8db94607413"
+    },
+    "sources/windows7-486/test_user_cas_alignment.py": {
+      "bytes": 4744,
+      "sha256": "abd1533017903a9a62a64b6cb4a50625b3648de25861781c1731682e293abc57"
+    },
+    "sources/windows7-486/timer_boundary.py": {
+      "bytes": 2028,
+      "sha256": "7b3b7ea0ac96e2edd2a801db37805d84f82495e8213a799adaf503d07b830040"
+    },
+    "sources/windows7-486/timer_dual.py": {
+      "bytes": 5309,
+      "sha256": "c84074ff7439506a0409cfc4e484cf245c95f83636915a77843a486ed1aa874e"
+    },
+    "sources/windows7-486/timer_models.py": {
+      "bytes": 5060,
+      "sha256": "af8053743b6eca7db52638ace3845567f6e309a0fdcd550f9a05ef2bc279ff37"
+    },
+    "sources/windows7-486/timer_reload.py": {
+      "bytes": 5286,
+      "sha256": "a152b715b0a5816842bfd5facfd43429d6e5deda745ef258c0f0deda3e62f466"
+    },
+    "sources/windows7-486/trace_nsi_lock.py": {
+      "bytes": 3589,
+      "sha256": "ba9b67826b972686860d1e5143aa92daddd3b2165c83fb7e193bdff276c5d941"
+    },
+    "sources/windows7-486/update_admission_wims.py": {
+      "bytes": 2324,
+      "sha256": "585dbe8ff456871f86eb304e29aed51541ed8b0805e1b98abc69627c0d6e41ae"
+    },
+    "sources/windows7-486/update_native_loader_policy.py": {
+      "bytes": 3552,
+      "sha256": "0a8abfbf745aa0de7bdf6c4dfa1af59a75fdb83831edf615432d5241a959ef59"
+    },
+    "sources/windows7-486/validate.py": {
+      "bytes": 4510,
+      "sha256": "810de270f9bf5fb9b3f6b27d987028cf5bce16bb96a40dd9945e6b15de7c7624"
+    },
+    "sources/windows7-486/verify_installer_registry.py": {
+      "bytes": 3947,
+      "sha256": "a60857ee3593fb6ad75c4bd9f27d7b13d96a651766051ad175984856425e6a06"
+    },
+    "sources/windows7-486/verify_iso_sam_aliases.py": {
+      "bytes": 1071,
+      "sha256": "f10c74fc9c248d51a06f50524d31ad9b502206443df5911ed2f21a8a0231c738"
+    },
+    "sources/windows7-486/verify_r5_remaster.py": {
+      "bytes": 1840,
+      "sha256": "669dced8d887d96f89f98e503894b607ee9bcc7d789944014cfaff430547527d"
+    },
+    "sources/windows7-486/verify_r6_remaster.py": {
+      "bytes": 1678,
+      "sha256": "c6a2462a748fac95e0e5f6bc5aa5f4b065ceb85b731fc21af55487158c7059c5"
+    },
+    "sources/windows7-486/verify_rc4_reproducibility.py": {
+      "bytes": 2220,
+      "sha256": "4b414a7882bf354ee7244e75d254ad36287559c0bdbc98d47ee8f2495cda1d86"
+    },
+    "sources/windows7-486/watch_nsi_trace.py": {
+      "bytes": 1420,
+      "sha256": "e250313ad04e22397f42cceeec9a50f1753b772fb4a0c5bcc41aa3651b24e34d"
+    },
+    "sources/windows7-486/watch_setup_progress.py": {
+      "bytes": 1799,
+      "sha256": "79687dd3a0c718872488456c3b8a3adc4a820e93a85e47c4f423e1760bd3d81a"
+    },
+    "sources/windows7-486/watch_trial.py": {
+      "bytes": 2650,
+      "sha256": "bb57e013d53507598c4f52e03328057bb4bc2c51ddd15b945396c3c93beae4c1"
+    },
+    "sources/windows7-486/wim_read.py": {
+      "bytes": 7303,
+      "sha256": "5490d0a9ab3c820b40b30b68ec2026111fd9bd5154b845b92633a857a15e8e32"
+    },
+    "STATUS.json": {
+      "bytes": 1350,
+      "sha256": "9559d48c948b7f3c629dd94f621aa4072d992a1659178520bd75fe19e680afee"
+    },
+    "tables/COMPONENTS.json": {
+      "bytes": 3074,
+      "sha256": "d38ba9f665d21cb1c3d4691469f089fd6c32594f20237f5c4bb5661acd862f95"
+    },
+    "tables/DELTA-VERIFICATION.json": {
+      "bytes": 241,
+      "sha256": "a4bb9568dc708f78dbb52ded85d1da30fa609b232540e91ac7dcb15ccf1ab701"
+    },
+    "tables/HARDWARE-PROFILES.json": {
+      "bytes": 1643,
+      "sha256": "8fa16ef331498fff6758112a735e1fb092918294bfa6e1838429fef5e81e0069"
+    },
+    "tables/INTEGRATION.json": {
+      "bytes": 80227,
+      "sha256": "f882a92150a3244219c9f6b600e58195f73f744f62c90f3147af2e0c4bbdcf37"
+    },
+    "tables/LABELS.csv": {
+      "bytes": 13915,
+      "sha256": "25d1fed10120872050b561003d9c68bb5a3fa9a44ec849ac94281e206c056321"
+    },
+    "tables/OFFSETS.csv": {
+      "bytes": 3491,
+      "sha256": "97081792c195a4cadd4daa62ad0207ce1a5904855ad04e29231b484df8ac3c0d"
+    },
+    "tables/PATCH-BYTES.csv": {
+      "bytes": 73638,
+      "sha256": "90aeb05deb1c7dfef4d17d496921ec2d32a6ffe220429966db1ace5d2822b897"
+    },
+    "tables/PRESERVED-STATES.json": {
+      "bytes": 1443,
+      "sha256": "a66aa3b491d8e8189ef76ff396dba2c7fbac35d47462b8e5a25072a8a500bccd"
+    },
+    "tables/R5-GRUB-PATCH.json": {
+      "bytes": 559,
+      "sha256": "59a7b8880375b682790a8833b807a0e60748cb2b5643dcbfc8ac180b26ddcc54"
+    },
+    "tables/R5-NATIVE-COMPONENTS.json": {
+      "bytes": 1370,
+      "sha256": "d020e9179a2877fbbc95aaf1a69dcbf309cdf2cc7b921389820bee036c0395d9"
+    },
+    "tables/R5-NATIVE-OFFSETS.csv": {
+      "bytes": 2483,
+      "sha256": "f40263cc9c37249f3b0ea003ddc871df657322e0233e33dd49f2ba3021d006b4"
+    },
+    "tables/R5-ROUTES.json": {
+      "bytes": 228,
+      "sha256": "ffeb5021d9228dad30be542c273a9797f20475bd3957636c7d90105bad1b971b"
+    },
+    "tables/R5-STATUS.json": {
+      "bytes": 4661,
+      "sha256": "b12f2b7fce6564ea3c858bd974ea6d9ed0708020694d1e5c876bbfdf88387f45"
+    },
+    "tables/R6-BENCHMARK-CORE-SAMPLES.csv": {
+      "bytes": 2364,
+      "sha256": "0c3de5608ee3d53f000978e29f3efebd7ce053a7a964dc9c3fde671760fe1122"
+    },
+    "tables/R6-BENCHMARK-SAMPLES.csv": {
+      "bytes": 2350,
+      "sha256": "17eb201fec036c44b2c0bf73fcfcbb2e7baad758512e66e672ff2369a78a0866"
+    },
+    "tables/R6-DRIVER-COMPONENTS.json": {
+      "bytes": 9639,
+      "sha256": "5a47732b54309274edef3668fd74265217988b2652abef8bba56a9898925e1d4"
+    },
+    "tables/R6-DRIVER-OFFSETS.csv": {
+      "bytes": 77147,
+      "sha256": "6bbf22e6ee69151ce6a19426d8539c07233d27a99954fac266c7334051b4a84e"
+    },
+    "tables/R6-STATUS.json": {
+      "bytes": 1300,
+      "sha256": "a008bb793e10ae9e83aa94497d6fb4acb4991db7873524e251ad5b17cf6a0404"
+    },
+    "tables/REVISIONS.json": {
+      "bytes": 5340,
+      "sha256": "a70663acb155445cf4f495a8c582fd71cc07aa519f92f3fe5308789544e13115"
+    },
+    "tables/SECTIONS.csv": {
+      "bytes": 13185,
+      "sha256": "2c47dfa03ceda13458eccf7c8707903888582e3db0128697bafb585e632a4f5f"
+    },
+    "TECHNICAL-HANDOFF-FOR-BOB.md": {
+      "bytes": 9860,
+      "sha256": "c45c6390e88d6e967a17a2225c43ea7ba0fabad3e735d44472aaa5d1c39b8f72"
+    },
+    "tools/legacy-iso-builder/.gitignore": {
+      "bytes": 83,
+      "sha256": "cc7c663b70357c59eeb0c5334b9900267cf47aba0b001a5cf2d0b61e3f75d70f"
+    },
+    "tools/legacy-iso-builder/Abrir-aplicacion.cmd": {
+      "bytes": 72,
+      "sha256": "f062f16fd9580d5991bbdcb00a09054fba7f619481df26e7b3f866b0bdda92d4"
+    },
+    "tools/legacy-iso-builder/build_exe.py": {
+      "bytes": 3469,
+      "sha256": "11d424bc389096249e05a57c6002e0685b641de6a7999ee15ba6f21d51338c38"
+    },
+    "tools/legacy-iso-builder/build_iso.py": {
+      "bytes": 4827,
+      "sha256": "ac7c4103485e2fdabcf6a20f66bab527fce0fb4120c03c03feecd0ae7e877350"
+    },
+    "tools/legacy-iso-builder/EDITION-SUPPORT.md": {
+      "bytes": 5210,
+      "sha256": "6fcce92ca7d2c0917293cae16a90de73bec48fe154efb84a7e7cd3aae80b41ab"
+    },
+    "tools/legacy-iso-builder/EDITION-VALIDATION.json": {
+      "bytes": 14638,
+      "sha256": "44d42afc6c4ccc7cfa672b7e615f97cd4964f47842cd12fb97bd7a1b45ab4635"
+    },
+    "tools/legacy-iso-builder/EXECUTABLE-VALIDATION.json": {
+      "bytes": 3474,
+      "sha256": "9c66773a9a3736c825a0a280c4ff5186bf8ee2d04b48e1b954feb875d33e1af6"
+    },
+    "tools/legacy-iso-builder/EXECUTABLE.md": {
+      "bytes": 5154,
+      "sha256": "3fe930d97dbed4eda597c8d5d6f696562738bd1b2802a99ec0f57b78fe5d0f7c"
+    },
+    "tools/legacy-iso-builder/helper-sources/486boot.c": {
+      "bytes": 5347,
+      "sha256": "47eec2c56fb58cb2ff6a78745a94720ebebf0adc08a6d653c673d3fcfbd2a7b7"
+    },
+    "tools/legacy-iso-builder/helper-sources/vista/486boot.c": {
+      "bytes": 5368,
+      "sha256": "1b2aace6081e18182019c2d1816f853ad99ad0d2d464cffaed2e9f3a0634abdf"
+    },
+    "tools/legacy-iso-builder/helper-sources/vista/vistanat.c": {
+      "bytes": 6171,
+      "sha256": "4fe61d883894a985999e23d5cc613555243c6f124cc6ebe9337e30c2f4433042"
+    },
+    "tools/legacy-iso-builder/helper-sources/w7native.c": {
+      "bytes": 6297,
+      "sha256": "a2db5eed822522cf0e717434be274d41736ddf9b8f36fc9583127df31b9f7b4d"
+    },
+    "tools/legacy-iso-builder/legacy_iso/__init__.py": {
+      "bytes": 83,
+      "sha256": "475e14a956f61afcdcdf04d627203fc822c4e143b459ce859001a3a48ba5b482"
+    },
+    "tools/legacy-iso-builder/legacy_iso/automatic.py": {
+      "bytes": 4408,
+      "sha256": "6b7b707c8087d34fad9202378b637b2e029c535f3c4e10d73f53e3a0c8c144d9"
+    },
+    "tools/legacy-iso-builder/legacy_iso/delta.py": {
+      "bytes": 2304,
+      "sha256": "0fc858e4fbe281f160f498e4b1f234089d5e85c2da539de40864306982b0aae1"
+    },
+    "tools/legacy-iso-builder/legacy_iso/editions.py": {
+      "bytes": 8138,
+      "sha256": "bd73b3a5153d9f39ceb2e82357f4ec818eaacb8b9838049759a6556f30ac6555"
+    },
+    "tools/legacy-iso-builder/legacy_iso/engine.py": {
+      "bytes": 25800,
+      "sha256": "3c63d7768b9736d81321b10d3ed9b92131cea1680e8b6a855ea8a9ce93b0dbbf"
+    },
+    "tools/legacy-iso-builder/legacy_iso/fixed_dates.py": {
+      "bytes": 1566,
+      "sha256": "e90e25b504b26894654e1a839a9701bb340f2a9bd44200f7046bacceb00ddcad"
+    },
+    "tools/legacy-iso-builder/legacy_iso/gui.py": {
+      "bytes": 7228,
+      "sha256": "6967a4da9f1b583b50e5d5477f2ed80c86a67ebe3067d434248e92618ec5d177"
+    },
+    "tools/legacy-iso-builder/legacy_iso/hive.py": {
+      "bytes": 5183,
+      "sha256": "3128e1543c693c4a329621373836eee93e42a81cb97855ad0fdd2897d3328b57"
+    },
+    "tools/legacy-iso-builder/legacy_iso/media.py": {
+      "bytes": 7068,
+      "sha256": "6c2ddd401a822623a688ef7aa445e33516b45a61689a39675e971962086637a4"
+    },
+    "tools/legacy-iso-builder/legacy_iso/profile.py": {
+      "bytes": 2818,
+      "sha256": "f5964de6c2addff712f0049e014cb7d87f08663c9caac7a69cb1f8a4113c4687"
+    },
+    "tools/legacy-iso-builder/legacy_iso/standalone.py": {
+      "bytes": 3440,
+      "sha256": "23b1df87f411ae01c4740b1fc4c27908bec29ef7f335df463eb48a58d9e24891"
+    },
+    "tools/legacy-iso-builder/legacy_iso/util.py": {
+      "bytes": 2855,
+      "sha256": "3a070bfc7e263fccf00ab31d23e195f69b346ffd8cd4f32d36c7e0b895196e33"
+    },
+    "tools/legacy-iso-builder/legacy_iso/wim.py": {
+      "bytes": 6270,
+      "sha256": "f5cf0f6d23c7520597abbe7322bcfea17bc3561b7d8a0d4ec91d09dd8509eef6"
+    },
+    "tools/legacy-iso-builder/LICENSE": {
+      "bytes": 1374,
+      "sha256": "3adad4541bbdc3aafc7e9f947f7bab8307bbd51a4e0fb4c6f090cca80ce1067f"
+    },
+    "tools/legacy-iso-builder/MANIFEST-SHA256.json": {
+      "bytes": 6382,
+      "sha256": "bfb579ae8e243a51b28b86924e110d98e37811f1a2f13fb1e1e49ead9166df18"
+    },
+    "tools/legacy-iso-builder/patches/Vista-SP2-x86-r14-RC2-components.vpatch": {
+      "bytes": 5462424,
+      "sha256": "fb74f0187187743c998e8c293e275f27331dd59faebd0b53eea4ffe858171e5f"
+    },
+    "tools/legacy-iso-builder/patches/Windows7-486-R5-native-components.w7p": {
+      "bytes": 690575,
+      "sha256": "6ddc4625d3e20cef087f9084a5e417184014456b3323a01789f3542709b02449"
+    },
+    "tools/legacy-iso-builder/patches/Windows7-486-R6-driver-components.w7p": {
+      "bytes": 49636,
+      "sha256": "f143022cf6938f061c0797df50874742a9016accdb818ba35d8d72cf41d4515d"
+    },
+    "tools/legacy-iso-builder/patches/Windows7-486-RC4-components.w7p": {
+      "bytes": 4349304,
+      "sha256": "e0e88cd13538f34b34b572b3de0d1bd800b10a5e4c4d47d4d8124bfe2d9ac7db"
+    },
+    "tools/legacy-iso-builder/profiles/vista-editions.json": {
+      "bytes": 8831,
+      "sha256": "4074fe3cb2382ecae8c5da79b822709f198eaef19abee5fc62500d3fd6f1b837"
+    },
+    "tools/legacy-iso-builder/profiles/vista-registry-defaults.json": {
+      "bytes": 1658,
+      "sha256": "b32c67ce92ff2795f15bc683eac7954caf2cb43cbef831a51446871fc0a8f588"
+    },
+    "tools/legacy-iso-builder/profiles/vista.json": {
+      "bytes": 357825,
+      "sha256": "a282789653fcc9849789ad88b595ab97b92f84704f700e45884902cc8ea88477"
+    },
+    "tools/legacy-iso-builder/profiles/windows7-editions.json": {
+      "bytes": 5948,
+      "sha256": "50896ae6d7e3626fba09420d85d749f968ac9f13c9d54042f4146ba528f968bf"
+    },
+    "tools/legacy-iso-builder/profiles/windows7-registry-defaults.json": {
+      "bytes": 2204,
+      "sha256": "03e5d28bde74c0c723f58e8033deff829fbd0d3c87e98b4adc4dfcaa948ef2fb"
+    },
+    "tools/legacy-iso-builder/profiles/windows7.json": {
+      "bytes": 350657,
+      "sha256": "79ac84214efdd55bf63590069cfcb4ea7bae6364557497e2a40bc5485fd1e352"
+    },
+    "tools/legacy-iso-builder/README.md": {
+      "bytes": 9354,
+      "sha256": "f47cb2946e5aa3665697f3747f90bab4d8c322433616ddb1e6f063e6f828ab4f"
+    },
+    "tools/legacy-iso-builder/requirements-build.txt": {
+      "bytes": 163,
+      "sha256": "a3f74cc773a951aea80ae0945e95de8f5bb2f263ea9eb7309041eb863c348cda"
+    },
+    "tools/legacy-iso-builder/requirements.txt": {
+      "bytes": 16,
+      "sha256": "534257a111b3b8c04eaab948fafaa226576df1e7aed6796ec5f68bdf31b4a84c"
+    },
+    "tools/legacy-iso-builder/STATUS.json": {
+      "bytes": 5196,
+      "sha256": "59fa09bca50e79083834ce96ecc410980cd6b9d65cc168a613180785baaa7d41"
+    },
+    "tools/legacy-iso-builder/test_automatic.py": {
+      "bytes": 3758,
+      "sha256": "afa90df4e58ce9a1ab58334b1e0adf5c69b1dc6889d9c6b2b64a5352586c7a26"
+    },
+    "tools/legacy-iso-builder/test_builder.py": {
+      "bytes": 10505,
+      "sha256": "cf6dd120172c44dfc1c501a2652af1a7a059b865423921043c477c4ce569a968"
+    },
+    "tools/legacy-iso-builder/test_editions.py": {
+      "bytes": 6231,
+      "sha256": "18e350af892e523cd9097752cecb802ffe78cde3eeac3a495e5c30efc4afc735"
+    },
+    "tools/legacy-iso-builder/test_vista_editions.py": {
+      "bytes": 6385,
+      "sha256": "17d90f47fa1f4d54d4c89df7b8f64d31ac558f42b57db76dc7c9420bc6ad0a1d"
+    },
+    "tools/legacy-iso-builder/verify_delivery.py": {
+      "bytes": 1013,
+      "sha256": "dd579ff6fac1226fec3d9702c63a35867acc3d326dfbbb7f8a3862f1873e6f6d"
+    },
+    "tools/legacy-iso-builder/VISTA-EDITION-VALIDATION.json": {
+      "bytes": 43966,
+      "sha256": "60f52bbbebccfc034b1df944b2bfa0401c51aeb5ba71f0e54142e35f483d53cc"
+    },
+    "tools/legacy-iso-builder/VISTA-PROFILE.md": {
+      "bytes": 5656,
+      "sha256": "5e51e0e6cb8166188197418d854c187373e2f76f953e3e16a43162f01f41c269"
+    },
+    "verify_package.py": {
+      "bytes": 1870,
+      "sha256": "d5c6c403b8f1cc1244b34e55b859bcaf63e7372b4ca73fd8ad99aa573495f3e1"
+    },
+    "Windows7-486-r3-componentes.w7p": {
+      "bytes": 1008580,
+      "sha256": "2f50de88dfb3aac34f87c822fd5630d86c7fd2163c2bd1836283ad98aeaaaafb"
+    },
+    "Windows7-486-R5-native-components.w7p": {
+      "bytes": 690575,
+      "sha256": "6ddc4625d3e20cef087f9084a5e417184014456b3323a01789f3542709b02449"
+    },
+    "Windows7-486-R6-driver-components.w7p": {
+      "bytes": 49636,
+      "sha256": "f143022cf6938f061c0797df50874742a9016accdb818ba35d8d72cf41d4515d"
+    },
+    "Windows7-486-RC4-components.w7p": {
+      "bytes": 4349304,
+      "sha256": "e0e88cd13538f34b34b572b3de0d1bd800b10a5e4c4d47d4d8124bfe2d9ac7db"
+    }
+  }
+}

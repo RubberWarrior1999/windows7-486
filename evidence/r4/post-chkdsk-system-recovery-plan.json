@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-11-30T15:21:32.401137+00:00",
+  "partition": 1,
+  "guest_path": "/Windows/System32/config/SYSTEM",
+  "source": "<WORKSPACE>\\windows7-486\\r4\\hives\\SYSTEM-post-chkdsk-recovery",
+  "source_sha256": "0a489eadb3b335bd06d0ac3656ff2858acf8db201eee5d1dc1e4d9e32e81c0b2",
+  "source_bytes": 8310784,
+  "preserved_hive_source": "<WORKSPACE>\\windows7-486\\r4\\temp-corruption-evidence\\installed-readback\\p1-28-SYSTEM",
+  "preserved_hive_sha256": "868be0b32fee59bd04370a2126999826323a41ff80afec66048e95023a219863",
+  "expected_old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "expected_old_bytes": 0,
+  "only_logical_value_changed": "Setup\\Status\\ChildCompletion\\setup.exe",
+  "hive_before": 1,
+  "hive_after": 0,
+  "keys_verified": 19703,
+  "values_verified": 55659,
+  "completion_3_not_written": true,
+  "post_chkdsk_disk_backup_sha256": "5fbd994a7dc29f394e5c2a54513db34f5813adc85c4ec18ff0be6bc6634a1c71",
+  "clear_hive_header_sequences_equal": true,
+  "log_files_to_preserve_by_rename": [
+    "SYSTEM.LOG1",
+    "SYSTEM.LOG2"
+  ],
+  "kernel_and_bcd_unchanged": true,
+  "installation_or_repair_outcome_validated": false
+}

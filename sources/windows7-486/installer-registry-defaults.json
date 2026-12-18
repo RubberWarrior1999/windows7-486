@@ -1,0 +1,82 @@
+{
+  "target": "Windows 7 SP1 x86 installation SYSTEM hive; not the host registry",
+  "values": [
+    {
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "name": "lsass",
+      "kind": 7,
+      "strings": [
+        "protected_storage",
+        "netlogon",
+        "lsarpc",
+        "samr"
+      ]
+    },
+    {
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "name": "ntsvcs",
+      "kind": 7,
+      "strings": [
+        "svcctl"
+      ]
+    },
+    {
+      "key": "ControlSet001\\services\\p2pimsvc\\Parameters",
+      "name": "ServiceMain",
+      "kind": 1,
+      "text": "IMServiceMain"
+    },
+    {
+      "key": "ControlSet001\\services\\p2pimsvc\\Parameters",
+      "name": "ServiceDll",
+      "kind": 2,
+      "text": "%SystemRoot%\\system32\\pnrpsvc.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\nsi\\Parameters",
+      "name": "ServiceDll",
+      "kind": 2,
+      "text": "%systemroot%\\system32\\nsisvc.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\NlaSvc\\Parameters",
+      "name": "ServiceDll",
+      "kind": 2,
+      "text": "%SystemRoot%\\System32\\nlasvc.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\netprofm\\Parameters",
+      "name": "ServiceDll",
+      "kind": 2,
+      "text": "%SystemRoot%\\System32\\netprofm.dll"
+    },
+    {
+      "key": "ControlSet001\\services\\Netman\\Parameters",
+      "name": "ServiceDll",
+      "kind": 2,
+      "text": "%SystemRoot%\\System32\\netman.dll"
+    }
+  ],
+  "service_dlls": [
+    {
+      "path": "Windows/System32/pnrpsvc.dll",
+      "sha256": "c4e34571edd57c7fbb3d736b5fe8bd154624705b5c8ea2ec898f19f75b9a5942"
+    },
+    {
+      "path": "Windows/System32/nsisvc.dll",
+      "sha256": "3477bd9686c5777a93251c154512671aaa7533b18c536df51f7b1d6d28e7f8a5"
+    },
+    {
+      "path": "Windows/System32/nlasvc.dll",
+      "sha256": "99b8cd043df531d4b9725ed167f63ced220608b2fed3ee8250c217d15762dfd7"
+    },
+    {
+      "path": "Windows/System32/netprofm.dll",
+      "sha256": "0d08a47cd403eda5e8cad7409bbbbcdc29a9861d2dc41d42b68b22b1aa1ebdd6"
+    },
+    {
+      "path": "Windows/System32/netman.dll",
+      "sha256": "bb9e4f8fabbf596d888e6d303cb54a336d9dff95b36aea9369d2ed787ddc4b5d"
+    }
+  ]
+}

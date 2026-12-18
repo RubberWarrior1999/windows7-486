@@ -1,0 +1,13 @@
+{
+  "started_utc": null,
+  "pid": 26176,
+  "epoch": "reboot-1",
+  "phase": "deferred_by_user_before_restart",
+  "restart_requested_via_windows_ui": false,
+  "prior_desktop_validated": true,
+  "testsigning_configured": false,
+  "runtime_memory_patch_applied": false,
+  "prepared_utc": "2026-10-22T01:24:53.5253038Z",
+  "user_decision": "Prefiero dejar el reinicio para después",
+  "decision_recorded_utc": "2026-10-22T01:36:13.8029912Z"
+}

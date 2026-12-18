@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "cause": "BmMain calls BmFwVerifySelfIntegrity when load-policy NoIntegrityChecks is false; cleared certificate directory is rejected as C0000098",
+  "BmMain_call_rva": "0x122c",
+  "BmFwVerifySelfIntegrity_rva": "0x423a",
+  "reject_rva": "0x42a2",
+  "fix": "Enable boot-library load policy in bootmgr/loader BCD and disable HAL redetection for explicit alias",
+  "changed_WIM_paths": [
+    [
+      "winre",
+      1,
+      "Windows/System32/config/BCD-Template"
+    ],
+    [
+      "boot",
+      1,
+      "Windows/System32/config/BCD-Template"
+    ],
+    [
+      "boot",
+      2,
+      "Windows/System32/config/BCD-Template"
+    ],
+    [
+      "install",
+      1,
+      "Windows/System32/config/BCD-Template"
+    ],
+    [
+      "install",
+      1,
+      "Windows/System32/Recovery/Winre.wim"
+    ]
+  ],
+  "original_kernel_ntdll_ci_preserved": true,
+  "no_kernel_CI_hook_added": true,
+  "effective_runtime_kernel_CI_state_pending": true,
+  "released_ISOs_and_user_disks_not_modified": true
+}

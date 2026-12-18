@@ -1,0 +1,1096 @@
+{
+  "status": "pass",
+  "source_validation": {
+    "status": "pass",
+    "ISO": {
+      "bytes": 3243413504,
+      "sha1": "25ad9a776503e6a583bec07879dbcc5dfd20cd6e",
+      "sha256": "9c36fed4255bd05a8506b2da88f9aad73643395e155e609398aacd2b5276289c"
+    },
+    "base_Ultimate_component_sources_byte_identical": true,
+    "base_boot_WIM_byte_identical": true,
+    "base_Ultimate_hive_inputs_byte_identical": true,
+    "all_seven_editions_existing_binary_targets_byte_identical": true,
+    "preserved_native_components_and_microcode_match": true,
+    "source_indices_and_editions": [
+      {
+        "source_index": 1,
+        "edition_id": "Business"
+      },
+      {
+        "source_index": 2,
+        "edition_id": "HomeBasic"
+      },
+      {
+        "source_index": 3,
+        "edition_id": "HomePremium"
+      },
+      {
+        "source_index": 4,
+        "edition_id": "Ultimate"
+      },
+      {
+        "source_index": 5,
+        "edition_id": "HomeBasicN"
+      },
+      {
+        "source_index": 6,
+        "edition_id": "BusinessN"
+      },
+      {
+        "source_index": 7,
+        "edition_id": "Starter"
+      }
+    ],
+    "driver_targets_omitted": 0,
+    "new_guest_installation_test": false
+  },
+  "BCD_key_bindings": {
+    "status": "pass",
+    "hive": "Windows/System32/config/BCD-Template",
+    "mappings": [
+      {
+        "edition": "Business",
+        "source_index": 1,
+        "object_key_bindings": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{ac7f1c27-269c-11de-8ee9-bd3b5996689a}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{cccc6a36-6a6f-11db-a283-fc1b7602b809}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{d9fdc942-c7c0-11dc-9c1a-c9918f039316}"
+        },
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      },
+      {
+        "edition": "HomeBasic",
+        "source_index": 2,
+        "object_key_bindings": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{6c2510ff-6a6f-11db-961e-e1b22d128bb7}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{74da4353-269c-11de-a43a-abc6e4228067}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{ae8f6258-c7c0-11dc-930e-cfb991ddd714}"
+        },
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      },
+      {
+        "edition": "HomePremium",
+        "source_index": 3,
+        "object_key_bindings": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{4b7fa800-c7c0-11dc-afda-ed2be6b7d208}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{c9790e33-6a6f-11db-815f-ccdb3290320a}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{d959cca0-269c-11de-9ea7-c17f59d655ca}"
+        },
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      },
+      {
+        "edition": "Ultimate",
+        "source_index": 4,
+        "object_key_bindings": {},
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      },
+      {
+        "edition": "HomeBasicN",
+        "source_index": 5,
+        "object_key_bindings": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{3a83f688-c7c1-11dc-9722-f86d04c41a09}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{660b718c-6a6f-11db-974f-e7434fe8c1bc}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{ad49643d-269c-11de-94f4-b3ddc98a1dd4}"
+        },
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      },
+      {
+        "edition": "BusinessN",
+        "source_index": 6,
+        "object_key_bindings": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{399aaa9f-c7c0-11dc-950f-ca2f7fcfa760}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{96fe6c9e-6a6f-11db-a0e2-8ca56c9747b5}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{d587ce63-269c-11de-ba5a-f7e613b704d9}"
+        },
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      },
+      {
+        "edition": "Starter",
+        "source_index": 7,
+        "object_key_bindings": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{95595fd5-269d-11de-a166-a94956d034ca}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{be4dd038-6a6f-11db-93f2-99bbe430affd}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{eea258ac-c7c0-11dc-8612-b3f6c8947d12}"
+        },
+        "object_roles_patch_policy_and_original_preconditions_match": true
+      }
+    ]
+  },
+  "registry_and_SKU_validation": {
+    "status": "pass",
+    "edited_hives": [
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "65870636ad21e95829fe88de63849b8d70597cd145081962603bad2b577c4bf9",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "f35dbd13791e724beb9dfcb7d572ebedbf59096ac95f2299e996e034de70844f",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "865353f4fd783440ad66b57b2acf4a39654a603ac0ad20061631806e588fc208",
+        "output_sha256": "9b2f03557ce9d02f01e83bda04cfaf6da8e399b29688894021ccd7d94dc67166",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "0638ff3eb7b54bcdde9f4617211ada8bc376a03a3ee29f116b225ec5c92464d1",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "dcce8e5585ead6b4bff37c002fd19adee99024348a9e7fc210a86b3d3a29d29f",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "56d03e806a0b51074f938f0353fdecf6b2f389850127535bf9e240a248266e0a",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "71df1c06a92e871971970271bb6f0ee1b064ecdf9147c0bb1ed706d9fdd69219",
+        "output_sha256": "76f795aff72c1abe08be001200d342e10c6b395809082813cde4973966e23dd9",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "eda7f3c7cc3cc5d1c2e86217bd56c5d7fc16ca801bc5211d22ba62af42aae40c",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "2981ee498bcf108166c1fd4c7adbeec9ff675765e4e2b9caa5a86bd582ad9e1f",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "389152efd1106b782271537142133a744e4f3dd7adb7707e4b71e67f9ab0b2fc",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "d3fc30b3187f158f7d613c20dfbb3fa4853b201fb8d27fe75036d84a268aba8f",
+        "output_sha256": "b647b977ef716d53642b54869b7bd61cc1fed36a5fa852c3e363465531d5991f",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "cc4fc723b34e70487c7cdd9cdd11f17aa770aa844f4b9293a5cb0c66aefe07a1",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "79ad767d228b00c86e530d884602f9b071e21d961f12afb67584a58c5f3605fb",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "9b620e4e927bc47f68363868074ce3dceea1d26b123b066322b9ec13b0d1ba10",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "5f66d0cf57df2febbb0187bdb9879ba4fed9a2e6a0405caeb3231943374ed2fa",
+        "output_sha256": "c593994dd25672498fd1d911db8e9c8c917c121b044df8cb733171ae39640dfa",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "db79f61ee365b87cd1e45eb95d14f8a60af16fb62d30fb854145adc0d5b88ad2",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "9eed1f0f739cbe6415a14e5f27236874069103ba899f0119f389383e6fad6c11",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "e3d309c475f89f1cad9fa65349c7514424edf39d23b0163ddd78b4db9d8a4d69",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "4e53e66d8823e0a1a017f32914cd6dc2b24195495719d8f8a5f7b94f1ff3774b",
+        "output_sha256": "71505adc91d01069e8e892417ed0c489c55f3721b9492fda9ba61d58767311a1",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "c87da6d32ea5249be481314b0ed4d41034c9261c7caec65ffc36476d07286aac",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "4a7e6b376d60f76e4d86128a129499310ec06b73bc4c2062d23f26cb30f47f62",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "7c169615e723c0ab9eb5aa922df2b99302315a2d2856a7306abae045bed2ef8d",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "e7439fb4898ca111e2949bb73cd86eed7db220119b5816ecf8587120aa3f6fc3",
+        "output_sha256": "6902abf95a0512979d79b3b77bfea4f79513f60499072dd0e2f308b76d7429de",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "8704d3d0ad1c6460e97935689009544afcc2fb33feb8999ddd2510fd3ad5c6d1",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "b77f0f568d561acb292546d5de068775031c8a6bc4f963b16d2815ca1bceebd0",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "1639ac1d144b214f1e47882daba76f91970ab272a5d7bcc4b67b99db6c14cee9",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "c11583d2539f3a3a3c6ee3190ca972f57c780e4f1a3c46a3da69ce0877c76a5d",
+        "output_sha256": "f54eeb22dc33b97d7b651d39be8dbda4d3fb018825c779f6d2203c4913af8267",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "665d478f68bf0896bbdb6f39f2929ad7bdeffdfe747fc6e7e86356068c1e6951",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "a996f9f207f184228e3388513b6e336f7bced214f579abd1925ce3376a88e5be",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "9ce07c589b07537f11d58037b1ca7da474b2300ca39c10a992ca495163a26225",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "865353f4fd783440ad66b57b2acf4a39654a603ac0ad20061631806e588fc208",
+        "output_sha256": "702fce6e2422e075b8696deab910c63f818051f463b7d03c5e7c1b8719610c9b",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "e43d694325ce41424db4ad7659820f242a3ba63e4c30ae3445c395245fcfa638",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "3ef68df1f1aa73e6502b5f430e2dc6c1e9ab90c593698b13ea71398f92e42d37",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "3d0385dc3160eb71ecdd6992c92864c5119eee3d2552495830f03f2a4c04697f",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "71df1c06a92e871971970271bb6f0ee1b064ecdf9147c0bb1ed706d9fdd69219",
+        "output_sha256": "ff24e5a2a8ef23f7b30f956da4168f8ee8225ff3720af943f00cb5208bdc4dfd",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "d99477fef06cb59dcf404c5088db3b5e1bf3c77cae3c5f72ab104389e3dcf631",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "618a5a5aa2e8a5858d13ea3d98b07abf871618bcdd77ea4da02540d5f41183ee",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "c693a3ad137b73f71314a08c0efa1990b0cafe55eb1496b2361faa342202914b",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "d3fc30b3187f158f7d613c20dfbb3fa4853b201fb8d27fe75036d84a268aba8f",
+        "output_sha256": "31d57c60a1fe5d2dd465afef0370624d11530ed196c7ef3e40946b09d7e0f25d",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "e728efc859f838affc70d178f4011b540893e315a7c736a03502e74419c8265e",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "8a1d484fdbc6f863eb6aa2bc16eba7c6fa15514e41f5d1e6d30cf0b2ecc60498",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "58e3a24467c2ed836a568c3cdc4f8a66e047c1644bfbf8fc286d65b63de10cb8",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "5f66d0cf57df2febbb0187bdb9879ba4fed9a2e6a0405caeb3231943374ed2fa",
+        "output_sha256": "55276d1c065284be3bcdd86d8c40c0656b2d15a8617e310df34f4aff2ed47130",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "8608fbf50c0231f32deb4d04e16d9da75c0d3261e34f44419d0b443be0d8fc6b",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "a0a0163049457082f7661e85a6c5100f0c60e9b0dec1861147dbf74600b0c7e2",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "a080118368fac9a3d12c392ad613f5c968f1b902c14df596abb54eddf62de9e4",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "4e53e66d8823e0a1a017f32914cd6dc2b24195495719d8f8a5f7b94f1ff3774b",
+        "output_sha256": "97295f9050e668a647dbfcb17f7e755cc1621a65089f738bdddd7597050df232",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "8ddb961b7e3a808522e1ef84abff5b76f97a6e1740cefa2e2e070506d766f85b",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "6ecf6cd3e57a0f9cfb6de398db9d465ad72bd7b09fc5dc9c6f79cca2fdc31fac",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "45d8a380e33c148b886e98d2fff5d28947cb533f6d037ac8ba8c8f49e591b908",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "e7439fb4898ca111e2949bb73cd86eed7db220119b5816ecf8587120aa3f6fc3",
+        "output_sha256": "ffa79940e1501e91442febeee9df909321ef61288fda6286f3b60756e1647958",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "5eb29ef7c2b5a1df225abc18d533a2a9a3de21b2b1d07207ae9e59c750f79fc1",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "fd440e31df2509b5f1b44ac9381311f3917cf237b89531d56fef89b2d8df0337",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template",
+        "original_sha256": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "output_sha256": "ab52f5d572cd10c1176a94dfbc27acc30a65d18bb3ef1a20c25d60a0846ad8d5",
+        "keys": 177,
+        "values": 142,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/BCD-Template",
+        "original_sha256": "c11583d2539f3a3a3c6ee3190ca972f57c780e4f1a3c46a3da69ce0877c76a5d",
+        "output_sha256": "ff88a027655bfc4b1c7309e537c2c97508483b59965dbfa9460d671bf88038f0",
+        "keys": 273,
+        "values": 230,
+        "exact_declared_edits_only": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/Boot/DVD/PCAT/BCD",
+        "original_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "output_sha256": "de1dc86f64c7f54c5fd0a19048e3a206fce2ff2d386c7e7f89ef334956b48f51",
+        "keys": 92,
+        "values": 72,
+        "exact_declared_edits_only": true
+      }
+    ],
+    "unchanged_hives": [
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "c3bfeb52925023a364dec63468bd3347094d2b91560b6ccf0e30ffd673da2f1f",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "a1c41122dc8296aa98cef4f764f590253e82009e3b3167f3e83daba11127c008",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Business",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "01bf9ba32556f3cbd3816aef3d88e2b3487d85d6fbaca38c46bcdf72d48997e7",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "2316af9701df8474140d6a1f10ba6007e780b0672884cd59c4ec1def1c477f8a",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "42ee763d1ee29103ea4130c22659d9e66c7881ae0c6a282a3df386d3e1fbad4e",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "e2950f0b07f68263b5bf6a9ba3b3ab47f681db019a4712549d10e4775b340d4e",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "8a471c59ecd416c6f235ef67a3bf909bd553631fcf79760d8e31853638a61f8e",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "d1c8c32f91a05aa882053047efa555bd8d99e19528fbfc2680514d6b4298e487",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "4be56d00ff4722483fce3ead37f7c437eef9ca72d2b21df9954da5a2ca8ccd22",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "2273fbb8a44a0bcfd4f9dbdbe06cf17c7b3d5069592fa2508d1cc7caa9a1a44f",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "c02127580d83317d96895eab0198b3cf13b518ed92d73cf658b396a74d7f156c",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "3400923b8f97daa72d73024300ab0e150aa9ecc607fd83eb11c23de66bae6ce4",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "808a256d9aaf41b41bbb7f6b064e1daf794b1057e061ce368860cea7f7a10097",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "579058b64e06a50c8a12c224bf5b23f0c2185f1cc7a78774aee39fd97a57fd11",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "72b3984a1dc2424cd7b283d8ee204a63dfb0aab3768c69edd84b01cc59a08d16",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "014f2f98367389531bde439d89df1b8632ad5d05d9119740100ad354aec53d1c",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "a9d5daa158636ad8fe5b5a24463f8deb055d38ae4d2e213e54e949923aabcade",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "074d9cb392b006e225bb1d01855c356594966283a9de074465e707778f310f0e",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "845e778c117176eec9f9d787c04ed14e171f5ef0c5fccf5167c5660c9419be28",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "4bd7947f467dffcc94cdd28db01e6dfef21c410fcd864af9c9d80820dfe36bc8",
+        "byte_identical": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "21deeb80ec59400224b11658be243d966db55befdb15f512b55c09c61a77854f",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "c3bfeb52925023a364dec63468bd3347094d2b91560b6ccf0e30ffd673da2f1f",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "a1c41122dc8296aa98cef4f764f590253e82009e3b3167f3e83daba11127c008",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "01bf9ba32556f3cbd3816aef3d88e2b3487d85d6fbaca38c46bcdf72d48997e7",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "2316af9701df8474140d6a1f10ba6007e780b0672884cd59c4ec1def1c477f8a",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "42ee763d1ee29103ea4130c22659d9e66c7881ae0c6a282a3df386d3e1fbad4e",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "e2950f0b07f68263b5bf6a9ba3b3ab47f681db019a4712549d10e4775b340d4e",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "8a471c59ecd416c6f235ef67a3bf909bd553631fcf79760d8e31853638a61f8e",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "d1c8c32f91a05aa882053047efa555bd8d99e19528fbfc2680514d6b4298e487",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "4be56d00ff4722483fce3ead37f7c437eef9ca72d2b21df9954da5a2ca8ccd22",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "2273fbb8a44a0bcfd4f9dbdbe06cf17c7b3d5069592fa2508d1cc7caa9a1a44f",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "c02127580d83317d96895eab0198b3cf13b518ed92d73cf658b396a74d7f156c",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "3400923b8f97daa72d73024300ab0e150aa9ecc607fd83eb11c23de66bae6ce4",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "808a256d9aaf41b41bbb7f6b064e1daf794b1057e061ce368860cea7f7a10097",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "579058b64e06a50c8a12c224bf5b23f0c2185f1cc7a78774aee39fd97a57fd11",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "72b3984a1dc2424cd7b283d8ee204a63dfb0aab3768c69edd84b01cc59a08d16",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "014f2f98367389531bde439d89df1b8632ad5d05d9119740100ad354aec53d1c",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "a9d5daa158636ad8fe5b5a24463f8deb055d38ae4d2e213e54e949923aabcade",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "074d9cb392b006e225bb1d01855c356594966283a9de074465e707778f310f0e",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SYSTEM",
+        "original_and_output_sha256": "845e778c117176eec9f9d787c04ed14e171f5ef0c5fccf5167c5660c9419be28",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SOFTWARE",
+        "original_and_output_sha256": "4bd7947f467dffcc94cdd28db01e6dfef21c410fcd864af9c9d80820dfe36bc8",
+        "byte_identical": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "hive": "Windows/System32/config/SAM",
+        "original_and_output_sha256": "21deeb80ec59400224b11658be243d966db55befdb15f512b55c09c61a77854f",
+        "byte_identical": true
+      }
+    ],
+    "edition_metadata": [
+      {
+        "route": "486",
+        "edition": "Business",
+        "source_index": 1,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasic",
+        "source_index": 2,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "486",
+        "edition": "HomePremium",
+        "source_index": 3,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "486",
+        "edition": "Ultimate",
+        "source_index": 4,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "486",
+        "edition": "HomeBasicN",
+        "source_index": 5,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "486",
+        "edition": "BusinessN",
+        "source_index": 6,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "486",
+        "edition": "Starter",
+        "source_index": 7,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "Business",
+        "source_index": 1,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasic",
+        "source_index": 2,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "HomePremium",
+        "source_index": 3,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "Ultimate",
+        "source_index": 4,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "HomeBasicN",
+        "source_index": 5,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "BusinessN",
+        "source_index": 6,
+        "original_name_flags_arch_and_build_preserved": true
+      },
+      {
+        "route": "native",
+        "edition": "Starter",
+        "source_index": 7,
+        "original_name_flags_arch_and_build_preserved": true
+      }
+    ],
+    "BCD_object_identifiers_preserved": true,
+    "all_original_registry_data_preserved_except_declared_edits": true,
+    "new_guest_installation_test": false
+  },
+  "initial_negative_result": {
+    "exe_sha256": "eb8a91ea11ed1576699591e27b7227437f76ebb3be0679cd515d03feb1c5c341",
+    "stage": "integration resource preparation after all component deltas verified",
+    "edition": "Business",
+    "target": "Windows/System32/config/BCD-Template",
+    "WinError": 2,
+    "cause": "Ultimate-specific object key identifiers differ in the other edition templates",
+    "fix": "bind existing BCD key identifiers; patch data and original preconditions remain unchanged"
+  },
+  "Windows7_accepted_expansion_identity": {
+    "reference_commit": "942877a3e61c81b12e70ebf2275e0383a60ce5a8",
+    "expanded_Win7_recipe_sha256": "02d6fdd4102c1a23252bf1c882ecd6341f9779416ddb6dba3eb186310abe4ee5"
+  },
+  "source_was_only_build_input": true,
+  "output_WIM_files": 4,
+  "output_install_images_per_CPU_route": 7,
+  "ISO": {
+    "status": "iso_created_all_files_verified",
+    "bytes": 6049538048,
+    "sha256": "2cefcee5d4a42626462eac470d8d196b346c664e7ce07a77f2ac9ea915009082",
+    "payloads_verified": 745,
+    "install_images_per_CPU_route": 7,
+    "checkpoint_inputs_survive_EXE_exit": true
+  },
+  "legacy_Ultimate_source_retained": true,
+  "new_guest_boot_or_installation_test": false
+}

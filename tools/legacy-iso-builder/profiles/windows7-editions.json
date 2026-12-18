@@ -1,0 +1,118 @@
+{
+  "format": "legacy-iso-editions-v1",
+  "profile": "windows7",
+  "template_sha256": "79ac84214efdd55bf63590069cfcb4ea7bae6364557497e2a40bc5485fd1e352",
+  "original_wims": {
+    "boot": {
+      "bytes": 144734333,
+      "sha256": "ba97ef3d61de9c8f9046c3bdd3dd4d55201b430830dfa69e4ab0b185762e3c7f"
+    },
+    "install": {
+      "bytes": 2249015826,
+      "sha256": "0a0a750bb4bb8874d938685d3f405df4d0d0419f5c92b395e782c83c79c23920"
+    },
+    "winre": {
+      "bytes": 145287084,
+      "sha256": "c96906b34b9a1a86a46ad56614dd4690df71ac6d103cf8c6a99b512f25786586"
+    }
+  },
+  "base_install_index": 5,
+  "images": [
+    {
+      "source_index": 1,
+      "name": "Windows 7 STARTER",
+      "edition_id": "Starter",
+      "hive_sha256": {
+        "Windows/System32/config/BCD-Template": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "Windows/System32/config/SYSTEM": "eaffeaa72ee8e18709d4dad6c499a4cd69583a8a6d3f95a773a01145d39ddae6",
+        "Windows/System32/config/SOFTWARE": "6210fa95f22ef245e2c215b95fcb90df665da3a42315a0d1c8e7109c709a12ed"
+      },
+      "omit_operations": [
+        "Windows/System32/DriverStore/FileRepository/rdvgwddm.inf_x86_neutral_345f205da00aaad5/rdvgkmd.sys",
+        "Windows/System32/DriverStore/FileRepository/synth3dvsc.inf_x86_neutral_bccbc5fb46a05558/Synth3dVsc.sys",
+        "Windows/System32/DriverStore/FileRepository/tsusbhub.inf_x86_neutral_927afe150d9ff343/tsusbhub.sys",
+        "Windows/System32/DriverStore/FileRepository/wdmvsc.inf_x86_neutral_a2cf745000e2ea92/dmvsc.sys",
+        "Windows/System32/DriverStore/FileRepository/wnetvsc.inf_x86_neutral_548addf09cb466fa/netvsc60.sys",
+        "Windows/System32/drivers/Synth3dVsc.sys",
+        "Windows/System32/drivers/csc.sys",
+        "Windows/System32/drivers/dmvsc.sys",
+        "Windows/System32/drivers/tsusbhub.sys"
+      ]
+    },
+    {
+      "source_index": 2,
+      "name": "Windows 7 HOMEBASIC",
+      "edition_id": "HomeBasic",
+      "hive_sha256": {
+        "Windows/System32/config/BCD-Template": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "Windows/System32/config/SYSTEM": "fff93012fe932706f591c2e5f83235ba87f84237a4d4a32ef077177f8aeb477e",
+        "Windows/System32/config/SOFTWARE": "cb7566dab33453cfa11308b4e145d0030912225042bfe181ca6f357b14f31203"
+      },
+      "omit_operations": [
+        "Windows/System32/DriverStore/FileRepository/rdvgwddm.inf_x86_neutral_345f205da00aaad5/rdvgkmd.sys",
+        "Windows/System32/DriverStore/FileRepository/synth3dvsc.inf_x86_neutral_bccbc5fb46a05558/Synth3dVsc.sys",
+        "Windows/System32/DriverStore/FileRepository/tsusbhub.inf_x86_neutral_927afe150d9ff343/tsusbhub.sys",
+        "Windows/System32/DriverStore/FileRepository/wdmvsc.inf_x86_neutral_a2cf745000e2ea92/dmvsc.sys",
+        "Windows/System32/DriverStore/FileRepository/wnetvsc.inf_x86_neutral_548addf09cb466fa/netvsc60.sys",
+        "Windows/System32/drivers/Synth3dVsc.sys",
+        "Windows/System32/drivers/csc.sys",
+        "Windows/System32/drivers/dmvsc.sys",
+        "Windows/System32/drivers/tsusbhub.sys"
+      ]
+    },
+    {
+      "source_index": 3,
+      "name": "Windows 7 HOMEPREMIUM",
+      "edition_id": "HomePremium",
+      "hive_sha256": {
+        "Windows/System32/config/BCD-Template": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "Windows/System32/config/SYSTEM": "9654a2f9dff5fde5b0cf932b92264782c46ec291df0ab6c20b97ccfe85f62db0",
+        "Windows/System32/config/SOFTWARE": "7ec2bdba579ab9eefa83dd4795f6aa0fa0fcdcc630cc10c524e9a4f3ebdfccad"
+      },
+      "omit_operations": [
+        "Windows/System32/DriverStore/FileRepository/rdvgwddm.inf_x86_neutral_345f205da00aaad5/rdvgkmd.sys",
+        "Windows/System32/DriverStore/FileRepository/synth3dvsc.inf_x86_neutral_bccbc5fb46a05558/Synth3dVsc.sys",
+        "Windows/System32/DriverStore/FileRepository/tsusbhub.inf_x86_neutral_927afe150d9ff343/tsusbhub.sys",
+        "Windows/System32/DriverStore/FileRepository/wdmvsc.inf_x86_neutral_a2cf745000e2ea92/dmvsc.sys",
+        "Windows/System32/DriverStore/FileRepository/wnetvsc.inf_x86_neutral_548addf09cb466fa/netvsc60.sys",
+        "Windows/System32/drivers/Synth3dVsc.sys",
+        "Windows/System32/drivers/csc.sys",
+        "Windows/System32/drivers/dmvsc.sys",
+        "Windows/System32/drivers/tsusbhub.sys"
+      ]
+    },
+    {
+      "source_index": 4,
+      "name": "Windows 7 PROFESSIONAL",
+      "edition_id": "Professional",
+      "hive_sha256": {
+        "Windows/System32/config/BCD-Template": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "Windows/System32/config/SYSTEM": "7c6c39df493f1293fd66e008ae533400664c1b7b737af48495358c1e22579c7b",
+        "Windows/System32/config/SOFTWARE": "4ed541c33fb1f862da97d30e3960524d856f49eeea3dd08685afa498707a8f3f"
+      },
+      "omit_operations": [
+        "Windows/System32/DriverStore/FileRepository/rdvgwddm.inf_x86_neutral_345f205da00aaad5/rdvgkmd.sys",
+        "Windows/System32/DriverStore/FileRepository/synth3dvsc.inf_x86_neutral_bccbc5fb46a05558/Synth3dVsc.sys",
+        "Windows/System32/DriverStore/FileRepository/tsusbhub.inf_x86_neutral_927afe150d9ff343/tsusbhub.sys",
+        "Windows/System32/drivers/Synth3dVsc.sys",
+        "Windows/System32/drivers/tsusbhub.sys"
+      ]
+    },
+    {
+      "source_index": 5,
+      "name": "Windows 7 ULTIMATE",
+      "edition_id": "Ultimate",
+      "hive_sha256": {
+        "Windows/System32/config/BCD-Template": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+        "Windows/System32/config/SYSTEM": "e8c3192f76caac7865e66831e038b607b399af03b1270baf92c38c3eb60f54d3",
+        "Windows/System32/config/SOFTWARE": "7efa4efb225416e26fc12316f705d1de11718aa294680601ea3cc3ecc905f101"
+      },
+      "omit_operations": []
+    }
+  ],
+  "remove_dvd_files": [
+    "sources/ei.cfg"
+  ],
+  "verified_build": "6.1.7601.17514 x86 en-US",
+  "clean_install_tested": false
+}

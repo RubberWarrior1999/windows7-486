@@ -1,0 +1,119 @@
+[
+  {
+    "component": "ntoskrnl.exe",
+    "label": "KiTrap06 hook global #UD",
+    "rva": "0x3757a",
+    "file_offset_final": "0x36d7a",
+    "bytes_original_or_parent": "8b5d608b7d68",
+    "bytes_r3": "e9811a400090",
+    "baseline": "original"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "label": "condición mínima CX8",
+    "rva": "0x3106c1",
+    "file_offset_final": "0x2cf0c1",
+    "bytes_original_or_parent": "0f89c5000000",
+    "bytes_r3": "909090909090",
+    "baseline": "original"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "label": "condición mínima TSC",
+    "rva": "0x3106c9",
+    "file_offset_final": "0x2cf0c9",
+    "bytes_original_or_parent": "0f84bd000000",
+    "bytes_r3": "909090909090",
+    "baseline": "original"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "label": "comprobación FPU conservada",
+    "rva": "0x3106cf",
+    "file_offset_final": "0x2cf0cf",
+    "bytes_original_or_parent": "807dd3000f84",
+    "bytes_r3": "807dd3000f84",
+    "baseline": "original"
+  },
+  {
+    "component": "winload.exe",
+    "label": "ImgpFilterValidationFailure",
+    "rva": "0x29677",
+    "file_offset_final": "0x28c77",
+    "bytes_original_or_parent": "f6450c20",
+    "bytes_r3": "33dbeb21",
+    "baseline": "original"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "label": "ImgpFilterValidationFailure",
+    "rva": "0x21eba",
+    "file_offset_final": "0x212ba",
+    "bytes_original_or_parent": "f6450c20",
+    "bytes_r3": "33dbeb21",
+    "baseline": "original"
+  },
+  {
+    "component": "halacpi.dll",
+    "label": "HalpResetProcessorCounter",
+    "rva": "0xa3f6",
+    "file_offset_final": "0x97f6",
+    "bytes_original_or_parent": "e80b1b0000",
+    "bytes_r3": "e98e350200",
+    "baseline": "r2"
+  },
+  {
+    "component": "halacpi.dll",
+    "label": "HalpRestoreProcessorCounter",
+    "rva": "0xa44e",
+    "file_offset_final": "0x984e",
+    "bytes_original_or_parent": "64a1200000",
+    "bytes_r3": "e936350200",
+    "baseline": "r2"
+  },
+  {
+    "component": "halacpi.dll",
+    "label": "WRMSR: instrucción que falló en r2 (conservada)",
+    "rva": "0x110f4",
+    "file_offset_final": "0x104f4",
+    "bytes_original_or_parent": "0f30c20c00",
+    "bytes_r3": "0f30c20c00",
+    "baseline": "original"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "label": "PspLocateSystemDll: llamada ZwCreateSection (sin parche)",
+    "rva": "0x174714",
+    "file_offset_final": "0x133514",
+    "bytes_original_or_parent": "e84fedebff",
+    "bytes_r3": "e84fedebff",
+    "baseline": "original"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "label": "PspLocateSystemDll: KeBugCheckEx del 0x6B (sin parche)",
+    "rva": "0x17473c",
+    "file_offset_final": "0x13353c",
+    "bytes_original_or_parent": "e8c9dcf5ff",
+    "bytes_r3": "e8c9dcf5ff",
+    "baseline": "original"
+  },
+  {
+    "component": "winlogon.exe",
+    "label": "WluiiWaitForServer timeout (inmediato)",
+    "rva": "0x4e8d",
+    "file_offset_final": "0x428d",
+    "bytes_original_or_parent": "30750000",
+    "bytes_r3": "c0270900",
+    "baseline": "original"
+  },
+  {
+    "component": "winsetup.dll",
+    "label": "comprobación RAM Setup",
+    "rva": "0x8f1f5",
+    "file_offset_final": "0x8e7f5",
+    "bytes_original_or_parent": "77073d7801",
+    "bytes_r3": "e904000000",
+    "baseline": "original"
+  }
+]

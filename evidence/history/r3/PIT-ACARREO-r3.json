@@ -1,0 +1,138 @@
+{
+  "observed_utc": "2026-11-30T04:57:39.569036+00:00",
+  "status": "observed",
+  "before": {
+    "observed_utc": "2026-11-30T04:56:34.388146+00:00",
+    "pid": 13160,
+    "read_only": true,
+    "host_ram_base": "0x1d400000000",
+    "images": {
+      "ntoskrnl.exe": {
+        "physical": "0xa849000",
+        "size_of_image": 4468736,
+        "cpu_pcr_selected": true,
+        "loaded_global_ud_verified": true,
+        "loaded_admission_patch_verified": true,
+        "active_hook_bytes": "e9811a400090",
+        "active_kernel_patch_missing": false,
+        "admission_init_bytes_present": false,
+        "header_cached": false,
+        "software_cx8_mode": 2,
+        "bugcheck_data": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "processors": 1,
+        "feature_bits": "0x40000200",
+        "KeTickCount": "0x57746",
+        "KeLoaderBlock": "0x0",
+        "PsInitialSystemProcess": "0x805d9020",
+        "MmAvailablePages": "0xd61",
+        "MmTotalCommittedPages": "0x12bfa",
+        "MmTotalCommitLimit": "0x25f9c",
+        "MmNumberOfPagingFiles": "0x2",
+        "MmNumberOfPhysicalPages": "0xff9c"
+      },
+      "halacpi.dll": {
+        "physical": "0xa807000",
+        "size_of_image": 270336,
+        "cpu_pcr_selected": true,
+        "loaded_qpc_hook_verified": true,
+        "paired_pit_state": [
+          1,
+          59267,
+          4281092039,
+          0,
+          0,
+          0,
+          4281092039,
+          0,
+          4281092020,
+          0,
+          4218,
+          4,
+          7731,
+          180,
+          1,
+          0
+        ],
+        "pit0_reload": 11949,
+        "tsc_write_hooks_verified": {
+          "HalpResetProcessorCounter": true,
+          "HalpRestoreProcessorCounter": true
+        }
+      }
+    }
+  },
+  "after": {
+    "observed_utc": "2026-11-30T04:57:18.413130+00:00",
+    "pid": 13160,
+    "read_only": true,
+    "host_ram_base": "0x1d400000000",
+    "images": {
+      "ntoskrnl.exe": {
+        "physical": "0xa849000",
+        "size_of_image": 4468736,
+        "cpu_pcr_selected": true,
+        "loaded_global_ud_verified": true,
+        "loaded_admission_patch_verified": true,
+        "active_hook_bytes": "e9811a400090",
+        "active_kernel_patch_missing": false,
+        "admission_init_bytes_present": false,
+        "header_cached": false,
+        "software_cx8_mode": 2,
+        "bugcheck_data": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "processors": 1,
+        "feature_bits": "0x40000200",
+        "KeTickCount": "0x58132",
+        "KeLoaderBlock": "0x0",
+        "PsInitialSystemProcess": "0x805d9020",
+        "MmAvailablePages": "0xebf",
+        "MmTotalCommittedPages": "0x12c58",
+        "MmTotalCommitLimit": "0x25f9c",
+        "MmNumberOfPagingFiles": "0x2",
+        "MmNumberOfPhysicalPages": "0xff9c"
+      },
+      "halacpi.dll": {
+        "physical": "0xa807000",
+        "size_of_image": 270336,
+        "cpu_pcr_selected": true,
+        "loaded_qpc_hook_verified": true,
+        "paired_pit_state": [
+          1,
+          31253,
+          16498473,
+          1,
+          0,
+          8,
+          16498454,
+          1,
+          16498473,
+          1,
+          3590,
+          4,
+          8359,
+          180,
+          1,
+          0
+        ],
+        "pit0_reload": 11949,
+        "tsc_write_hooks_verified": {
+          "HalpResetProcessorCounter": true,
+          "HalpRestoreProcessorCounter": true
+        }
+      }
+    }
+  },
+  "read_only": true,
+  "guest_mutated": false
+}

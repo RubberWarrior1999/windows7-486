@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-11-30T13:27:02.821399+00:00",
+  "snapshot_sha256": "b6c21b92c05a4ddf4d3e2d8eae75cc4219c64c78476639c19a49b1ce1038aa86",
+  "process_pid": 1144,
+  "lock_owner_thread": 984,
+  "exception_physical": "0x695adb8",
+  "exception_code": "0xC000001E",
+  "exception_address": "0x774c5ac2",
+  "ntdll_rva": "0x35AC2",
+  "opcode": "f00fc74d00",
+  "native_function": "RtlpInterlockedPushEntrySList",
+  "contexts": [
+    {
+      "physical": "0x695adcc",
+      "registers": {
+        "Eax": "0x0",
+        "Ebx": "0x2bb968",
+        "Ecx": "0x1",
+        "Edx": "0x0",
+        "Esi": "0xd1f108",
+        "Edi": "0x2bcd50",
+        "Ebp": "0xd1f0ec",
+        "Eip": "0x774c5ac2",
+        "Esp": "0xd1f0b0",
+        "EFlags": "0x202",
+        "SegCs": "0x1b",
+        "SegDs": "0x23",
+        "SegSs": "0x23"
+      },
+      "operand": "0xd1f0ec",
+      "mod8": 4,
+      "mod4": 0
+    }
+  ],
+  "diagnosis_pending_context": false
+}

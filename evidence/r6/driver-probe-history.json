@@ -1,0 +1,7 @@
+{
+  "am5x86_probe": "am5x86-pre-kernel-probe",
+  "result": "repeated pre-Windows reboot after ACPI handoff",
+  "direct_driver_code_not_loaded": true,
+  "next_probe": "DX4 100 MHz interpreter with retained known-good HOT433A NVR",
+  "existing_user_disk_connected": false
+}

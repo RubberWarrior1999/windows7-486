@@ -1,0 +1,1316 @@
+[
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/Boot/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/Boot/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/Boot/PCAT/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/Boot/PCAT/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/nt486krn.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\nt486krn-admission.exe",
+    "sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/hal486.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r3\\bin\\hal486.dll",
+    "sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/BCD-Template.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\boot-1-BCD-Template",
+    "sha256": "17a4dcc2e4bfffa13059a4d8991a29affddc8e441d8977d8ae4e75f7f36d77cf",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/BCD-Template",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-1-BCD-Template",
+    "sha256": "1d390f2293bedfe2336fbbe0ff215920449debe1feba414896a9796655dde16c",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SYSTEM.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\boot-1-SYSTEM",
+    "sha256": "a8fc1ee41bf5bcb58f1f4e9af684cedc7a37aa2895ed4a11126037e4c9ba8542",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SYSTEM",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-1-SYSTEM",
+    "sha256": "b8c644804804cc2caa9b143ccb0a7c3cd8377a37737eac8a1b6de95f0a339793",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SOFTWARE.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\boot-1-SOFTWARE",
+    "sha256": "920d5fecd42ca3e078475b37102a56c2bee66ae738e854301d6f8c549a1fe500",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SOFTWARE",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-1-SOFTWARE",
+    "sha256": "935d58e68e3f0e3b5f6f23109869eb8c7929c4842f12e7165976fff9b83f00d1",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-imagebasedsetup-media_31bf3856ad364e35_6.1.7601.17514_none_721540bbe51e7831/winsetup.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\972ea57d2e4437b1-winsetup.dll",
+    "sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-imagebasedsetup-media_31bf3856ad364e35_6.1.7601.17514_none_721540bbe51e7831/winsetup.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+    "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+    "kind": "replacement",
+    "original_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/Boot/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/Boot/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/Boot/PCAT/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/Boot/PCAT/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "sources/winsetup.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\972ea57d2e4437b1-winsetup.dll",
+    "sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "sources/winsetup.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+    "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+    "kind": "replacement",
+    "original_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/nt486krn.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\nt486krn-admission.exe",
+    "sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/hal486.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r3\\bin\\hal486.dll",
+    "sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/config/BCD-Template.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\boot-2-BCD-Template",
+    "sha256": "17a4dcc2e4bfffa13059a4d8991a29affddc8e441d8977d8ae4e75f7f36d77cf",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/config/BCD-Template",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-2-BCD-Template",
+    "sha256": "8af2d92da338cd9804380995a9b8dcb40050742f14d44ab73025d12f3dce0776",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/config/SYSTEM.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\boot-2-SYSTEM",
+    "sha256": "5649ff13e7892956ad69f3dcc018b5947656cc5f447cd6e24afb5142272b2bca",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/config/SYSTEM",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-2-SYSTEM",
+    "sha256": "cf9bfa9ecbb03a2c701277f92f4920ea63425294f37fcaef58c241315869a9de",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/config/SOFTWARE.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\boot-2-SOFTWARE",
+    "sha256": "2a28eb03131eb20ee4da5966fec42cb7e4437cad2f967c5d0375515753a2b05f",
+    "kind": "backup"
+  },
+  {
+    "wim": "boot",
+    "source_index": 2,
+    "output_index": 2,
+    "image_path": "Windows/System32/config/SOFTWARE",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-2-SOFTWARE",
+    "sha256": "0ea6fb63405ff12f8f45db0cd8dfc4b14c536678b7b9dce36c78a93087f22c96",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-setup-component_31bf3856ad364e35_6.1.7601.17514_none_3433e83a0b8461a2/winsetup.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\972ea57d2e4437b1-winsetup.dll",
+    "sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-setup-component_31bf3856ad364e35_6.1.7601.17514_none_3433e83a0b8461a2/winsetup.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+    "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+    "kind": "replacement",
+    "original_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/oobe/winsetup.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\972ea57d2e4437b1-winsetup.dll",
+    "sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/oobe/winsetup.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+    "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+    "kind": "replacement",
+    "original_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/Boot/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/Boot/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/Boot/PCAT/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/Boot/PCAT/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/nt486krn.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\nt486krn-admission.exe",
+    "sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/hal486.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r3\\bin\\hal486.dll",
+    "sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/BCD-Template.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\install-5-BCD-Template",
+    "sha256": "1feaa128db222b4020753f81e6dec29009804415eda12bb995475f8718b41654",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/BCD-Template",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\install-5-BCD-Template",
+    "sha256": "339a773b95220e91f468d6052ab73359960c1e6c194f7dd49c4d0dba99f0bce9",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SYSTEM.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\install-5-SYSTEM",
+    "sha256": "e8c3192f76caac7865e66831e038b607b399af03b1270baf92c38c3eb60f54d3",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SYSTEM",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\install-5-SYSTEM",
+    "sha256": "9f36f9af2628c58d56ddaf9b1124f393c0de0f04da40cc6d6069869a9fcf291f",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SOFTWARE.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\install-5-SOFTWARE",
+    "sha256": "7efa4efb225416e26fc12316f705d1de11718aa294680601ea3cc3ecc905f101",
+    "kind": "backup"
+  },
+  {
+    "wim": "install",
+    "source_index": 5,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SOFTWARE",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\install-5-SOFTWARE",
+    "sha256": "6da52139dc1e6b231167b5e0c3702933439cc10811dc11e0f659afa5f42ca1f8",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-ntdll_31bf3856ad364e35_6.1.7601.17514_none_5ade482d5a6fc521/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-imagebasedsetup-media_31bf3856ad364e35_6.1.7601.17514_none_721540bbe51e7831/winsetup.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\972ea57d2e4437b1-winsetup.dll",
+    "sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-imagebasedsetup-media_31bf3856ad364e35_6.1.7601.17514_none_721540bbe51e7831/winsetup.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+    "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+    "kind": "replacement",
+    "original_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.1.7601.17514_none_a27f5b296301fd51/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ci.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\26be0a2fff2db2b1-ci.dll",
+    "sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ci.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+    "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+    "kind": "replacement",
+    "original_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ntdll.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\d35574d2cc42b4ed-ntdll.dll",
+    "sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/ntdll.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+    "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+    "kind": "replacement",
+    "original_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winlogon.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\be40e84a824cb201-winlogon.exe",
+    "sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/winlogon.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+    "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+    "kind": "replacement",
+    "original_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/Boot/winload.exe.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\1a516bc932b16ae1-winload.exe",
+    "sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/Boot/winload.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+    "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+    "kind": "replacement",
+    "original_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/Boot/PCAT/bootmgr.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\0769a292114dfe18-bootmgr",
+    "sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/Boot/PCAT/bootmgr",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+    "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+    "kind": "replacement",
+    "original_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "sources/winsetup.dll.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\972ea57d2e4437b1-winsetup.dll",
+    "sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "sources/winsetup.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+    "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+    "kind": "replacement",
+    "original_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/nt486krn.exe",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\nt486krn-admission.exe",
+    "sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/hal486.dll",
+    "source": "<WORKSPACE>\\windows7-486\\r3\\bin\\hal486.dll",
+    "sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914",
+    "kind": "private_alias"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/BCD-Template.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\winre-1-BCD-Template",
+    "sha256": "17a4dcc2e4bfffa13059a4d8991a29affddc8e441d8977d8ae4e75f7f36d77cf",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/BCD-Template",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\winre-1-BCD-Template",
+    "sha256": "6a2b74b2a87738771a1f819e71b3459ad63a326512078cbae460729fbfaa1110",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SYSTEM.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\winre-1-SYSTEM",
+    "sha256": "5649ff13e7892956ad69f3dcc018b5947656cc5f447cd6e24afb5142272b2bca",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SYSTEM",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\winre-1-SYSTEM",
+    "sha256": "c251bd7c3f68dfa0253052b936be1b7b6eb5281b61ff299df8756e7b6561dfb1",
+    "kind": "guest_hive"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SOFTWARE.486-original",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\inputs\\winre-1-SOFTWARE",
+    "sha256": "2a28eb03131eb20ee4da5966fec42cb7e4437cad2f967c5d0375515753a2b05f",
+    "kind": "backup"
+  },
+  {
+    "wim": "winre",
+    "source_index": 1,
+    "output_index": 1,
+    "image_path": "Windows/System32/config/SOFTWARE",
+    "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\winre-1-SOFTWARE",
+    "sha256": "2118548a50edb326b9b788804243e1e2bbbd3358cfda81d141b6fcd9886f2280",
+    "kind": "guest_hive"
+  }
+]

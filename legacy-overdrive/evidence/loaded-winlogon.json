@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-10-22T01:10:51.678195+00:00",
+  "host_pid": 26176,
+  "guest_pid": 428,
+  "image_base": "0x740000",
+  "timeout_ms": 600000,
+  "exact_relocated_fragment_match": true,
+  "fresh_process_loaded_persistent_patch": true,
+  "memory_written": false,
+  "access_rights": "PROCESS_QUERY_INFORMATION | PROCESS_VM_READ",
+  "source_sha256": "a75fd3213f5e8d2eddd3109bf9bf48bbd3f7a96862ae9e457c47b44cbd682692"
+}

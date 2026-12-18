@@ -1,0 +1,38 @@
+[
+  {
+    "source_name": "halacpi.dll",
+    "source_bytes": 137088,
+    "source_sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+    "output_name": "halnat.dll",
+    "output_bytes": 130560,
+    "output_sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+    "delta_member": "delta/0.zlib"
+  },
+  {
+    "source_name": "winload.exe",
+    "source_bytes": 508904,
+    "source_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "output_name": "winload.exe",
+    "output_bytes": 497152,
+    "output_sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+    "delta_member": "delta/1.zlib"
+  },
+  {
+    "source_name": "BOOTMGR",
+    "source_bytes": 383786,
+    "source_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "output_name": "BOOTMGR",
+    "output_bytes": 378134,
+    "output_sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+    "delta_member": "delta/2.zlib"
+  },
+  {
+    "source_name": "BOOTMGR",
+    "source_bytes": 383786,
+    "source_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "output_name": "BOOTNAT",
+    "output_bytes": 378140,
+    "output_sha256": "0db5adc42074250a0b9480f4cf0e920244945bfe8ce7f293433b00cea55ed0ef",
+    "delta_member": "delta/3.zlib"
+  }
+]

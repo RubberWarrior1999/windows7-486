@@ -1,0 +1,5569 @@
+{
+  "generated_utc": "2026-11-30T20:26:50.523804+00:00",
+  "source_sha256": "6ec65511b4838a7172a8f89e35c2f9df4f0bfce3be12eda790f3eb567102ff67",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/fltMgr.pdb/E6CA9E082E70438988788CB58DB340B01/fltMgr.pdb",
+  "pdb_guid": "e6ca9e08-2e70-4389-8878-8cb58db340b0",
+  "pdb_age": 1,
+  "pdb_sha256": "73bde10f8fc82b8c4370f78fdcbe1428f58e4e55ac3af1465b36cf9a2186ecb6",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "e6ca9e08-2e70-4389-8878-8cb58db340b0",
+    "info_age": 3,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "FltpOpenClientPort": {
+      "rva": 120468,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveAllFileContextsForInstance": {
+      "rva": 84626,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetStackLimits": {
+      "rva": 49984,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpTxVolKtmNotification": {
+      "rva": 85886,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetOwnerSecurityDescriptor": {
+      "rva": 50044,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeCallbackDataMdlChain": {
+      "rva": 38812,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveAllTransactionContextsForInstance": {
+      "rva": 84690,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 49260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 49244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAcknowledgeEcp": {
+      "rva": 49468,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteContextFromFileList": {
+      "rva": 17756,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoMdlReadCompleteCompressed": {
+      "rva": 22778,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAddMessageWaiter": {
+      "rva": 33588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetFileNameInformation": {
+      "rva": 158932,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateExtraCreateParameter": {
+      "rva": 87936,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReleaseTxVolContext": {
+      "rva": 85120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseFastMutex": {
+      "rva": 49164,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreateInternal": {
+      "rva": 102874,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDecodeParameters": {
+      "rva": 37554,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReleaseContexts": {
+      "rva": 163726,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpQueryInformationFile": {
+      "rva": 112928,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvQueryInformationFile": {
+      "rva": 171628,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvQueryEaFile": {
+      "rva": 171792,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCompleteRequest": {
+      "rva": 22906,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNoFilterCallbackCompletion": {
+      "rva": 23376,
+      "size": 0,
+      "tag": 10
+    },
+    "DoFreeContextMemory": {
+      "rva": 12084,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDrainPendingCallbacksForInstance": {
+      "rva": 81662,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentProcessorNumberEx": {
+      "rva": 49184,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 46356,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCallShortFileNameHandler": {
+      "rva": 122738,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpUpdateAggregateOperationFlagsForInstanceInsertion": {
+      "rva": 7110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReadFile": {
+      "rva": 29178,
+      "size": 0,
+      "tag": 10
+    },
+    "FltUninitializeFileLock": {
+      "rva": 96064,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCbdqRemoveIo": {
+      "rva": 162896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 49396,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFlushBuffers": {
+      "rva": 115402,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetLegacyFilterInformation": {
+      "rva": 90300,
+      "size": 0,
+      "tag": 10
+    },
+    "FltUnregisterFilter": {
+      "rva": 144168,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteContext": {
+      "rva": 14410,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoWrite": {
+      "rva": 97388,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReinstateNameCachingAllFrames": {
+      "rva": 127364,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeVolume": {
+      "rva": 149916,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetTransactionContext": {
+      "rva": 83766,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetLoadedLegacyFiltersList": {
+      "rva": 93856,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteInstanceContext": {
+      "rva": 16336,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvUnlinkResourceFromFilter": {
+      "rva": 160298,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReissueSynchronousIo": {
+      "rva": 171304,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnlistTxVolContextInTransaction": {
+      "rva": 84724,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMsgDispatch": {
+      "rva": 121304,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCloseCommunicationPort": {
+      "rva": 118690,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetStreamHandleContext": {
+      "rva": 158532,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvFreeCallbackData": {
+      "rva": 163238,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCallOpenedFileNameHandler": {
+      "rva": 122584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFastUnlockAllByKey": {
+      "rva": 49568,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 153274,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetRequestorSessionId": {
+      "rva": 153024,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueryVolumeInformationFile": {
+      "rva": 30856,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDetachVolume": {
+      "rva": 145838,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpOperationFlags": {
+      "rva": 52060,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvMessageTable": {
+      "rva": 71256,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateNameCacheCreateCtrl": {
+      "rva": 122018,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObMakeTemporaryObject": {
+      "rva": 49948,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 71992,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeManagerVolumeCcb": {
+      "rva": 146828,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 45215,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetDestinationFileNameInformation": {
+      "rva": 168130,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReleaseFileNameInformation": {
+      "rva": 122510,
+      "size": 0,
+      "tag": 10
+    },
+    "FltTagFile": {
+      "rva": 113966,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMiniFilterDummyUnload": {
+      "rva": 118588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpUnloadFilterWorker": {
+      "rva": 118516,
+      "size": 0,
+      "tag": 10
+    },
+    "NameCacheListLookup": {
+      "rva": 33884,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFindExtraCreateParameter": {
+      "rva": 88312,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetEcpListFromCallbackData": {
+      "rva": 88424,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvPostOperation": {
+      "rva": 161632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIoPriorityHintIntoThread": {
+      "rva": 49804,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 50032,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReferenceContext": {
+      "rva": 158704,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupBackPocketIrpCtrls": {
+      "rva": 77830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireVpbSpinLock": {
+      "rva": 49240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DbgPrintEx": {
+      "rva": 50128,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoWriteCompressed": {
+      "rva": 101844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseRundownProtection": {
+      "rva": 49868,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetVolumeContext": {
+      "rva": 156964,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToPagedLookasideList": {
+      "rva": 11886,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetVolumeContext": {
+      "rva": 158198,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryDirectoryFile": {
+      "rva": 49988,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAdjustStackSizeForRedirection": {
+      "rva": 49808,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvWriteFile": {
+      "rva": 164842,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAddVerifierThunks": {
+      "rva": 50120,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpComputeAggregateOperationFlags": {
+      "rva": 7056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlOplockBreakToNoneEx": {
+      "rva": 49700,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInsertVolumeInstance": {
+      "rva": 110454,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeFromDeviceObject": {
+      "rva": 89032,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 45361,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleStreamListNotSupported": {
+      "rva": 34382,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteContextFromStreamList": {
+      "rva": 16618,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessContextRegistration": {
+      "rva": 82988,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvInstanceSetup": {
+      "rva": 170598,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetSwappedBufferMdlAddress": {
+      "rva": 164196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 49484,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeGenericWorkItem": {
+      "rva": 44644,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReleaseContexts": {
+      "rva": 14328,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeTxVolStreamListCtrlEntries": {
+      "rva": 85302,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReleaseFileNameInformation": {
+      "rva": 172346,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoDetachDeviceWorker": {
+      "rva": 100486,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NJGKACGJ::`string'": {
+      "rva": 173110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeleteTransactionContext": {
+      "rva": 158106,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 49236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 49748,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoReadCompressed": {
+      "rva": 101760,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCommonOplockCheckBreak": {
+      "rva": 25678,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetInstanceAltitude": {
+      "rva": 109932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateSymbolicLink": {
+      "rva": 49652,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInvalidateNameCaching": {
+      "rva": 125516,
+      "size": 0,
+      "tag": 10
+    },
+    "FltMgrDeviceName": {
+      "rva": 52032,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 45292,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupStreamListCtrl": {
+      "rva": 137080,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetSecurityObject": {
+      "rva": 171954,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeleteVolumeContext": {
+      "rva": 157654,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpExpandFilePathWorker": {
+      "rva": 132990,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeTargetedIoCtrl": {
+      "rva": 139112,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeExtraCreateParameter": {
+      "rva": 88400,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInsertPerFileContext": {
+      "rva": 21006,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCompletePendedPostOperation": {
+      "rva": 162318,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSupportsStreamContexts": {
+      "rva": 11790,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameterFromLookasideList": {
+      "rva": 49432,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetVolumeFromName": {
+      "rva": 91316,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDetachFromFileSystemDevice": {
+      "rva": 80264,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocateCacheAwarePushLock": {
+      "rva": 49608,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetVolumeFromName": {
+      "rva": 168814,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSemaphore": {
+      "rva": 49212,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDeleteTxVolContextList": {
+      "rva": 85452,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 187172,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCurrentBatchOplock": {
+      "rva": 105782,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetVolumeInstanceFromName": {
+      "rva": 169774,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCommonDeviceControl": {
+      "rva": 147594,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpUnlinkCompletionNodeFromInstanceLocked": {
+      "rva": 18858,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeTraversalMulti": {
+      "rva": 43584,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetStreamContext": {
+      "rva": 158446,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmRollbackEnlistment": {
+      "rva": 50084,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReleasePushLock": {
+      "rva": 31150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmIsThisAnNtAsSystem": {
+      "rva": 49736,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAsyncIoCompletionCallback": {
+      "rva": 26566,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsNotificationActual": {
+      "rva": 103768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 49304,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 46178,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObCreateObjectType": {
+      "rva": 49952,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 187110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveAllFileObjectContextsForInstance": {
+      "rva": 84576,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCalculateLegacyFilterAltitude": {
+      "rva": 106480,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCompletionWorkerThread": {
+      "rva": 102704,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetCancelCompletion": {
+      "rva": 41740,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAllocateGenericWorkItem": {
+      "rva": 158838,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreateFileNameInformation": {
+      "rva": 124644,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvEnumerateFilters": {
+      "rva": 168512,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoCheckIfPossible": {
+      "rva": 102920,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeInsert": {
+      "rva": 43264,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpParseStreamName": {
+      "rva": 128408,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeContext": {
+      "rva": 12608,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSystemTimeToLocalTime": {
+      "rva": 49620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInitExtraCreateParameterLookasideList": {
+      "rva": 49424,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 49176,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 49964,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoMdlRead": {
+      "rva": 100954,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNumCallbackNodes": {
+      "rva": 81424,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetVolumeContext": {
+      "rva": 15042,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFileNameInformation": {
+      "rva": 34816,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPassThroughFastIo": {
+      "rva": 20798,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoLock": {
+      "rva": 98450,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpClientPortClose": {
+      "rva": 120090,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCancellableWaitForMultipleObjects": {
+      "rva": 49944,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetupPerformIo": {
+      "rva": 28498,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseSemaphore": {
+      "rva": 50172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateTransactionManager": {
+      "rva": 50072,
+      "size": 0,
+      "tag": 10
+    },
+    "IoRetrievePriorityInfo": {
+      "rva": 45892,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReferenceContext": {
+      "rva": 11830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInsertPerFileObjectContext": {
+      "rva": 50052,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetEaFile": {
+      "rva": 115080,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifierObjectTypeNames": {
+      "rva": 71964,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFileSystemType": {
+      "rva": 149672,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 49896,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetOpenedDestinationFileName": {
+      "rva": 134844,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMiniFilterDriverUnload": {
+      "rva": 118338,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeviceIoControlFile": {
+      "rva": 172098,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeGuidName": {
+      "rva": 148770,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAcquireResourceShared": {
+      "rva": 31004,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoUnlockAllByKey": {
+      "rva": 99724,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetNormalizedFileName": {
+      "rva": 136428,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIs32bitProcess": {
+      "rva": 45128,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 50188,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetVolumeFromFileObject": {
+      "rva": 169022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualUnicodeString": {
+      "rva": 49300,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetVolumeFromFileObject": {
+      "rva": 91734,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCompareInstanceAltitudes": {
+      "rva": 164086,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCopyUnicodeString": {
+      "rva": 109568,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAllocateCallbackData": {
+      "rva": 163008,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPerformFastIoCall": {
+      "rva": 19902,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetDiskDeviceObject": {
+      "rva": 43850,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DbgPrompt": {
+      "rva": 50140,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCommitFinalizeComplete": {
+      "rva": 141518,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDoCompletionProcessingWhenSafe": {
+      "rva": 41784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 49828,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveVolumeContextsForFilter": {
+      "rva": 150894,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpWaitForCommitFinalize": {
+      "rva": 142364,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupCommunicationPort": {
+      "rva": 119936,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpVerifyIoIrqlStatus": {
+      "rva": 156398,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsReferenceImpersonationToken": {
+      "rva": 50020,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateTxVolContext": {
+      "rva": 85200,
+      "size": 0,
+      "tag": 10
+    },
+    "FltInitExtraCreateParameterLookasideList": {
+      "rva": 88082,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAttachToFileSystemDevice": {
+      "rva": 81008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 50168,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCbdqDisable": {
+      "rva": 41324,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPurgeVolumeNameCache": {
+      "rva": 125310,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvObjectReference": {
+      "rva": 159038,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetRequestorProcess": {
+      "rva": 45138,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetTransactionContext": {
+      "rva": 82408,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetTunneledName": {
+      "rva": 131696,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateInitializeNameGenerationContext": {
+      "rva": 37064,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLinkVolume": {
+      "rva": 149736,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoQueryOpen": {
+      "rva": 101928,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCompletePendedPreOperation": {
+      "rva": 40300,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvLockUserBuffer": {
+      "rva": 162490,
+      "size": 0,
+      "tag": 10
+    },
+    "LegacyFilterAltitdudeMap": {
+      "rva": 69640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterGuardedRegion": {
+      "rva": 49332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfAcquirePushLockExclusive": {
+      "rva": 49364,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReuseIrp": {
+      "rva": 49784,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueueGenericWorkItem": {
+      "rva": 44706,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvClose": {
+      "rva": 172948,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSyncIoCompletion": {
+      "rva": 22200,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpUnloadFilter": {
+      "rva": 147490,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCreateFileEx": {
+      "rva": 113806,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetBufferAndMdlBasedOnBufferingMode": {
+      "rva": 26512,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpObjectPointerReference": {
+      "rva": 138104,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupContextRegistration": {
+      "rva": 82876,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReadFile": {
+      "rva": 164738,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInvalidateNameCacheForTxRename": {
+      "rva": 124860,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFilterReply": {
+      "rva": 33202,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 49156,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetTransactionContext": {
+      "rva": 157540,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpKtmNotification": {
+      "rva": 141584,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvGetFileObjectForHandle": {
+      "rva": 156338,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 49196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateResourceManager": {
+      "rva": 50064,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchVPrintfA": {
+      "rva": 44214,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteStreamListCtrlCallback": {
+      "rva": 137562,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSubAuthoritySid": {
+      "rva": 49908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlDeleteExtraCreateParameterLookasideList": {
+      "rva": 49428,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpManualDeviceAttachTimer": {
+      "rva": 26284,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetUpperInstance": {
+      "rva": 169984,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvTagFile": {
+      "rva": 171530,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 49824,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReleaseLock": {
+      "rva": 41502,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCheckLockForReadAccess": {
+      "rva": 96082,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpQueueThrottledWorkItem": {
+      "rva": 44334,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteTransactionContext": {
+      "rva": 84282,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCreateFileEx2": {
+      "rva": 113320,
+      "size": 0,
+      "tag": 10
+    },
+    "DrainCompletionNode": {
+      "rva": 18896,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetOpenedFileName": {
+      "rva": 134338,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDriverReinitialization": {
+      "rva": 102506,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfReleasePushLockShared": {
+      "rva": 49324,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetNormalizedDestinationFileName": {
+      "rva": 135738,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmCreateEnlistment": {
+      "rva": 49400,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetObjectName": {
+      "rva": 127630,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 49272,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 45964,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoQueryBasicInfo": {
+      "rva": 97796,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReleaseFileListCtrl": {
+      "rva": 21194,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReleaseMessageWaiterLock": {
+      "rva": 31750,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpControlDispatch": {
+      "rva": 21954,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlIsEcpAcknowledged": {
+      "rva": 49472,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupFrame": {
+      "rva": 107698,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlLookupPerFileObjectContext": {
+      "rva": 49628,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemovePerFileContext": {
+      "rva": 95264,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCommonDetachVolume": {
+      "rva": 80080,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoQueryNetworkOpenInfo": {
+      "rva": 100624,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpServerPortClose": {
+      "rva": 120138,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLinkFilterIntoFrame": {
+      "rva": 142954,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeAreAllApcsDisabled": {
+      "rva": 49968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 49204,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRegAltitudeValueName": {
+      "rva": 53740,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpParseShareName": {
+      "rva": 128068,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAttachVolume": {
+      "rva": 169540,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 46254,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetFileContext": {
+      "rva": 158360,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoQueryStandardInfo": {
+      "rva": 98126,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 49492,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpValidateAltitude": {
+      "rva": 109242,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeBackPocketIrpCtrl": {
+      "rva": 4636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInitializeRundownProtection": {
+      "rva": 49776,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWithinStackLimits": {
+      "rva": 49344,
+      "size": 0,
+      "tag": 10
+    },
+    "FsrtlFltMgrCallbacks": {
+      "rva": 52028,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCreateSystemVolumeInformationFolder": {
+      "rva": 172156,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupFileObjectContextForClose": {
+      "rva": 140464,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCbdqRemoveNextIo": {
+      "rva": 41688,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMarkAllCallbacksForDeletion": {
+      "rva": 9958,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupLoadedLegacyFiltersList": {
+      "rva": 90238,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFilterVerifierThunks": {
+      "rva": 70488,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueryVolumeInformation": {
+      "rva": 151166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlSetEcpListIntoIrp": {
+      "rva": 49460,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitVolume": {
+      "rva": 151306,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetStreamContext": {
+      "rva": 17478,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveCallbacksForInstance": {
+      "rva": 10024,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetTopInstance": {
+      "rva": 92022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 49732,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpTerminateActiveConnections": {
+      "rva": 119860,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsIoRedirectionAllowedForOperation": {
+      "rva": 27316,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvVerifyIoIrqlStatus": {
+      "rva": 161068,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDetachVolume": {
+      "rva": 80232,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 46340,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmPrePrepareComplete": {
+      "rva": 50076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 50104,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateDeferredIoWorkItem": {
+      "rva": 44608,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 46340,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDeleteTxVolContext": {
+      "rva": 85686,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetTransactionContext": {
+      "rva": 158618,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvInstanceQueryTeardown": {
+      "rva": 170782,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetNormalizedFileNameImpersonate": {
+      "rva": 136362,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateExtraCreateParameterList": {
+      "rva": 87910,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnumerateRegistryInstances": {
+      "rva": 112606,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpIrpMustSucceed": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_FILTER_UNLOADED": {
+      "rva": 50256,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertContextEntry": {
+      "rva": 82706,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetRoutineAddress": {
+      "rva": 142664,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteFileContext": {
+      "rva": 18654,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGlobals": {
+      "rva": 72064,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPreFsFilterOperation": {
+      "rva": 23500,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoUnlockAll": {
+      "rva": 99344,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeFilterCcb": {
+      "rva": 144802,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFsDeviceObjectAfterMount": {
+      "rva": 6712,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnumerateVolumeInformationInternal": {
+      "rva": 90956,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeTxnParameterBlock": {
+      "rva": 36878,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByName": {
+      "rva": 49960,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCreateSystemVolumeInformationFolder": {
+      "rva": 138780,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeleteStreamContext": {
+      "rva": 157922,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetVolumeInformationFile": {
+      "rva": 50112,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_TIOCTRL_ECP_GUID": {
+      "rva": 53872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 49928,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_REGISTER_FILTER_FAILED": {
+      "rva": 50320,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRegFilterInstances": {
+      "rva": 53684,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPerformPreMountCallbacks": {
+      "rva": 81866,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetCallersAddress": {
+      "rva": 50136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmLockPagableDataSection": {
+      "rva": 50144,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpScheduleCommitFinalize": {
+      "rva": 142472,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreateKtmResourceManager": {
+      "rva": 140722,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmQuerySystemSize": {
+      "rva": 49740,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitNameCacheList": {
+      "rva": 121990,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReissueSynchronousIo": {
+      "rva": 116552,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDeleteAllFileListCtrls": {
+      "rva": 95524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 49248,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCreateFileEx2": {
+      "rva": 172404,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInsertIrp": {
+      "rva": 41938,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpVerifierFlags": {
+      "rva": 75016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 49600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimerEx": {
+      "rva": 49720,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvRetainSwappedBufferMdlAddress": {
+      "rva": 164258,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreePagingFileIrpCtrl": {
+      "rva": 4336,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCancellableWaitForMultipleObjects": {
+      "rva": 152970,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmIsDriverVerifying": {
+      "rva": 50148,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveFinalComponent": {
+      "rva": 127914,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateCallbackDataMustSucceed": {
+      "rva": 6582,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetUpperInstance": {
+      "rva": 91912,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 46348,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateFltCcb": {
+      "rva": 144592,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvFreeGenericWorkItem": {
+      "rva": 163970,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 50164,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMoveCallbackDataToFsFilterData": {
+      "rva": 38710,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 50176,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpClientPortDelete": {
+      "rva": 118728,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpServerPortDelete": {
+      "rva": 118754,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsEcpAcknowledged": {
+      "rva": 88606,
+      "size": 0,
+      "tag": 10
+    },
+    "ManualDeviceAttachList": {
+      "rva": 69916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRetrievePriorityInfo": {
+      "rva": 49792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInsertExtraCreateParameter": {
+      "rva": 49436,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFindFrameForDeviceStack": {
+      "rva": 79456,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvEnumerateVolumes": {
+      "rva": 169234,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAttachVolume": {
+      "rva": 78712,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4_GS": {
+      "rva": 45788,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpComputeWaitInterval": {
+      "rva": 31222,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFindExtraCreateParameter": {
+      "rva": 49440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 49384,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeIrpCtrlStackProfiler": {
+      "rva": 107804,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetSwappedBufferMdlAddress": {
+      "rva": 38756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRegisterFileSystemFilterCallbacks": {
+      "rva": 49644,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetActiveFilterCount": {
+      "rva": 142870,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitLookasideLists": {
+      "rva": 102218,
+      "size": 0,
+      "tag": 10
+    },
+    "ContextTypeInfo": {
+      "rva": 50384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfReleasePushLock": {
+      "rva": 49368,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReuseCallbackData": {
+      "rva": 26396,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFilterInformation": {
+      "rva": 92334,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForRead": {
+      "rva": 49880,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpIsCandidateForNameTunneling": {
+      "rva": 131572,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAcquireMessageWaiterLock": {
+      "rva": 31724,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSynchronizeIoCleanup": {
+      "rva": 23122,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 46382,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 49964,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeCompletionNodeTracking": {
+      "rva": 18730,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetVolumeFromInstance": {
+      "rva": 168920,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupStreamListCtrlForFileObjectCloseWithStreamListCtrl": {
+      "rva": 40604,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueryInformationFile": {
+      "rva": 114548,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetFilterFromInstance": {
+      "rva": 168410,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreePoolAlignedWithTag": {
+      "rva": 40554,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetInstanceContext": {
+      "rva": 157076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetRecommendedSharedDataAlignment": {
+      "rva": 49656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRegisterFltMgrCalls": {
+      "rva": 49664,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSyncOpWorker": {
+      "rva": 152670,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetServicePathFromFilterName": {
+      "rva": 117628,
+      "size": 0,
+      "tag": 10
+    },
+    "UnknownName": {
+      "rva": 52048,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeletePushLock": {
+      "rva": 118588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAcquireLock": {
+      "rva": 41478,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetNextExtraCreateParameter": {
+      "rva": 88546,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_FILTER_REGISTERED": {
+      "rva": 50336,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 49480,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4_GS": {
+      "rva": 45860,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetDriverVersion": {
+      "rva": 102522,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetIrpCtrlIoPriority": {
+      "rva": 26620,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsIoCanceled": {
+      "rva": 41248,
+      "size": 0,
+      "tag": 10
+    },
+    "GetContextFromStreamList": {
+      "rva": 13040,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsControlMountVolume": {
+      "rva": 104662,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateInstanceInformationByVolume": {
+      "rva": 90792,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDeleteAllStreamListCtrls": {
+      "rva": 137360,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoMdlWriteComplete": {
+      "rva": 22470,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvFsControlFile": {
+      "rva": 172040,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetInstanceContext": {
+      "rva": 15872,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAttachVolume": {
+      "rva": 145314,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetProcessSessionIdEx": {
+      "rva": 50156,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeFromName": {
+      "rva": 94548,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetRequestorProcessIdEx": {
+      "rva": 45178,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpExpandFilePathImpersonate": {
+      "rva": 134142,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSupportsFileContextsEx": {
+      "rva": 12196,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFileListCtrl": {
+      "rva": 21234,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::EAGDFDND::`string'": {
+      "rva": 165322,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 49892,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetFileContext": {
+      "rva": 157188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFastUnlockAll": {
+      "rva": 49564,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDoCompletionProcessingWhenSafe": {
+      "rva": 162540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFastCheckLockForRead": {
+      "rva": 49540,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCompletePendedPreOperation": {
+      "rva": 161968,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCheckAndGrowNameControl": {
+      "rva": 129866,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvLinkResourceToFilter": {
+      "rva": 155874,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReadDriverParameters": {
+      "rva": 184326,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDoFilterNotificationForNewVolume": {
+      "rva": 150526,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDoVolumeNotificationForNewFilter": {
+      "rva": 150246,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateFilterInformation": {
+      "rva": 95150,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCbdqInsertIo": {
+      "rva": 41564,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFindNext": {
+      "rva": 146446,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 6778,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeFltCcb": {
+      "rva": 144682,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmRollbackComplete": {
+      "rva": 49408,
+      "size": 0,
+      "tag": 10
+    },
+    "FltBuildDefaultSecurityDescriptor": {
+      "rva": 118850,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 184686,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeMdlChain": {
+      "rva": 37500,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeFrame": {
+      "rva": 108084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 49864,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsOperationSynchronous": {
+      "rva": 45092,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetContexts": {
+      "rva": 156678,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFindCharReverse": {
+      "rva": 127810,
+      "size": 0,
+      "tag": 10
+    },
+    "FltClearCallbackDataDirty": {
+      "rva": 7174,
+      "size": 0,
+      "tag": 10
+    },
+    "FltLoadFilter": {
+      "rva": 118236,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateFilters": {
+      "rva": 92874,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReferenceFileNameInformation": {
+      "rva": 122482,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObQueryNameString": {
+      "rva": 49980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 49820,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreateInstanceFromName": {
+      "rva": 111948,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetDestinationFileNameInformation": {
+      "rva": 135872,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeFrameLookasideLists": {
+      "rva": 107362,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetTxVolContext": {
+      "rva": 86494,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetRoutineAddress": {
+      "rva": 167974,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnumerateAggregateFilterInformation": {
+      "rva": 94580,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpExtendIrpCtrl": {
+      "rva": 5312,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateTxnParameterBlock": {
+      "rva": 36826,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCompareInstanceAltitudes": {
+      "rva": 109332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetLowerDeviceObject": {
+      "rva": 49220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInsertPerStreamContext": {
+      "rva": 49508,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReuseCallbackData": {
+      "rva": 163302,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsFltMgrVolumeDeviceObject": {
+      "rva": 149616,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRequestOperationStatusCallback": {
+      "rva": 7222,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReferenceFileNameInformation": {
+      "rva": 168248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDelete": {
+      "rva": 50088,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpBuildParameterOffsetTable": {
+      "rva": 186488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryVolumeInformationFile": {
+      "rva": 50108,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeFromInstance": {
+      "rva": 88816,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateCallbackData": {
+      "rva": 6682,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsControlLoadFileSystem": {
+      "rva": 96762,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 49256,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetStreamHandleContext": {
+      "rva": 157426,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMoveCallbackDataToIrp": {
+      "rva": 38148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireFastMutex": {
+      "rva": 49160,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetStartingCallbackNodeForCreate": {
+      "rva": 139310,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlPrivateLock": {
+      "rva": 49556,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetInformationFile": {
+      "rva": 117396,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlUninitializeFileLock": {
+      "rva": 49536,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOpenVolume": {
+      "rva": 149504,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvPerformAsynchronousIo": {
+      "rva": 163528,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpIsVolumeDetached": {
+      "rva": 43946,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInsertPerFileContext": {
+      "rva": 49504,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateInstanceInformationByFilter": {
+      "rva": 90630,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPostSyncOperation": {
+      "rva": 152770,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeUnlinkNextNode": {
+      "rva": 43086,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbCopyA": {
+      "rva": 44110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitFrameLookasideLists": {
+      "rva": 106864,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeName": {
+      "rva": 129508,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCloseClientPort": {
+      "rva": 119632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterFsRegistrationChangeMountAware": {
+      "rva": 49756,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNeedsPagingFileIrpCtrl": {
+      "rva": 5766,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeExtraCreateParameterList": {
+      "rva": 88376,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateCallbackDataEx": {
+      "rva": 6442,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvUnregisterFilter": {
+      "rva": 167958,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameter": {
+      "rva": 49420,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveExtraDataFromStream": {
+      "rva": 128252,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAttachDeviceObject": {
+      "rva": 79630,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCbdqInsertIo": {
+      "rva": 162802,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpQueryInformationFileFromInstance": {
+      "rva": 116932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateFileEx": {
+      "rva": 49812,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetCallbackDataDirty": {
+      "rva": 7150,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetStreamContext": {
+      "rva": 13270,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLoadFilter": {
+      "rva": 147386,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvReleaseContext": {
+      "rva": 163874,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetAndEnlistTxVolContext": {
+      "rva": 86176,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReleaseContext": {
+      "rva": 14384,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteStreamHandleContext": {
+      "rva": 17674,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetNextCallbackNodeForInstance": {
+      "rva": 9256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObInsertObject": {
+      "rva": 49920,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateIoParameters": {
+      "rva": 160958,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNormalizeNameComponent": {
+      "rva": 128562,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlLookupPerFileContext": {
+      "rva": 49516,
+      "size": 0,
+      "tag": 10
+    },
+    "NeedCrossFrameNameCacheValidation": {
+      "rva": 123538,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpObjectPointerDereference": {
+      "rva": 138132,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCancelFileOpen": {
+      "rva": 173026,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAcquireResourceExclusive": {
+      "rva": 30972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlIsPagingFile": {
+      "rva": 49208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoIsOperationSynchronous": {
+      "rva": 49580,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetBaseFileSystemDeviceObject": {
+      "rva": 49844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlGetNextExtraCreateParameter": {
+      "rva": 49464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqRemoveIrp": {
+      "rva": 50036,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDrainActiveCompletions": {
+      "rva": 19254,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreateVolumeDeviceObject": {
+      "rva": 79022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeClearEvent": {
+      "rva": 49632,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateIrpCtrl": {
+      "rva": 5948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCurrentBatchOplock": {
+      "rva": 50192,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIoPriorityHintIntoThread": {
+      "rva": 45928,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvEnumerateInstances": {
+      "rva": 170290,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQuerySecurityObject": {
+      "rva": 115182,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetInstanceContext": {
+      "rva": 158278,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDequeueThrottledWorkItem": {
+      "rva": 44462,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 49488,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeCallbackNode": {
+      "rva": 81526,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 49484,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMoveFsFilterDataToCallbackData": {
+      "rva": 38646,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateCompletionNodeTracking": {
+      "rva": 87660,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCanReturnPendingFromDispatch": {
+      "rva": 7602,
+      "size": 0,
+      "tag": 10
+    },
+    "UnknownNameAscii": {
+      "rva": 52056,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetStreamContext": {
+      "rva": 157312,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteExtraCreateParameterLookasideList": {
+      "rva": 88114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFastCheckLockForWrite": {
+      "rva": 49544,
+      "size": 0,
+      "tag": 10
+    },
+    "FltApplyPriorityInfoThread": {
+      "rva": 26770,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCancelRoutine": {
+      "rva": 41280,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryStandardLinkInformationFromInstance": {
+      "rva": 121604,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 186805,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeSecurityDescriptor": {
+      "rva": 119292,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreeCacheAwareRundownProtection": {
+      "rva": 49764,
+      "size": 0,
+      "tag": 10
+    },
+    "FltWriteFile": {
+      "rva": 30006,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupFileObjectContextsForLastFilterRemoval": {
+      "rva": 140594,
+      "size": 0,
+      "tag": 10
+    },
+    "IssueControlOperation": {
+      "rva": 115470,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvInstanceTeardownComplete": {
+      "rva": 171132,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetNewSystemBufferAddress": {
+      "rva": 38776,
+      "size": 0,
+      "tag": 10
+    },
+    "FsTypes": {
+      "rva": 69944,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockBreakToNoneEx": {
+      "rva": 26048,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessGenericWorkItem": {
+      "rva": 152464,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFltVolumeFromAttachmentList": {
+      "rva": 78220,
+      "size": 0,
+      "tag": 10
+    },
+    "FindNextRightSubtree": {
+      "rva": 42920,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCommitComplete": {
+      "rva": 141248,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIoPriorityHint": {
+      "rva": 45880,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetMessage": {
+      "rva": 31518,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeUnlinkNoBalance": {
+      "rva": 43046,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfAcquirePushLockShared": {
+      "rva": 49316,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockProcessPages": {
+      "rva": 49936,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnumerateFileSystemVolumes": {
+      "rva": 80350,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireRundownProtection": {
+      "rva": 49872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseVpbSpinLock": {
+      "rva": 49232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExWaitForRundownProtectionReleaseCacheAware": {
+      "rva": 49320,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvFreeDeferredIoWorkItem": {
+      "rva": 163912,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpServicesRegistryPath": {
+      "rva": 53576,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeFileNameInformation": {
+      "rva": 122450,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeCallbackData": {
+      "rva": 5912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 49592,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateStreamListCtrl": {
+      "rva": 137670,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDetachDevice": {
+      "rva": 49284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDiskDeviceObject": {
+      "rva": 49292,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeFindNodeOrParent": {
+      "rva": 43124,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetIoPriorityHintIntoThread": {
+      "rva": 27152,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupStreamListCtrlForInstanceRemoval": {
+      "rva": 137172,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpHandlePreCallbackReturnStatus": {
+      "rva": 8114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 49280,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpVerifierCodeSectionHandle": {
+      "rva": 75012,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 45392,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvPreOperation": {
+      "rva": 161190,
+      "size": 0,
+      "tag": 10
+    },
+    "FltUnloadFilter": {
+      "rva": 118542,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPerformAsynchronousIoWrapper": {
+      "rva": 29110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInsertCallback": {
+      "rva": 6956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 49976,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCloseControlDevice": {
+      "rva": 78190,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 49348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAceEx": {
+      "rva": 50040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 49680,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetIoTargetFromFileObject": {
+      "rva": 42166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsDereferencePrimaryToken": {
+      "rva": 50008,
+      "size": 0,
+      "tag": 10
+    },
+    "IoApplyPriorityInfoThread": {
+      "rva": 45904,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessIrpCtrlStackProfiler": {
+      "rva": 26194,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFileNameInformationUnsafe": {
+      "rva": 126080,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFileName": {
+      "rva": 129928,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRetainSwappedBufferMdlAddress": {
+      "rva": 38766,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitInstance": {
+      "rva": 111034,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessShutdownRequest": {
+      "rva": 136762,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpTxVolWaitForCommitFinalize": {
+      "rva": 86056,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetInstanceInformation": {
+      "rva": 89064,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoDetachDevice": {
+      "rva": 100534,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFileNameInformation": {
+      "rva": 36472,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlIsEcpFromUserMode": {
+      "rva": 49476,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvPreAllocateVerifierObject": {
+      "rva": 155782,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInvalidateNameCachingAllFrames": {
+      "rva": 127234,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAcquirePushLockShared": {
+      "rva": 31104,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDisconnectPort": {
+      "rva": 119766,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 49576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 49744,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDeleteContextList": {
+      "rva": 83398,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemovePerFileObjectContext": {
+      "rva": 50056,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAllocateContext": {
+      "rva": 156592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUuidCreate": {
+      "rva": 50068,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 71996,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpManualDeviceAttachWorker": {
+      "rva": 106210,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpExpandShortNames": {
+      "rva": 130430,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetBottomInstance": {
+      "rva": 170188,
+      "size": 0,
+      "tag": 10
+    },
+    "FltPerformSynchronousIo": {
+      "rva": 28678,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetFilterFromName": {
+      "rva": 168308,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeLookup": {
+      "rva": 43222,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpExpandFilePath": {
+      "rva": 134208,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCbdqInitialize": {
+      "rva": 41996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRequestorProcess": {
+      "rva": 49940,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAttachVolumeAtAltitude": {
+      "rva": 169656,
+      "size": 0,
+      "tag": 10
+    },
+    "NameCacheListInsert": {
+      "rva": 121528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetProcessId": {
+      "rva": 50152,
+      "size": 0,
+      "tag": 10
+    },
+    "DoReleaseContext": {
+      "rva": 14206,
+      "size": 0,
+      "tag": 10
+    },
+    "FltProcessFileLock": {
+      "rva": 96588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvQuerySecurityObject": {
+      "rva": 171902,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMsgDeviceControl": {
+      "rva": 120216,
+      "size": 0,
+      "tag": 10
+    },
+    "DoFreeContext": {
+      "rva": 13710,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeGeneratedIrp": {
+      "rva": 28256,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLinkFilter": {
+      "rva": 155654,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetIrpName": {
+      "rva": 19860,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 49152,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPortGenericMapping": {
+      "rva": 53856,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeUnlink": {
+      "rva": 43004,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_VOLUME_ATTACH_FAILED": {
+      "rva": 50288,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessIoCompletion": {
+      "rva": 21762,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCreateFile": {
+      "rva": 113740,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeInstanceCcb": {
+      "rva": 144932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObIsKernelHandle": {
+      "rva": 50024,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetStartingCallbackNode": {
+      "rva": 42578,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetIoPriorityHintIntoCallbackData": {
+      "rva": 26962,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 50180,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPostFsFilterOperation": {
+      "rva": 22152,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateInstances": {
+      "rva": 93282,
+      "size": 0,
+      "tag": 10
+    },
+    "FltParseFileNameInformation": {
+      "rva": 129226,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsVolumeWritable": {
+      "rva": 148376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateKey": {
+      "rva": 49780,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFileNameFromFileObject": {
+      "rva": 131840,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReallocNameControl": {
+      "rva": 127486,
+      "size": 0,
+      "tag": 10
+    },
+    "FltClose": {
+      "rva": 112910,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoUnlockSingle": {
+      "rva": 98900,
+      "size": 0,
+      "tag": 10
+    },
+    "FltPrepareComplete": {
+      "rva": 141168,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDisableNameCachingForVolume": {
+      "rva": 33742,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCurrentOplock": {
+      "rva": 49688,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCbdqEnable": {
+      "rva": 41362,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteFileListCtrlCallback": {
+      "rva": 95724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 49724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocateCacheAwareRundownProtection": {
+      "rva": 49772,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpOpenLinkOrRenameTarget": {
+      "rva": 117082,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlOplockIsSharedRequest": {
+      "rva": 49704,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetIoPriorityHintIntoFileObject": {
+      "rva": 27068,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPassThroughCompletion": {
+      "rva": 23214,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDispatch": {
+      "rva": 25350,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 46206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveGuardedRegion": {
+      "rva": 49336,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 49376,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitThrottledWorkItemCtrl": {
+      "rva": 186728,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetCallbacksForInstance": {
+      "rva": 9480,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbPrintfA": {
+      "rva": 44274,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvFreeVerifierObject": {
+      "rva": 155836,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 187152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 49616,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCancellableWaitForSingleObject": {
+      "rva": 49360,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFilterMessage": {
+      "rva": 31284,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpStartMonitoringFrame": {
+      "rva": 108432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmIsVerifierEnabled": {
+      "rva": 50124,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCheckOplock": {
+      "rva": 49712,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpOpenInstancesRegistryKey": {
+      "rva": 109728,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSupportsFileContexts": {
+      "rva": 11738,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 49900,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLogEvent": {
+      "rva": 103334,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvPrintErrors": {
+      "rva": 159136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsicmp": {
+      "rva": 49728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeSinglePrivilegeCheck": {
+      "rva": 50100,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeInstanceFromName": {
+      "rva": 91590,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFsControlFile": {
+      "rva": 116456,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPrePostIrp": {
+      "rva": 105800,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 45280,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExReleaseCacheAwarePushLockExclusive": {
+      "rva": 49340,
+      "size": 0,
+      "tag": 10
+    },
+    "MmHighestUserAddress": {
+      "rva": 49840,
+      "size": 0,
+      "tag": 10
+    },
+    "TargetedIOCtrlGenerateECP": {
+      "rva": 139540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetTransactionParameterBlock": {
+      "rva": 49848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIsNameLegalDOS8Dot3": {
+      "rva": 49992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 49916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 49276,
+      "size": 0,
+      "tag": 10
+    },
+    "FltPrePrepareComplete": {
+      "rva": 141088,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetCurrentProcess": {
+      "rva": 50016,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAttachFrame": {
+      "rva": 108448,
+      "size": 0,
+      "tag": 10
+    },
+    "FltClearCancelCompletion": {
+      "rva": 41200,
+      "size": 0,
+      "tag": 10
+    },
+    "FltInitializeOplock": {
+      "rva": 105746,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReleaseStreamListCtrl": {
+      "rva": 40632,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueueDeferredIoWorkItem": {
+      "rva": 44860,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnumerateInstanceInformationByVolumeName": {
+      "rva": 94084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwUnloadDriver": {
+      "rva": 49852,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 49192,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetIoPriorityHint": {
+      "rva": 26786,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSecondsSince1970ToTime": {
+      "rva": 49624,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 46229,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRemoveExtraCreateParameter": {
+      "rva": 88344,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_START_FILTERING_FAILED": {
+      "rva": 50352,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRollbackComplete": {
+      "rva": 141336,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmEnableCallbacks": {
+      "rva": 50060,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAllocateCallbackDataEx": {
+      "rva": 163122,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPassThrough": {
+      "rva": 23806,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSafeCompletionWorker": {
+      "rva": 137878,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeSid": {
+      "rva": 49912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 49172,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAttachStreamListCtrlToTxVolCtx": {
+      "rva": 84992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 49596,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitNameControl": {
+      "rva": 129810,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateFileLock": {
+      "rva": 96242,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocatePagingFileIrpCtrl": {
+      "rva": 4228,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoDeviceControl": {
+      "rva": 100110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCancelIo": {
+      "rva": 41164,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitNameCacheVolumeCtrl": {
+      "rva": 121918,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDynamicallyImportAPIs": {
+      "rva": 184614,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpIrpCtrlStackProfilerTimer": {
+      "rva": 26306,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRegDefaultInstanceValueName": {
+      "rva": 53708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireRundownProtectionCacheAwareEx": {
+      "rva": 49312,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRegisterFilter": {
+      "rva": 143086,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpIsAttachedToDevice": {
+      "rva": 78098,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCreateFileEx": {
+      "rva": 172552,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_FILTER_FAILED_INSTANCE_SETUP": {
+      "rva": 50304,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockBreakH": {
+      "rva": 105914,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 186862,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsControl": {
+      "rva": 105472,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCompleteLockIrpRoutine": {
+      "rva": 21664,
+      "size": 0,
+      "tag": 10
+    },
+    "GetContextFromFileList": {
+      "rva": 13420,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCheckOplockEx": {
+      "rva": 49684,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeFilterVerifier": {
+      "rva": 151948,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvStartFiltering": {
+      "rva": 167942,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDetranslateIoctlDataBuffers": {
+      "rva": 136670,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnprintf": {
+      "rva": 50116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlUninitializeOplock": {
+      "rva": 49672,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockFsctrlEx": {
+      "rva": 106006,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlOplockIsFastIoPossible": {
+      "rva": 49676,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeIrpCtrl": {
+      "rva": 4766,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetTunneledName": {
+      "rva": 172194,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPerformPostCallbacks": {
+      "rva": 8410,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmPrepareComplete": {
+      "rva": 50080,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPerformPostMountCallbacks": {
+      "rva": 81696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 49904,
+      "size": 0,
+      "tag": 10
+    },
+    "IrpNames": {
+      "rva": 51736,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeNameCacheVolumeCtrl": {
+      "rva": 118588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCloseCommunicationPort": {
+      "rva": 118616,
+      "size": 0,
+      "tag": 10
+    },
+    "FltInsertExtraCreateParameter": {
+      "rva": 88286,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeProperties": {
+      "rva": 148054,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetFileNameOpenById": {
+      "rva": 132362,
+      "size": 0,
+      "tag": 10
+    },
+    "pFltGlobals": {
+      "rva": 69632,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAcknowledgeEcp": {
+      "rva": 88582,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockFsctrl": {
+      "rva": 106180,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateFileListCtrl": {
+      "rva": 95846,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSupportsStreamHandleContexts": {
+      "rva": 11790,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetTopLevelIrp": {
+      "rva": 49972,
+      "size": 0,
+      "tag": 10
+    },
+    "FrameZeroAltitude": {
+      "rva": 52040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 49660,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetLowerInstance": {
+      "rva": 91802,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCommonDetachVolumeWorker": {
+      "rva": 79408,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvAllocateDeferredIoWorkItem": {
+      "rva": 158744,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateFileNameInformation": {
+      "rva": 122088,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateGenericWorkItem": {
+      "rva": 44572,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlImageDirectoryEntryToData": {
+      "rva": 50096,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpBuildCleanupRequest": {
+      "rva": 113206,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCheckLockForWriteAccess": {
+      "rva": 96162,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveAllNamesCachedForFileObject": {
+      "rva": 124570,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 49816,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDisableNameCachingForStream": {
+      "rva": 33954,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryActiveProcessorCountEx": {
+      "rva": 49412,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeFromFileObject": {
+      "rva": 91770,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetTopInstance": {
+      "rva": 170086,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpIoGetDeviceObjectPointer": {
+      "rva": 88654,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIoPriorityHint": {
+      "rva": 49788,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeUnlinkMulti": {
+      "rva": 43730,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupFilterVerifier": {
+      "rva": 151854,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCancelMessageWaiter": {
+      "rva": 31566,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvValidateReadWriteParameters": {
+      "rva": 164394,
+      "size": 0,
+      "tag": 10
+    },
+    "TargetedIOCtrlAttachAsFoCtx": {
+      "rva": 140078,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeFileLock": {
+      "rva": 49552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeExtraCreateParameter": {
+      "rva": 49452,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvQueueDeferredIoWorkItem": {
+      "rva": 162648,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsVolumeSnapshot": {
+      "rva": 148550,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnumerateMiniFilterOnlyInformation": {
+      "rva": 93624,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSynchronizedOperationCompletion": {
+      "rva": 21726,
+      "size": 0,
+      "tag": 10
+    },
+    "FltObjectReference": {
+      "rva": 42096,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateExtraCreateParameterFromLookasideList": {
+      "rva": 88140,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCancelFileOpen": {
+      "rva": 113872,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFilterCountInstances": {
+      "rva": 92246,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeDeferredIoWorkItem": {
+      "rva": 44672,
+      "size": 0,
+      "tag": 10
+    },
+    "FltNotifyFilterChangeDirectory": {
+      "rva": 153076,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupFileListCtrlForInstanceRemoval": {
+      "rva": 95336,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpBuildRequest": {
+      "rva": 27662,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameterList": {
+      "rva": 49416,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetRequestorProcessId": {
+      "rva": 45178,
+      "size": 0,
+      "tag": 10
+    },
+    "SetContextIntoStreamList": {
+      "rva": 16922,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 49612,
+      "size": 0,
+      "tag": 10
+    },
+    "FltParseFileName": {
+      "rva": 128978,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 46280,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCurrentOplockH": {
+      "rva": 105896,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRegFlagsValueName": {
+      "rva": 53760,
+      "size": 0,
+      "tag": 10
+    },
+    "FsRtlRegisterFltMgrCalls": {
+      "rva": 45774,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRetrieveIoPriorityInfo": {
+      "rva": 26724,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnlistInTransaction": {
+      "rva": 141826,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCacheCreateNames": {
+      "rva": 123732,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateIrpCtrlMustSucceed": {
+      "rva": 6370,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupFileListCtrl": {
+      "rva": 95224,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLinkCompletionNodeToInstance": {
+      "rva": 19580,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocateContext": {
+      "rva": 12264,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCreateFile": {
+      "rva": 172816,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoRead": {
+      "rva": 96980,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 45236,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessDirtyData": {
+      "rva": 7702,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetBottomInstance": {
+      "rva": 92132,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvOpenVolume": {
+      "rva": 172698,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnableNameCachingForVolume": {
+      "rva": 33798,
+      "size": 0,
+      "tag": 10
+    },
+    "FltReleaseResource": {
+      "rva": 31036,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveMessageWaiter": {
+      "rva": 33702,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNoFilterCallbacksWorkerThread": {
+      "rva": 102788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlGetEcpListFromIrp": {
+      "rva": 49456,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpShouldPostWork": {
+      "rva": 129736,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCompleteCompletionNode": {
+      "rva": 6828,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIoPriorityHintIntoFileObject": {
+      "rva": 45916,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInternalCompletePendedPreOperation": {
+      "rva": 39782,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetParameterOffsets": {
+      "rva": 186058,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpTxVolScheduleCommitFinalize": {
+      "rva": 86118,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsRevertToSelf": {
+      "rva": 50000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForWrite": {
+      "rva": 49876,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateVolumes": {
+      "rva": 93110,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetNextMessageWaiter": {
+      "rva": 31634,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvCbdqRemoveNextIo": {
+      "rva": 162952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExRundownCompleted": {
+      "rva": 49768,
+      "size": 0,
+      "tag": 10
+    },
+    "SetContextIntoFileList": {
+      "rva": 18052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeExtraCreateParameterList": {
+      "rva": 49448,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 49588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLinkHandle": {
+      "rva": 146958,
+      "size": 0,
+      "tag": 10
+    },
+    "FltEnumerateVolumeInformation": {
+      "rva": 94508,
+      "size": 0,
+      "tag": 10
+    },
+    "IoWithinStackLimits": {
+      "rva": 45738,
+      "size": 0,
+      "tag": 10
+    },
+    "FltPerformAsynchronousIo": {
+      "rva": 28884,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCheckOplockEx": {
+      "rva": 25982,
+      "size": 0,
+      "tag": 10
+    },
+    "FltRollbackEnlistment": {
+      "rva": 141432,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvInstanceTeardownStart": {
+      "rva": 170960,
+      "size": 0,
+      "tag": 10
+    },
+    "FltUninitializeOplock": {
+      "rva": 25588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlOplockFsctrlEx": {
+      "rva": 49708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemovePerStreamContext": {
+      "rva": 49524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 49268,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 66504,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 49932,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeVolumeCcb": {
+      "rva": 145198,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitVolumeCallbackEnvironment": {
+      "rva": 81812,
+      "size": 0,
+      "tag": 10
+    },
+    "RegInfoCompare": {
+      "rva": 82626,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockIsFastIoPossible": {
+      "rva": 105764,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemovePerFileContext": {
+      "rva": 49520,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessOperationStatusCallbacks": {
+      "rva": 7430,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPurgeAndReinstateNameCacheForTxRename": {
+      "rva": 126968,
+      "size": 0,
+      "tag": 10
+    },
+    "FltPurgeFileNameInformationCache": {
+      "rva": 125988,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCallNormalizeNameComponentHandler": {
+      "rva": 129598,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeUnlinkMultiDoWalk": {
+      "rva": 43378,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceAttachmentBaseRef": {
+      "rva": 49264,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSendMessage": {
+      "rva": 31776,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetLowerInstance": {
+      "rva": 169882,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 49252,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreatePostCompletion": {
+      "rva": 118588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltMgrMsgDeviceName": {
+      "rva": 53848,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPurgeMessageWaiters": {
+      "rva": 118780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 49200,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAdjustDeviceStackSizeForIoRedirection": {
+      "rva": 27168,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCreateCommunicationPort": {
+      "rva": 119320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmIsNonPagedSystemAddressValid": {
+      "rva": 49836,
+      "size": 0,
+      "tag": 10
+    },
+    "TxVolDisableNameCachingForStream": {
+      "rva": 124834,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetInformationFile": {
+      "rva": 171680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlOplockBreakH": {
+      "rva": 49696,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpStartManualDeviceAttachChecks": {
+      "rva": 107528,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 45762,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvVerifyPreOperationStatus": {
+      "rva": 159534,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseRundownProtectionCacheAwareEx": {
+      "rva": 49308,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsImpersonateClient": {
+      "rva": 50004,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetVolumeNameCachingState": {
+      "rva": 79234,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvFlushBuffers": {
+      "rva": 172000,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateTemporaryFileNameInformation": {
+      "rva": 125018,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetInstanceContext": {
+      "rva": 12836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 49216,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpOplockWaitComplete": {
+      "rva": 105830,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateNameGenerationContext": {
+      "rva": 36906,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeletePagedLookasideList": {
+      "rva": 49380,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeManagerCcb": {
+      "rva": 144754,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvRequestOperationStatusCallback": {
+      "rva": 164320,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvQueryVolumeInformationFile": {
+      "rva": 163674,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCbdqRemoveIo": {
+      "rva": 41636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializePagedLookasideList": {
+      "rva": 49372,
+      "size": 0,
+      "tag": 10
+    },
+    "IoAdjustStackSizeForRedirection": {
+      "rva": 45940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateFileLock": {
+      "rva": 49548,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetDeviceObject": {
+      "rva": 43898,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 49168,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLegacyProcessingAfterPreCallbacksCompleted": {
+      "rva": 24418,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeMessagingSupport": {
+      "rva": 185606,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveAllStreamHandleContextsForFileObject": {
+      "rva": 84654,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeVolumeCallbackEnvironment": {
+      "rva": 118588,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvSetEaFile": {
+      "rva": 171856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqInsertIrpEx": {
+      "rva": 49884,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryStandardLinkInformation": {
+      "rva": 121766,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupStreamListCtrlForFileObjectClose": {
+      "rva": 137820,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsReferencePrimaryToken": {
+      "rva": 50012,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 72000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlOplockBreakToNone": {
+      "rva": 49716,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIoPriorityHintIntoFileObject": {
+      "rva": 49800,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateBackPocketIrpCtrl": {
+      "rva": 4386,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpProcessDeferredIoWorkItem": {
+      "rva": 152566,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpObjectRundownWait": {
+      "rva": 138078,
+      "size": 0,
+      "tag": 10
+    },
+    "FsRtlDeleteExtraCreateParameterLookasideList": {
+      "rva": 45750,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwLoadDriver": {
+      "rva": 49856,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNormalizeNameFromCache": {
+      "rva": 126206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoThreadToProcess": {
+      "rva": 50028,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteVolumeContext": {
+      "rva": 15570,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFileContext": {
+      "rva": 13638,
+      "size": 0,
+      "tag": 10
+    },
+    "FltUntagFile": {
+      "rva": 114278,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 50184,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFindFrameForFilter": {
+      "rva": 109034,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 75024,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 49388,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 66624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 50048,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetSecurityObject": {
+      "rva": 115310,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupNameControl": {
+      "rva": 127444,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyFilterChangeDirectory": {
+      "rva": 50160,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCompletePhase2Init": {
+      "rva": 102612,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeNameCacheList": {
+      "rva": 123642,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvQueryDirectoryFile": {
+      "rva": 171730,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvPerformSynchronousIo": {
+      "rva": 163388,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_FS_ATTACH_FAILED": {
+      "rva": 50368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlLookupPerStreamContextInternal": {
+      "rva": 49512,
+      "size": 0,
+      "tag": 10
+    },
+    "FltInitializeFileLock": {
+      "rva": 96036,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCurrentOplockH": {
+      "rva": 49692,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAcquirePushLockExclusive": {
+      "rva": 31066,
+      "size": 0,
+      "tag": 10
+    },
+    "PROV_FLTMGR": {
+      "rva": 50236,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetVolumeInformation": {
+      "rva": 151236,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetVolumeInformation": {
+      "rva": 90024,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 50196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteNoSplay": {
+      "rva": 50092,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpTerminateConnection": {
+      "rva": 118640,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFindFirst": {
+      "rva": 146204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteSymbolicLink": {
+      "rva": 49648,
+      "size": 0,
+      "tag": 10
+    },
+    "FltFreeFileLock": {
+      "rva": 96316,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDevice": {
+      "rva": 49996,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsCallbackDataDirty": {
+      "rva": 7198,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvUntagFile": {
+      "rva": 171582,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFilterFromName": {
+      "rva": 91120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoEnumerateRegisteredFiltersList": {
+      "rva": 49496,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExGetPreviousMode": {
+      "rva": 49188,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetStreamHandleContext": {
+      "rva": 13344,
+      "size": 0,
+      "tag": 10
+    },
+    "GetCtxIdx": {
+      "rva": 11666,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupDeviceObject": {
+      "rva": 79942,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoMdlWriteCompleteCompressed": {
+      "rva": 22840,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpStartingToDrainObject": {
+      "rva": 138028,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeVerifier": {
+      "rva": 186660,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareAltitudes": {
+      "rva": 49752,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPassThroughInternal": {
+      "rva": 22960,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAttachVolumeAtAltitude": {
+      "rva": 78750,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeUnicodeString": {
+      "rva": 109686,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 11886,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsRtlCompletionRoutine": {
+      "rva": 25624,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDoUnloadFilter": {
+      "rva": 117730,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpUnlinkFilter": {
+      "rva": 155726,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAdjustFrameAltitudesForLegacyFilter": {
+      "rva": 107916,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetInformation": {
+      "rva": 146676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFastUnlockSingle": {
+      "rva": 49560,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpTranslateIoctlDataBuffers": {
+      "rva": 136562,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetFileContext": {
+      "rva": 18598,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeleteStreamHandleContext": {
+      "rva": 158014,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsControlCompletion": {
+      "rva": 22200,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeNameCacheCreateCtrl": {
+      "rva": 123674,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeNameGenerationContext": {
+      "rva": 36968,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSysVolCreateSecurityDescriptor": {
+      "rva": 138410,
+      "size": 0,
+      "tag": 10
+    },
+    "SetStreamListStandardInformationFlags": {
+      "rva": 122816,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPagableImageSection": {
+      "rva": 50132,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetBoundTransaction": {
+      "rva": 42878,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvObjectDereference": {
+      "rva": 164028,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpReinstateNameCaching": {
+      "rva": 125776,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetNormalizedFileNameWorker": {
+      "rva": 134470,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAttachDeviceToDeviceStackSafe": {
+      "rva": 49288,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetFileNameInformationUnsafe": {
+      "rva": 168022,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPerformPreCallbacks": {
+      "rva": 10142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCancelIrp": {
+      "rva": 49356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoEnumerateDeviceObjectList": {
+      "rva": 49296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 49584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmReadOnlyEnlistment": {
+      "rva": 49392,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeviceIoControlFile": {
+      "rva": 116504,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpMoveIrpToCallbackData": {
+      "rva": 38872,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetFilterFromInstance": {
+      "rva": 88856,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeInstance": {
+      "rva": 110702,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvGetFilterFromCallerAddress": {
+      "rva": 156222,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPeekNextIrp": {
+      "rva": 41428,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetServicePathFromFilter": {
+      "rva": 117674,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObCreateObject": {
+      "rva": 49924,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsEcpFromUserMode": {
+      "rva": 88630,
+      "size": 0,
+      "tag": 10
+    },
+    "FltInitializePushLock": {
+      "rva": 118596,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlImageNtHeader": {
+      "rva": 49604,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetStreamHandleContext": {
+      "rva": 17616,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeleteFileContext": {
+      "rva": 157830,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnableNameCachingForStream": {
+      "rva": 34056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInitializeFileLock": {
+      "rva": 49532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireCancelSpinLock": {
+      "rva": 49352,
+      "size": 0,
+      "tag": 10
+    },
+    "FltAllocatePoolAlignedWithTag": {
+      "rva": 40466,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExWaitForRundownProtectionRelease": {
+      "rva": 49860,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDoInstanceDetachNotification": {
+      "rva": 109366,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 49528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetTopLevelIrp": {
+      "rva": 49500,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCommonAttachVolume": {
+      "rva": 78380,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetContexts": {
+      "rva": 13848,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetBaseDeviceObjectName": {
+      "rva": 127760,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetIoPriorityHintFromFileObject": {
+      "rva": 27000,
+      "size": 0,
+      "tag": 10
+    },
+    "FltObjectDereference": {
+      "rva": 42140,
+      "size": 0,
+      "tag": 10
+    },
+    "FltDeleteStreamContext": {
+      "rva": 17536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TmCommitComplete": {
+      "rva": 49404,
+      "size": 0,
+      "tag": 10
+    },
+    "FltSetEcpListIntoCallbackData": {
+      "rva": 88480,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCanSimulateFileContexts": {
+      "rva": 11936,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInitializeOplock": {
+      "rva": 49668,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFsNotification": {
+      "rva": 105434,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_NULL": {
+      "rva": 53772,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpvDoLostObjectCheck": {
+      "rva": 160586,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDeviceReference": {
+      "rva": 49228,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpBuildDeviceControlRequest": {
+      "rva": 27444,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCancelIrp": {
+      "rva": 18774,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteNameCacheNodes": {
+      "rva": 123268,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpLookupPerFileContext": {
+      "rva": 21090,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvDeleteInstanceContext": {
+      "rva": 157740,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetCallbackNodeForInstance": {
+      "rva": 6898,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireCacheAwarePushLockExclusive": {
+      "rva": 49328,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueryDirectoryFile": {
+      "rva": 114664,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 50200,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCancellableWaitForSingleObject": {
+      "rva": 152926,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsDirectory": {
+      "rva": 34186,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoApplyPriorityInfoThread": {
+      "rva": 49796,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreateControlDeviceObject": {
+      "rva": 78788,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpNeedsBackpocketIrpCtrl": {
+      "rva": 5830,
+      "size": 0,
+      "tag": 10
+    },
+    "PurgeStreamNameCache": {
+      "rva": 125132,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCheckOplock": {
+      "rva": 26096,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpEnableNameCachePurgeForTxRename": {
+      "rva": 86834,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCompletePendedPostOperation": {
+      "rva": 39570,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCompleteCanceledIrp": {
+      "rva": 41526,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpPrivateLock": {
+      "rva": 96370,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 49224,
+      "size": 0,
+      "tag": 10
+    },
+    "FLTMGR_NAME_CACHING_DISABLED": {
+      "rva": 50272,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCreate": {
+      "rva": 103918,
+      "size": 0,
+      "tag": 10
+    },
+    "FltIsIoRedirectionAllowed": {
+      "rva": 27248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExRaiseStatus": {
+      "rva": 49832,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetIoPriorityHintFromCallbackData": {
+      "rva": 26882,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpSetTxVolVolNameCachePurge": {
+      "rva": 87436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 49636,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpInitializeBackPocketIrpCtrls": {
+      "rva": 77920,
+      "size": 0,
+      "tag": 10
+    },
+    "FltLockUserBuffer": {
+      "rva": 37824,
+      "size": 0,
+      "tag": 10
+    },
+    "IoGetTransactionParameterBlock": {
+      "rva": 45952,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpRemoveIrp": {
+      "rva": 41400,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFreeIrpCtrl": {
+      "rva": 4970,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetStreamListCtrl": {
+      "rva": 40672,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetShortFileName": {
+      "rva": 131408,
+      "size": 0,
+      "tag": 10
+    },
+    "FltGetIoPriorityHintFromThread": {
+      "rva": 27084,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockIsSharedRequest": {
+      "rva": 105962,
+      "size": 0,
+      "tag": 10
+    },
+    "FltQueryEaFile": {
+      "rva": 114862,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDoInstanceSetupNotification": {
+      "rva": 109452,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmHighestUserAddress": {
+      "rva": 49840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqRemoveNextIrp": {
+      "rva": 49888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 49572,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDoAltitudeAdjustment": {
+      "rva": 107628,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoPrepareMdlWrite": {
+      "rva": 101354,
+      "size": 0,
+      "tag": 10
+    },
+    "FltOplockBreakToNone": {
+      "rva": 26142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateUnicodeString": {
+      "rva": 49760,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpDisableNameCachePurgeForTxRename": {
+      "rva": 87116,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 46317,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemoveExtraCreateParameter": {
+      "rva": 49444,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 46350,
+      "size": 0,
+      "tag": 10
+    },
+    "FltvGetVolumeFromDeviceObject": {
+      "rva": 169128,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpGetVolumeFromDeviceObject": {
+      "rva": 88896,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 46308,
+      "size": 0,
+      "tag": 10
+    },
+    "FltStartFiltering": {
+      "rva": 142546,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpAllocateIrpMustSucceed": {
+      "rva": 4154,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 49180,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpFastIoMdlReadComplete": {
+      "rva": 22232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqInitializeEx": {
+      "rva": 49956,
+      "size": 0,
+      "tag": 10
+    },
+    "FltpCleanupFileObjectContextForCleanup": {
+      "rva": 140314,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterDriverReinitialization": {
+      "rva": 49640,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 187192,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromPagedLookasideList": {
+      "rva": 6778,
+      "size": 0,
+      "tag": 10
+    },
+    "FltCurrentOplock": {
+      "rva": 26030,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

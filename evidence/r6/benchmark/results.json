@@ -1,0 +1,784 @@
+{
+  "status": "measured",
+  "includes_site_detour": false,
+  "observed_utc": "2026-11-30T21:11:16.527906+00:00",
+  "process": {
+    "generated_utc": "2026-11-30T21:05:54.463856+00:00",
+    "pid": 27792,
+    "created_filetime": 134405463544539633,
+    "executable": "<WORKSPACE>\\vista-overdrive-acpi\\emulator-86box60-idefix\\86Box.exe",
+    "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+    "arguments": [
+      "<WORKSPACE>\\vista-overdrive-acpi\\emulator-86box60-idefix\\86Box.exe",
+      "-P",
+      "<WORKSPACE>\\windows7-486\\r6\\benchmark\\vm",
+      "-R",
+      "<WORKSPACE>\\vista-overdrive-acpi\\emulator-86box60-idefix\\roms",
+      "-O",
+      "<WORKSPACE>\\windows7-486\\r6\\benchmark\\vm\\86box_global.cfg",
+      "-L",
+      "<WORKSPACE>\\windows7-486\\r6\\benchmark\\vm\\86box.log",
+      "-V",
+      "Windows 7 486 - DX4 100 MHz CAS benchmark - r6 trial"
+    ],
+    "vm": "<WORKSPACE>\\windows7-486\\r6\\benchmark\\vm",
+    "cpu_engine_requested_at_launch": "interpreter",
+    "cpu_engine_may_change_after_launch": true,
+    "ram_mib": 256,
+    "derived_from_r3_first_stage": false
+  },
+  "benchmark_driver_sha256": "5ce1c84dd71ceb470c1605bf3b24339f95daf0681f8aaa73b44358f98a016291",
+  "snapshot_sha256": "745af7a33f555f2ce92eb26991b8de0e64ffee80d8725af3d5fa8813f28d9ee9",
+  "benchmark_iso": {
+    "path": "<WORKSPACE>\\windows7-486\\r6\\benchmark\\W7-r6-CAS-benchmark-DX4.iso",
+    "bytes": 197695488,
+    "sha256": "4b1685fd4a99c00589b1733f46f8ec9938f59a5350f95513c76111b1e887304f"
+  },
+  "CPU": "86Box 6.0 Intel DX4 100 MHz interpreter, one CPU, non-PAE",
+  "qpc_frequency": 1193182,
+  "case_count": 40,
+  "iterations_per_case": 2000,
+  "total_CAS_operations": 80000,
+  "direct_software_calls": 40000,
+  "direct_native_calls": 0,
+  "direct_fallback_calls": 0,
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "summary": [
+    {
+      "alignment": 8,
+      "comparison": "equal",
+      "direct_guest_ns_median": 1857.637812169476,
+      "UD_guest_ns_median": 7116.265582283339,
+      "UD_over_direct_ratio": 3.830814346943379,
+      "time_reduction_percent": 73.89588976563421,
+      "direct_min": 1819.9235322021284,
+      "direct_max": 1910.0187565685703,
+      "UD_min": 7078.132254760799,
+      "UD_max": 7135.122722267014
+    },
+    {
+      "alignment": 8,
+      "comparison": "different",
+      "direct_guest_ns_median": 1809.8663908775022,
+      "UD_guest_ns_median": 7069.332256101752,
+      "UD_over_direct_ratio": 3.905996758508915,
+      "time_reduction_percent": 74.39834024896265,
+      "direct_min": 1809.8663908775022,
+      "direct_max": 1847.9997184000429,
+      "UD_min": 7068.0751134361735,
+      "UD_max": 7107.465583624292
+    },
+    {
+      "alignment": 4,
+      "comparison": "equal",
+      "direct_guest_ns_median": 1819.9235322021284,
+      "UD_guest_ns_median": 7079.389397426378,
+      "UD_over_direct_ratio": 3.889937830992402,
+      "time_reduction_percent": 74.29264827749498,
+      "direct_min": 1819.9235322021284,
+      "direct_max": 1859.73304994544,
+      "UD_min": 7077.7132072056065,
+      "UD_max": 7145.17986359164
+    },
+    {
+      "alignment": 4,
+      "comparison": "different",
+      "direct_guest_ns_median": 1809.8663908775022,
+      "UD_guest_ns_median": 7069.332256101752,
+      "UD_over_direct_ratio": 3.905996758508915,
+      "time_reduction_percent": 74.39834024896265,
+      "direct_min": 1809.8663908775022,
+      "direct_max": 1849.675908620814,
+      "UD_min": 7068.0751134361735,
+      "UD_max": 7107.465583624292
+    }
+  ],
+  "samples": [
+    {
+      "index": 0,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 4344,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1820.3425797573211
+    },
+    {
+      "index": 1,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 16982,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7116.265582283339
+    },
+    {
+      "index": 2,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 3,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 16870,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7069.332256101752
+    },
+    {
+      "index": 4,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 4434,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1858.056859724669
+    },
+    {
+      "index": 5,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 16890,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7077.7132072056065
+    },
+    {
+      "index": 6,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 4414,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1849.675908620814
+    },
+    {
+      "index": 7,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0,
+      "ticks": 16867,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7068.0751134361735
+    },
+    {
+      "index": 8,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 17027,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7135.122722267014
+    },
+    {
+      "index": 9,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 4558,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1910.0187565685703
+    },
+    {
+      "index": 10,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 16867,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7068.0751134361735
+    },
+    {
+      "index": 11,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 4410,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1847.9997184000429
+    },
+    {
+      "index": 12,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 16894,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7079.389397426378
+    },
+    {
+      "index": 13,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 4343,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1819.9235322021284
+    },
+    {
+      "index": 14,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 16958,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7106.208440958714
+    },
+    {
+      "index": 15,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 16,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 4437,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1859.3140023902472
+    },
+    {
+      "index": 17,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 16891,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7078.132254760799
+    },
+    {
+      "index": 18,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 19,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 16961,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7107.465583624292
+    },
+    {
+      "index": 20,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 4343,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1819.9235322021284
+    },
+    {
+      "index": 21,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 17051,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7145.17986359164
+    },
+    {
+      "index": 22,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 23,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2,
+      "ticks": 16870,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7069.332256101752
+    },
+    {
+      "index": 24,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 16982,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7116.265582283339
+    },
+    {
+      "index": 25,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 4343,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1819.9235322021284
+    },
+    {
+      "index": 26,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 16961,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7107.465583624292
+    },
+    {
+      "index": 27,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 28,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 16890,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7077.7132072056065
+    },
+    {
+      "index": 29,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 4438,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1859.73304994544
+    },
+    {
+      "index": 30,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 16867,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7068.0751134361735
+    },
+    {
+      "index": 31,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 32,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 4433,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1857.637812169476
+    },
+    {
+      "index": 33,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 16895,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7079.808444981571
+    },
+    {
+      "index": 34,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 4409,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1847.5806708448501
+    },
+    {
+      "index": 35,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 16867,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7068.0751134361735
+    },
+    {
+      "index": 36,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 4343,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1819.9235322021284
+    },
+    {
+      "index": 37,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 16985,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7117.522724948918
+    },
+    {
+      "index": 38,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 4319,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 1809.8663908775022
+    },
+    {
+      "index": 39,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4,
+      "ticks": 16961,
+      "qpc_frequency": 1193182,
+      "guest_ns_per_operation": 7107.465583624292
+    }
+  ],
+  "driver_storage": [
+    {
+      "driver": "netvsc60.sys",
+      "original_file_bytes": 126464,
+      "patched_file_bytes": 128000,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "volsnap.sys",
+      "original_file_bytes": 245632,
+      "patched_file_bytes": 240128,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "vhdmp.sys",
+      "original_file_bytes": 160128,
+      "patched_file_bytes": 154624,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "FWPKCLNT.SYS",
+      "original_file_bytes": 187776,
+      "patched_file_bytes": 182272,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "tcpip.sys",
+      "original_file_bytes": 1290112,
+      "patched_file_bytes": 1285632,
+      "file_delta_bytes": -4480,
+      "image_virtual_delta_bytes": 188416,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "mrxsmb20.sys",
+      "original_file_bytes": 96768,
+      "patched_file_bytes": 98304,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "wanarp.sys",
+      "original_file_bytes": 63488,
+      "patched_file_bytes": 65024,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "ntfs.sys",
+      "original_file_bytes": 1211264,
+      "patched_file_bytes": 1206272,
+      "file_delta_bytes": -4992,
+      "image_virtual_delta_bytes": 159744,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "netio.sys",
+      "original_file_bytes": 240000,
+      "patched_file_bytes": 234496,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "cng.sys",
+      "original_file_bytes": 369568,
+      "patched_file_bytes": 360448,
+      "file_delta_bytes": -9120,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "fltMgr.sys",
+      "original_file_bytes": 198208,
+      "patched_file_bytes": 192512,
+      "file_delta_bytes": -5696,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "fileinfo.sys",
+      "original_file_bytes": 58448,
+      "patched_file_bytes": 52736,
+      "file_delta_bytes": -5712,
+      "image_virtual_delta_bytes": 24576,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "dfsc.sys",
+      "original_file_bytes": 78336,
+      "patched_file_bytes": 79872,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "dmvsc.sys",
+      "original_file_bytes": 62464,
+      "patched_file_bytes": 64000,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 28672,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "tsusbhub.sys",
+      "original_file_bytes": 112640,
+      "patched_file_bytes": 114176,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "Synth3dVsc.sys",
+      "original_file_bytes": 77184,
+      "patched_file_bytes": 71680,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "rdvgkmd.sys",
+      "original_file_bytes": 93568,
+      "patched_file_bytes": 88064,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 32768,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "msdsm.sys",
+      "original_file_bytes": 116096,
+      "patched_file_bytes": 110592,
+      "file_delta_bytes": -5504,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "usbrpm.sys",
+      "original_file_bytes": 26112,
+      "patched_file_bytes": 27648,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 24576,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "tunnel.sys",
+      "original_file_bytes": 108544,
+      "patched_file_bytes": 110080,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "discache.sys",
+      "original_file_bytes": 32256,
+      "patched_file_bytes": 33792,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 24576,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "srvnet.sys",
+      "original_file_bytes": 114176,
+      "patched_file_bytes": 115712,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "rmcast.sys",
+      "original_file_bytes": 117760,
+      "patched_file_bytes": 119296,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 40960,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "pacer.sys",
+      "original_file_bytes": 104448,
+      "patched_file_bytes": 105984,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 28672,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "csc.sys",
+      "original_file_bytes": 388096,
+      "patched_file_bytes": 389632,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 77824,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "dxgmms1.sys",
+      "original_file_bytes": 211968,
+      "patched_file_bytes": 220160,
+      "file_delta_bytes": 8192,
+      "image_virtual_delta_bytes": 45056,
+      "new_nonpageable_sections_page_rounded_bytes": 12288
+    },
+    {
+      "driver": "ipnat.sys",
+      "original_file_bytes": 101888,
+      "patched_file_bytes": 103424,
+      "file_delta_bytes": 1536,
+      "image_virtual_delta_bytes": 36864,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    },
+    {
+      "driver": "http.sys",
+      "original_file_bytes": 513536,
+      "patched_file_bytes": 516096,
+      "file_delta_bytes": 2560,
+      "image_virtual_delta_bytes": 90112,
+      "new_nonpageable_sections_page_rounded_bytes": 8192
+    }
+  ],
+  "storage_totals": {
+    "file_delta_bytes": -36272,
+    "image_virtual_delta_bytes": 1384448,
+    "new_nonpageable_sections_page_rounded_bytes": 233472
+  },
+  "limits": [
+    "Guest emulated QPC time, not host wall time or physical 486 silicon.",
+    "Same loop setup and result checks are included in both paths.",
+    "Full-detour variant includes a representative entry JMP, EDI save/move/restore, dispatcher call and RET; site-specific displaced branches vary.",
+    "First direct batch includes one-time CPU-cache initialization; medians use five interleaved samples.",
+    "This measures kernel CAS64 on admitted RAM; it does not measure overall Windows speed, all drivers, or boot time.",
+    "Page-rounded section bytes are an image layout estimate, not a working-set measurement."
+  ],
+  "release_installer_or_user_disk_modified": false
+}

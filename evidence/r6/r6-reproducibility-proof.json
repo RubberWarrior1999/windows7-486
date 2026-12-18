@@ -1,0 +1,17 @@
+{
+  "status": "two_complete_ISO_masters_bit_identical",
+  "primary": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers.iso",
+    "bytes": 4704704512,
+    "sha256": "7ca23e0327296a484fd4bec009078b91b838ad44c36fcd5fe49819aaae1eb7a2"
+  },
+  "secondary": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers-check.iso",
+    "bytes": 4704704512,
+    "sha256": "7ca23e0327296a484fd4bec009078b91b838ad44c36fcd5fe49819aaae1eb7a2"
+  },
+  "source_date_epoch": 1298505600,
+  "files_read_back_per_ISO": 886,
+  "payloads_frozen_not_recompiled_for_second_master": true,
+  "clean_install_validated": false
+}

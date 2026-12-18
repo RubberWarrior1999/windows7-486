@@ -1,0 +1,46 @@
+[
+  {
+    "label": "r3 first-stage saved configuration",
+    "configuration": "r3/vm/86box.cfg",
+    "configuration_sha256": "00496bdc62da8d79efbe80368c4bb1f2996fa72887266ec9c7d1b0f5e5d86406",
+    "cpu_family": "am5x86",
+    "cpu_speed": "160000000",
+    "dynarec_in_configuration": "0",
+    "ram_mib": 256,
+    "video": "s3_trio64_pci",
+    "not_proof_of_hardware_active_in_an_earlier_snapshot": true
+  },
+  {
+    "label": "r4 before NSI tracing",
+    "configuration": "r4/before-nsi-trace/86box.cfg",
+    "configuration_sha256": "df8e1c03aadf1e681b48379fa09080c657ac510dbd0ae26d3023b364c1ba756e",
+    "cpu_family": "idx4",
+    "cpu_speed": "100000000",
+    "dynarec_in_configuration": "0",
+    "ram_mib": 256,
+    "video": "s3_trio64_pci",
+    "not_proof_of_hardware_active_in_an_earlier_snapshot": true
+  },
+  {
+    "label": "r4 configuration now, after user hardware changes",
+    "configuration": "r4/vm/86box.cfg",
+    "configuration_sha256": "98891ae0fd3cab5e61897c7ff0f2207a0c1195bcc1fc9dcd131ff26f241fa902",
+    "cpu_family": "i486sx2",
+    "cpu_speed": "66666666",
+    "dynarec_in_configuration": "0",
+    "ram_mib": 256,
+    "video": "cl_gd5480_pci",
+    "not_proof_of_hardware_active_in_an_earlier_snapshot": true
+  },
+  {
+    "label": "r5 isolated probe configuration now",
+    "configuration": "r5/vm/86box.cfg",
+    "configuration_sha256": "20d5540fb6d1b49baee87088dc48f98057c3371f3f766cfc6ef60f72728efdae",
+    "cpu_family": "pentium_p24t",
+    "cpu_speed": "83333333",
+    "dynarec_in_configuration": "1",
+    "ram_mib": 256,
+    "video": "s3_trio64_pci",
+    "not_proof_of_hardware_active_in_an_earlier_snapshot": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "observed_utc": "2026-11-30T20:07:58.781495+00:00",
+  "pid": 14836,
+  "created_filetime": 134405418562558028,
+  "read_only": true,
+  "host_ram_base": "0x27668f00000",
+  "native_kernel_base": "0x8a414000",
+  "native_kernel_physical": "0xa414000",
+  "original_KiTrap06_bytes": "8b5d608b7d68",
+  "software_486_UD_hook_present": false,
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "g_CiEnabled": 0,
+  "kernel_CI_enforcement_observed": false,
+  "reported_cpu_mhz": 83,
+  "cpu_mhz_source": "_KPCR.Prcb -> _KPRCB.MHz; exact pinned PDB offsets",
+  "HAL_physical": "0xa818000",
+  "P24T_PM_mode": 2,
+  "native_TSC_multiplier": 184431899,
+  "synthetic_100MHz_clock_installed": false,
+  "snapshot_not_atomic": true,
+  "current_user_disk_connected": false
+}

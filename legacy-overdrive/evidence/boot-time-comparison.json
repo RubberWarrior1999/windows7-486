@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-10-22T01:34:59.792736+00:00",
+  "trials": [
+    {
+      "trial": "Earlier persistent Winlogon boot, TESTSIGNING on",
+      "host_pid": 9624,
+      "start_utc": "2026-10-21T18:37:12.4325607Z",
+      "winlogon_observed_utc": "2026-10-21T18:50:36.886335+00:00",
+      "seconds_to_winlogon_observation": 804.454,
+      "desktop_evidence": "User confirmation recorded later; includes unknown reporting delay",
+      "desktop_confirmation_recorded_utc": "2026-10-21T18:54:07.679007+00:00",
+      "seconds_to_desktop_confirmation_record": 1015.246,
+      "exact_desktop_arrival_measured": false
+    },
+    {
+      "trial": "Alternate-loader boot, TESTSIGNING off",
+      "host_pid": 26176,
+      "start_utc": "2026-10-22T00:52:57.4539249Z",
+      "winlogon_observed_utc": "2026-10-22T01:10:51.678195+00:00",
+      "seconds_to_winlogon_observation": 1074.224,
+      "desktop_evidence": "Direct visual observation; full native screenshot preserved separately",
+      "desktop_observed_no_later_than_utc": "2026-10-22T01:21:00.3450747Z",
+      "seconds_to_desktop_observation_bound": 1682.891,
+      "exact_desktop_arrival_measured": false
+    }
+  ],
+  "times_are_wall_clock_observation_upper_bounds": true,
+  "continuous_video_stopwatch_used": false,
+  "controlled_performance_comparison": false,
+  "loader_caused_slowdown_proven": false,
+  "world_record_claimed": false,
+  "host_load_emulator_speed_polling_and_cache_not_controlled": true,
+  "external_context": "NTDEV interview/demo of heavily reduced Windows 7 at 5 MHz; reported over 28 minutes; not directly comparable",
+  "external_source": "https://www.tomshardware.com/news/windows-7-runs-at-5-mhz"
+}

@@ -1,0 +1,6794 @@
+{
+  "generated_utc": "2026-11-30T20:24:23.882488+00:00",
+  "source_sha256": "a55c41b2b343b1cf53d737ed1752d0510052094ffc60fdb833279a8a52398132",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/cng.pdb/3F94705B83A0481DA755FA6A70729BDE1/cng.pdb",
+  "pdb_guid": "3f94705b-83a0-481d-a755-fa6a70729bde",
+  "pdb_age": 1,
+  "pdb_sha256": "e19155782050becbbbbb21bac2b7065395ae846d6fc0d54c60ac3f4e2744b895",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "3f94705b-83a0-481d-a755-fa6a70729bde",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "Kprime_freer": {
+      "rva": 204727,
+      "size": 60,
+      "tag": 5
+    },
+    "ReadSeedFileIntoPool": {
+      "rva": 24126,
+      "size": 101,
+      "tag": 5
+    },
+    "modmul_from_right_SSE2_even": {
+      "rva": 196090,
+      "size": 899,
+      "tag": 5
+    },
+    "gf2mul_3bit": {
+      "rva": 162266,
+      "size": 420,
+      "tag": 5
+    },
+    "StringLengthWorkerW": {
+      "rva": 35745,
+      "size": 50,
+      "tag": 5
+    },
+    "Kpoly2_freer": {
+      "rva": 202781,
+      "size": 38,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 154464,
+      "size": 70,
+      "tag": 5
+    },
+    "Kprime_inverter1": {
+      "rva": 204947,
+      "size": 107,
+      "tag": 5
+    },
+    "Kpoly2_quad1_solver": {
+      "rva": 203047,
+      "size": 499,
+      "tag": 5
+    },
+    "Validate_Parameters": {
+      "rva": 141514,
+      "size": 455,
+      "tag": 5
+    },
+    "Kprime_mulpower2er": {
+      "rva": 205059,
+      "size": 105,
+      "tag": 5
+    },
+    "_KDF_HASH": {
+      "rva": 142627,
+      "size": 554,
+      "tag": 5
+    },
+    "Kprime_quad1_solver": {
+      "rva": 205327,
+      "size": 23,
+      "tag": 5
+    },
+    "Kpoly2_inverter1": {
+      "rva": 202824,
+      "size": 119,
+      "tag": 5
+    },
+    "gf2mul22_4bit": {
+      "rva": 163024,
+      "size": 673,
+      "tag": 5
+    },
+    "Kprime_randomizer": {
+      "rva": 205355,
+      "size": 90,
+      "tag": 5
+    },
+    "Tls1AeadDecrypt": {
+      "rva": 147041,
+      "size": 269,
+      "tag": 5
+    },
+    "remainder_mod_gorder": {
+      "rva": 190590,
+      "size": 38,
+      "tag": 5
+    },
+    "lehmer_mat22": {
+      "rva": 176058,
+      "size": 752,
+      "tag": 5
+    },
+    "bits_when_squared": {
+      "rva": 192069,
+      "size": 54,
+      "tag": 5
+    },
+    "Kprime_adder": {
+      "rva": 204555,
+      "size": 121,
+      "tag": 5
+    },
+    "PullEntropyFromPool": {
+      "rva": 23574,
+      "size": 321,
+      "tag": 5
+    },
+    "Kpoly2_sqrter": {
+      "rva": 203551,
+      "size": 264,
+      "tag": 5
+    },
+    "WriteSeedFile": {
+      "rva": 24232,
+      "size": 130,
+      "tag": 5
+    },
+    "Kprime_sqrter": {
+      "rva": 205542,
+      "size": 148,
+      "tag": 5
+    },
+    "mp_extend": {
+      "rva": 155017,
+      "size": 83,
+      "tag": 5
+    },
+    "GetEntropyFromPool": {
+      "rva": 23900,
+      "size": 151,
+      "tag": 5
+    },
+    "GF2_mulk": {
+      "rva": 214682,
+      "size": 2752,
+      "tag": 5
+    },
+    "GET_AlgID": {
+      "rva": 141439,
+      "size": 70,
+      "tag": 5
+    },
+    "Kprime_exponentiator1": {
+      "rva": 204681,
+      "size": 41,
+      "tag": 5
+    },
+    "ScavengeOnce": {
+      "rva": 24884,
+      "size": 113,
+      "tag": 5
+    },
+    "mp_setbit": {
+      "rva": 162131,
+      "size": 47,
+      "tag": 5
+    },
+    "Kprime_sizer": {
+      "rva": 205450,
+      "size": 87,
+      "tag": 5
+    },
+    "Kprime_multiplier1": {
+      "rva": 205169,
+      "size": 41,
+      "tag": 5
+    },
+    "gf2mat22_c": {
+      "rva": 162691,
+      "size": 328,
+      "tag": 5
+    },
+    "modmul_from_right_default": {
+      "rva": 194827,
+      "size": 568,
+      "tag": 5
+    },
+    "modmul_from_right_SSE2": {
+      "rva": 195600,
+      "size": 485,
+      "tag": 5
+    },
+    "Kpoly2_multiplier1": {
+      "rva": 202948,
+      "size": 94,
+      "tag": 5
+    },
+    "modmul_from_right_SSE2_odd": {
+      "rva": 196994,
+      "size": 672,
+      "tag": 5
+    },
+    "GetTpmBootEntropy": {
+      "rva": 25570,
+      "size": 284,
+      "tag": 5
+    },
+    "significant_digit_count_inlined": {
+      "rva": 154735,
+      "size": 0,
+      "tag": 10
+    },
+    "Kprime_subtracter": {
+      "rva": 205695,
+      "size": 121,
+      "tag": 5
+    },
+    "modmul_from_left_default": {
+      "rva": 194742,
+      "size": 80,
+      "tag": 5
+    },
+    "GetEntropyForReseed": {
+      "rva": 24056,
+      "size": 65,
+      "tag": 5
+    },
+    "Tls1AeadEncrypt": {
+      "rva": 146789,
+      "size": 247,
+      "tag": 5
+    },
+    "Kprime_negater": {
+      "rva": 205215,
+      "size": 107,
+      "tag": 5
+    },
+    "top_minus_bottom_SSE2": {
+      "rva": 195400,
+      "size": 195,
+      "tag": 5
+    },
+    "KDF_SP800_56A": {
+      "rva": 141974,
+      "size": 611,
+      "tag": 5
+    },
+    "Kprime_immediater": {
+      "rva": 204792,
+      "size": 150,
+      "tag": 5
+    },
+    "MSCryptRsaDecrypt": {
+      "rva": 133680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 274608,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_AddImageNode": {
+      "rva": 64954,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifyRsaPublicBlob": {
+      "rva": 32756,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeMasterPrngSystem": {
+      "rva": 25860,
+      "size": 0,
+      "tag": 10
+    },
+    "MD4Update": {
+      "rva": 262480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 274532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 274748,
+      "size": 0,
+      "tag": 10
+    },
+    "GatherRandomKey": {
+      "rva": 167277,
+      "size": 0,
+      "tag": 10
+    },
+    "CngDebugOut": {
+      "rva": 19526,
+      "size": 0,
+      "tag": 10
+    },
+    "random_mod_nonzero": {
+      "rva": 198259,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenSystemPreferredAlgorithmProvider": {
+      "rva": 34385,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_mod_mul_temps": {
+      "rva": 209311,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupSystemPreferredCache": {
+      "rva": 34555,
+      "size": 0,
+      "tag": 10
+    },
+    "_ClientRegisterConfigChangeNotify": {
+      "rva": 45911,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 164848,
+      "size": 0,
+      "tag": 10
+    },
+    "double_shift": {
+      "rva": 305056,
+      "size": 0,
+      "tag": 10
+    },
+    "DesxCfb": {
+      "rva": 136799,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_Save": {
+      "rva": 62614,
+      "size": 0,
+      "tag": 10
+    },
+    "T5": {
+      "rva": 309440,
+      "size": 0,
+      "tag": 10
+    },
+    "T4": {
+      "rva": 308416,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptSetProperty": {
+      "rva": 7176,
+      "size": 0,
+      "tag": 10
+    },
+    "T7": {
+      "rva": 311488,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbHmacData": {
+      "rva": 349344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryInformationProcess": {
+      "rva": 274540,
+      "size": 0,
+      "tag": 10
+    },
+    "T6": {
+      "rva": 310464,
+      "size": 0,
+      "tag": 10
+    },
+    "T1": {
+      "rva": 305344,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhGetProperty": {
+      "rva": 117525,
+      "size": 0,
+      "tag": 10
+    },
+    "T3": {
+      "rva": 307392,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhOpenProvider": {
+      "rva": 117495,
+      "size": 0,
+      "tag": 10
+    },
+    "T2": {
+      "rva": 306368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseFastMutex": {
+      "rva": 274440,
+      "size": 0,
+      "tag": 10
+    },
+    "T8": {
+      "rva": 312512,
+      "size": 0,
+      "tag": 10
+    },
+    "AesUseXmm": {
+      "rva": 347492,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesGcmCiphertext": {
+      "rva": 327640,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifyRsaPrivateBlob": {
+      "rva": 32871,
+      "size": 0,
+      "tag": 10
+    },
+    "rgAesCtrRngSynchBlock": {
+      "rva": 349308,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateTableId": {
+      "rva": 73961,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Compare": {
+      "rva": 68228,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_Copy": {
+      "rva": 66281,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashAlgInitialized": {
+      "rva": 347500,
+      "size": 0,
+      "tag": 10
+    },
+    "Test_DualEcRng_Generate": {
+      "rva": 123566,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentProcessorNumberEx": {
+      "rva": 274672,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 154724,
+      "size": 0,
+      "tag": 10
+    },
+    "TripleDesCbc": {
+      "rva": 136608,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 274764,
+      "size": 0,
+      "tag": 10
+    },
+    "DhGenDhPrivKeyFromTemplate": {
+      "rva": 107984,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccFinalizeKeyPair": {
+      "rva": 112838,
+      "size": 0,
+      "tag": 10
+    },
+    "_IsProviderResolution": {
+      "rva": 41773,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAES128KnownCiphertextCBC": {
+      "rva": 327528,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckIfNeedToCalculatePublicKey": {
+      "rva": 113934,
+      "size": 0,
+      "tag": 10
+    },
+    "g_masterPrngReseedCounter": {
+      "rva": 324144,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgbRNGPreHash": {
+      "rva": 348004,
+      "size": 0,
+      "tag": 10
+    },
+    "ETW_SYSTEMPRNG_REGISTER_ENTROPY_SOURCE": {
+      "rva": 275512,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_AddFunctionNode": {
+      "rva": 83925,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha256KAT": {
+      "rva": 327808,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_Reseed": {
+      "rva": 169696,
+      "size": 0,
+      "tag": 10
+    },
+    "SaveStringValue": {
+      "rva": 94175,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_Save": {
+      "rva": 80489,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackInterfaceRefs": {
+      "rva": 56836,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_xqd": {
+      "rva": 17702,
+      "size": 0,
+      "tag": 10
+    },
+    "ImportDHKeyPairWithCheck": {
+      "rva": 109572,
+      "size": 0,
+      "tag": 10
+    },
+    "_MapInterface": {
+      "rva": 38909,
+      "size": 0,
+      "tag": 10
+    },
+    "modmul_choices1": {
+      "rva": 197671,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_WTLS_8": {
+      "rva": 298920,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptOpenHashProvider": {
+      "rva": 130888,
+      "size": 0,
+      "tag": 10
+    },
+    "tripledes3key": {
+      "rva": 222704,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_Init": {
+      "rva": 66235,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_invert_ntemps": {
+      "rva": 176027,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Update": {
+      "rva": 67921,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcess": {
+      "rva": 274500,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 324164,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptKDF_HMAC": {
+      "rva": 143230,
+      "size": 0,
+      "tag": 10
+    },
+    "Kfree": {
+      "rva": 200632,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 26600,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhPrivKey256_s": {
+      "rva": 331024,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186rng_dsa_init": {
+      "rva": 172947,
+      "size": 0,
+      "tag": 10
+    },
+    "_ResolveDriverNamesFromImage": {
+      "rva": 36196,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_AllocInit_FromUnicodeString": {
+      "rva": 68396,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEnumContextFunctions": {
+      "rva": 50424,
+      "size": 0,
+      "tag": 10
+    },
+    "tripledes2key": {
+      "rva": 222640,
+      "size": 0,
+      "tag": 10
+    },
+    "ImportLittleModulusToKey": {
+      "rva": 104642,
+      "size": 0,
+      "tag": 10
+    },
+    "I_GetCipherEntry": {
+      "rva": 144869,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptSymmAlgorithm": {
+      "rva": 124084,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptExportKey": {
+      "rva": 8308,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetDHProperty": {
+      "rva": 106370,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCcmNonce01": {
+      "rva": 327568,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegSetValue": {
+      "rva": 92536,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnFreeImageNode": {
+      "rva": 60893,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptUnlockRng": {
+      "rva": 98621,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongToUInt": {
+      "rva": 111050,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplyPKCS1SigningFormat": {
+      "rva": 28160,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptRsaEncrypt": {
+      "rva": 133373,
+      "size": 0,
+      "tag": 10
+    },
+    "random_dword_interval": {
+      "rva": 197950,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DbgPrintEx": {
+      "rva": 274496,
+      "size": 0,
+      "tag": 10
+    },
+    "MD5Update": {
+      "rva": 263008,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_NIST_P224": {
+      "rva": 299328,
+      "size": 0,
+      "tag": 10
+    },
+    "AesInitialize": {
+      "rva": 27488,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToPagedLookasideList": {
+      "rva": 150273,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryDirectoryFile": {
+      "rva": 274788,
+      "size": 0,
+      "tag": 10
+    },
+    "MMX_available": {
+      "rva": 348032,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA512Update": {
+      "rva": 239712,
+      "size": 0,
+      "tag": 10
+    },
+    "Test_DualEcRng_Reseed": {
+      "rva": 123322,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_ContextConfig": {
+      "rva": 75442,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGenerateDHKeyPair": {
+      "rva": 107075,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_sqrt": {
+      "rva": 213865,
+      "size": 0,
+      "tag": 10
+    },
+    "Kinvert": {
+      "rva": 202122,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccExportKeyPair": {
+      "rva": 113007,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186bignum_big_endian_bytes_to_digits": {
+      "rva": 100851,
+      "size": 0,
+      "tag": 10
+    },
+    "g_fLoadCNGDone": {
+      "rva": 345896,
+      "size": 0,
+      "tag": 10
+    },
+    "EntropyRegisterSource": {
+      "rva": 18382,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 153773,
+      "size": 0,
+      "tag": 10
+    },
+    "rcon": {
+      "rva": 317888,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsCBC": {
+      "rva": 151282,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashDestroyHash": {
+      "rva": 171257,
+      "size": 0,
+      "tag": 10
+    },
+    "LoadMultiStringValue_AsWideMultiString": {
+      "rva": 94268,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateBaseObjectHandle": {
+      "rva": 4164,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgGpCleanup": {
+      "rva": 85624,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_SaveRoot": {
+      "rva": 79963,
+      "size": 0,
+      "tag": 10
+    },
+    "U4": {
+      "rva": 316864,
+      "size": 0,
+      "tag": 10
+    },
+    "U1": {
+      "rva": 313792,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGcmComputeFinalTag": {
+      "rva": 258928,
+      "size": 0,
+      "tag": 10
+    },
+    "U3": {
+      "rva": 315840,
+      "size": 0,
+      "tag": 10
+    },
+    "U2": {
+      "rva": 314816,
+      "size": 0,
+      "tag": 10
+    },
+    "LookupHashFunction": {
+      "rva": 128581,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_FindInterfaceNode": {
+      "rva": 60390,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionKeyStorage": {
+      "rva": 324408,
+      "size": 0,
+      "tag": 10
+    },
+    "CngQueryVolumeInformation": {
+      "rva": 19478,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadSeed": {
+      "rva": 19022,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_import": {
+      "rva": 183901,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe_startup": {
+      "rva": 170871,
+      "size": 0,
+      "tag": 10
+    },
+    "Kmulpower2er_2": {
+      "rva": 201293,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_Registration_ParamBlock": {
+      "rva": 75953,
+      "size": 0,
+      "tag": 10
+    },
+    "two_adic_inverse": {
+      "rva": 174003,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186bignum_uncreate_modulus": {
+      "rva": 100819,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 274812,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 274640,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_ConfigureContextNode": {
+      "rva": 77435,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateInterfaceId": {
+      "rva": 73874,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptVerifySignature": {
+      "rva": 10308,
+      "size": 0,
+      "tag": 10
+    },
+    "UninitializeConfig": {
+      "rva": 42580,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgbRNGState": {
+      "rva": 349408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIntegerToUnicodeString": {
+      "rva": 274824,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeRNGCng": {
+      "rva": 26784,
+      "size": 0,
+      "tag": 10
+    },
+    "IsSelfTestEnabled": {
+      "rva": 35200,
+      "size": 0,
+      "tag": 10
+    },
+    "HmacMD5Final": {
+      "rva": 152962,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptRsaSignHash": {
+      "rva": 134068,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 153704,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_ContextFunctionConfig": {
+      "rva": 75442,
+      "size": 0,
+      "tag": 10
+    },
+    "divide": {
+      "rva": 189779,
+      "size": 0,
+      "tag": 10
+    },
+    "SslIncrementProviderReferenceCount": {
+      "rva": 17068,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ghashAppendDataFunc": {
+      "rva": 348024,
+      "size": 0,
+      "tag": 10
+    },
+    "CngCreateProcessNotifyRoutine": {
+      "rva": 19862,
+      "size": 0,
+      "tag": 10
+    },
+    "rc4_key": {
+      "rva": 260781,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_free": {
+      "rva": 187301,
+      "size": 0,
+      "tag": 10
+    },
+    "HmacMD5Update": {
+      "rva": 152946,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnSaveFunctionNode": {
+      "rva": 77689,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 274620,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaGenerateKeyPair": {
+      "rva": 116804,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ShaHash": {
+      "rva": 346480,
+      "size": 0,
+      "tag": 10
+    },
+    "IoQueueWorkItemEx": {
+      "rva": 26748,
+      "size": 0,
+      "tag": 10
+    },
+    "FIPS186Gen": {
+      "rva": 153468,
+      "size": 0,
+      "tag": 10
+    },
+    "FE2IP": {
+      "rva": 190281,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha1KAT_HMAC_Answer": {
+      "rva": 327660,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashComputeImageHash": {
+      "rva": 171500,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportFunctionPropertyOperation": {
+      "rva": 90629,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCcmKey01": {
+      "rva": 327544,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckPSSPadding": {
+      "rva": 30521,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 356452,
+      "size": 0,
+      "tag": 10
+    },
+    "g_AESHash": {
+      "rva": 346024,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEnumContexts": {
+      "rva": 48775,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgbPad2": {
+      "rva": 298480,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhDerivedKey256": {
+      "rva": 331232,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_WTLS_9": {
+      "rva": 298996,
+      "size": 0,
+      "tag": 10
+    },
+    "DesxCbc": {
+      "rva": 136535,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsSHAFinal": {
+      "rva": 151266,
+      "size": 0,
+      "tag": 10
+    },
+    "Fips3Des": {
+      "rva": 151191,
+      "size": 0,
+      "tag": 10
+    },
+    "ConfigIoHandler": {
+      "rva": 59894,
+      "size": 0,
+      "tag": 10
+    },
+    "SaveBinaryValue": {
+      "rva": 93560,
+      "size": 0,
+      "tag": 10
+    },
+    "CFB_Ex": {
+      "rva": 267760,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetHashProperty": {
+      "rva": 129839,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashFinalizeHash": {
+      "rva": 171184,
+      "size": 0,
+      "tag": 10
+    },
+    "dblint_sqrt": {
+      "rva": 218063,
+      "size": 0,
+      "tag": 10
+    },
+    "ShouldRouterPadEncryption": {
+      "rva": 32008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 274464,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaSignHash": {
+      "rva": 116903,
+      "size": 0,
+      "tag": 10
+    },
+    "TestSymmetricAlgorithm": {
+      "rva": 95682,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 154534,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_mod_mul": {
+      "rva": 209351,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_FindInterfaceNode": {
+      "rva": 60390,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCreateDecryptionRoundKeyAsm": {
+      "rva": 221066,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptOpenDHProvider": {
+      "rva": 104931,
+      "size": 0,
+      "tag": 10
+    },
+    "AesEcb": {
+      "rva": 136989,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportFunctionModification": {
+      "rva": 89589,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_NIST_P521": {
+      "rva": 300192,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA384Final": {
+      "rva": 241856,
+      "size": 0,
+      "tag": 10
+    },
+    "_RegisterImages": {
+      "rva": 55649,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_population_count": {
+      "rva": 173830,
+      "size": 0,
+      "tag": 10
+    },
+    "gKsecExDeviceControlExtension": {
+      "rva": 324136,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnMarkContextNodeAsDeleted": {
+      "rva": 82358,
+      "size": 0,
+      "tag": 10
+    },
+    "_LoadImage": {
+      "rva": 37859,
+      "size": 0,
+      "tag": 10
+    },
+    "divide_immediate": {
+      "rva": 189478,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateEccAlgorithm": {
+      "rva": 111168,
+      "size": 0,
+      "tag": 10
+    },
+    "MD2Final": {
+      "rva": 264144,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccGenerateKeyPair": {
+      "rva": 112756,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnprintf_s": {
+      "rva": 26688,
+      "size": 0,
+      "tag": 10
+    },
+    "ShouldRouterPadSignature": {
+      "rva": 30961,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_To_Numeric": {
+      "rva": 68605,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 274448,
+      "size": 0,
+      "tag": 10
+    },
+    "div21_fast": {
+      "rva": 189044,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckOAEPPadding": {
+      "rva": 29528,
+      "size": 0,
+      "tag": 10
+    },
+    "scavengingWorkItemRoutine": {
+      "rva": 25002,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 274644,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckEncryptionPadding": {
+      "rva": 32452,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeSystemPreferredCache": {
+      "rva": 34769,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslDecryptPacket": {
+      "rva": 143499,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptConfigureContext": {
+      "rva": 49227,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptECDHSP80056AConCatKDFTest": {
+      "rva": 118880,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_mulk_multiplications": {
+      "rva": 214612,
+      "size": 0,
+      "tag": 10
+    },
+    "BenalohEstimateQuotient": {
+      "rva": 268936,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGenerateSymmetricKey": {
+      "rva": 124303,
+      "size": 0,
+      "tag": 10
+    },
+    "_VerifyImageBinary": {
+      "rva": 40356,
+      "size": 0,
+      "tag": 10
+    },
+    "sub_immediate": {
+      "rva": 180130,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDeriveKey": {
+      "rva": 135959,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifyPKCS1SigningFormat": {
+      "rva": 28419,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 22850,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA256Init": {
+      "rva": 243392,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesGcmTag": {
+      "rva": 327624,
+      "size": 0,
+      "tag": 10
+    },
+    "AesEncrypt": {
+      "rva": 218288,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe": {
+      "rva": 170596,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnMarkProviderNodeAsDeleted": {
+      "rva": 63916,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCcmValidateParameters": {
+      "rva": 268000,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_free_temp": {
+      "rva": 35631,
+      "size": 0,
+      "tag": 10
+    },
+    "ExRegisterExtension": {
+      "rva": 26724,
+      "size": 0,
+      "tag": 10
+    },
+    "uncreate_modulus": {
+      "rva": 185605,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_Providers": {
+      "rva": 75380,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeLoader": {
+      "rva": 39004,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_prime_private_exponent": {
+      "rva": 183203,
+      "size": 0,
+      "tag": 10
+    },
+    "rgb3DESCBCCiphertext": {
+      "rva": 324788,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhSecretAgreement": {
+      "rva": 117627,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptConfigureContextFunction": {
+      "rva": 50889,
+      "size": 0,
+      "tag": 10
+    },
+    "l_HashEntryCache": {
+      "rva": 347832,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDecrypt": {
+      "rva": 125215,
+      "size": 0,
+      "tag": 10
+    },
+    "partyUInfo": {
+      "rva": 331336,
+      "size": 0,
+      "tag": 10
+    },
+    "aeskey": {
+      "rva": 228128,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDh256DerivedKey": {
+      "rva": 330584,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptAddContextFunction": {
+      "rva": 49743,
+      "size": 0,
+      "tag": 10
+    },
+    "MSRngFunctionTable": {
+      "rva": 327920,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgbPad1": {
+      "rva": 298432,
+      "size": 0,
+      "tag": 10
+    },
+    "Kcopy_many": {
+      "rva": 200407,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ChangeNotifications": {
+      "rva": 347608,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateBaseSecretHandle": {
+      "rva": 4300,
+      "size": 0,
+      "tag": 10
+    },
+    "MSEcDsaSignFunctionTable": {
+      "rva": 330976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 274596,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnLoadTableNode": {
+      "rva": 82474,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateObjectBuffer": {
+      "rva": 10744,
+      "size": 0,
+      "tag": 10
+    },
+    "FindFileRecursive": {
+      "rva": 71582,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSChannelInterface": {
+      "rva": 146485,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDuplicateKey": {
+      "rva": 12230,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_copybits": {
+      "rva": 174097,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplyOAEPPadding": {
+      "rva": 29480,
+      "size": 0,
+      "tag": 10
+    },
+    "ecaffine_exponentiation_via_multi_projective": {
+      "rva": 160194,
+      "size": 0,
+      "tag": 10
+    },
+    "MD4Init": {
+      "rva": 262416,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsHmacSHAInit": {
+      "rva": 152279,
+      "size": 0,
+      "tag": 10
+    },
+    "partyVInfo": {
+      "rva": 331344,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnFreeProviderNode": {
+      "rva": 61482,
+      "size": 0,
+      "tag": 10
+    },
+    "compare_diff": {
+      "rva": 179890,
+      "size": 0,
+      "tag": 10
+    },
+    "TestSha": {
+      "rva": 95869,
+      "size": 0,
+      "tag": 10
+    },
+    "g_RsaSignVerifyHash": {
+      "rva": 341008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterGuardedRegion": {
+      "rva": 274808,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_InterfaceRegArray": {
+      "rva": 74803,
+      "size": 0,
+      "tag": 10
+    },
+    "GenerateAESKey": {
+      "rva": 21546,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_significant_bit_count": {
+      "rva": 174269,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186bignum_digits_to_big_endian_bytes": {
+      "rva": 100884,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportContextModification": {
+      "rva": 88744,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGenerateRngState": {
+      "rva": 100917,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptValidateSecret": {
+      "rva": 135723,
+      "size": 0,
+      "tag": 10
+    },
+    "Rc2Ecb": {
+      "rva": 136400,
+      "size": 0,
+      "tag": 10
+    },
+    "RC2KeyEx": {
+      "rva": 261232,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl3ComputeMac": {
+      "rva": 150476,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptImportKey": {
+      "rva": 125855,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSelectRngState": {
+      "rva": 102116,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCloseHashProvider": {
+      "rva": 128685,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 274444,
+      "size": 0,
+      "tag": 10
+    },
+    "MSDHSecretAgreementTable": {
+      "rva": 328464,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_Shutdown": {
+      "rva": 80505,
+      "size": 0,
+      "tag": 10
+    },
+    "LoadProvider": {
+      "rva": 39499,
+      "size": 0,
+      "tag": 10
+    },
+    "rijndaelKeyEncToDec": {
+      "rva": 224368,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAlgorithmHandle": {
+      "rva": 144765,
+      "size": 0,
+      "tag": 10
+    },
+    "ReverseMemCopy": {
+      "rva": 35157,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesGcmPlaintext": {
+      "rva": 327600,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionRng": {
+      "rva": 324404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 274864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 274624,
+      "size": 0,
+      "tag": 10
+    },
+    "digit_ogcd": {
+      "rva": 207263,
+      "size": 0,
+      "tag": 10
+    },
+    "AesFastBlock": {
+      "rva": 136934,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_FreeRoot": {
+      "rva": 62071,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegQueryValue": {
+      "rva": 92596,
+      "size": 0,
+      "tag": 10
+    },
+    "endian_bytes_to_digits": {
+      "rva": 175258,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptUnregisterProvider": {
+      "rva": 46674,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateSslProvHandle": {
+      "rva": 15728,
+      "size": 0,
+      "tag": 10
+    },
+    "MaskGeneration": {
+      "rva": 28655,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptFinalizeKeyPair": {
+      "rva": 7488,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_From_Numeric": {
+      "rva": 73714,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckSignaturePadding": {
+      "rva": 31519,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCtrRngResult": {
+      "rva": 324952,
+      "size": 0,
+      "tag": 10
+    },
+    "X86_ReadRDTSC": {
+      "rva": 26930,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptCreateContext": {
+      "rva": 48058,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeSetAuditParameter": {
+      "rva": 274816,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegCloseKey": {
+      "rva": 92369,
+      "size": 0,
+      "tag": 10
+    },
+    "ECC_GENERATE_RNG_STATE": {
+      "rva": 120616,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_AllocInit_FromSzMultiString": {
+      "rva": 69059,
+      "size": 0,
+      "tag": 10
+    },
+    "validateAuthCipherModeInfo": {
+      "rva": 137585,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhCloseProvider": {
+      "rva": 117600,
+      "size": 0,
+      "tag": 10
+    },
+    "possible_digit_allocate_named": {
+      "rva": 181793,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qqqxq": {
+      "rva": 23032,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptFinishHash": {
+      "rva": 9832,
+      "size": 0,
+      "tag": 10
+    },
+    "CipherSuiteList": {
+      "rva": 341208,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnLoadInterfaceNode": {
+      "rva": 81224,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA512Transform": {
+      "rva": 229808,
+      "size": 0,
+      "tag": 10
+    },
+    "AlgorithmCheck": {
+      "rva": 97617,
+      "size": 0,
+      "tag": 10
+    },
+    "multiply_immediate": {
+      "rva": 174878,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDuplicateKey": {
+      "rva": 126277,
+      "size": 0,
+      "tag": 10
+    },
+    "MSRsaSignatureFunctionTable": {
+      "rva": 340960,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha512KAT": {
+      "rva": 327848,
+      "size": 0,
+      "tag": 10
+    },
+    "LookupCipherSuiteWithKeyType": {
+      "rva": 150160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRestoreFloatingPointState": {
+      "rva": 274892,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 274716,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchPrintfW": {
+      "rva": 73620,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 154320,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_Shutdown": {
+      "rva": 62630,
+      "size": 0,
+      "tag": 10
+    },
+    "GetRsaProperty": {
+      "rva": 131498,
+      "size": 0,
+      "tag": 10
+    },
+    "Sel": {
+      "rva": 303008,
+      "size": 0,
+      "tag": 10
+    },
+    "digits_to_endian_bytes": {
+      "rva": 175026,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashInitialize": {
+      "rva": 170960,
+      "size": 0,
+      "tag": 10
+    },
+    "getXCoordinate": {
+      "rva": 121157,
+      "size": 0,
+      "tag": 10
+    },
+    "_RemoveProviderReferences": {
+      "rva": 43932,
+      "size": 0,
+      "tag": 10
+    },
+    "A_SHAInit": {
+      "rva": 222768,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetProperty": {
+      "rva": 127646,
+      "size": 0,
+      "tag": 10
+    },
+    "CryptProcessTerminationCallback": {
+      "rva": 17420,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteKey": {
+      "rva": 274836,
+      "size": 0,
+      "tag": 10
+    },
+    "TestPairWise": {
+      "rva": 95756,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_get_funcs": {
+      "rva": 214572,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_invert": {
+      "rva": 178965,
+      "size": 0,
+      "tag": 10
+    },
+    "g_fLoaderInitialized": {
+      "rva": 347536,
+      "size": 0,
+      "tag": 10
+    },
+    "GetRngInterface": {
+      "rva": 103357,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCreateHash": {
+      "rva": 128765,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 274456,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 154610,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 274668,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCloseRsaProvider": {
+      "rva": 131440,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgGppPatternMatch": {
+      "rva": 85930,
+      "size": 0,
+      "tag": 10
+    },
+    "X931_keygen_free_arrays": {
+      "rva": 192408,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186Add": {
+      "rva": 173312,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_Free": {
+      "rva": 67004,
+      "size": 0,
+      "tag": 10
+    },
+    "_InitializeLoaderLock": {
+      "rva": 35846,
+      "size": 0,
+      "tag": 10
+    },
+    "MD5Init": {
+      "rva": 262944,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_SzStringArray": {
+      "rva": 74471,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnSaveImageNode": {
+      "rva": 61008,
+      "size": 0,
+      "tag": 10
+    },
+    "MSBlockEncrypt": {
+      "rva": 137650,
+      "size": 0,
+      "tag": 10
+    },
+    "MSRsaEncryptFunctionTable": {
+      "rva": 340904,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_scrambled_fetch": {
+      "rva": 206106,
+      "size": 0,
+      "tag": 10
+    },
+    "ImportBigDWORDToLittleModularDigit": {
+      "rva": 104161,
+      "size": 0,
+      "tag": 10
+    },
+    "MD4Final": {
+      "rva": 262768,
+      "size": 0,
+      "tag": 10
+    },
+    "add_immediate": {
+      "rva": 179158,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDeriveKeyPBKDF2": {
+      "rva": 15136,
+      "size": 0,
+      "tag": 10
+    },
+    "GetHashInterface": {
+      "rva": 102756,
+      "size": 0,
+      "tag": 10
+    },
+    "SslpValidateKeyHandle": {
+      "rva": 143462,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnLoadPropertyNode": {
+      "rva": 76702,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionSignature": {
+      "rva": 324400,
+      "size": 0,
+      "tag": 10
+    },
+    "g_AESKey": {
+      "rva": 346120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 274700,
+      "size": 0,
+      "tag": 10
+    },
+    "CryptDeviceIoHandler": {
+      "rva": 17372,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 154708,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindFunctionRedundancy": {
+      "rva": 44624,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186rng_dsa_block": {
+      "rva": 173053,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 274572,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 22938,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 154708,
+      "size": 0,
+      "tag": 10
+    },
+    "TlsDecryptPacket": {
+      "rva": 148189,
+      "size": 0,
+      "tag": 10
+    },
+    "AesSboxMatrixMult": {
+      "rva": 277504,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetDHKeyPairProperty": {
+      "rva": 105782,
+      "size": 0,
+      "tag": 10
+    },
+    "SslFreeCachedBCryptHandles": {
+      "rva": 145473,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 274552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 274544,
+      "size": 0,
+      "tag": 10
+    },
+    "GenerateKey": {
+      "rva": 21294,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGetProperty": {
+      "rva": 6598,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_gcdex": {
+      "rva": 176815,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetDHKeyPairProperty": {
+      "rva": 105327,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhSetProperty": {
+      "rva": 117564,
+      "size": 0,
+      "tag": 10
+    },
+    "CallbackInstalled": {
+      "rva": 346012,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186bignum_to_modular": {
+      "rva": 100835,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGenRandom": {
+      "rva": 102346,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ProviderRefs": {
+      "rva": 75891,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptQueryContextFunctionProperty": {
+      "rva": 53792,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptCloseAlgorithmProvider": {
+      "rva": 11590,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashInitHash": {
+      "rva": 172338,
+      "size": 0,
+      "tag": 10
+    },
+    "Kexponentiator1_default": {
+      "rva": 207445,
+      "size": 0,
+      "tag": 10
+    },
+    "div21": {
+      "rva": 188966,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDhalgorithmID": {
+      "rva": 330648,
+      "size": 0,
+      "tag": 10
+    },
+    "ExportFullRsaKey": {
+      "rva": 34077,
+      "size": 0,
+      "tag": 10
+    },
+    "SslFreeObject": {
+      "rva": 16198,
+      "size": 0,
+      "tag": 10
+    },
+    "ETW_SYSTEMPRNG_UNREGISTER_ENTROPY_SOURCE": {
+      "rva": 275528,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 26736,
+      "size": 0,
+      "tag": 10
+    },
+    "TripleDesCfb": {
+      "rva": 136844,
+      "size": 0,
+      "tag": 10
+    },
+    "PairwiseConsistencySecretAgreement": {
+      "rva": 117955,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionCipher": {
+      "rva": 324384,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgbLastRNGOutput": {
+      "rva": 349440,
+      "size": 0,
+      "tag": 10
+    },
+    "algorithmID": {
+      "rva": 331328,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEventObjectType": {
+      "rva": 274768,
+      "size": 0,
+      "tag": 10
+    },
+    "Kinitialize_polynomial2": {
+      "rva": 203820,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl2EncryptPacket": {
+      "rva": 149290,
+      "size": 0,
+      "tag": 10
+    },
+    "SSE2_available": {
+      "rva": 348036,
+      "size": 0,
+      "tag": 10
+    },
+    "SslpValidateProvHandle": {
+      "rva": 143422,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionSchannel": {
+      "rva": 324412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmLockPagableDataSection": {
+      "rva": 274856,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateFunctionTable": {
+      "rva": 4860,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackProviderNodeRef": {
+      "rva": 56264,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgGpInitialize": {
+      "rva": 85585,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 274796,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsBlockCBC": {
+      "rva": 151879,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptFreeBuffer": {
+      "rva": 6564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimerEx": {
+      "rva": 274604,
+      "size": 0,
+      "tag": 10
+    },
+    "ecaffine_set_infinite": {
+      "rva": 187211,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetDHProperty": {
+      "rva": 105563,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenFile": {
+      "rva": 274792,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptFinalizeDHKeyPair": {
+      "rva": 109326,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_ParamBlock_Header": {
+      "rva": 74102,
+      "size": 0,
+      "tag": 10
+    },
+    "DesEcb": {
+      "rva": 136214,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 154716,
+      "size": 0,
+      "tag": 10
+    },
+    "ecsp_dsa": {
+      "rva": 190633,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchCopyW": {
+      "rva": 18270,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDeleteContext": {
+      "rva": 48449,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl2DecryptPacket": {
+      "rva": 149623,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 274876,
+      "size": 0,
+      "tag": 10
+    },
+    "SHATransformP3": {
+      "rva": 249696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 274656,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptPerThreadRngInitialize": {
+      "rva": 100443,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_decryption": {
+      "rva": 183364,
+      "size": 0,
+      "tag": 10
+    },
+    "MD5Final": {
+      "rva": 263296,
+      "size": 0,
+      "tag": 10
+    },
+    "Kimmediate": {
+      "rva": 200719,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_Generate": {
+      "rva": 169287,
+      "size": 0,
+      "tag": 10
+    },
+    "CngExRegisterExtensions": {
+      "rva": 22590,
+      "size": 0,
+      "tag": 10
+    },
+    "random_digit_interval": {
+      "rva": 197824,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGenRandom": {
+      "rva": 10598,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_AddProviderNode": {
+      "rva": 65371,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindOrAddFunctionCfg": {
+      "rva": 44340,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDsaRNGResult": {
+      "rva": 324992,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsHmacSHAUpdate": {
+      "rva": 152492,
+      "size": 0,
+      "tag": 10
+    },
+    "ecaffine_on_curve": {
+      "rva": 186747,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_gcdex_ntemps": {
+      "rva": 175995,
+      "size": 0,
+      "tag": 10
+    },
+    "Kadder_2": {
+      "rva": 200951,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4_GS": {
+      "rva": 154168,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionSecretAgreement": {
+      "rva": 324396,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_Update": {
+      "rva": 66375,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnMarkFunctionNodeAsDeleted": {
+      "rva": 81125,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_FreeRoot": {
+      "rva": 79861,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtpAppendSecuritySubjectInfo": {
+      "rva": 87899,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsSetCreateProcessNotifyRoutine": {
+      "rva": 274528,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsHmacSHAFinal": {
+      "rva": 152508,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDeriveKeyCapi": {
+      "rva": 13998,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCcmCiphertext01": {
+      "rva": 327580,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_PropertyRefArray": {
+      "rva": 75581,
+      "size": 0,
+      "tag": 10
+    },
+    "ecprojective_double": {
+      "rva": 155870,
+      "size": 0,
+      "tag": 10
+    },
+    "SaveNumericValue": {
+      "rva": 93840,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptAlloc": {
+      "rva": 28096,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSecretAgreementInterface": {
+      "rva": 103093,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 274644,
+      "size": 0,
+      "tag": 10
+    },
+    "TestAes": {
+      "rva": 96215,
+      "size": 0,
+      "tag": 10
+    },
+    "l_hCachedRngAlg": {
+      "rva": 348000,
+      "size": 0,
+      "tag": 10
+    },
+    "trnsfrms": {
+      "rva": 324376,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGenerateSymmetricKey": {
+      "rva": 11676,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_Buffer": {
+      "rva": 74203,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadRegistryDWORD": {
+      "rva": 18904,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnMarkInterfaceNodeAsDeleted": {
+      "rva": 81733,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_encryption": {
+      "rva": 182501,
+      "size": 0,
+      "tag": 10
+    },
+    "SystemPrng": {
+      "rva": 25072,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplySignaturePadding": {
+      "rva": 31022,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl3FreeMacHash": {
+      "rva": 150443,
+      "size": 0,
+      "tag": 10
+    },
+    "GetCipherInterface": {
+      "rva": 102711,
+      "size": 0,
+      "tag": 10
+    },
+    "CngExRegisterOneExtension": {
+      "rva": 22424,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptKDF_HASH": {
+      "rva": 143186,
+      "size": 0,
+      "tag": 10
+    },
+    "g_fUseRngLite": {
+      "rva": 347532,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Search": {
+      "rva": 70023,
+      "size": 0,
+      "tag": 10
+    },
+    "SlavePrng": {
+      "rva": 167200,
+      "size": 0,
+      "tag": 10
+    },
+    "_ResolutionFunctionIoHandler": {
+      "rva": 59628,
+      "size": 0,
+      "tag": 10
+    },
+    "deskey": {
+      "rva": 221088,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA256Update": {
+      "rva": 246256,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4_GS": {
+      "rva": 154240,
+      "size": 0,
+      "tag": 10
+    },
+    "g_HardCodedSd": {
+      "rva": 323584,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe_lock": {
+      "rva": 26850,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifyRsaFullPrivateBlob": {
+      "rva": 33919,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_AddFunctionProvider": {
+      "rva": 77030,
+      "size": 0,
+      "tag": 10
+    },
+    "seedFileDpcRoutine": {
+      "rva": 24466,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDsaPrivKey384": {
+      "rva": 326744,
+      "size": 0,
+      "tag": 10
+    },
+    "ECC_FREE_RNG_STATE": {
+      "rva": 119295,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcessId": {
+      "rva": 274680,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_ImageReg": {
+      "rva": 74991,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_scrambled_setup": {
+      "rva": 206038,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsSHAUpdate": {
+      "rva": 152492,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_export_sizes": {
+      "rva": 182781,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnFreeFunctionNode": {
+      "rva": 77574,
+      "size": 0,
+      "tag": 10
+    },
+    "AesExpandKey": {
+      "rva": 27504,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegDeleteKeyRecursive": {
+      "rva": 94764,
+      "size": 0,
+      "tag": 10
+    },
+    "A_SHAFinal": {
+      "rva": 223232,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesGcmKey": {
+      "rva": 327584,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_Configuration_ParamBlock": {
+      "rva": 76114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnprintf_s": {
+      "rva": 274492,
+      "size": 0,
+      "tag": 10
+    },
+    "SslOpenProvider": {
+      "rva": 16616,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_SetFunctionPropertyValue": {
+      "rva": 76972,
+      "size": 0,
+      "tag": 10
+    },
+    "WideStringArray_Search": {
+      "rva": 68709,
+      "size": 0,
+      "tag": 10
+    },
+    "SHATrnsfrm": {
+      "rva": 347496,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha1KAT_HMAC_Key": {
+      "rva": 327644,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesGcmAssocData": {
+      "rva": 327604,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptUnregisterConfigChangeNotify": {
+      "rva": 42686,
+      "size": 0,
+      "tag": 10
+    },
+    "SzString_CbLength": {
+      "rva": 66815,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEnumContextFunctionProviders": {
+      "rva": 52705,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsDes": {
+      "rva": 151060,
+      "size": 0,
+      "tag": 10
+    },
+    "SaveWideMultiString_AsMultiStringValue": {
+      "rva": 94599,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslExportKey": {
+      "rva": 143812,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetHashProperty": {
+      "rva": 130691,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplyOAEPPaddingSeeded": {
+      "rva": 29019,
+      "size": 0,
+      "tag": 10
+    },
+    "estimated_quotient_1": {
+      "rva": 188869,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackPropertyRefs": {
+      "rva": 56037,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnLoadInterfaceNode": {
+      "rva": 60077,
+      "size": 0,
+      "tag": 10
+    },
+    "significant_bit_count": {
+      "rva": 173881,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptCreateHash": {
+      "rva": 12730,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptQueryProviderRegistration": {
+      "rva": 47068,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDestroySecret": {
+      "rva": 12628,
+      "size": 0,
+      "tag": 10
+    },
+    "MSECDHSecretAgreementTable": {
+      "rva": 330820,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCcm": {
+      "rva": 137271,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGcm": {
+      "rva": 259248,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_multiply_same": {
+      "rva": 217439,
+      "size": 0,
+      "tag": 10
+    },
+    "MD2Update": {
+      "rva": 263984,
+      "size": 0,
+      "tag": 10
+    },
+    "create_modulus": {
+      "rva": 185646,
+      "size": 0,
+      "tag": 10
+    },
+    "Validate_PublicKey": {
+      "rva": 103511,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_NIST_P256": {
+      "rva": 299524,
+      "size": 0,
+      "tag": 10
+    },
+    "rgb3DESKey": {
+      "rva": 324748,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 20884,
+      "size": 0,
+      "tag": 10
+    },
+    "SslProviderFunctionTable": {
+      "rva": 341072,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_FreeBuffer": {
+      "rva": 67129,
+      "size": 0,
+      "tag": 10
+    },
+    "Test_DualEcRng_Instantiate": {
+      "rva": 123077,
+      "size": 0,
+      "tag": 10
+    },
+    "SslEncryptPacket": {
+      "rva": 16026,
+      "size": 0,
+      "tag": 10
+    },
+    "set_immediate": {
+      "rva": 174945,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgGpFilterFipsCipherSuites": {
+      "rva": 86772,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptAcquireRngState": {
+      "rva": 102277,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Init_FromSzString": {
+      "rva": 67689,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 22982,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_PropertyRef": {
+      "rva": 75521,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashIsPeImage": {
+      "rva": 171311,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDestroyKey": {
+      "rva": 126693,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgGppConvertRegDataToMultiString": {
+      "rva": 85656,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCcmTag01": {
+      "rva": 327576,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindProviderRedundancy": {
+      "rva": 55776,
+      "size": 0,
+      "tag": 10
+    },
+    "HmacMD5Init": {
+      "rva": 152766,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItemEx": {
+      "rva": 274612,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ImageReg": {
+      "rva": 74928,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptKDF_SP800_56A": {
+      "rva": 142590,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 274616,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCloseRngProvider": {
+      "rva": 100160,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_FindFunctionPropertyNode": {
+      "rva": 76881,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_AllocBuffer": {
+      "rva": 66164,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_ConfigureFunctionNode": {
+      "rva": 77435,
+      "size": 0,
+      "tag": 10
+    },
+    "AesInvSbox": {
+      "rva": 276736,
+      "size": 0,
+      "tag": 10
+    },
+    "CcnSubscribe": {
+      "rva": 87245,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSsl2Marker": {
+      "rva": 275488,
+      "size": 0,
+      "tag": 10
+    },
+    "SHATransform": {
+      "rva": 246784,
+      "size": 0,
+      "tag": 10
+    },
+    "NewGenRandom": {
+      "rva": 165980,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe_shutdown": {
+      "rva": 170745,
+      "size": 0,
+      "tag": 10
+    },
+    "CngDispatch": {
+      "rva": 20608,
+      "size": 0,
+      "tag": 10
+    },
+    "DualEcRng_Reseed": {
+      "rva": 122896,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_SetProviderAliases": {
+      "rva": 60745,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DES3Key": {
+      "rva": 346592,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptSymmObject": {
+      "rva": 124008,
+      "size": 0,
+      "tag": 10
+    },
+    "DesxEcb": {
+      "rva": 136276,
+      "size": 0,
+      "tag": 10
+    },
+    "CngQueryFileInformation": {
+      "rva": 19410,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsnicmp": {
+      "rva": 154272,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Alloc": {
+      "rva": 66859,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeString": {
+      "rva": 274696,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputePrivateExponent": {
+      "rva": 33005,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_construction_X931": {
+      "rva": 194232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 274520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmLockPagableSectionByHandle": {
+      "rva": 274852,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptSetContextFunctionProperty": {
+      "rva": 53061,
+      "size": 0,
+      "tag": 10
+    },
+    "AddEntropyToPool": {
+      "rva": 23252,
+      "size": 0,
+      "tag": 10
+    },
+    "multiply": {
+      "rva": 175791,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptOpenRngProvider": {
+      "rva": 99824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireFastMutex": {
+      "rva": 274436,
+      "size": 0,
+      "tag": 10
+    },
+    "Kzeroizer_default": {
+      "rva": 201630,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_trailing_zero_count": {
+      "rva": 174320,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptImportKeyPair": {
+      "rva": 9040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsLookupProcessByProcessId": {
+      "rva": 274508,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptAesKeyUnwrap": {
+      "rva": 140784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExIsProcessorFeaturePresent": {
+      "rva": 274900,
+      "size": 0,
+      "tag": 10
+    },
+    "gKsecExBCryptExtension": {
+      "rva": 323968,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaImportKeyPair": {
+      "rva": 118704,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA512Init": {
+      "rva": 229664,
+      "size": 0,
+      "tag": 10
+    },
+    "GatherCPUSpecificCounters": {
+      "rva": 27452,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhPrivKey256_e": {
+      "rva": 331128,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEnumAlgorithms": {
+      "rva": 5444,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashCleanup": {
+      "rva": 171030,
+      "size": 0,
+      "tag": 10
+    },
+    "ecprojective_affinize": {
+      "rva": 155105,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnSaveProviderNode": {
+      "rva": 61597,
+      "size": 0,
+      "tag": 10
+    },
+    "_RegisterInterface": {
+      "rva": 54951,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAES128Key": {
+      "rva": 327480,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptSecretAgreement": {
+      "rva": 9438,
+      "size": 0,
+      "tag": 10
+    },
+    "SetMpErrno": {
+      "rva": 35653,
+      "size": 0,
+      "tag": 10
+    },
+    "dblint_ogcd": {
+      "rva": 211493,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptAesCtrGen": {
+      "rva": 99068,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_scrambled_store": {
+      "rva": 206245,
+      "size": 0,
+      "tag": 10
+    },
+    "low_prime_prod_destruction": {
+      "rva": 198688,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionHash": {
+      "rva": 324388,
+      "size": 0,
+      "tag": 10
+    },
+    "Kmul_many": {
+      "rva": 200761,
+      "size": 0,
+      "tag": 10
+    },
+    "SslImportKey": {
+      "rva": 16384,
+      "size": 0,
+      "tag": 10
+    },
+    "from_modular": {
+      "rva": 186427,
+      "size": 0,
+      "tag": 10
+    },
+    "low_prime_prod_construction": {
+      "rva": 198398,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA256Transform": {
+      "rva": 243472,
+      "size": 0,
+      "tag": 10
+    },
+    "neg_mod": {
+      "rva": 181539,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptRegisterProvider": {
+      "rva": 57239,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslFreeObject": {
+      "rva": 145776,
+      "size": 0,
+      "tag": 10
+    },
+    "AesXorBytes": {
+      "rva": 270192,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_SaveRoot": {
+      "rva": 62173,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDeriveKey": {
+      "rva": 9618,
+      "size": 0,
+      "tag": 10
+    },
+    "DecrementReferenceCount": {
+      "rva": 10702,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Init": {
+      "rva": 67605,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetRsaSignProperty": {
+      "rva": 132214,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDestroySecret": {
+      "rva": 135776,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCcmComputeUnencryptedTag": {
+      "rva": 268096,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_ImageRegs": {
+      "rva": 75133,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptOpenEcRngProvider": {
+      "rva": 119939,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_AllocBuffer": {
+      "rva": 67051,
+      "size": 0,
+      "tag": 10
+    },
+    "ecaffine_exp_multi_via_projective": {
+      "rva": 158560,
+      "size": 0,
+      "tag": 10
+    },
+    "S5": {
+      "rva": 313536,
+      "size": 0,
+      "tag": 10
+    },
+    "Spbox": {
+      "rva": 300960,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsSHAInit": {
+      "rva": 151250,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ImageRef": {
+      "rva": 75648,
+      "size": 0,
+      "tag": 10
+    },
+    "S": {
+      "rva": 305088,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptFIPS186DSAGen": {
+      "rva": 99416,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_Update": {
+      "rva": 168867,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 274728,
+      "size": 0,
+      "tag": 10
+    },
+    "WinErrorToNtStatus": {
+      "rva": 73161,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccGetKeyProperty": {
+      "rva": 115784,
+      "size": 0,
+      "tag": 10
+    },
+    "X86_ReadRDMSR": {
+      "rva": 26974,
+      "size": 0,
+      "tag": 10
+    },
+    "l_dwDualEcRngBlock": {
+      "rva": 349316,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplyPSSPaddingSalted": {
+      "rva": 30046,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptAddContextFunctionProvider": {
+      "rva": 51615,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindInLoadedProviderList": {
+      "rva": 36038,
+      "size": 0,
+      "tag": 10
+    },
+    "DESParityTable": {
+      "rva": 305072,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccDestroyKeyPair": {
+      "rva": 115455,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCipherFunctionTable": {
+      "rva": 335848,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateSslKeyHandle": {
+      "rva": 15774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentThreadId": {
+      "rva": 274676,
+      "size": 0,
+      "tag": 10
+    },
+    "X86_GetCapabilities": {
+      "rva": 27125,
+      "size": 0,
+      "tag": 10
+    },
+    "rijndaelDecrypt128": {
+      "rva": 226352,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 136168,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackInterfaceRegs": {
+      "rva": 43187,
+      "size": 0,
+      "tag": 10
+    },
+    "SslLookupCipherSuiteInfo": {
+      "rva": 16552,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Free": {
+      "rva": 67004,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 356357,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_RemoveFunctionPropertyNode": {
+      "rva": 80404,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplyPSSPadding": {
+      "rva": 30476,
+      "size": 0,
+      "tag": 10
+    },
+    "rgDualEcRngSynchBlock": {
+      "rva": 349312,
+      "size": 0,
+      "tag": 10
+    },
+    "DhPairWiseCheck": {
+      "rva": 108599,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyAlgorithmHeader": {
+      "rva": 4454,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_Increment": {
+      "rva": 168742,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSecret": {
+      "rva": 331296,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_AllocInit_FromSzStringArray": {
+      "rva": 69447,
+      "size": 0,
+      "tag": 10
+    },
+    "SYSTEM_RNG_ETW_PROVIDER": {
+      "rva": 275496,
+      "size": 0,
+      "tag": 10
+    },
+    "rijndaelEncrypt128": {
+      "rva": 224624,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGenerateEccKey": {
+      "rva": 112561,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetProperty": {
+      "rva": 128089,
+      "size": 0,
+      "tag": 10
+    },
+    "ETW_SYSTEMPRNG_TPM_BOOT_ENTROPY_RESULT": {
+      "rva": 275560,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlMoveMemory": {
+      "rva": 274880,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnLoadContextNode": {
+      "rva": 81849,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186rng_gen_block": {
+      "rva": 173419,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObSetSecurityObjectByPointer": {
+      "rva": 274488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReportSecurityEventWithSubCategory": {
+      "rva": 274820,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_Alloc": {
+      "rva": 66050,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGcmEncryptDecrypt": {
+      "rva": 259088,
+      "size": 0,
+      "tag": 10
+    },
+    "PairwiseConsistencySignature": {
+      "rva": 118484,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptFreeRngState": {
+      "rva": 98699,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_InsertOrMove": {
+      "rva": 71340,
+      "size": 0,
+      "tag": 10
+    },
+    "LoadBinaryValue": {
+      "rva": 93292,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryKey": {
+      "rva": 274800,
+      "size": 0,
+      "tag": 10
+    },
+    "gKsecExSslExtension": {
+      "rva": 324108,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptExportKey": {
+      "rva": 125439,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_Release": {
+      "rva": 60361,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateDHKey": {
+      "rva": 104036,
+      "size": 0,
+      "tag": 10
+    },
+    "X931_keygen_allocate_arrays": {
+      "rva": 192128,
+      "size": 0,
+      "tag": 10
+    },
+    "ApplyEncryptionPadding": {
+      "rva": 32078,
+      "size": 0,
+      "tag": 10
+    },
+    "random_mod": {
+      "rva": 198076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 274468,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullshr": {
+      "rva": 163866,
+      "size": 0,
+      "tag": 10
+    },
+    "l_dwCurFips186DsaRngBlock": {
+      "rva": 349304,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_Copy": {
+      "rva": 67788,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl3InitMacHashLookasideList": {
+      "rva": 150323,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 274708,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 153808,
+      "size": 0,
+      "tag": 10
+    },
+    "__PrvFind": {
+      "rva": 39866,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_FindTableNode": {
+      "rva": 77483,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCtrRngSeed": {
+      "rva": 324864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 274848,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnFreePropertyNode": {
+      "rva": 76734,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA512Final": {
+      "rva": 240000,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ContextFunctions": {
+      "rva": 75380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 274660,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_useNIST": {
+      "rva": 187898,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackPropertyNodeRef": {
+      "rva": 42183,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_Lucas": {
+      "rva": 211850,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_Buffer": {
+      "rva": 74166,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateEccKey": {
+      "rva": 111305,
+      "size": 0,
+      "tag": 10
+    },
+    "rgHashAlgorithmDefaults": {
+      "rva": 335896,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateBaseKeyHandle": {
+      "rva": 4238,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptHashObject": {
+      "rva": 128537,
+      "size": 0,
+      "tag": 10
+    },
+    "digit_allocate_named": {
+      "rva": 181761,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_thread_initialize": {
+      "rva": 186500,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeProviderObject": {
+      "rva": 145593,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptRsaKey": {
+      "rva": 131177,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaExportKeyPair": {
+      "rva": 116861,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhPrivKey521": {
+      "rva": 327256,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhPrivKey256": {
+      "rva": 326640,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegDeleteValue": {
+      "rva": 92816,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaSetProperty": {
+      "rva": 116768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSaveFloatingPointState": {
+      "rva": 274896,
+      "size": 0,
+      "tag": 10
+    },
+    "gcdex_jacobi": {
+      "rva": 212993,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashComputeFileAttributes": {
+      "rva": 172496,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 274512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 274636,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindOrAddInterfaceCfg": {
+      "rva": 44153,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_LoadRoot": {
+      "rva": 82935,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAES128KnownCiphertext": {
+      "rva": 327496,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 324168,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_Release": {
+      "rva": 60361,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptRemoveContextFunction": {
+      "rva": 50097,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertRsaFullPrivateBlob": {
+      "rva": 34230,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDsaPrivKey256": {
+      "rva": 326536,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_exp": {
+      "rva": 186609,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportFunctionOperation": {
+      "rva": 89091,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeUnlockSubjectContext": {
+      "rva": 274548,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegEnumSubKeys": {
+      "rva": 92865,
+      "size": 0,
+      "tag": 10
+    },
+    "CngEncryptMemory": {
+      "rva": 21920,
+      "size": 0,
+      "tag": 10
+    },
+    "add_diff": {
+      "rva": 181286,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcscpy_s": {
+      "rva": 274840,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptRsaObject": {
+      "rva": 131101,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnFreeInterfaceNode": {
+      "rva": 78226,
+      "size": 0,
+      "tag": 10
+    },
+    "GHashAppendDatax86KmodeXmm": {
+      "rva": 269920,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptRemoveContextFunctionProvider": {
+      "rva": 52247,
+      "size": 0,
+      "tag": 10
+    },
+    "Add": {
+      "rva": 268800,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhGenerateKeyPair": {
+      "rva": 117922,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCloseEcRngProvider": {
+      "rva": 120114,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_InterfaceReg": {
+      "rva": 74596,
+      "size": 0,
+      "tag": 10
+    },
+    "Tls1ComputeMac": {
+      "rva": 146510,
+      "size": 0,
+      "tag": 10
+    },
+    "_ConfigFunctionIoHandler": {
+      "rva": 59796,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportProviderOperation": {
+      "rva": 88149,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 274432,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDestroyDHKeyPair": {
+      "rva": 107769,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEnumRegisteredProviders": {
+      "rva": 47634,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCfb": {
+      "rva": 139839,
+      "size": 0,
+      "tag": 10
+    },
+    "DualEcRng_Uninstantiate": {
+      "rva": 122999,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA256Magic": {
+      "rva": 318648,
+      "size": 0,
+      "tag": 10
+    },
+    "DereferenceSslProvHandle": {
+      "rva": 15632,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptAesKeyWrap": {
+      "rva": 140076,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgbQ": {
+      "rva": 295888,
+      "size": 0,
+      "tag": 10
+    },
+    "MSBlockDecrypt": {
+      "rva": 138719,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 274564,
+      "size": 0,
+      "tag": 10
+    },
+    "add_full": {
+      "rva": 181415,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetEcRngProperty": {
+      "rva": 120415,
+      "size": 0,
+      "tag": 10
+    },
+    "CngShutdownNotify": {
+      "rva": 24494,
+      "size": 0,
+      "tag": 10
+    },
+    "Kimmediater_2": {
+      "rva": 201089,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsnicmp": {
+      "rva": 274780,
+      "size": 0,
+      "tag": 10
+    },
+    "Kfdesc_initialize": {
+      "rva": 200451,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetEcRngProperty": {
+      "rva": 120919,
+      "size": 0,
+      "tag": 10
+    },
+    "DualEcRng_Hash_df_Buffers": {
+      "rva": 121193,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportFunctionPropertyModification": {
+      "rva": 91235,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGmacFinal": {
+      "rva": 262016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateKey": {
+      "rva": 274744,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbRsa2048PrivateKey": {
+      "rva": 325016,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDHSecretAgreement": {
+      "rva": 106545,
+      "size": 0,
+      "tag": 10
+    },
+    "SslDecryptPacket": {
+      "rva": 15936,
+      "size": 0,
+      "tag": 10
+    },
+    "desparityonkey": {
+      "rva": 222544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 274460,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateConfigurationFlags": {
+      "rva": 74041,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptExportKeyPair": {
+      "rva": 132725,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaFinalizeKeyPair": {
+      "rva": 118661,
+      "size": 0,
+      "tag": 10
+    },
+    "SYSTEM_RNG_ETW_PROVIDER_Context": {
+      "rva": 345912,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_shift": {
+      "rva": 175612,
+      "size": 0,
+      "tag": 10
+    },
+    "_RegistrationFunctionIoHandler": {
+      "rva": 59411,
+      "size": 0,
+      "tag": 10
+    },
+    "desxkey": {
+      "rva": 261040,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_square": {
+      "rva": 163702,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 274580,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptRngHandle": {
+      "rva": 123976,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_double_reduce_general": {
+      "rva": 217668,
+      "size": 0,
+      "tag": 10
+    },
+    "MSHashFunctionTable": {
+      "rva": 340864,
+      "size": 0,
+      "tag": 10
+    },
+    "AesDecrypt": {
+      "rva": 218912,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCreateSecret": {
+      "rva": 135861,
+      "size": 0,
+      "tag": 10
+    },
+    "AssignDomainParameters": {
+      "rva": 111414,
+      "size": 0,
+      "tag": 10
+    },
+    "LoadStringValue": {
+      "rva": 93875,
+      "size": 0,
+      "tag": 10
+    },
+    "accumulate": {
+      "rva": 174387,
+      "size": 0,
+      "tag": 10
+    },
+    "OS2IP": {
+      "rva": 190423,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportFunctionProviderOperation": {
+      "rva": 90086,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 154562,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveGuardedRegion": {
+      "rva": 274804,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 356432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 274648,
+      "size": 0,
+      "tag": 10
+    },
+    "seedFileWorkItemRoutine": {
+      "rva": 24368,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnLoadFunctionNode": {
+      "rva": 80580,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEncrypt": {
+      "rva": 124991,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe_unlock": {
+      "rva": 26891,
+      "size": 0,
+      "tag": 10
+    },
+    "A_SHAUpdate": {
+      "rva": 222960,
+      "size": 0,
+      "tag": 10
+    },
+    "CngSetDeviceSecurity": {
+      "rva": 19380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsicmp": {
+      "rva": 274740,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_InterfaceRegArray": {
+      "rva": 74736,
+      "size": 0,
+      "tag": 10
+    },
+    "digit_population_count": {
+      "rva": 154804,
+      "size": 0,
+      "tag": 10
+    },
+    "aes128": {
+      "rva": 228064,
+      "size": 0,
+      "tag": 10
+    },
+    "scavengeDpcRoutine": {
+      "rva": 25032,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 26676,
+      "size": 0,
+      "tag": 10
+    },
+    "l_dwCurAesCtrRngBlock": {
+      "rva": 349300,
+      "size": 0,
+      "tag": 10
+    },
+    "CcnCreatePublisher": {
+      "rva": 87014,
+      "size": 0,
+      "tag": 10
+    },
+    "DesCbc": {
+      "rva": 136462,
+      "size": 0,
+      "tag": 10
+    },
+    "g_CfgReg": {
+      "rva": 347544,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_xz": {
+      "rva": 17578,
+      "size": 0,
+      "tag": 10
+    },
+    "ExportLittleModularDigitToBigDWORD": {
+      "rva": 104429,
+      "size": 0,
+      "tag": 10
+    },
+    "rijndaelKeySched": {
+      "rva": 223888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 274704,
+      "size": 0,
+      "tag": 10
+    },
+    "TlsEncryptPacket": {
+      "rva": 147315,
+      "size": 0,
+      "tag": 10
+    },
+    "tripledes": {
+      "rva": 228288,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCcmAssocData01": {
+      "rva": 327560,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptUnprotectSecret": {
+      "rva": 135851,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_AllocCat": {
+      "rva": 67377,
+      "size": 0,
+      "tag": 10
+    },
+    "UninitializeCNG": {
+      "rva": 17322,
+      "size": 0,
+      "tag": 10
+    },
+    "ecaffine_is_infinite": {
+      "rva": 186653,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_shift": {
+      "rva": 184896,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnFreeTableNode": {
+      "rva": 79366,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwUnloadDriver": {
+      "rva": 274760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 274480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryInformationFile": {
+      "rva": 274692,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 154585,
+      "size": 0,
+      "tag": 10
+    },
+    "TestFipsRng": {
+      "rva": 97300,
+      "size": 0,
+      "tag": 10
+    },
+    "GHashExpandKeyC": {
+      "rva": 268976,
+      "size": 0,
+      "tag": 10
+    },
+    "RandomSalt": {
+      "rva": 346572,
+      "size": 0,
+      "tag": 10
+    },
+    "AccessRegistryKey": {
+      "rva": 18810,
+      "size": 0,
+      "tag": 10
+    },
+    "FIPSPreSeedCheck": {
+      "rva": 98817,
+      "size": 0,
+      "tag": 10
+    },
+    "Rc2Cfb": {
+      "rva": 136889,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 274732,
+      "size": 0,
+      "tag": 10
+    },
+    "g_AesCtrSafeCtx": {
+      "rva": 349244,
+      "size": 0,
+      "tag": 10
+    },
+    "HMACSHAUpdate": {
+      "rva": 223776,
+      "size": 0,
+      "tag": 10
+    },
+    "ReopenSystemPreferredRngHandle": {
+      "rva": 34678,
+      "size": 0,
+      "tag": 10
+    },
+    "MD2Transform": {
+      "rva": 263456,
+      "size": 0,
+      "tag": 10
+    },
+    "g_pLoadedProviderList": {
+      "rva": 349296,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDestroyHash": {
+      "rva": 130840,
+      "size": 0,
+      "tag": 10
+    },
+    "ecaffine_projectivize": {
+      "rva": 157023,
+      "size": 0,
+      "tag": 10
+    },
+    "CcnPublish": {
+      "rva": 87707,
+      "size": 0,
+      "tag": 10
+    },
+    "ETW_SYSTEMPRNG_PROVIDE_ENTROPY": {
+      "rva": 275544,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateEccObject": {
+      "rva": 111100,
+      "size": 0,
+      "tag": 10
+    },
+    "RNG16BitStateCheck": {
+      "rva": 153376,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDh1024PrivateKey": {
+      "rva": 326016,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifyRegistryAccess": {
+      "rva": 93240,
+      "size": 0,
+      "tag": 10
+    },
+    "SeReportSecurityEventWithSubCategory": {
+      "rva": 154296,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDHSP80056AConCatKDFTest": {
+      "rva": 110629,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtpInitializeParameters": {
+      "rva": 87812,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetRsaProperty": {
+      "rva": 132253,
+      "size": 0,
+      "tag": 10
+    },
+    "CcnDestroyPublisher": {
+      "rva": 87129,
+      "size": 0,
+      "tag": 10
+    },
+    "Kmulsub": {
+      "rva": 201822,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashAlgHandle": {
+      "rva": 349248,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccOpenProvider": {
+      "rva": 112003,
+      "size": 0,
+      "tag": 10
+    },
+    "PsSetCreateProcessNotifyRoutine": {
+      "rva": 26712,
+      "size": 0,
+      "tag": 10
+    },
+    "_DetermineFunctionInterface": {
+      "rva": 46064,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptHash": {
+      "rva": 128473,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetRsaProperty": {
+      "rva": 132175,
+      "size": 0,
+      "tag": 10
+    },
+    "trailing_zero_count": {
+      "rva": 173940,
+      "size": 0,
+      "tag": 10
+    },
+    "digit_sqrt": {
+      "rva": 218014,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDuplicateHash": {
+      "rva": 129752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 274776,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_SzString": {
+      "rva": 74284,
+      "size": 0,
+      "tag": 10
+    },
+    "DataBlock_FreeBuffer": {
+      "rva": 67129,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 356414,
+      "size": 0,
+      "tag": 10
+    },
+    "I_GetHashEntry": {
+      "rva": 145129,
+      "size": 0,
+      "tag": 10
+    },
+    "SetMpErrno_clue1": {
+      "rva": 35680,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_NIST_P192": {
+      "rva": 299152,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_Contexts": {
+      "rva": 75380,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptOpenSymmetricProvider": {
+      "rva": 128189,
+      "size": 0,
+      "tag": 10
+    },
+    "CngInfoLevel": {
+      "rva": 346008,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCreateRotatedTables": {
+      "rva": 218224,
+      "size": 0,
+      "tag": 10
+    },
+    "rgb3DESKnownCiphertext": {
+      "rva": 324780,
+      "size": 0,
+      "tag": 10
+    },
+    "CngEncryptMemoryInitialize": {
+      "rva": 21660,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadExternalEntropyIntoPool": {
+      "rva": 24504,
+      "size": 0,
+      "tag": 10
+    },
+    "Fips3Des3Key": {
+      "rva": 151113,
+      "size": 0,
+      "tag": 10
+    },
+    "SslDecrementProviderReferenceCount": {
+      "rva": 17110,
+      "size": 0,
+      "tag": 10
+    },
+    "DhMatchParameters": {
+      "rva": 106865,
+      "size": 0,
+      "tag": 10
+    },
+    "EntropyUnregisterSource": {
+      "rva": 17798,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaVerifySignature": {
+      "rva": 117201,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_remove2": {
+      "rva": 213741,
+      "size": 0,
+      "tag": 10
+    },
+    "Test_AesCtrRng_Instantiate": {
+      "rva": 169912,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsDesKey": {
+      "rva": 150983,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDecrypt": {
+      "rva": 7948,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhExportKeyPair": {
+      "rva": 118418,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbIV": {
+      "rva": 324740,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDualEcGen": {
+      "rva": 119372,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccSetProperty": {
+      "rva": 116445,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAESKnownPlaintext": {
+      "rva": 327464,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAES_IV": {
+      "rva": 327512,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptOpenAlgorithmProvider": {
+      "rva": 10832,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptHashData": {
+      "rva": 9768,
+      "size": 0,
+      "tag": 10
+    },
+    "FIPSOutputBlockCheck": {
+      "rva": 98959,
+      "size": 0,
+      "tag": 10
+    },
+    "g_hPromptUserInst": {
+      "rva": 345888,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbHmac": {
+      "rva": 324824,
+      "size": 0,
+      "tag": 10
+    },
+    "des": {
+      "rva": 254528,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGmacInit": {
+      "rva": 261440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 274584,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_irreducible": {
+      "rva": 209982,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_AddContextNode": {
+      "rva": 84829,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnSaveTableNode": {
+      "rva": 79468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 274476,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_Startup": {
+      "rva": 76836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwWaitForSingleObject": {
+      "rva": 274684,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_SzStringArray": {
+      "rva": 74406,
+      "size": 0,
+      "tag": 10
+    },
+    "TestEncDec": {
+      "rva": 95218,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCloseSymmetricProvider": {
+      "rva": 124221,
+      "size": 0,
+      "tag": 10
+    },
+    "rc4": {
+      "rva": 260448,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetProcessCreateTimeQuadPart": {
+      "rva": 274536,
+      "size": 0,
+      "tag": 10
+    },
+    "ecdsa_key_pair": {
+      "rva": 190513,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptSignHash": {
+      "rva": 9950,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_NIST_P384": {
+      "rva": 299800,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindOrAddFunctionPropertyCfg": {
+      "rva": 44477,
+      "size": 0,
+      "tag": 10
+    },
+    "g_CipherSuiteCount": {
+      "rva": 298428,
+      "size": 0,
+      "tag": 10
+    },
+    "ConfigProcessTerminationHandler": {
+      "rva": 42621,
+      "size": 0,
+      "tag": 10
+    },
+    "add_mod": {
+      "rva": 179267,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDeselectRngState": {
+      "rva": 98669,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetDHAlgProperty": {
+      "rva": 105106,
+      "size": 0,
+      "tag": 10
+    },
+    "ExUnregisterExtension": {
+      "rva": 26700,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetKeyProperty": {
+      "rva": 126373,
+      "size": 0,
+      "tag": 10
+    },
+    "IncrementReferenceCount": {
+      "rva": 4424,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGenerateKeyPair": {
+      "rva": 132453,
+      "size": 0,
+      "tag": 10
+    },
+    "LookupCipherSuite": {
+      "rva": 150035,
+      "size": 0,
+      "tag": 10
+    },
+    "ExEventObjectType": {
+      "rva": 274768,
+      "size": 0,
+      "tag": 10
+    },
+    "FIPSGenRandom": {
+      "rva": 153674,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetKeyProperty": {
+      "rva": 126569,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhPrivKey384": {
+      "rva": 326896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetCoalescableTimer": {
+      "rva": 274600,
+      "size": 0,
+      "tag": 10
+    },
+    "low_prime_divisibility": {
+      "rva": 198715,
+      "size": 0,
+      "tag": 10
+    },
+    "X86_ReadRDPMC": {
+      "rva": 27051,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetKeyData": {
+      "rva": 139884,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptOpenRsaProvider": {
+      "rva": 131209,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlNtStatusToDosError": {
+      "rva": 274772,
+      "size": 0,
+      "tag": 10
+    },
+    "random_digits": {
+      "rva": 160750,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDhPrivKey256_for_pairwise": {
+      "rva": 330872,
+      "size": 0,
+      "tag": 10
+    },
+    "DualEcRng_Instantiate": {
+      "rva": 121763,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_AddFunctionPropertyNode": {
+      "rva": 83532,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegDeleteKey": {
+      "rva": 94693,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptRegisterConfigChangeNotify": {
+      "rva": 54109,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_Startup": {
+      "rva": 76836,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCbLengthW": {
+      "rva": 39140,
+      "size": 0,
+      "tag": 10
+    },
+    "g_MinInterfaceVersionAsymetricEncryption": {
+      "rva": 324392,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptExportDHKeyPair": {
+      "rva": 107227,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ContextFunctionProviders": {
+      "rva": 75380,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEncrypt": {
+      "rva": 7580,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 154636,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDualEccRngTest": {
+      "rva": 120587,
+      "size": 0,
+      "tag": 10
+    },
+    "SzString_CchLength": {
+      "rva": 66670,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Alloc": {
+      "rva": 68827,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_xzq": {
+      "rva": 17436,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnSaveInterfaceNode": {
+      "rva": 78341,
+      "size": 0,
+      "tag": 10
+    },
+    "_NewLoadedProviderHandle": {
+      "rva": 39218,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtReportContextOperation": {
+      "rva": 88437,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackInterfaceReg": {
+      "rva": 40658,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_ProviderReg": {
+      "rva": 75258,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_mul22s": {
+      "rva": 160518,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 26621,
+      "size": 0,
+      "tag": 10
+    },
+    "AesInvMatrixMult": {
+      "rva": 285696,
+      "size": 0,
+      "tag": 10
+    },
+    "GHashAppendDataXmm": {
+      "rva": 269616,
+      "size": 0,
+      "tag": 10
+    },
+    "ecvp_dsa": {
+      "rva": 191260,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe_key": {
+      "rva": 170643,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnLoadImageNode": {
+      "rva": 62705,
+      "size": 0,
+      "tag": 10
+    },
+    "add_same": {
+      "rva": 179803,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_initialize": {
+      "rva": 187404,
+      "size": 0,
+      "tag": 10
+    },
+    "ShutdownRNGCng": {
+      "rva": 26759,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptRsaVerifySignature": {
+      "rva": 134314,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 163854,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackImageRegs": {
+      "rva": 43712,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_RemoveInterfaceFunction": {
+      "rva": 77254,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCcmEncryptDecrypt": {
+      "rva": 268496,
+      "size": 0,
+      "tag": 10
+    },
+    "compare_same": {
+      "rva": 180024,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGenerateKeyPair": {
+      "rva": 7298,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDh1024PrivateKey_for_pairwise": {
+      "rva": 327944,
+      "size": 0,
+      "tag": 10
+    },
+    "ecprojective_affinize_many_in_place": {
+      "rva": 155350,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_InterfaceReg": {
+      "rva": 74650,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbRNGSeed": {
+      "rva": 324844,
+      "size": 0,
+      "tag": 10
+    },
+    "MD4Transform": {
+      "rva": 270240,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDhpartyUInfo": {
+      "rva": 330656,
+      "size": 0,
+      "tag": 10
+    },
+    "Kequaler_default": {
+      "rva": 201049,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_FindFunctionNode": {
+      "rva": 60390,
+      "size": 0,
+      "tag": 10
+    },
+    "Ksizer_2": {
+      "rva": 201524,
+      "size": 0,
+      "tag": 10
+    },
+    "HashFirmwareTable": {
+      "rva": 166007,
+      "size": 0,
+      "tag": 10
+    },
+    "wcscpy_s": {
+      "rva": 154308,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_RemoveFunctionNode": {
+      "rva": 84331,
+      "size": 0,
+      "tag": 10
+    },
+    "Kinitialize_prime": {
+      "rva": 205821,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Free": {
+      "rva": 67004,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_poly_inverse": {
+      "rva": 209661,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_mul_no_range_checks": {
+      "rva": 154910,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 274568,
+      "size": 0,
+      "tag": 10
+    },
+    "PI_SUBST": {
+      "rva": 319184,
+      "size": 0,
+      "tag": 10
+    },
+    "X931_keygen_B4": {
+      "rva": 192475,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Remove": {
+      "rva": 71077,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnSavePropertyNode": {
+      "rva": 76764,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptImportKeyPair": {
+      "rva": 135162,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_Acquire": {
+      "rva": 65912,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetRngProperty": {
+      "rva": 100233,
+      "size": 0,
+      "tag": 10
+    },
+    "l_CipherEntryCache": {
+      "rva": 347760,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDestroyKey": {
+      "rva": 12460,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesGcmNonce": {
+      "rva": 327612,
+      "size": 0,
+      "tag": 10
+    },
+    "_LoadInterface": {
+      "rva": 38163,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGenSystemPreferredRandom": {
+      "rva": 35076,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetRngProperty": {
+      "rva": 101429,
+      "size": 0,
+      "tag": 10
+    },
+    "divide_precondition_1": {
+      "rva": 189126,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 274724,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 300584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 274516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullshr": {
+      "rva": 274888,
+      "size": 0,
+      "tag": 10
+    },
+    "memmove": {
+      "rva": 154664,
+      "size": 0,
+      "tag": 10
+    },
+    "Kmuladd": {
+      "rva": 201673,
+      "size": 0,
+      "tag": 10
+    },
+    "WideString_AllocCopy": {
+      "rva": 67175,
+      "size": 0,
+      "tag": 10
+    },
+    "SizeTAdd": {
+      "rva": 35800,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Insert": {
+      "rva": 70344,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA512Magic": {
+      "rva": 318008,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaGetProperty": {
+      "rva": 116729,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDestroyHash": {
+      "rva": 13520,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ProviderRefArray": {
+      "rva": 75824,
+      "size": 0,
+      "tag": 10
+    },
+    "_FreeProcessedBufferDescParameters": {
+      "rva": 4812,
+      "size": 0,
+      "tag": 10
+    },
+    "RandomFillBuffer": {
+      "rva": 166460,
+      "size": 0,
+      "tag": 10
+    },
+    "ecprojective_set_infinite": {
+      "rva": 156928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQuerySystemInformation": {
+      "rva": 274632,
+      "size": 0,
+      "tag": 10
+    },
+    "LoadNumericValue": {
+      "rva": 93642,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptFinalizeKeyPair": {
+      "rva": 135013,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 274752,
+      "size": 0,
+      "tag": 10
+    },
+    "GHashResult": {
+      "rva": 269552,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptFree": {
+      "rva": 35920,
+      "size": 0,
+      "tag": 10
+    },
+    "validate_modular_data1a": {
+      "rva": 180887,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCbcEncrypt": {
+      "rva": 219539,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Enum": {
+      "rva": 70203,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheck": {
+      "rva": 274652,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackImageReg": {
+      "rva": 43512,
+      "size": 0,
+      "tag": 10
+    },
+    "_RegisterImage": {
+      "rva": 55436,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_shift_lost": {
+      "rva": 174564,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl3DeleteMacHashLookasideList": {
+      "rva": 150459,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhDestroyKeyPair": {
+      "rva": 118460,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 26664,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_Instantiate": {
+      "rva": 169068,
+      "size": 0,
+      "tag": 10
+    },
+    "decumulate": {
+      "rva": 174467,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_exp2006": {
+      "rva": 199027,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegQueryKey": {
+      "rva": 92402,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeLockSubjectContext": {
+      "rva": 274556,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA256Final": {
+      "rva": 246528,
+      "size": 0,
+      "tag": 10
+    },
+    "Aes4SboxXmmAsm": {
+      "rva": 221043,
+      "size": 0,
+      "tag": 10
+    },
+    "Kmulsubfrom": {
+      "rva": 201972,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongAdd": {
+      "rva": 35800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 274860,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_allocate_fields": {
+      "rva": 181886,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCbc": {
+      "rva": 137099,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeletePagedLookasideList": {
+      "rva": 274868,
+      "size": 0,
+      "tag": 10
+    },
+    "DualEcRng_Generate_Block": {
+      "rva": 122355,
+      "size": 0,
+      "tag": 10
+    },
+    "_FindPropertyRedundancy": {
+      "rva": 42065,
+      "size": 0,
+      "tag": 10
+    },
+    "AesInvSboxMatrixMult": {
+      "rva": 281600,
+      "size": 0,
+      "tag": 10
+    },
+    "DWORDToBigEndian": {
+      "rva": 254480,
+      "size": 0,
+      "tag": 10
+    },
+    "EnumerateAndHashBufferType": {
+      "rva": 143351,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializePagedLookasideList": {
+      "rva": 274872,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptQueryContextConfiguration": {
+      "rva": 49527,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_RemoveContextNode": {
+      "rva": 85235,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_Resolution_ParamBlock": {
+      "rva": 76500,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_crt_constants": {
+      "rva": 182246,
+      "size": 0,
+      "tag": 10
+    },
+    "_RemoveFromLoadedProviderList": {
+      "rva": 35979,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUnpack_SzString": {
+      "rva": 74317,
+      "size": 0,
+      "tag": 10
+    },
+    "validate_modular_data2a": {
+      "rva": 180991,
+      "size": 0,
+      "tag": 10
+    },
+    "_ProcessBufferDescParameters": {
+      "rva": 4552,
+      "size": 0,
+      "tag": 10
+    },
+    "Test_AesCtrRng_Generate": {
+      "rva": 170083,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnFreeContextNode": {
+      "rva": 78815,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGmacUpdate": {
+      "rva": 261616,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_AddInterfaceFunction": {
+      "rva": 77187,
+      "size": 0,
+      "tag": 10
+    },
+    "dwg_ceil_divide": {
+      "rva": 154776,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_mul": {
+      "rva": 184768,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_XOR": {
+      "rva": 168815,
+      "size": 0,
+      "tag": 10
+    },
+    "sub_mod": {
+      "rva": 180249,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 345872,
+      "size": 0,
+      "tag": 10
+    },
+    "GHashAppendDataC": {
+      "rva": 269136,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslLookupCipherSuiteInfo": {
+      "rva": 144201,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackFunctionRefs": {
+      "rva": 45362,
+      "size": 0,
+      "tag": 10
+    },
+    "CngPageableSection": {
+      "rva": 345972,
+      "size": 0,
+      "tag": 10
+    },
+    "HashOncePerBootBlobs": {
+      "rva": 166647,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcGenRandom": {
+      "rva": 120187,
+      "size": 0,
+      "tag": 10
+    },
+    "RC2": {
+      "rva": 264224,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnMarkImageNodeAsDeleted": {
+      "rva": 63214,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwLoadDriver": {
+      "rva": 274756,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha512KATAnswer": {
+      "rva": 327856,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegEnumValues": {
+      "rva": 93042,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl2ComputeMac": {
+      "rva": 149077,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateValueKey": {
+      "rva": 274832,
+      "size": 0,
+      "tag": 10
+    },
+    "__CfgFind": {
+      "rva": 40795,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccImportKeyPair": {
+      "rva": 114012,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslEncryptPacket": {
+      "rva": 143656,
+      "size": 0,
+      "tag": 10
+    },
+    "CcnCancelSubscription": {
+      "rva": 87426,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSystemPreferredRngHandle": {
+      "rva": 34888,
+      "size": 0,
+      "tag": 10
+    },
+    "TripleDesEcb": {
+      "rva": 136338,
+      "size": 0,
+      "tag": 10
+    },
+    "AesSbox": {
+      "rva": 276480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 274484,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 274884,
+      "size": 0,
+      "tag": 10
+    },
+    "Generate_PrivateKey": {
+      "rva": 103781,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptFree": {
+      "rva": 28126,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslImportKey": {
+      "rva": 145860,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 274472,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ContextConfig": {
+      "rva": 74166,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 300688,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegOpenKey": {
+      "rva": 92240,
+      "size": 0,
+      "tag": 10
+    },
+    "Ssl3AllocMacHash": {
+      "rva": 150427,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptQueryContextFunctionConfiguration": {
+      "rva": 51357,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccCloseProvider": {
+      "rva": 112496,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateBaseAlgHandle": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwReadFile": {
+      "rva": 274688,
+      "size": 0,
+      "tag": 10
+    },
+    "MapBignumErrnoToStatus": {
+      "rva": 35436,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgAdtpFormatPropertyBlock": {
+      "rva": 87973,
+      "size": 0,
+      "tag": 10
+    },
+    "_GetServicePathFromDevice": {
+      "rva": 37563,
+      "size": 0,
+      "tag": 10
+    },
+    "Test_AesCtrRng_Reseed": {
+      "rva": 170378,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCbcDecrypt": {
+      "rva": 220255,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAsymmetricEncryptionInterface": {
+      "rva": 102803,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExGetPreviousMode": {
+      "rva": 274628,
+      "size": 0,
+      "tag": 10
+    },
+    "rgszChainModeNameArray": {
+      "rva": 335464,
+      "size": 0,
+      "tag": 10
+    },
+    "g_evtLoaderLock": {
+      "rva": 349280,
+      "size": 0,
+      "tag": 10
+    },
+    "_ClientUnregisterConfigChangeNotify": {
+      "rva": 45991,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDsa1024PrivateKey": {
+      "rva": 325560,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Crypto_RNGHandle": {
+      "rva": 345904,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptAlloc": {
+      "rva": 28096,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_LucasUV": {
+      "rva": 212381,
+      "size": 0,
+      "tag": 10
+    },
+    "g_PrvReg": {
+      "rva": 347616,
+      "size": 0,
+      "tag": 10
+    },
+    "_ConfigurationFunctionIoHandler": {
+      "rva": 54139,
+      "size": 0,
+      "tag": 10
+    },
+    "HMACSHAInit": {
+      "rva": 223408,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_mul22u": {
+      "rva": 160265,
+      "size": 0,
+      "tag": 10
+    },
+    "rgwszCipherNames": {
+      "rva": 341180,
+      "size": 0,
+      "tag": 10
+    },
+    "CcnCancelSubscriptionProcess": {
+      "rva": 87563,
+      "size": 0,
+      "tag": 10
+    },
+    "mod_sqrt": {
+      "rva": 210460,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDuplicateHash": {
+      "rva": 13638,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateSslHashHandle": {
+      "rva": 15812,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackFunctionNodeRefs": {
+      "rva": 45038,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslOpenProvider": {
+      "rva": 145624,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryParameterList": {
+      "rva": 143274,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbAesCcmPlaintext01": {
+      "rva": 325012,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnSaveInterfaceNode": {
+      "rva": 60215,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptLockRng": {
+      "rva": 98565,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186rng_dsa_destroy": {
+      "rva": 173187,
+      "size": 0,
+      "tag": 10
+    },
+    "DesCfb": {
+      "rva": 136754,
+      "size": 0,
+      "tag": 10
+    },
+    "_AddToLoadedProviderList": {
+      "rva": 35948,
+      "size": 0,
+      "tag": 10
+    },
+    "KdfRouterMapping": {
+      "rva": 341040,
+      "size": 0,
+      "tag": 10
+    },
+    "_NewLocalMachineKeyNameString": {
+      "rva": 91973,
+      "size": 0,
+      "tag": 10
+    },
+    "sub_same": {
+      "rva": 180793,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbRNGResult": {
+      "rva": 324912,
+      "size": 0,
+      "tag": 10
+    },
+    "rgSymmAlgorithmDefaults": {
+      "rva": 331376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContext": {
+      "rva": 274560,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptImportKey": {
+      "rva": 11912,
+      "size": 0,
+      "tag": 10
+    },
+    "GatherCPUSpecificCountersPrivileged": {
+      "rva": 27220,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_FindContextNode": {
+      "rva": 77344,
+      "size": 0,
+      "tag": 10
+    },
+    "SslExportKey": {
+      "rva": 16118,
+      "size": 0,
+      "tag": 10
+    },
+    "Rc2Cbc": {
+      "rva": 136681,
+      "size": 0,
+      "tag": 10
+    },
+    "CBC": {
+      "rva": 228448,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptProtectSecret": {
+      "rva": 135851,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha256KATAnswer": {
+      "rva": 327816,
+      "size": 0,
+      "tag": 10
+    },
+    "WriteSeed": {
+      "rva": 19250,
+      "size": 0,
+      "tag": 10
+    },
+    "CngDeviceControl": {
+      "rva": 19948,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptHashAlgorithm": {
+      "rva": 128505,
+      "size": 0,
+      "tag": 10
+    },
+    "g_pCachedRngRWLock": {
+      "rva": 349268,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_AddInterfaceNode": {
+      "rva": 64548,
+      "size": 0,
+      "tag": 10
+    },
+    "HMACSHAFinal": {
+      "rva": 223792,
+      "size": 0,
+      "tag": 10
+    },
+    "LookupCipherFunction": {
+      "rva": 124116,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaCloseProvider": {
+      "rva": 116702,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPagableImageSection": {
+      "rva": 274844,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeCNG": {
+      "rva": 17162,
+      "size": 0,
+      "tag": 10
+    },
+    "Kinvert_many": {
+      "rva": 202253,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaOpenProvider": {
+      "rva": 116672,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptResolveProviders": {
+      "rva": 57945,
+      "size": 0,
+      "tag": 10
+    },
+    "__ecprojective_add_helper": {
+      "rva": 157134,
+      "size": 0,
+      "tag": 10
+    },
+    "fips186bignum_create_modulus": {
+      "rva": 100803,
+      "size": 0,
+      "tag": 10
+    },
+    "KeRegCreateKey": {
+      "rva": 92105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 274720,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ImageRegs": {
+      "rva": 75097,
+      "size": 0,
+      "tag": 10
+    },
+    "Validate_Modulus": {
+      "rva": 103715,
+      "size": 0,
+      "tag": 10
+    },
+    "HashFirstUserModeCallerBlobs": {
+      "rva": 166974,
+      "size": 0,
+      "tag": 10
+    },
+    "FipsRNGPreHashCheck": {
+      "rva": 153247,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackContextRefs": {
+      "rva": 45667,
+      "size": 0,
+      "tag": 10
+    },
+    "rgFips186DsaRngSynchBlock": {
+      "rva": 349320,
+      "size": 0,
+      "tag": 10
+    },
+    "sub_diff": {
+      "rva": 181632,
+      "size": 0,
+      "tag": 10
+    },
+    "MSEcRngFunctionTable": {
+      "rva": 331352,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptRsaPairWiseCheck": {
+      "rva": 134530,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateBaseHashHandle": {
+      "rva": 4362,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptImportDHKeyPair": {
+      "rva": 110575,
+      "size": 0,
+      "tag": 10
+    },
+    "CngEncryptMemMutex": {
+      "rva": 345976,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptEnumProviders": {
+      "rva": 6088,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 274592,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateRegistrationFlags": {
+      "rva": 74008,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_Acquire": {
+      "rva": 85382,
+      "size": 0,
+      "tag": 10
+    },
+    "probable_prime": {
+      "rva": 160782,
+      "size": 0,
+      "tag": 10
+    },
+    "rgb3DESKnownPlaintext": {
+      "rva": 324772,
+      "size": 0,
+      "tag": 10
+    },
+    "GF2_extended_GCD": {
+      "rva": 208067,
+      "size": 0,
+      "tag": 10
+    },
+    "Kiszeroer_default": {
+      "rva": 201237,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccGetProperty": {
+      "rva": 116128,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_WTLS_6": {
+      "rva": 298652,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_AddInterfaceNode": {
+      "rva": 84435,
+      "size": 0,
+      "tag": 10
+    },
+    "GetMasterPrngOutput": {
+      "rva": 25464,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsicmp": {
+      "rva": 154154,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnLoadProviderNode": {
+      "rva": 63313,
+      "size": 0,
+      "tag": 10
+    },
+    "_DeleteLoadedProviderHandle": {
+      "rva": 35920,
+      "size": 0,
+      "tag": 10
+    },
+    "_IsImageResolution": {
+      "rva": 41626,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnicodeStringToInteger": {
+      "rva": 274784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 274712,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSetAuditParameter": {
+      "rva": 154284,
+      "size": 0,
+      "tag": 10
+    },
+    "UnloadProvider": {
+      "rva": 39045,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeConfig": {
+      "rva": 42462,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtrRng_Uninstantiate": {
+      "rva": 169860,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_OnFreeInterfaceNode": {
+      "rva": 60185,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializedMemory": {
+      "rva": 346116,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_RemoveProviderNode": {
+      "rva": 65765,
+      "size": 0,
+      "tag": 10
+    },
+    "_RegisterConfigChangeNotifyCommon": {
+      "rva": 42649,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_RemoveFunctionProvider": {
+      "rva": 77097,
+      "size": 0,
+      "tag": 10
+    },
+    "_PrvReg_LoadRoot": {
+      "rva": 64032,
+      "size": 0,
+      "tag": 10
+    },
+    "NewGenRandomEx": {
+      "rva": 165955,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_FindProviderNode": {
+      "rva": 60629,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptSymmKey": {
+      "rva": 124052,
+      "size": 0,
+      "tag": 10
+    },
+    "SslLookupCipherLengths": {
+      "rva": 15850,
+      "size": 0,
+      "tag": 10
+    },
+    "Sub": {
+      "rva": 268868,
+      "size": 0,
+      "tag": 10
+    },
+    "GetPBKDF2Block": {
+      "rva": 14776,
+      "size": 0,
+      "tag": 10
+    },
+    "AesSelfTest": {
+      "rva": 19710,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_alloc_temp": {
+      "rva": 35705,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptCloseDHProvider": {
+      "rva": 106460,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDh256PrivateKey_v": {
+      "rva": 328520,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDh256PrivateKey_u": {
+      "rva": 329552,
+      "size": 0,
+      "tag": 10
+    },
+    "AesCtr_safe_select": {
+      "rva": 170770,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ProviderRef": {
+      "rva": 75732,
+      "size": 0,
+      "tag": 10
+    },
+    "Krandomizer_2": {
+      "rva": 201376,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhFinalizeKeyPair": {
+      "rva": 118375,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbDhpartyVInfo": {
+      "rva": 330664,
+      "size": 0,
+      "tag": 10
+    },
+    "GHashExpandKeyX86": {
+      "rva": 270064,
+      "size": 0,
+      "tag": 10
+    },
+    "SHA384Init": {
+      "rva": 229520,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbSha1KAT_HMAC_Msg": {
+      "rva": 327680,
+      "size": 0,
+      "tag": 10
+    },
+    "SPSslLookupCipherLengths": {
+      "rva": 144591,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertRsaPrivateBlobToFullRsa": {
+      "rva": 33423,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ProviderReg": {
+      "rva": 75179,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptDestroyKeyPair": {
+      "rva": 132618,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQueryAuthenticationIdToken": {
+      "rva": 274664,
+      "size": 0,
+      "tag": 10
+    },
+    "_PackImageNodeRef": {
+      "rva": 41893,
+      "size": 0,
+      "tag": 10
+    },
+    "to_modular": {
+      "rva": 185404,
+      "size": 0,
+      "tag": 10
+    },
+    "CngExtensionRegistration": {
+      "rva": 346016,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEccGetAlgProperty": {
+      "rva": 115576,
+      "size": 0,
+      "tag": 10
+    },
+    "TransformMD5": {
+      "rva": 271376,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptGetAlgProperty": {
+      "rva": 126741,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 274904,
+      "size": 0,
+      "tag": 10
+    },
+    "UnicodeString_Init_FromWideString": {
+      "rva": 68544,
+      "size": 0,
+      "tag": 10
+    },
+    "AesGcmMacField": {
+      "rva": 258800,
+      "size": 0,
+      "tag": 10
+    },
+    "_FreeImage": {
+      "rva": 38081,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 154260,
+      "size": 0,
+      "tag": 10
+    },
+    "AddEntropyWithUniqueSource": {
+      "rva": 23158,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptSetAlgProperty": {
+      "rva": 127354,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGetFipsAlgorithmMode": {
+      "rva": 42720,
+      "size": 0,
+      "tag": 10
+    },
+    "_IsImagePath": {
+      "rva": 36092,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgGpGetSslCipherSuiteOrder": {
+      "rva": 86048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUnregisterExtension": {
+      "rva": 274524,
+      "size": 0,
+      "tag": 10
+    },
+    "IsModulusCreated": {
+      "rva": 104827,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 274504,
+      "size": 0,
+      "tag": 10
+    },
+    "random_bytes": {
+      "rva": 35525,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_Refresh": {
+      "rva": 65869,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ImageRefs": {
+      "rva": 75696,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateProviderMode": {
+      "rva": 73810,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 274588,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_SetInterfaceFunctions": {
+      "rva": 60481,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCCryptPerThreadRngCleanup": {
+      "rva": 100638,
+      "size": 0,
+      "tag": 10
+    },
+    "_ValidateKernelModeObjectHandle": {
+      "rva": 91904,
+      "size": 0,
+      "tag": 10
+    },
+    "Fips186_3GenEccPrivExpon": {
+      "rva": 111745,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExRegisterExtension": {
+      "rva": 274576,
+      "size": 0,
+      "tag": 10
+    },
+    "AppHashHashBytes": {
+      "rva": 171089,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbEcDsaPrivKey521": {
+      "rva": 327048,
+      "size": 0,
+      "tag": 10
+    },
+    "mp_gcd": {
+      "rva": 206372,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateDHAlgorithm": {
+      "rva": 103382,
+      "size": 0,
+      "tag": 10
+    },
+    "EntropyProvideData": {
+      "rva": 17990,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptFinishHash": {
+      "rva": 129379,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 274736,
+      "size": 0,
+      "tag": 10
+    },
+    "_RegisterInterfaces": {
+      "rva": 55286,
+      "size": 0,
+      "tag": 10
+    },
+    "ReferenceSslProvHandle": {
+      "rva": 15604,
+      "size": 0,
+      "tag": 10
+    },
+    "ec_WTLS_7": {
+      "rva": 298788,
+      "size": 0,
+      "tag": 10
+    },
+    "DWORDtoByteCopy": {
+      "rva": 173249,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDhImportKeyPair": {
+      "rva": 118792,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptEcDsaDestroyKeyPair": {
+      "rva": 116837,
+      "size": 0,
+      "tag": 10
+    },
+    "rgbHmacKey": {
+      "rva": 324796,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 154685,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_destruction": {
+      "rva": 182361,
+      "size": 0,
+      "tag": 10
+    },
+    "PrvReg_FindImageNode": {
+      "rva": 60390,
+      "size": 0,
+      "tag": 10
+    },
+    "UninitializeLoader": {
+      "rva": 39425,
+      "size": 0,
+      "tag": 10
+    },
+    "WideMultiString_Copy_ToSzStringArray": {
+      "rva": 69782,
+      "size": 0,
+      "tag": 10
+    },
+    "MSCryptHashData": {
+      "rva": 129126,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 154718,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 154676,
+      "size": 0,
+      "tag": 10
+    },
+    "desx": {
+      "rva": 261104,
+      "size": 0,
+      "tag": 10
+    },
+    "CfgReg_Refresh": {
+      "rva": 85339,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 274452,
+      "size": 0,
+      "tag": 10
+    },
+    "rsa_export": {
+      "rva": 182993,
+      "size": 0,
+      "tag": 10
+    },
+    "IoPack_ContextFunctionConfig": {
+      "rva": 74166,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 356472,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSignatureInterface": {
+      "rva": 102828,
+      "size": 0,
+      "tag": 10
+    },
+    "validateMSCryptRsaAlgorithm": {
+      "rva": 131145,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromPagedLookasideList": {
+      "rva": 150224,
+      "size": 0,
+      "tag": 10
+    },
+    "PADDING": {
+      "rva": 319440,
+      "size": 0,
+      "tag": 10
+    },
+    "_CfgReg_OnSaveContextNode": {
+      "rva": 78917,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlNtStatusToDosErrorNoTeb": {
+      "rva": 274828,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

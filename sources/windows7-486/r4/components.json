@@ -1,0 +1,3444 @@
+{
+  "generated_utc": "2026-11-30T01:39:31.238830+00:00",
+  "components": {
+    "halacpi.dll": {
+      "path": "<WORKSPACE>\\windows7-486\\r3\\bin\\hal486.dll",
+      "sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914",
+      "bytes": 156672,
+      "component": "halacpi.dll",
+      "parent_sha256": "aee279c523f00d419bf2adf3bfee54bfd8701559419a924979b92ae0a9ac19d7",
+      "labels": {
+        "clock_update": 167936,
+        "delta2_ok": 168003,
+        "delta0_hal": 168062,
+        "delta0_ok": 168067,
+        "bounded_transition": 168079,
+        "accumulate": 168087,
+        "clock_init": 168099,
+        "clock_publish": 168158,
+        "clock_cached": 168193,
+        "clock_done": 168204,
+        "read_pair": 168211,
+        "pair_retry": 168216,
+        "pair_hal": 168355,
+        "pair_mode3": 168390,
+        "mode3_high": 168437,
+        "pair_null": 168443,
+        "clock_invalid": 176888,
+        "verify_reload": 168452,
+        "verify_poll": 168484,
+        "verify_mode2": 168528,
+        "verify_again": 168541,
+        "verify_found": 168573,
+        "verify_delta": 168589,
+        "verify_sum": 168600,
+        "verify_hal": 168636,
+        "verify_done": 168647,
+        "crt": 176770,
+        "crt_bios": 176817,
+        "crt_hal": 176832,
+        "crt_mod": 176842,
+        "crt_positive": 176865,
+        "period_verify": 176128,
+        "period_poll": 176221,
+        "period_delta2": 176252,
+        "period_delta0": 176280,
+        "period_mode2": 176331,
+        "period_edge": 176344,
+        "period_next": 176367,
+        "period_check": 176403,
+        "phase_tolerant_crt": 176423,
+        "phase_bios_modulus": 176470,
+        "phase_hal_modulus": 176483,
+        "phase_candidates": 176491,
+        "phase_ready_0": 176528,
+        "phase_ready_0_keep": 176555,
+        "phase_ready_1": 176571,
+        "phase_ready_1_keep": 176598,
+        "phase_ready_2": 176601,
+        "phase_ready_2_keep": 176628,
+        "phase_ready_3": 176648,
+        "phase_ready_3_keep": 176675,
+        "phase_ready_4": 176695,
+        "phase_ready_4_keep": 176722,
+        "phase_bios_bound": 176747,
+        "phase_bound": 176752,
+        "original_clock_invalid": 168450,
+        "mode3_zero_guard": 184320,
+        "pit2_boundary_retry": 186368,
+        "hal_pit0_boundary_retry": 186405,
+        "qpc": 186442,
+        "qpc_done": 186473,
+        "virtual_cycles": 186477,
+        "scale_cycles": 186492,
+        "pm_counter": 186552,
+        "scale_pm": 186572,
+        "stall": 186632,
+        "stall_admitted": 186659,
+        "stall_chunk": 186670,
+        "stall_size": 186688,
+        "stall_poll": 186722,
+        "stall_chunk_done": 186748,
+        "stall_done": 186756,
+        "no_hardware_tsc_write": 186761,
+        "synthetic_mhz": 186762,
+        "up_calibrate": 186784,
+        "up_ok": 186801,
+        "beep_off": 186807,
+        "init_clock": 186812,
+        "resume_clock": 186947,
+        "fixed_interval": 187039
+      },
+      "clock_rva": 167936,
+      "state_rva": 266240,
+      "changes": [
+        {
+          "kind": "whole_function",
+          "symbol": "KeQueryPerformanceCounter",
+          "site": 41082,
+          "target": 186442
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "KeStallExecutionProcessor",
+          "site": 42676,
+          "target": 186632
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalpResetProcessorCounter",
+          "site": 41974,
+          "target": 186761
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalpRestoreProcessorCounter",
+          "site": 42062,
+          "target": 186761
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalpScaleTimers",
+          "site": 46552,
+          "target": 186762
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalCalibratePerformanceCounter",
+          "site": 42450,
+          "target": 186784
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalMakeBeep",
+          "site": 71160,
+          "target": 186807
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalpInitializeClock",
+          "site": 40606,
+          "target": 186812
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "HalSetTimeIncrement",
+          "site": 40682,
+          "target": 187039
+        },
+        {
+          "site": "0x11ca4",
+          "trampoline": "0x2daa7",
+          "length": 5,
+          "label": "irq0_clock_sample"
+        },
+        {
+          "site": "0x22d6",
+          "trampoline": "0x2daba",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x23a3",
+          "trampoline": "0x2daca",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2536",
+          "trampoline": "0x2dada",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x25d5",
+          "trampoline": "0x2daea",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2626",
+          "trampoline": "0x2dafa",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2cee",
+          "trampoline": "0x2db0a",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2dab",
+          "trampoline": "0x2db1a",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2dfe",
+          "trampoline": "0x2db2a",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa438",
+          "trampoline": "0x2db3a",
+          "length": 9,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa45d",
+          "trampoline": "0x2db4b",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa541",
+          "trampoline": "0x2db5b",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa5a0",
+          "trampoline": "0x2db69",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xabc6",
+          "trampoline": "0x2db7b",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xabec",
+          "trampoline": "0x2db88",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xad37",
+          "trampoline": "0x2db96",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xb5f6",
+          "kind": "unreachable_or_global_ud",
+          "reason": "HalpScaleTimers"
+        },
+        {
+          "site": "0xb607",
+          "kind": "unreachable_or_global_ud",
+          "reason": "HalpScaleTimers"
+        },
+        {
+          "site": "0xc367",
+          "trampoline": "0x2dba4",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x11b06",
+          "trampoline": "0x2dbb1",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x11b8e",
+          "trampoline": "0x2dbc1",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x11d26",
+          "trampoline": "0x2dbd1",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x11e6f",
+          "trampoline": "0x2dbe1",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x23280",
+          "trampoline": "0x2dbf1",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x23294",
+          "trampoline": "0x2dbff",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "edits": [
+        {
+          "rva": 41082,
+          "original": "8bff558bec",
+          "replacement": "e9cb370200",
+          "label": "KeQueryPerformanceCounter"
+        },
+        {
+          "rva": 42676,
+          "original": "8bff558bec",
+          "replacement": "e94f320200",
+          "label": "KeStallExecutionProcessor"
+        },
+        {
+          "rva": 41974,
+          "original": "e80b1b0000",
+          "replacement": "e98e350200",
+          "label": "HalpResetProcessorCounter"
+        },
+        {
+          "rva": 42062,
+          "original": "64a1200000",
+          "replacement": "e936350200",
+          "label": "HalpRestoreProcessorCounter"
+        },
+        {
+          "rva": 46552,
+          "original": "8bff558bec",
+          "replacement": "e9ad230200",
+          "label": "HalpScaleTimers"
+        },
+        {
+          "rva": 42450,
+          "original": "8bff558bec",
+          "replacement": "e9c9330200",
+          "label": "HalCalibratePerformanceCounter"
+        },
+        {
+          "rva": 71160,
+          "original": "558bece888",
+          "replacement": "e9bac30100",
+          "label": "HalMakeBeep"
+        },
+        {
+          "rva": 10716,
+          "original": "30270000",
+          "replacement": "30870100",
+          "label": "fixed_minimum_interval"
+        },
+        {
+          "rva": 40606,
+          "original": "a180380280",
+          "replacement": "e9193b0200",
+          "label": "HalpInitializeClock"
+        },
+        {
+          "rva": 40682,
+          "original": "8bff558bec",
+          "replacement": "e9b03b0200",
+          "label": "HalSetTimeIncrement"
+        },
+        {
+          "rva": 72868,
+          "original": "5455535657",
+          "replacement": "e9febd0100",
+          "label": "irq0_clock_sample"
+        },
+        {
+          "rva": 38426,
+          "original": "e8fd790000",
+          "replacement": "e899420200",
+          "label": "pit_backed_pm_read"
+        },
+        {
+          "rva": 38597,
+          "original": "e852790000",
+          "replacement": "e8ee410200",
+          "label": "pit_backed_pm_read"
+        },
+        {
+          "rva": 38624,
+          "original": "e837790000",
+          "replacement": "e8d3410200",
+          "label": "pit_backed_pm_read"
+        },
+        {
+          "rva": 38895,
+          "original": "e828780000",
+          "replacement": "e8c4400200",
+          "label": "pit_backed_pm_read"
+        },
+        {
+          "rva": 46912,
+          "original": "e8d7580000",
+          "replacement": "e873210200",
+          "label": "pit_backed_pm_read"
+        },
+        {
+          "rva": 8918,
+          "original": "0f312b87f8310000",
+          "replacement": "e9dfb70200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 9123,
+          "original": "0f312b8118330000",
+          "replacement": "e922b70200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 9526,
+          "original": "0f312b87f8310000",
+          "replacement": "e99fb50200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 9685,
+          "original": "0f312b8118330000",
+          "replacement": "e910b50200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 9766,
+          "original": "0f312b8118330000",
+          "replacement": "e9cfb40200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 11502,
+          "original": "0f312b87f8310000",
+          "replacement": "e917ae0200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 11691,
+          "original": "0f312b8118330000",
+          "replacement": "e96aad0200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 11774,
+          "original": "0f312b8118330000",
+          "replacement": "e927ad0200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 42040,
+          "original": "0f318904cd603e0280",
+          "replacement": "e9fd36020090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 42077,
+          "original": "0f313b15643e0280",
+          "replacement": "e9e9360200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 42305,
+          "original": "0f318bf08bfa",
+          "replacement": "e91536020090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 42400,
+          "original": "0f313bd772da",
+          "replacement": "e9c435020090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 43974,
+          "original": "0f318945f8",
+          "replacement": "e9b02f0200",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 44012,
+          "original": "0f318bf02bf3",
+          "replacement": "e9972f020090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 44343,
+          "original": "0f3156578bf8",
+          "replacement": "e95a2e020090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 50023,
+          "original": "0f318955fc",
+          "replacement": "e938180200",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 72454,
+          "original": "0f312b87f8310000",
+          "replacement": "e9a6c00100909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 72590,
+          "original": "0f312b8118330000",
+          "replacement": "e92ec00100909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 72998,
+          "original": "0f312b87f8310000",
+          "replacement": "e9a6be0100909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 73327,
+          "original": "0f312b8118330000",
+          "replacement": "e96dbd0100909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 144000,
+          "original": "0f318bd88bfa",
+          "replacement": "e96ca9000090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 144020,
+          "original": "0f313bd77752",
+          "replacement": "e966a9000090",
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "gap_removal": [
+        {
+          "offset": 130048,
+          "bytes": 7168,
+          "sha256": "74a463d80656b1e15c6f78b1d88726549a2cf11ee2eab5a62b9c909951a4ca27"
+        }
+      ],
+      "qpc_hz": 1193182,
+      "synthetic_cycles_hz": 100000000,
+      "original_rdtsc_sites": 24
+    },
+    "winload.exe": {
+      "path": "<WORKSPACE>\\windows7-486\\r2\\bin\\winload.exe",
+      "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+      "bytes": 528896,
+      "component": "winload.exe",
+      "parent_sha256": "01ca12cc3ecdb10ca09359e859ccad9e6921cd19916220233dd6decbf51856ed",
+      "labels": {
+        "clock_update": 696320,
+        "delta2_ok": 696387,
+        "delta0_hal": 696446,
+        "delta0_ok": 696451,
+        "bounded_transition": 696463,
+        "accumulate": 696471,
+        "clock_init": 696483,
+        "clock_publish": 696542,
+        "clock_cached": 696577,
+        "clock_done": 696588,
+        "read_pair": 696595,
+        "pair_retry": 696600,
+        "pair_hal": 696739,
+        "pair_mode3": 696774,
+        "mode3_high": 696821,
+        "pair_null": 696827,
+        "clock_invalid": 705272,
+        "verify_reload": 696836,
+        "verify_poll": 696868,
+        "verify_mode2": 696912,
+        "verify_again": 696925,
+        "verify_found": 696957,
+        "verify_delta": 696973,
+        "verify_sum": 696984,
+        "verify_hal": 697020,
+        "verify_done": 697031,
+        "crt": 705154,
+        "crt_bios": 705201,
+        "crt_hal": 705216,
+        "crt_mod": 705226,
+        "crt_positive": 705249,
+        "period_verify": 704512,
+        "period_poll": 704605,
+        "period_delta2": 704636,
+        "period_delta0": 704664,
+        "period_mode2": 704715,
+        "period_edge": 704728,
+        "period_next": 704751,
+        "period_check": 704787,
+        "phase_tolerant_crt": 704807,
+        "phase_bios_modulus": 704854,
+        "phase_hal_modulus": 704867,
+        "phase_candidates": 704875,
+        "phase_ready_0": 704912,
+        "phase_ready_0_keep": 704939,
+        "phase_ready_1": 704955,
+        "phase_ready_1_keep": 704982,
+        "phase_ready_2": 704985,
+        "phase_ready_2_keep": 705012,
+        "phase_ready_3": 705032,
+        "phase_ready_3_keep": 705059,
+        "phase_ready_4": 705079,
+        "phase_ready_4_keep": 705106,
+        "phase_bios_bound": 705131,
+        "phase_bound": 705136,
+        "original_clock_invalid": 696834,
+        "mode3_zero_guard": 712704,
+        "pit2_boundary_retry": 714752,
+        "hal_pit0_boundary_retry": 714789,
+        "qpc": 714826,
+        "qpc_done": 714857,
+        "virtual_cycles": 714861,
+        "scale_cycles": 714876,
+        "pm_counter": 714936,
+        "scale_pm": 714954,
+        "stall": 715014,
+        "stall_admitted": 715041,
+        "stall_chunk": 715052,
+        "stall_size": 715070,
+        "stall_poll": 715104,
+        "stall_chunk_done": 715130,
+        "stall_done": 715138,
+        "bl_qpc": 715143,
+        "bl_qpc_read": 715164,
+        "bl_init": 715169
+      },
+      "clock_rva": 696320,
+      "state_rva": 794624,
+      "changes": [
+        {
+          "kind": "whole_function",
+          "symbol": "BlArchGetPerformanceCounter",
+          "site": 35659,
+          "target": 714861
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "BlTimeQueryPerformanceCounter",
+          "site": 183878,
+          "target": 715143
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "BlpTimeInitialize",
+          "site": 183902,
+          "target": 715169
+        },
+        {
+          "site": "0x8b69",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlArchGetPerformanceCounter"
+        },
+        {
+          "site": "0x9b0f",
+          "trampoline": "0xae9c7",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x9b17",
+          "trampoline": "0xae9d5",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x1cbe7",
+          "trampoline": "0xae9e3",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2cdc7",
+          "trampoline": "0xae9f0",
+          "length": 9,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2cdfb",
+          "trampoline": "0xaea01",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2ce5b",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlTimeQueryPerformanceCounter"
+        },
+        {
+          "site": "0x2ce75",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlpTimeInitialize"
+        },
+        {
+          "site": "0x2ce84",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlpTimeInitialize"
+        },
+        {
+          "site": "0x54550",
+          "trampoline": "0xaea13",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5455f",
+          "trampoline": "0xaea22",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x54599",
+          "trampoline": "0xaea31",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x54b8c",
+          "trampoline": "0xaea3f",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x54bab",
+          "trampoline": "0xaea4d",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x54be7",
+          "trampoline": "0xaea5c",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "edits": [
+        {
+          "rva": 35659,
+          "original": "8bff558bec",
+          "replacement": "e91d5d0a00",
+          "label": "BlArchGetPerformanceCounter"
+        },
+        {
+          "rva": 183878,
+          "original": "85c074118b0d70334900",
+          "replacement": "e93c1b08009090909090",
+          "label": "BlTimeQueryPerformanceCounter"
+        },
+        {
+          "rva": 183902,
+          "original": "8bff535657",
+          "replacement": "e93e1b0800",
+          "label": "BlpTimeInitialize"
+        },
+        {
+          "rva": 39695,
+          "original": "0f3156578bf0",
+          "replacement": "e9b34e0a0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 39703,
+          "original": "0f312bc61bd7",
+          "replacement": "e9b94e0a0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 117735,
+          "original": "0f31c1e804",
+          "replacement": "e9f71d0900",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 183751,
+          "original": "0f316a006840420f00",
+          "replacement": "e9241c080090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 183803,
+          "original": "0f313bd17cfa",
+          "replacement": "e9011c080090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 345424,
+          "original": "0f316a018945f4",
+          "replacement": "e9bea405009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 345439,
+          "original": "0f318bf02b45f4",
+          "replacement": "e9bea405009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 345497,
+          "original": "0f312bc61bd7",
+          "replacement": "e993a4050090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 347020,
+          "original": "0f31538b5d08",
+          "replacement": "e9ae9e050090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 347051,
+          "original": "0f316a008945f4",
+          "replacement": "e99d9e05009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 347111,
+          "original": "0f312b45f4",
+          "replacement": "e9709e0500",
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "gap_removal": [
+        {
+          "offset": 497664,
+          "bytes": 11776,
+          "sha256": "b25cfc924efe68cfc9671d839fe4a03313348ba18df3a229540affcd4de3afa2"
+        }
+      ],
+      "qpc_hz": 1193182,
+      "synthetic_cycles_hz": 100000000,
+      "original_rdtsc_sites": 15,
+      "signature_filter": {
+        "function_rva": 169565,
+        "site_rva": 169591,
+        "before": "f6450c20",
+        "after": "33dbeb21",
+        "scope": "Only STATUS_INVALID_IMAGE_HASH, all image names through this filter; not a Microsoft signature. No host policy changes."
+      }
+    },
+    "ntoskrnl.exe": {
+      "path": "<WORKSPACE>\\windows7-486\\r4\\bin\\nt486krn-marker.exe",
+      "sha256": "95bac40dda79f7f059dbb9ee8ef989edd01bbe87ee3c83fa6d230374acab968d",
+      "bytes": 4118016,
+      "component": "ntoskrnl.exe",
+      "parent_sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+      "labels": {
+        "virtual_cycles": 4321280,
+        "scale_cycles": 4321305
+      },
+      "clock_rva": 4321280,
+      "state_rva": null,
+      "changes": [
+        {
+          "site": "0x6af6",
+          "trampoline": "0x41f055",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x6b00",
+          "trampoline": "0x41f064",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x6b0b",
+          "trampoline": "0x41f073",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x6b14",
+          "trampoline": "0x41f082",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x6ba5",
+          "trampoline": "0x41f091",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x6bcf",
+          "trampoline": "0x41f09e",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x7c67",
+          "trampoline": "0x41f0ac",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x7cb8",
+          "trampoline": "0x41f0ba",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x7fc9",
+          "trampoline": "0x41f0c8",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x834b",
+          "trampoline": "0x41f0d6",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x83a2",
+          "trampoline": "0x41f0e4",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x84f7",
+          "trampoline": "0x41f0f2",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2f69d",
+          "trampoline": "0x41f100",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2f74f",
+          "trampoline": "0x41f110",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31b19",
+          "trampoline": "0x41f120",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31d1e",
+          "trampoline": "0x41f130",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e4e",
+          "trampoline": "0x41f140",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e9f",
+          "trampoline": "0x41f150",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31fd9",
+          "kind": "unreachable_or_global_ud",
+          "reason": "copied_interrupt_template_uses_global_ud"
+        },
+        {
+          "site": "0x36174",
+          "trampoline": "0x41f160",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x361fc",
+          "trampoline": "0x41f170",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x36249",
+          "trampoline": "0x41f180",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x54de6",
+          "trampoline": "0x41f190",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x54ff8",
+          "trampoline": "0x41f19e",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x550b6",
+          "trampoline": "0x41f1ae",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x55304",
+          "trampoline": "0x41f1be",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5563d",
+          "trampoline": "0x41f1ce",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5571a",
+          "trampoline": "0x41f1de",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x557f1",
+          "trampoline": "0x41f1ec",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x58d5c",
+          "trampoline": "0x41f1fa",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x58dca",
+          "trampoline": "0x41f209",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5bb41",
+          "trampoline": "0x41f218",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5bc9a",
+          "trampoline": "0x41f226",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5d503",
+          "trampoline": "0x41f234",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x66a7b",
+          "trampoline": "0x41f244",
+          "length": 2,
+          "label": "rdtsc_100mhz",
+          "near_cave": "0x66a43",
+          "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved"
+        },
+        {
+          "site": "0x7fc6b",
+          "trampoline": "0x41f24e",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x826df",
+          "trampoline": "0x41f25e",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x86fcc",
+          "trampoline": "0x41f26c",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x8c5ed",
+          "trampoline": "0x41f27a",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x9deea",
+          "trampoline": "0x41f287",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x9df4e",
+          "trampoline": "0x41f296",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x9e022",
+          "trampoline": "0x41f2a4",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa0531",
+          "trampoline": "0x41f2b2",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa05b0",
+          "trampoline": "0x41f2c0",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa18dd",
+          "trampoline": "0x41f2ce",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa193a",
+          "trampoline": "0x41f2dd",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xa5f2a",
+          "trampoline": "0x41f2ea",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xcb163",
+          "trampoline": "0x41f2fa",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xd19fc",
+          "trampoline": "0x41f308",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xd1a72",
+          "trampoline": "0x41f317",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xe9b9b",
+          "trampoline": "0x41f325",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xe9bf4",
+          "trampoline": "0x41f333",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xe9c6a",
+          "trampoline": "0x41f341",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xe9cad",
+          "trampoline": "0x41f350",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xf8f63",
+          "trampoline": "0x41f35f",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xfee9b",
+          "trampoline": "0x41f36d",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x109348",
+          "trampoline": "0x41f37b",
+          "length": 2,
+          "label": "rdtsc_100mhz",
+          "near_cave": "0x1092e5",
+          "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved"
+        },
+        {
+          "site": "0x1095ac",
+          "trampoline": "0x41f385",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x10ad85",
+          "trampoline": "0x41f392",
+          "length": 11,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x10ae80",
+          "trampoline": "0x41f3a5",
+          "length": 11,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x10afc5",
+          "trampoline": "0x41f3b8",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x173a9e",
+          "trampoline": "0x41f3c6",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x175530",
+          "trampoline": "0x41f3d3",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x19c3e9",
+          "trampoline": "0x41f3e0",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x1ae594",
+          "trampoline": "0x41f3ee",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x1fe6cd",
+          "trampoline": "0x41f3fb",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x2004e8",
+          "trampoline": "0x41f40b",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x209dc3",
+          "trampoline": "0x41f418",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x214f1f",
+          "trampoline": "0x41f428",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x215537",
+          "trampoline": "0x41f437",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x229c78",
+          "trampoline": "0x41f444",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x258633",
+          "trampoline": "0x41f454",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31d512",
+          "trampoline": "0x41f463",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31d544",
+          "trampoline": "0x41f470",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31dc72",
+          "trampoline": "0x41f47d",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31dc81",
+          "trampoline": "0x41f48d",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31ddc9",
+          "trampoline": "0x41f49d",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e18b",
+          "trampoline": "0x41f4ab",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e362",
+          "trampoline": "0x41f4b8",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e385",
+          "trampoline": "0x41f4c5",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e400",
+          "trampoline": "0x41f4d2",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e422",
+          "trampoline": "0x41f4df",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e4a5",
+          "trampoline": "0x41f4ec",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e503",
+          "trampoline": "0x41f4f9",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e525",
+          "trampoline": "0x41f506",
+          "length": 9,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e541",
+          "trampoline": "0x41f517",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e5fe",
+          "trampoline": "0x41f524",
+          "length": 9,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e61a",
+          "trampoline": "0x41f535",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e8e2",
+          "trampoline": "0x41f542",
+          "length": 10,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31e8f7",
+          "trampoline": "0x41f554",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31ed4f",
+          "trampoline": "0x41f561",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x31ed6c",
+          "trampoline": "0x41f56f",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x322221",
+          "trampoline": "0x41f57d",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x322293",
+          "trampoline": "0x41f58c",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x38ac89",
+          "trampoline": "0x41f59b",
+          "length": 8,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x38c581",
+          "trampoline": "0x41f5ab",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "edits": [
+        {
+          "rva": 27382,
+          "original": "0f318bc88955f4",
+          "replacement": "e95a8541009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 27392,
+          "original": "0f312bc11b55f4",
+          "replacement": "e95f8541009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 27403,
+          "original": "0f318bc88955f4",
+          "replacement": "e9638541009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 27412,
+          "original": "0f312bc11b55f4",
+          "replacement": "e9698541009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 27557,
+          "original": "0f318945d0",
+          "replacement": "e9e7844100",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 27599,
+          "original": "0f316a008bd8",
+          "replacement": "e9ca84410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 31847,
+          "original": "0f318bfa8bd0",
+          "replacement": "e94074410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 31928,
+          "original": "0f318bc82bcf",
+          "replacement": "e9fd73410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 32713,
+          "original": "0f318bda8bd0",
+          "replacement": "e9fa70410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 33611,
+          "original": "0f318bda8bd0",
+          "replacement": "e9866d410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 33698,
+          "original": "0f318bd82bc1",
+          "replacement": "e93d6d410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 34039,
+          "original": "0f318bda8bd0",
+          "replacement": "e9f66b410090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 194205,
+          "original": "0f316a008944241c",
+          "replacement": "e95efa3e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 194383,
+          "original": "0f316a008944241c",
+          "replacement": "e9bcf93e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 203545,
+          "original": "0f312b8118330000",
+          "replacement": "e902d63e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 204062,
+          "original": "0f312b8118330000",
+          "replacement": "e90dd43e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 204366,
+          "original": "0f312b8118330000",
+          "replacement": "e9edd23e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 204447,
+          "original": "0f312b8118330000",
+          "replacement": "e9acd23e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 221556,
+          "original": "0f312b87f8310000",
+          "replacement": "e9e78f3e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 221692,
+          "original": "0f312b81f8310000",
+          "replacement": "e96f8f3e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 221769,
+          "original": "0f312b8118330000",
+          "replacement": "e9328f3e00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 347622,
+          "original": "0f3189442410",
+          "replacement": "e9a5a33c0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 348152,
+          "original": "0f312b8318330000",
+          "replacement": "e9a1a13c00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 348342,
+          "original": "0f312b8318330000",
+          "replacement": "e9f3a03c00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 348932,
+          "original": "0f312b8318330000",
+          "replacement": "e9b59e3c00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 349757,
+          "original": "0f312b8318330000",
+          "replacement": "e98c9b3c00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 349978,
+          "original": "0f318bd88bc2",
+          "replacement": "e9bf9a3c0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 350193,
+          "original": "0f318bda8bd0",
+          "replacement": "e9f6993c0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 363868,
+          "original": "0f318901895104",
+          "replacement": "e999643c009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 363978,
+          "original": "0f312b011b5104",
+          "replacement": "e93a643c009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 375617,
+          "original": "0f318bd88bc2",
+          "replacement": "e9d2363c0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 375962,
+          "original": "0f318bda8bd0",
+          "replacement": "e987353c0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 382211,
+          "original": "0f312b8118330000",
+          "replacement": "e92c1d3c00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 420419,
+          "original": "9090909090",
+          "replacement": "e9fc873b00",
+          "label": "rdtsc_100mhz_near_cave"
+        },
+        {
+          "rva": 420475,
+          "original": "0f31",
+          "replacement": "ebc6",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 523371,
+          "original": "0f316a000facd004",
+          "replacement": "e9def53900909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 534239,
+          "original": "0f3189442420",
+          "replacement": "e97acb390090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 552908,
+          "original": "0f3189442418",
+          "replacement": "e99b82390090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 574957,
+          "original": "0f318d51ff",
+          "replacement": "e9882c3900",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 646890,
+          "original": "0f318bc88b4714",
+          "replacement": "e9981338009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 646990,
+          "original": "0f3189442438",
+          "replacement": "e94313380090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 647202,
+          "original": "0f3189442420",
+          "replacement": "e97d12380090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 656689,
+          "original": "0f318bd88bc2",
+          "replacement": "e97ced370090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 656816,
+          "original": "0f318bda8bd0",
+          "replacement": "e90bed370090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 661725,
+          "original": "0f318bc88b4614",
+          "replacement": "e9ecd937009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 661818,
+          "original": "0f318945e8",
+          "replacement": "e99ed93700",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 679722,
+          "original": "0f312b81f8310000",
+          "replacement": "e9bb933700909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 831843,
+          "original": "0f31894c2410",
+          "replacement": "e99241350090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 858620,
+          "original": "0f318bc88b4714",
+          "replacement": "e907d934009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 858738,
+          "original": "0f3189442410",
+          "replacement": "e9a0d8340090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 957339,
+          "original": "0f316a068bde",
+          "replacement": "e98557330090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 957428,
+          "original": "0f312b442408",
+          "replacement": "e93a57330090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 957546,
+          "original": "0f318bf88955fc",
+          "replacement": "e9d25633009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 957613,
+          "original": "0f312bc71b55fc",
+          "replacement": "e99e5633009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1019747,
+          "original": "0f310facd004",
+          "replacement": "e9f763320090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1044123,
+          "original": "0f310facd004",
+          "replacement": "e9cd04320090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1086181,
+          "original": "909090cccc",
+          "replacement": "e991603100",
+          "label": "rdtsc_100mhz_near_cave"
+        },
+        {
+          "rva": 1086280,
+          "original": "0f31",
+          "replacement": "eb9b",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1086892,
+          "original": "0f31c3cccc",
+          "replacement": "e9d45d3100",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1092997,
+          "original": "0f315356648b3520000000",
+          "replacement": "e908463100909090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1093248,
+          "original": "0f315356648b3520000000",
+          "replacement": "e920453100909090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1093573,
+          "original": "0f31538b5d14",
+          "replacement": "e9ee43310090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1522334,
+          "original": "0f318d7bd6",
+          "replacement": "e923b92a00",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1529136,
+          "original": "0f318945dc",
+          "replacement": "e99e9e2a00",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1688553,
+          "original": "0f3153c1e804",
+          "replacement": "e9f22f280090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 1762708,
+          "original": "0f3183c40c",
+          "replacement": "e9550e2700",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2090701,
+          "original": "0f318b8e28330000",
+          "replacement": "e9290d2200909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2098408,
+          "original": "0f31894584",
+          "replacement": "e91eef2100",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2137539,
+          "original": "0f318b8d40feffff",
+          "replacement": "e950562100909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2182943,
+          "original": "0f3125ff010000",
+          "replacement": "e904a520009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2184503,
+          "original": "0f31c1e804",
+          "replacement": "e9fb9e2000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2268280,
+          "original": "0f318b8e28330000",
+          "replacement": "e9c7571f00909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 2459187,
+          "original": "0f316a008d4b01",
+          "replacement": "e91c6e1c009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3265810,
+          "original": "0f318945f0",
+          "replacement": "e94c1f1000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3265860,
+          "original": "0f312b45f0",
+          "replacement": "e9271f1000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3267698,
+          "original": "0f318bd889542420",
+          "replacement": "e906181000909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3267713,
+          "original": "0f312bc31b54241c",
+          "replacement": "e907181000909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3268041,
+          "original": "0f31538b5d08",
+          "replacement": "e9cf16100090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269003,
+          "original": "0f312b45d0",
+          "replacement": "e91b131000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269474,
+          "original": "0f31c1e70c",
+          "replacement": "e951111000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269509,
+          "original": "0f3183c40c",
+          "replacement": "e93b111000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269632,
+          "original": "0f31c1e30c",
+          "replacement": "e9cd101000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269666,
+          "original": "0f3183c40c",
+          "replacement": "e9b8101000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269797,
+          "original": "0f318955ec",
+          "replacement": "e942101000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269891,
+          "original": "0f312b45e8",
+          "replacement": "e9f10f1000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269925,
+          "original": "0f3183159499530000",
+          "replacement": "e9dc0f100090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3269953,
+          "original": "0f3183c40c",
+          "replacement": "e9d10f1000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3270142,
+          "original": "0f3183159499530000",
+          "replacement": "e9210f100090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3270170,
+          "original": "0f3183c40c",
+          "replacement": "e9160f1000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3270882,
+          "original": "0f318bf08b8788000000",
+          "replacement": "e95b0c10009090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3270903,
+          "original": "0f3183c40c",
+          "replacement": "e9580c1000",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3272015,
+          "original": "0f3189442468",
+          "replacement": "e90d08100090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3272044,
+          "original": "0f312b442468",
+          "replacement": "e9fe07100090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3285537,
+          "original": "0f318901895104",
+          "replacement": "e957d30f009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3285651,
+          "original": "0f312b011b5104",
+          "replacement": "e9f4d20f009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3714185,
+          "original": "0f3133054a3d7700",
+          "replacement": "e90d490900909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 3720577,
+          "original": "0f310facd004",
+          "replacement": "e92530090090",
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "gap_removal": [
+        {
+          "offset": 3904000,
+          "bytes": 7168,
+          "sha256": "9b674a84153159be6d4d2b663bbdca76138c589debb38998976745a28c6bc65b"
+        }
+      ],
+      "qpc_hz": 1193182,
+      "synthetic_cycles_hz": 100000000,
+      "original_rdtsc_sites": 96,
+      "global_ud": {
+        "code_rva": 4427776,
+        "hook_rva": 226682,
+        "hook_original": "8b5d608b7d68",
+        "hook_detour": "e9811a400090",
+        "native_exit_rva": 221832,
+        "labels": {
+          "wrapper": 4427776,
+          "fallback": 4427795,
+          "worker": 4427806,
+          "operand_esi": 4428183,
+          "operand_edi": 4428198,
+          "admit": 4428208,
+          "allocate": 4428266,
+          "commit": 4428371,
+          "exception": 4428431,
+          "cleanup": 4428434,
+          "unlock": 4428473,
+          "free": 4428491,
+          "done": 4428499,
+          "kernel": 4428522,
+          "kernel_ebp": 4428679,
+          "kernel_esi": 4428694,
+          "kernel_edi": 4428709,
+          "kernel_pointer": 4428724,
+          "kernel_slow": 4428875,
+          "filter": 4428908,
+          "atomic": 4428914,
+          "cpu_cpuid": 4428972,
+          "cpu_leaf0": 4429006,
+          "cpu_leaf1": 4429016,
+          "cpu_store": 4429026,
+          "cpu_rdtsc": 4429043,
+          "cpu_done": 4429057,
+          "user_nolock": 4429073,
+          "nolock_esi": 4429148,
+          "nolock_edi": 4429163,
+          "kernel_nolock": 4429178,
+          "kernel_nolock_esi": 4429267,
+          "kernel_nolock_edi": 4429282
+        },
+        "symbols": {
+          "KiTrap06": 225452,
+          "KiExceptionExit": 221832,
+          "KeNumberProcessors": 1444060,
+          "_except_handler3": 344712,
+          "ProbeForRead": 2303398,
+          "IoAllocateMdl": 440459,
+          "MmProbeAndLockPages": 469180,
+          "MmMapLockedPagesSpecifyCache": 437512,
+          "MmUnmapLockedPages": 660199,
+          "MmUnlockPages": 432203,
+          "IoFreeMdl": 452346,
+          "MmUserProbeAddress": 1443588,
+          "RtlUnwind": 482459,
+          "MmIsAddressValid": 41258
+        },
+        "trap_offsets": {
+          "Eax": 68,
+          "Edx": 60,
+          "Ecx": 64,
+          "Ebx": 92,
+          "Edi": 84,
+          "Esi": 88,
+          "Ebp": 96,
+          "Eip": 104,
+          "SegCs": 108,
+          "EFlags": 112,
+          "HardwareSegSs": 120,
+          "SegDs": 56
+        },
+        "kernel_sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+        "bridge_sha256": "0cb9ff9d3c974d48e0662d1d217b237e1297248979b7874ea4b40d8a7cb295b9",
+        "native_entry_rva": 225452,
+        "fallback_rva": 226688,
+        "kernel_sites": {
+          "0xb39f": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xb40e": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x2c652": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x2f409": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x32792": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x327ae": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x3946d": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x394af": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x394e2": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x39505": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x39532": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x39552": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x579b7": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x57e1f": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x5dabf": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x69b22": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x7399e": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x7c0af": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x7c141": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x862da": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x86306": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x94271": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x986d8": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x9871a": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x98755": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x98793": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x9e571": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x9e59c": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x9e5bc": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x9e605": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xa30de": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xc458a": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xda807": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xdb3f5": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xeeb84": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xeedc6": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xef2ba": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xef9af": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x10974d": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1097c8": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x10982f": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1cdc8d": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x1dfbca": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x201f44": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x202799": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x2029b3": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x22449e": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x240ddb": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x240e68": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x240ec3": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x240f87": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x240fb6": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x25d804": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x25d838": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x2612b7": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x261314": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x261346": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x2613e8": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x261437": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x28f76f": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x28f872": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x28f8db": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x297c4a": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x297e0f": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x2c142f": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x316b90": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          }
+        },
+        "kernel_site_policy": "validated opcode, UP and ordinary-memory admission; not a fixed-image whitelist",
+        "cpu_emulation": [
+          "CPUID: max leaf 1, family 4, FPU only, unknown vendor",
+          "RDTSC: defined synthetic-cycle helper"
+        ],
+        "cpu_emulation_does_not_claim_msr_or_simd_support": true,
+        "cycle_helper_rva": 4321280,
+        "admitted_cx8_encodings": [
+          "f00fc70e",
+          "f00fc70f",
+          "f00fc74d00",
+          "0fc70e",
+          "0fc70f",
+          "0fc74d00"
+        ],
+        "native_memory_manager_execution_validated": false,
+        "direct_dispatch_rva": 4431872,
+        "cached_mode_rva": 4464640,
+        "direct_sites": [
+          {
+            "site": "0xb39f",
+            "trampoline": "0x43a160",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xb40e",
+            "trampoline": "0x43a172",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x2c652",
+            "trampoline": "0x43a184",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x2f409",
+            "trampoline": "0x43a194",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x32792",
+            "trampoline": "0x43a1a6",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x327ae",
+            "trampoline": "0x43a1b4",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x3946d",
+            "trampoline": "0x43a1c2",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x394af",
+            "trampoline": "0x43a1d0",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x394e2",
+            "trampoline": "0x43a1de",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x39505",
+            "trampoline": "0x43a1ec",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x39532",
+            "trampoline": "0x43a1fa",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x39552",
+            "trampoline": "0x43a208",
+            "length": 5,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x579b7",
+            "trampoline": "0x43a216",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x57e1f",
+            "trampoline": "0x43a228",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x5dabf",
+            "trampoline": "0x43a23a",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x69b22",
+            "trampoline": "0x43a24c",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x7399e",
+            "trampoline": "0x43a25c",
+            "length": 10,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x7c0af",
+            "trampoline": "0x43a270",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x7c141",
+            "trampoline": "0x43a282",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x862da",
+            "trampoline": "0x43a294",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x86306",
+            "trampoline": "0x43a2a7",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x94271",
+            "trampoline": "0x43a2b8",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x986d8",
+            "trampoline": "0x43a2c8",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x9871a",
+            "trampoline": "0x43a2da",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x98755",
+            "trampoline": "0x43a2ec",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x98793",
+            "trampoline": "0x43a2fe",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x9e571",
+            "trampoline": "0x43a310",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x9e59c",
+            "trampoline": "0x43a321",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x9e5bc",
+            "trampoline": "0x43a331",
+            "length": 4,
+            "label": "direct_kernel_cx8",
+            "near_cave": "0x9e5d1",
+            "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved"
+          },
+          {
+            "site": "0x9e605",
+            "trampoline": "0x43a33f",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xa30de",
+            "trampoline": "0x43a34f",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xc458a",
+            "trampoline": "0x43a35f",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xda807",
+            "trampoline": "0x43a36f",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xdb3f5",
+            "trampoline": "0x43a381",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xeeb84",
+            "trampoline": "0x43a393",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xeedc6",
+            "trampoline": "0x43a3a4",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xef2ba",
+            "trampoline": "0x43a3b6",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0xef9af",
+            "trampoline": "0x43a3c7",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x10974d",
+            "trampoline": "0x43a3d9",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x1097c8",
+            "trampoline": "0x43a3eb",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x10982f",
+            "trampoline": "0x43a3fd",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x1cdc8d",
+            "trampoline": "0x43a40f",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x1dfbca",
+            "trampoline": "0x43a420",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x201f44",
+            "trampoline": "0x43a431",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x202799",
+            "trampoline": "0x43a441",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x2029b3",
+            "trampoline": "0x43a453",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x22449e",
+            "trampoline": "0x43a463",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x240ddb",
+            "trampoline": "0x43a473",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x240e68",
+            "trampoline": "0x43a483",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x240ec3",
+            "trampoline": "0x43a495",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x240f87",
+            "trampoline": "0x43a4a7",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x240fb6",
+            "trampoline": "0x43a4b7",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x25d804",
+            "trampoline": "0x43a4c7",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x25d838",
+            "trampoline": "0x43a4d8",
+            "length": 9,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x2612b7",
+            "trampoline": "0x43a4eb",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x261314",
+            "trampoline": "0x43a4fd",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x261346",
+            "trampoline": "0x43a50f",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x2613e8",
+            "trampoline": "0x43a521",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x261437",
+            "trampoline": "0x43a533",
+            "length": 6,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x28f76f",
+            "trampoline": "0x43a543",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x28f872",
+            "trampoline": "0x43a555",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x28f8db",
+            "trampoline": "0x43a567",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x297c4a",
+            "trampoline": "0x43a579",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x297e0f",
+            "trampoline": "0x43a58a",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x2c142f",
+            "trampoline": "0x43a59b",
+            "length": 7,
+            "label": "direct_kernel_cx8"
+          },
+          {
+            "site": "0x316b90",
+            "trampoline": "0x43a5ac",
+            "length": 8,
+            "label": "direct_kernel_cx8"
+          }
+        ]
+      },
+      "normalization": [],
+      "admission_patch": {
+        "sites": [
+          "0x3106c1",
+          "0x3106c9"
+        ],
+        "fpu_check_retained": true,
+        "cases": 2048,
+        "prior_sha256": "db11ccf580bcdc13548502638ee33498a5056a3f788d5512a1021cc9ac5e8885",
+        "scope": "CX8 and TSC implemented in software; no fabricated feature bits; 386 and no-FPU rejection retained"
+      },
+      "ci_policy": {
+        "site_rva": 1484887,
+        "continuation_rva": 1484892,
+        "trampoline_rva": 4468736,
+        "ci_enabled_rva": 1281500,
+        "before": "8bc883c020",
+        "after": "e9a4872d00",
+        "enforcement_mask": 6,
+        "scope": "Guest only: native parser recognizes WIN7_486_CI_OFF and clears enforcement bits 1/2; default enforcement and native allocation retained",
+        "security_effect": "Explicit WIN7_486_CI_OFF disables guest kernel image-signature enforcement, including native NTDLL; no Microsoft signature is created",
+        "parent_sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+        "explicit_marker": "WIN7_486_CI_OFF",
+        "marker_rva": 4468828,
+        "previous_candidate_sha256": "7ffae75ba297c7b53341bb6b2cd7e322652ad396a2e21edfa42b1d3d2424a607"
+      }
+    },
+    "ntdll.dll": {
+      "path": "<WORKSPACE>\\windows7-486\\r2\\bin\\ntdll.dll",
+      "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+      "bytes": 1274880,
+      "component": "ntdll.dll",
+      "parent_sha256": "25b397ab22e1397e372352b8291d6e7e13e42898301d084d5471d47963a9044d",
+      "labels": {
+        "virtual_cycles": 1298432,
+        "user_qpc_ok": 1298458,
+        "scale_cycles": 1298476
+      },
+      "clock_rva": 1298432,
+      "state_rva": null,
+      "changes": [
+        {
+          "site": "0x1d997",
+          "trampoline": "0x13d068",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x53173",
+          "trampoline": "0x13d075",
+          "length": 11,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x937f5",
+          "trampoline": "0x13d088",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x9ee97",
+          "trampoline": "0x13d095",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xcfbc2",
+          "trampoline": "0x13d0a3",
+          "length": 2,
+          "label": "rdtsc_100mhz",
+          "near_cave": "0xcfbd4",
+          "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved"
+        },
+        {
+          "site": "0xd0179",
+          "trampoline": "0x13d0ad",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0xd08fe",
+          "trampoline": "0x13d0ba",
+          "length": 2,
+          "label": "rdtsc_100mhz",
+          "near_cave": "0xd08cc",
+          "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved"
+        },
+        {
+          "site": "0xd1967",
+          "hook_site": "0xd1962",
+          "trampoline": "0x13d0c4",
+          "length": 7,
+          "label": "rdtsc_100mhz",
+          "backward": true
+        }
+      ],
+      "edits": [
+        {
+          "rva": 121239,
+          "original": "0f318d51ff",
+          "replacement": "e9ccf61100",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 340339,
+          "original": "0f3103c10fb60ded02fe7f",
+          "replacement": "e9fd9e0e00909090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 604149,
+          "original": "0f31894328",
+          "replacement": "e98e980a00",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 650903,
+          "original": "0f3103c113d3",
+          "replacement": "e9f9e1090090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 850900,
+          "original": "9090909090",
+          "replacement": "e9cad40600",
+          "label": "rdtsc_100mhz_near_cave"
+        },
+        {
+          "rva": 850882,
+          "original": "0f31",
+          "replacement": "eb10",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 852345,
+          "original": "0f31894338",
+          "replacement": "e92fcf0600",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 854220,
+          "original": "9090909090",
+          "replacement": "e9e9c70600",
+          "label": "rdtsc_100mhz_near_cave"
+        },
+        {
+          "rva": 854270,
+          "original": "0f31",
+          "replacement": "ebcc",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 858466,
+          "original": "83f803750a0f31",
+          "replacement": "e95db706009090",
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "gap_removal": [
+        {
+          "offset": 1273856,
+          "bytes": 14848,
+          "sha256": "23711dd16af559182cda414f28127f4866ced2e2926471ec911c2029589b68b1"
+        }
+      ],
+      "qpc_hz": 1193182,
+      "synthetic_cycles_hz": 100000000,
+      "original_rdtsc_sites": 8
+    },
+    "bootmgr-app.exe": {
+      "path": "<WORKSPACE>\\windows7-486\\r2\\bin\\bootmgr-app.exe",
+      "sha256": "1425d05ba094238efa0bcc37fc8fe7856c7ec7befb54e54d9145fd46d840edbe",
+      "bytes": 537088,
+      "component": "bootmgr-app.exe",
+      "parent_sha256": "9fb2640c7dfa492a50d3c79e0447028d8a94aac94cc5ab63a68b594d608729b3",
+      "labels": {
+        "clock_update": 708608,
+        "delta2_ok": 708675,
+        "delta0_hal": 708734,
+        "delta0_ok": 708739,
+        "bounded_transition": 708751,
+        "accumulate": 708759,
+        "clock_init": 708771,
+        "clock_publish": 708830,
+        "clock_cached": 708865,
+        "clock_done": 708876,
+        "read_pair": 708883,
+        "pair_retry": 708888,
+        "pair_hal": 709027,
+        "pair_mode3": 709062,
+        "mode3_high": 709109,
+        "pair_null": 709115,
+        "clock_invalid": 717560,
+        "verify_reload": 709124,
+        "verify_poll": 709156,
+        "verify_mode2": 709200,
+        "verify_again": 709213,
+        "verify_found": 709245,
+        "verify_delta": 709261,
+        "verify_sum": 709272,
+        "verify_hal": 709308,
+        "verify_done": 709319,
+        "crt": 717442,
+        "crt_bios": 717489,
+        "crt_hal": 717504,
+        "crt_mod": 717514,
+        "crt_positive": 717537,
+        "period_verify": 716800,
+        "period_poll": 716893,
+        "period_delta2": 716924,
+        "period_delta0": 716952,
+        "period_mode2": 717003,
+        "period_edge": 717016,
+        "period_next": 717039,
+        "period_check": 717075,
+        "phase_tolerant_crt": 717095,
+        "phase_bios_modulus": 717142,
+        "phase_hal_modulus": 717155,
+        "phase_candidates": 717163,
+        "phase_ready_0": 717200,
+        "phase_ready_0_keep": 717227,
+        "phase_ready_1": 717243,
+        "phase_ready_1_keep": 717270,
+        "phase_ready_2": 717273,
+        "phase_ready_2_keep": 717300,
+        "phase_ready_3": 717320,
+        "phase_ready_3_keep": 717347,
+        "phase_ready_4": 717367,
+        "phase_ready_4_keep": 717394,
+        "phase_bios_bound": 717419,
+        "phase_bound": 717424,
+        "original_clock_invalid": 709122,
+        "mode3_zero_guard": 724992,
+        "pit2_boundary_retry": 727040,
+        "hal_pit0_boundary_retry": 727077,
+        "qpc": 727114,
+        "qpc_done": 727145,
+        "virtual_cycles": 727149,
+        "scale_cycles": 727164,
+        "pm_counter": 727224,
+        "scale_pm": 727242,
+        "stall": 727302,
+        "stall_admitted": 727329,
+        "stall_chunk": 727340,
+        "stall_size": 727358,
+        "stall_poll": 727392,
+        "stall_chunk_done": 727418,
+        "stall_done": 727426,
+        "bl_qpc": 727431,
+        "bl_qpc_read": 727452,
+        "bl_init": 727457
+      },
+      "clock_rva": 708608,
+      "state_rva": 806912,
+      "changes": [
+        {
+          "kind": "whole_function",
+          "symbol": "BlArchGetPerformanceCounter",
+          "site": 254274,
+          "target": 727149
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "BlTimeQueryPerformanceCounter",
+          "site": 141390,
+          "target": 727431
+        },
+        {
+          "kind": "whole_function",
+          "symbol": "BlpTimeInitialize",
+          "site": 141414,
+          "target": 727457
+        },
+        {
+          "site": "0x100c",
+          "trampoline": "0xb19c7",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x181a",
+          "trampoline": "0xb19d4",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x183d",
+          "trampoline": "0xb19e3",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x16014",
+          "trampoline": "0xb19f1",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x22863",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlTimeQueryPerformanceCounter"
+        },
+        {
+          "site": "0x2287d",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlpTimeInitialize"
+        },
+        {
+          "site": "0x2288c",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlpTimeInitialize"
+        },
+        {
+          "site": "0x30461",
+          "trampoline": "0xb19fe",
+          "length": 9,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x30495",
+          "trampoline": "0xb1a0f",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x3e160",
+          "kind": "unreachable_or_global_ud",
+          "reason": "BlArchGetPerformanceCounter"
+        },
+        {
+          "site": "0x3f7ec",
+          "trampoline": "0xb1a21",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x3f7f4",
+          "trampoline": "0xb1a2f",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x52913",
+          "trampoline": "0xb1a3d",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x52922",
+          "trampoline": "0xb1a4c",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x5295c",
+          "trampoline": "0xb1a5b",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x52f4f",
+          "trampoline": "0xb1a69",
+          "length": 6,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x52f6e",
+          "trampoline": "0xb1a77",
+          "length": 7,
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "site": "0x52faa",
+          "trampoline": "0xb1a86",
+          "length": 5,
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "edits": [
+        {
+          "rva": 254274,
+          "original": "8bff558bec",
+          "replacement": "e926370700",
+          "label": "BlArchGetPerformanceCounter"
+        },
+        {
+          "rva": 141390,
+          "original": "85c074118b0d58e34800",
+          "replacement": "e934f108009090909090",
+          "label": "BlTimeQueryPerformanceCounter"
+        },
+        {
+          "rva": 141414,
+          "original": "8bff535657",
+          "replacement": "e936f10800",
+          "label": "BlpTimeInitialize"
+        },
+        {
+          "rva": 4108,
+          "original": "0f315633db",
+          "replacement": "e9b6090b00",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 6170,
+          "original": "0f318bf08d45f0",
+          "replacement": "e9b5010b009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 6205,
+          "original": "0f312bc61bd7",
+          "replacement": "e9a1010b0090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 90132,
+          "original": "0f31c1e804",
+          "replacement": "e9d8b90900",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 197729,
+          "original": "0f316a006840420f00",
+          "replacement": "e99815080090909090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 197781,
+          "original": "0f313bd17cfa",
+          "replacement": "e97515080090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 260076,
+          "original": "0f3156578bf0",
+          "replacement": "e93022070090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 260084,
+          "original": "0f312bc61bd7",
+          "replacement": "e93622070090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 338195,
+          "original": "0f316a018945f4",
+          "replacement": "e925f105009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 338210,
+          "original": "0f318bf02b45f4",
+          "replacement": "e925f105009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 338268,
+          "original": "0f312bc61bd7",
+          "replacement": "e9faf0050090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 339791,
+          "original": "0f31538b5d08",
+          "replacement": "e915eb050090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 339822,
+          "original": "0f316a008945f4",
+          "replacement": "e904eb05009090",
+          "label": "rdtsc_100mhz"
+        },
+        {
+          "rva": 339882,
+          "original": "0f312b45f4",
+          "replacement": "e9d7ea0500",
+          "label": "rdtsc_100mhz"
+        }
+      ],
+      "gap_removal": [
+        {
+          "offset": 516608,
+          "bytes": 7168,
+          "sha256": "279a4e04c8683bbaee90188eeeabb878a51171e5c92738374d10bc09371c3cc2"
+        }
+      ],
+      "qpc_hz": 1193182,
+      "synthetic_cycles_hz": 100000000,
+      "original_rdtsc_sites": 18,
+      "cpu_changes": [
+        {
+          "site": 186603,
+          "kind": "cr4_zero"
+        },
+        {
+          "site": "0x2d8f1",
+          "trampoline": "0xc6000",
+          "length": 7,
+          "label": "bootmgr_486_cpu"
+        },
+        {
+          "site": 186640,
+          "kind": "cr4_zero"
+        },
+        {
+          "site": "0x2d916",
+          "hook_site": "0x2d913",
+          "trampoline": "0xc6015",
+          "length": 6,
+          "label": "bootmgr_486_cpu",
+          "backward": true
+        },
+        {
+          "site": "0x50c2e",
+          "trampoline": "0xc6029",
+          "length": 6,
+          "label": "bootmgr_486_cpu"
+        },
+        {
+          "site": 330946,
+          "kind": "cr4_zero"
+        },
+        {
+          "site": 330993,
+          "kind": "cr4_zero"
+        },
+        {
+          "site": "0x50cf9",
+          "trampoline": "0xc6094",
+          "length": 8,
+          "label": "bootmgr_486_cpu"
+        },
+        {
+          "site": "0x50d99",
+          "trampoline": "0xc60aa",
+          "length": 7,
+          "label": "bootmgr_486_cpu"
+        },
+        {
+          "site": 331213,
+          "kind": "cr4_zero"
+        },
+        {
+          "site": "0x50e3a",
+          "trampoline": "0xc60bf",
+          "length": 9,
+          "label": "bootmgr_486_cpu"
+        },
+        {
+          "site": "0x55888",
+          "trampoline": "0xc60d6",
+          "length": 10,
+          "label": "bootmgr_486_cpu"
+        },
+        {
+          "site": "0x558b7",
+          "trampoline": "0xc6145",
+          "length": 6,
+          "label": "bootmgr_486_cpu"
+        }
+      ],
+      "signature_filter": {
+        "function_rva": 138912,
+        "site_rva": 138938,
+        "before": "f6450c20",
+        "after": "33dbeb21",
+        "scope": "Only STATUS_INVALID_IMAGE_HASH, all image names through this filter; not a Microsoft signature. No host policy changes."
+      }
+    },
+    "BOOTMGR": {
+      "path": "<WORKSPACE>\\windows7-486\\r2\\bin\\BOOTMGR",
+      "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+      "bytes": 380984,
+      "app_sha256": "1425d05ba094238efa0bcc37fc8fe7856c7ec7befb54e54d9145fd46d840edbe",
+      "original_prefix_retained_except_lengths_and_envelope_checksum": true,
+      "compression_roundtrip": true,
+      "envelope_checksum_offset": 23848
+    },
+    "ci.dll": {
+      "path": "<WORKSPACE>\\windows7-486\\r2\\bin\\ci.dll",
+      "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+      "bytes": 677888,
+      "component": "ci.dll",
+      "normalization": [
+        {
+          "offset": 677376,
+          "bytes": 13312,
+          "sha256": "bd8af311a9283a209fa1ab94ef87a86c99c7cea0f3880efbb880447d0e8abaa8"
+        }
+      ]
+    }
+  },
+  "boot_validated": false,
+  "clean_install_validated": false
+}

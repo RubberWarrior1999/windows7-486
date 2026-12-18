@@ -1,0 +1,2694 @@
+{
+  "generated_utc": "2026-11-30T20:27:01.085536+00:00",
+  "source_sha256": "b4dd0ac69604c06b3fc8b5c235cf6523d4307c966e79eb419747cb9e94de1a0a",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/rdvgkmd.pdb/F319318E00714B9FAD189335A390AB901/rdvgkmd.pdb",
+  "pdb_guid": "f319318e-0071-4b9f-ad18-9335a390ab90",
+  "pdb_age": 1,
+  "pdb_sha256": "25a63c017b58f7286a71ea5b4f8356dfe10e4ba940275a3542164f1c32dc7bda",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "f319318e-0071-4b9f-ad18-9335a390ab90",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 47764,
+      "size": 70,
+      "tag": 5
+    },
+    "AddTargetMode": {
+      "rva": 30670,
+      "size": 113,
+      "tag": 5
+    },
+    "PopulateSourceModeSet": {
+      "rva": 30788,
+      "size": 674,
+      "tag": 5
+    },
+    "GetVideoModeInfo": {
+      "rva": 27836,
+      "size": 154,
+      "tag": 5
+    },
+    "GetPixelFormatAndPVAM": {
+      "rva": 27640,
+      "size": 191,
+      "tag": 5
+    },
+    "AddSourceMode": {
+      "rva": 30550,
+      "size": 114,
+      "tag": 5
+    },
+    "ValidateRenderData": {
+      "rva": 37228,
+      "size": 750,
+      "tag": 5
+    },
+    "GetTopoInf": {
+      "rva": 29158,
+      "size": 800,
+      "tag": 5
+    },
+    "BuildVideoModeInfoIndex": {
+      "rva": 27562,
+      "size": 72,
+      "tag": 5
+    },
+    "ChkCapsArgs": {
+      "rva": 19514,
+      "size": 358,
+      "tag": 5
+    },
+    "BuildVideoModeInfo": {
+      "rva": 27404,
+      "size": 152,
+      "tag": 5
+    },
+    "CommitVidPnPresentPath": {
+      "rva": 29964,
+      "size": 312,
+      "tag": 5
+    },
+    "GetVideoModeInfoFromPresentPathInfo": {
+      "rva": 28614,
+      "size": 539,
+      "tag": 5
+    },
+    "ValidateLockUnlockArgs": {
+      "rva": 20908,
+      "size": 628,
+      "tag": 5
+    },
+    "PopulateTargetModeSet": {
+      "rva": 31468,
+      "size": 767,
+      "tag": 5
+    },
+    "EnumVidPnCofuncModality": {
+      "rva": 32240,
+      "size": 985,
+      "tag": 5
+    },
+    "D3DDDISetPointerPosition": {
+      "rva": 34352,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 65728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterPlugPlayNotification": {
+      "rva": 65868,
+      "size": 0,
+      "tag": 10
+    },
+    "gSynth3dVscFileObj": {
+      "rva": 71000,
+      "size": 0,
+      "tag": 10
+    },
+    "WriteRegistryDword": {
+      "rva": 12264,
+      "size": 0,
+      "tag": 10
+    },
+    "GetOpenedAllocation": {
+      "rva": 16106,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDICreateDevice": {
+      "rva": 38806,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIDestroyDevice": {
+      "rva": 39230,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::Send": {
+      "rva": 51490,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::Release": {
+      "rva": 9950,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::UpdateRDATime": {
+      "rva": 59985,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::IncrementInFlightCount": {
+      "rva": 42912,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 70176,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 64658,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIControlInterrupt": {
+      "rva": 26174,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::Receive": {
+      "rva": 61278,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 48012,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 65860,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDICommitVidPn": {
+      "rva": 30282,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Read_Buffer": {
+      "rva": 4440,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDICollectDbgInfo": {
+      "rva": 22896,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Lock": {
+      "rva": 10232,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExSystemTimeToLocalTime": {
+      "rva": 65888,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildTransferPagingBuffer": {
+      "rva": 5874,
+      "size": 0,
+      "tag": 10
+    },
+    "MiniportStartDevice": {
+      "rva": 71016,
+      "size": 0,
+      "tag": 10
+    },
+    "sendSpaceAvailName": {
+      "rva": 69904,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIInterruptRoutine": {
+      "rva": 15066,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxix": {
+      "rva": 4842,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIQueryInterface": {
+      "rva": 75746,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtCloseDriver": {
+      "rva": 52892,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 69868,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::GetChannelIndex": {
+      "rva": 48519,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 46582,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Queue": {
+      "rva": 11122,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDISetVidPnSourceAddress": {
+      "rva": 23784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 65756,
+      "size": 0,
+      "tag": 10
+    },
+    "_THIS_EVENT::_THIS_EVENT": {
+      "rva": 40094,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIRecommendFunctionalVidPn": {
+      "rva": 33346,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::Initialize": {
+      "rva": 51676,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::VmtOpen": {
+      "rva": 44312,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 47093,
+      "size": 0,
+      "tag": 10
+    },
+    "closeChannelSignalName": {
+      "rva": 69896,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongToUInt": {
+      "rva": 17986,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::UpdateSSATime": {
+      "rva": 59929,
+      "size": 0,
+      "tag": 10
+    },
+    "g_VgpuPerfCounters": {
+      "rva": 70256,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Enqueue": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 65876,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::`scalar deleting destructor'": {
+      "rva": 4524,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 70000,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::_DispatchBufferComplete": {
+      "rva": 40680,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdddd": {
+      "rva": 18210,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 47024,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtRingBuffer::DeleteRB": {
+      "rva": 59735,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetVirtualForPhysical": {
+      "rva": 65740,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 65684,
+      "size": 0,
+      "tag": 10
+    },
+    "InvokeIoctl": {
+      "rva": 54763,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqq": {
+      "rva": 18278,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSemaphore": {
+      "rva": 65744,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 87152,
+      "size": 0,
+      "tag": 10
+    },
+    "SecureUserBuffer": {
+      "rva": 18512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 65616,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 47834,
+      "size": 0,
+      "tag": 10
+    },
+    "gdwDbgLevel": {
+      "rva": 69632,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateRingBufferMemory": {
+      "rva": 53038,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildPresentBlt": {
+      "rva": 4906,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::DmaBufferLatency": {
+      "rva": 45760,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 65800,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::GetSignalName": {
+      "rva": 57667,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseSemaphore": {
+      "rva": 65552,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 11200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireGuardedMutex": {
+      "rva": 65776,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::SendSignal": {
+      "rva": 57742,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 65752,
+      "size": 0,
+      "tag": 10
+    },
+    "VGpuSubmitWorkItem": {
+      "rva": 9738,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::Release": {
+      "rva": 8974,
+      "size": 0,
+      "tag": 10
+    },
+    "g_pAdapter": {
+      "rva": 70228,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdAllocation::KmdAllocation": {
+      "rva": 15920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 65716,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::Initialize": {
+      "rva": 60041,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::ConnGetStatus": {
+      "rva": 45132,
+      "size": 0,
+      "tag": 10
+    },
+    "SecCleanup": {
+      "rva": 10076,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::GetCtVmtInfo": {
+      "rva": 48324,
+      "size": 0,
+      "tag": 10
+    },
+    "NextCBC64": {
+      "rva": 17578,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_pp": {
+      "rva": 15398,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 69636,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::DispatchBuffer": {
+      "rva": 40778,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 65804,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIAcquireSwizzlingRange": {
+      "rva": 28476,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::BindToVM": {
+      "rva": 50803,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildMapPagingBuffer": {
+      "rva": 5376,
+      "size": 0,
+      "tag": 10
+    },
+    "recvDataAvailSignalName": {
+      "rva": 69900,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 65720,
+      "size": 0,
+      "tag": 10
+    },
+    "gSynth3dVscDevObj": {
+      "rva": 70988,
+      "size": 0,
+      "tag": 10
+    },
+    "gCtVmtLibraryInitialized": {
+      "rva": 71004,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDI": {
+      "rva": 55855,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtEnterChannelCriticalSection": {
+      "rva": 52714,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::Lock": {
+      "rva": 43978,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidatePatchedData": {
+      "rva": 23426,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdi": {
+      "rva": 55855,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmSecureVirtualMemory": {
+      "rva": 65828,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmObject::GvmObject": {
+      "rva": 17372,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdD": {
+      "rva": 18278,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdd": {
+      "rva": 18278,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetCompletionRoutineEx": {
+      "rva": 65880,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtEnterAPICriticalSection": {
+      "rva": 52670,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwUnregister": {
+      "rva": 47584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 65712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSubAuthoritySid": {
+      "rva": 65676,
+      "size": 0,
+      "tag": 10
+    },
+    "DMACompletedFenceNotify": {
+      "rva": 25614,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Ddqdidd": {
+      "rva": 56040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 65732,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::CtVmt": {
+      "rva": 43018,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDINotifyAcpiEvent": {
+      "rva": 15112,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 69640,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessDma": {
+      "rva": 9224,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdAllocation::~KmdAllocation": {
+      "rva": 17074,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 47620,
+      "size": 0,
+      "tag": 10
+    },
+    "CmdUmd": {
+      "rva": 6312,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIPreemptCommand": {
+      "rva": 25006,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIBuildPagingBuffer": {
+      "rva": 26270,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_pq": {
+      "rva": 15398,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dD": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dd": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQueryInformationToken": {
+      "rva": 65668,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIUpdateActiveVidPnPresentPath": {
+      "rva": 23912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 65612,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIPatchDmaBuffer": {
+      "rva": 24882,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SD": {
+      "rva": 52108,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 47910,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 65564,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdAllocation::`scalar deleting destructor'": {
+      "rva": 17098,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::GvmKCreate": {
+      "rva": 16658,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualSid": {
+      "rva": 65664,
+      "size": 0,
+      "tag": 10
+    },
+    "GlobalDxgkrnlInterface": {
+      "rva": 70328,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 47996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 65812,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 11288,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 47996,
+      "size": 0,
+      "tag": 10
+    },
+    "_purecall": {
+      "rva": 47560,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Unlock": {
+      "rva": 10256,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 11920,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 69984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 65892,
+      "size": 0,
+      "tag": 10
+    },
+    "g_shutdown": {
+      "rva": 70424,
+      "size": 0,
+      "tag": 10
+    },
+    "VgpuKmodeDriver": {
+      "rva": 65948,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::DispatchBufferComplete": {
+      "rva": 40418,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 65648,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 64096,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIQueryChildStatus": {
+      "rva": 75548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 65592,
+      "size": 0,
+      "tag": 10
+    },
+    "PerformKPresent": {
+      "rva": 6922,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseGuardedMutex": {
+      "rva": 65780,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::VmtWrite": {
+      "rva": 45664,
+      "size": 0,
+      "tag": 10
+    },
+    "CmdMap": {
+      "rva": 7706,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtSend": {
+      "rva": 54026,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::~GvmContext": {
+      "rva": 10952,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::~OpenedKmdAllocation": {
+      "rva": 17172,
+      "size": 0,
+      "tag": 10
+    },
+    "ConnectDeviceEvt": {
+      "rva": 65968,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::PerfCountersImpl": {
+      "rva": 45864,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Ds": {
+      "rva": 44224,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 65640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimerEx": {
+      "rva": 65700,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::~PerfCountersImpl": {
+      "rva": 46510,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIIsSupportedVidPn": {
+      "rva": 33274,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::ValidateHandle": {
+      "rva": 49233,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDSD": {
+      "rva": 55912,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 48004,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 65824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 65568,
+      "size": 0,
+      "tag": 10
+    },
+    "SynchronizeQueryCurrentFence": {
+      "rva": 25390,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::OpenedKmdAllocation": {
+      "rva": 33610,
+      "size": 0,
+      "tag": 10
+    },
+    "SynchronizeVidSchNotify": {
+      "rva": 25170,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::CreateHandle": {
+      "rva": 49190,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4_GS": {
+      "rva": 47468,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::CloseChannel": {
+      "rva": 49499,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::`scalar deleting destructor'": {
+      "rva": 40202,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 69996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 65800,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::DispatchBufferLatency": {
+      "rva": 45812,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::Transport": {
+      "rva": 42944,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIEscape": {
+      "rva": 36070,
+      "size": 0,
+      "tag": 10
+    },
+    "operator new": {
+      "rva": 15656,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIPresent": {
+      "rva": 23114,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmUnlock": {
+      "rva": 22250,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlComplete": {
+      "rva": 55221,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIStopDevice": {
+      "rva": 77312,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotification": {
+      "rva": 65872,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::VmtRead": {
+      "rva": 45696,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4_GS": {
+      "rva": 47540,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDIDispatchCalls": {
+      "rva": 14074,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIDispatchIoRequest": {
+      "rva": 75238,
+      "size": 0,
+      "tag": 10
+    },
+    "InvokeAsyncIoctl": {
+      "rva": 55350,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::GvmCreate": {
+      "rva": 16250,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeVirtualMemory": {
+      "rva": 74068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcessId": {
+      "rva": 65600,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_rdvgkmd": {
+      "rva": 66000,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 70004,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwCloseInstance": {
+      "rva": 47608,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::CreateChannel": {
+      "rva": 51197,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::Read_DWORD": {
+      "rva": 9986,
+      "size": 0,
+      "tag": 10
+    },
+    "gLoggingLevel": {
+      "rva": 69980,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::_VmtTransportThread": {
+      "rva": 43804,
+      "size": 0,
+      "tag": 10
+    },
+    "EscapeGetDrvCaps": {
+      "rva": 35338,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 86022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 65584,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 11332,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdidd": {
+      "rva": 48256,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::`vftable'": {
+      "rva": 66152,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::`vftable'": {
+      "rva": 66116,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIRecommendMonitorModes": {
+      "rva": 24026,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 65588,
+      "size": 0,
+      "tag": 10
+    },
+    "KmChkEscHash": {
+      "rva": 33868,
+      "size": 0,
+      "tag": 10
+    },
+    "GetVRAM": {
+      "rva": 14812,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwUnregister": {
+      "rva": 65788,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDISetPointerShape": {
+      "rva": 33970,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::Start": {
+      "rva": 43826,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::Flush": {
+      "rva": 41438,
+      "size": 0,
+      "tag": 10
+    },
+    "_KMD_LOCK_UNLOCK_ARGS::_KMD_LOCK_UNLOCK_ARGS": {
+      "rva": 17412,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::SecWrite_Buffer": {
+      "rva": 10286,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::ConnSetStatus": {
+      "rva": 45166,
+      "size": 0,
+      "tag": 10
+    },
+    "DlpStartDevice": {
+      "rva": 78214,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildUnmapPagingBuffer": {
+      "rva": 5694,
+      "size": 0,
+      "tag": 10
+    },
+    "SoftGpuWorkerThread": {
+      "rva": 73734,
+      "size": 0,
+      "tag": 10
+    },
+    "MmRotatePhysicalView": {
+      "rva": 47010,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::VmtClose": {
+      "rva": 44864,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIReleaseSwizzlingRange": {
+      "rva": 28546,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Read_HANDLE": {
+      "rva": 17338,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwAllocateVirtualMemory": {
+      "rva": 65708,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 87086,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 11532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwRegister": {
+      "rva": 65784,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::UpdateReceiveTime": {
+      "rva": 59817,
+      "size": 0,
+      "tag": 10
+    },
+    "SendDeviceIoControl": {
+      "rva": 55104,
+      "size": 0,
+      "tag": 10
+    },
+    "IsMonitorAttached": {
+      "rva": 12448,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::SendDeleteIoctl": {
+      "rva": 59150,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchCopyW": {
+      "rva": 50692,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFreeVirtualMemory": {
+      "rva": 65832,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 74948,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::GetRecvEvent": {
+      "rva": 50571,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::VmtWrite": {
+      "rva": 45428,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::`vector deleting destructor'": {
+      "rva": 40202,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateVirtualMemory": {
+      "rva": 73970,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 65896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeClearEvent": {
+      "rva": 65556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 65696,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::UpdateSendTime": {
+      "rva": 59873,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentThreadId": {
+      "rva": 65596,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDICreateContext": {
+      "rva": 24660,
+      "size": 0,
+      "tag": 10
+    },
+    "FirstCBC64": {
+      "rva": 33752,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 87012,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdiD": {
+      "rva": 48193,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::DeleteChannel": {
+      "rva": 60840,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVICE_INTERFACE_ARRIVAL": {
+      "rva": 66404,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 78244,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Write_HANDLE": {
+      "rva": 15892,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::GetTransport": {
+      "rva": 42696,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::PresentIn": {
+      "rva": 45624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnsecureVirtualMemory": {
+      "rva": 65548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 65608,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 47120,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 74344,
+      "size": 0,
+      "tag": 10
+    },
+    "PerformPatch": {
+      "rva": 23334,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::GetSignalResult": {
+      "rva": 60501,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtOpen": {
+      "rva": 53217,
+      "size": 0,
+      "tag": 10
+    },
+    "VsyncDPCFunc": {
+      "rva": 39796,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 65900,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 65604,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Release": {
+      "rva": 15202,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Flush": {
+      "rva": 10270,
+      "size": 0,
+      "tag": 10
+    },
+    "DxgkInitialize": {
+      "rva": 46646,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 69992,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtkPlugPlayNotifyCallback": {
+      "rva": 52224,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_RemoteDesktopServices_vGPU_KModeDriverHandle": {
+      "rva": 69920,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::BufferedRead": {
+      "rva": 41236,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Clear": {
+      "rva": 8902,
+      "size": 0,
+      "tag": 10
+    },
+    "g_pCaRdpDeviceObject": {
+      "rva": 70224,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIRestartFromTimeout": {
+      "rva": 34708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 65652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 65856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 65636,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 69872,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIQueryCurrentFence": {
+      "rva": 25496,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeVRAM": {
+      "rva": 14766,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtClose": {
+      "rva": 53867,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 75072,
+      "size": 0,
+      "tag": 10
+    },
+    "ResetTransports": {
+      "rva": 18756,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIRecommendVidPnTopology": {
+      "rva": 24646,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtLeaveAPICriticalSection": {
+      "rva": 52693,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 65840,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdVgpuCounterSet": {
+      "rva": 81920,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::VmtTransport": {
+      "rva": 43060,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtLeaveChannelCriticalSection": {
+      "rva": 52737,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmGetDrvCaps": {
+      "rva": 20478,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwCloseInstance": {
+      "rva": 65796,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtErrorString": {
+      "rva": 44024,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDd": {
+      "rva": 4726,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 4726,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDD": {
+      "rva": 55798,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 65816,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Remove": {
+      "rva": 10508,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 4726,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 4726,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIDescribeAllocation": {
+      "rva": 27272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwCreateInstance": {
+      "rva": 65792,
+      "size": 0,
+      "tag": 10
+    },
+    "operator delete": {
+      "rva": 15818,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIDestroyAllocation": {
+      "rva": 37130,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 11582,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIResetDevice": {
+      "rva": 15004,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 47862,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwRegister": {
+      "rva": 47572,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 87132,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 65852,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::ShareRingBuffer": {
+      "rva": 56168,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::SampleTime": {
+      "rva": 56118,
+      "size": 0,
+      "tag": 10
+    },
+    "g_fVgpuCounterSetRegistered": {
+      "rva": 70240,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 46998,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDISubmitCommand": {
+      "rva": 25930,
+      "size": 0,
+      "tag": 10
+    },
+    "_CTMINIDEVICECONTEXT::`scalar deleting destructor'": {
+      "rva": 15238,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Push": {
+      "rva": 17238,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::Read_HANDLE": {
+      "rva": 10014,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 65680,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIQueryAdapterInfo": {
+      "rva": 18828,
+      "size": 0,
+      "tag": 10
+    },
+    "PendingOperationsCancelledSignalName": {
+      "rva": 69908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwUnloadDriver": {
+      "rva": 65808,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::NextWriteBuffer": {
+      "rva": 40240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 65624,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 47885,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___purecall": {
+      "rva": 65768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeSid": {
+      "rva": 65672,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 65536,
+      "size": 0,
+      "tag": 10
+    },
+    "CmdKBlt": {
+      "rva": 9010,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::Disconnect": {
+      "rva": 42164,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::DecrementObjectRef": {
+      "rva": 49380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 65620,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIDpcRoutine": {
+      "rva": 15076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 65836,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdAllocation::Create": {
+      "rva": 16158,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIControlEtwLogging": {
+      "rva": 23014,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtRingBuffer::InitializeRB": {
+      "rva": 59386,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::SelectDevice": {
+      "rva": 42286,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 87069,
+      "size": 0,
+      "tag": 10
+    },
+    "ResourceIssueEvt": {
+      "rva": 65984,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIResetFromTimeout": {
+      "rva": 19184,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapLockedPages": {
+      "rva": 65576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmRotatePhysicalView": {
+      "rva": 65572,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDISetPowerState": {
+      "rva": 15282,
+      "size": 0,
+      "tag": 10
+    },
+    "VgpuKmodeDriver_Context": {
+      "rva": 69928,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtReceive": {
+      "rva": 54302,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIUnload": {
+      "rva": 75174,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIRender": {
+      "rva": 37984,
+      "size": 0,
+      "tag": 10
+    },
+    "UIntSub": {
+      "rva": 18082,
+      "size": 0,
+      "tag": 10
+    },
+    "invalidSignalName": {
+      "rva": 69912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 65628,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIRemoveDevice": {
+      "rva": 78082,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::Lock": {
+      "rva": 42656,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIGetScanLine": {
+      "rva": 27212,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::LockTransport": {
+      "rva": 10190,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 65660,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 65644,
+      "size": 0,
+      "tag": 10
+    },
+    "EscapeQueryData": {
+      "rva": 19878,
+      "size": 0,
+      "tag": 10
+    },
+    "PerformFlip": {
+      "rva": 6794,
+      "size": 0,
+      "tag": 10
+    },
+    "gLoggingFlags": {
+      "rva": 69976,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::ConnectChannel": {
+      "rva": 48742,
+      "size": 0,
+      "tag": 10
+    },
+    "gLastError": {
+      "rva": 71012,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIEnumVidPnCofuncModality": {
+      "rva": 33230,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::DoNonUserSignaledReceive": {
+      "rva": 63335,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmLock": {
+      "rva": 21542,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeInitializeGuardedMutex": {
+      "rva": 65764,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::BufferedWrite": {
+      "rva": 41050,
+      "size": 0,
+      "tag": 10
+    },
+    "UIntPtrAdd": {
+      "rva": 18036,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::Send": {
+      "rva": 60871,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::Stop": {
+      "rva": 43748,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 47936,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDs": {
+      "rva": 44130,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterShutdownNotification": {
+      "rva": 65724,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::GvmTransport": {
+      "rva": 42424,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::DestroyBuffers": {
+      "rva": 40562,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::DmaQueueLength": {
+      "rva": 45728,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::Connect": {
+      "rva": 41912,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_i": {
+      "rva": 4562,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_SYNTH_3D_VSC": {
+      "rva": 66420,
+      "size": 0,
+      "tag": 10
+    },
+    "PerfCountersImpl::PresentOut": {
+      "rva": 45644,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 46603,
+      "size": 0,
+      "tag": 10
+    },
+    "gVmPartitionId": {
+      "rva": 70432,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 69988,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::LockedRemove": {
+      "rva": 9882,
+      "size": 0,
+      "tag": 10
+    },
+    "g_fVgpuCounterSetInstanceCreated": {
+      "rva": 70244,
+      "size": 0,
+      "tag": 10
+    },
+    "noOpSignalName": {
+      "rva": 69892,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Dequeue": {
+      "rva": 4204,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtLibraryCleanup": {
+      "rva": 53098,
+      "size": 0,
+      "tag": 10
+    },
+    "_KMD_GET_DRV_CAPS_ARGS::_KMD_GET_DRV_CAPS_ARGS": {
+      "rva": 17508,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::`vector deleting destructor'": {
+      "rva": 42874,
+      "size": 0,
+      "tag": 10
+    },
+    "gVmName": {
+      "rva": 70440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 65656,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::DecrementInFlightCount": {
+      "rva": 40062,
+      "size": 0,
+      "tag": 10
+    },
+    "IsCallerSystemOrNetworkService": {
+      "rva": 12570,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::CreateBuffers": {
+      "rva": 41580,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Read_DWORD": {
+      "rva": 10046,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDICreateAllocation": {
+      "rva": 36724,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 4726,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::SetupRingBufferPointers": {
+      "rva": 59304,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 66800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 65580,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::GvmDestroy": {
+      "rva": 17006,
+      "size": 0,
+      "tag": 10
+    },
+    "memmove": {
+      "rva": 64154,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::AsyncRecv": {
+      "rva": 43616,
+      "size": 0,
+      "tag": 10
+    },
+    "gCtVmtObject": {
+      "rva": 71008,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 11382,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 65864,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateRect": {
+      "rva": 4320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 65748,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqddddDD": {
+      "rva": 18340,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 46986,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::GetChannel": {
+      "rva": 48023,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdCreateVgpuCounterSet": {
+      "rva": 78162,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDISetPalette": {
+      "rva": 18818,
+      "size": 0,
+      "tag": 10
+    },
+    "GetLastError": {
+      "rva": 54752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 65540,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Write_TOKEN": {
+      "rva": 4384,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIQueryDeviceDescriptor": {
+      "rva": 75648,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::Receive": {
+      "rva": 51589,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::WaitForChannelConnection": {
+      "rva": 56859,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 69876,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::~Transport": {
+      "rva": 43966,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAllocation": {
+      "rva": 16056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwLoadDriver": {
+      "rva": 65820,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForMultipleObjects": {
+      "rva": 65772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimerEx": {
+      "rva": 65704,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeRingBufferMemory": {
+      "rva": 53068,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleDeviceIoControl": {
+      "rva": 13820,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleGvmRestart": {
+      "rva": 13002,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIOpenAllocation": {
+      "rva": 39358,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 65848,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 66912,
+      "size": 0,
+      "tag": 10
+    },
+    "Queue::Lock": {
+      "rva": 15850,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddddd": {
+      "rva": 4654,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDISetVidPnSourceVisibility": {
+      "rva": 23848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 65760,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::SecRead_Buffer": {
+      "rva": 10396,
+      "size": 0,
+      "tag": 10
+    },
+    "WaitVirtualHWIdle": {
+      "rva": 18422,
+      "size": 0,
+      "tag": 10
+    },
+    "CmdUnmap": {
+      "rva": 8072,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtOpenDriver": {
+      "rva": 52758,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmt::VmtRead": {
+      "rva": 45192,
+      "size": 0,
+      "tag": 10
+    },
+    "g_VgpuPerfInstance": {
+      "rva": 70248,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverUnload": {
+      "rva": 11998,
+      "size": 0,
+      "tag": 10
+    },
+    "KmdAllocation::Release": {
+      "rva": 17136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlTimeToTimeFields": {
+      "rva": 65884,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtGetReceiveEvent": {
+      "rva": 54561,
+      "size": 0,
+      "tag": 10
+    },
+    "_CTADAPTER::_CTADAPTER": {
+      "rva": 14686,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::IsValidSignal": {
+      "rva": 58537,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dqdi": {
+      "rva": 48062,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::Write_DWORD": {
+      "rva": 4412,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::`scalar deleting destructor'": {
+      "rva": 42874,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIDestroyContext": {
+      "rva": 24770,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DxgDriverObject": {
+      "rva": 70008,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::GvmContext": {
+      "rva": 10582,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::AsyncSend": {
+      "rva": 43480,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadRegistryDword": {
+      "rva": 12014,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmContext::`scalar deleting destructor'": {
+      "rva": 11162,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDICloseAllocation": {
+      "rva": 39694,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::`vftable'": {
+      "rva": 66096,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::MarkAllActiveChannelsRestored": {
+      "rva": 50636,
+      "size": 0,
+      "tag": 10
+    },
+    "Transport::Unlock": {
+      "rva": 44006,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::GetSignal": {
+      "rva": 61621,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIStartDevice": {
+      "rva": 75814,
+      "size": 0,
+      "tag": 10
+    },
+    "UIntMult": {
+      "rva": 18128,
+      "size": 0,
+      "tag": 10
+    },
+    "SendAsyncDeviceIoControl": {
+      "rva": 55690,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 65692,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 65736,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtLibraryInit": {
+      "rva": 52505,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtObject::SendV2": {
+      "rva": 50110,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqq": {
+      "rva": 4726,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIGetStandardAllocationDriverData": {
+      "rva": 27996,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleVGpuState": {
+      "rva": 13362,
+      "size": 0,
+      "tag": 10
+    },
+    "CmdTransfer": {
+      "rva": 8346,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::GvmOpen": {
+      "rva": 16836,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 65904,
+      "size": 0,
+      "tag": 10
+    },
+    "gDriverObject": {
+      "rva": 70232,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxd": {
+      "rva": 4784,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtSleep": {
+      "rva": 52930,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessDeferredPresent": {
+      "rva": 9600,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::~VmtTransport": {
+      "rva": 40122,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 65844,
+      "size": 0,
+      "tag": 10
+    },
+    "DMAPreemptedFenceNotify": {
+      "rva": 25768,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::SignalHandler": {
+      "rva": 58635,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::DoUserSignaledReceive": {
+      "rva": 62661,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 65632,
+      "size": 0,
+      "tag": 10
+    },
+    "GvmTransport::~GvmTransport": {
+      "rva": 42538,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::SendV3": {
+      "rva": 62109,
+      "size": 0,
+      "tag": 10
+    },
+    "VmtTransport::VmtTransportThread": {
+      "rva": 43172,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqdiD": {
+      "rva": 48125,
+      "size": 0,
+      "tag": 10
+    },
+    "CtVmtChannel::ListenForChannelOffer": {
+      "rva": 56539,
+      "size": 0,
+      "tag": 10
+    },
+    "EscapePassThru": {
+      "rva": 20100,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 65560,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIAddDevice": {
+      "rva": 77838,
+      "size": 0,
+      "tag": 10
+    },
+    "GetOverlappedResult": {
+      "rva": 55630,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_L": {
+      "rva": 4608,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 47973,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 4608,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 4608,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwCreateInstance": {
+      "rva": 47596,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 48006,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qx": {
+      "rva": 10138,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 47964,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 11422,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 4608,
+      "size": 0,
+      "tag": 10
+    },
+    "gLoggingEnabled": {
+      "rva": 69981,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 65544,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 74122,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenedKmdAllocation::Dirty": {
+      "rva": 4472,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddqdqd": {
+      "rva": 4654,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 87172,
+      "size": 0,
+      "tag": 10
+    },
+    "D3DDDIQueryChildRelations": {
+      "rva": 75300,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 65688,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

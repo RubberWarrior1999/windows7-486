@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "patch": {
+    "sites": [
+      "0x3106c1",
+      "0x3106c9"
+    ],
+    "fpu_check_retained": true,
+    "cases": 2048,
+    "prior_sha256": "db11ccf580bcdc13548502638ee33498a5056a3f788d5512a1021cc9ac5e8885",
+    "scope": "CX8 and TSC implemented in software; no fabricated feature bits; 386 and no-FPU rejection retained"
+  },
+  "sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+  "parent_sha256": "db11ccf580bcdc13548502638ee33498a5056a3f788d5512a1021cc9ac5e8885"
+}

@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-11-30T01:36:33.043549+00:00",
+  "wims": [
+    {
+      "path": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\boot.wim",
+      "bytes": 144734333,
+      "sha256": "ba97ef3d61de9c8f9046c3bdd3dd4d55201b430830dfa69e4ab0b185762e3c7f",
+      "integrity": "pass"
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\install.wim",
+      "bytes": 2249015826,
+      "sha256": "0a0a750bb4bb8874d938685d3f405df4d0d0419f5c92b395e782c83c79c23920",
+      "integrity": "pass"
+    }
+  ]
+}

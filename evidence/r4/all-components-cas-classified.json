@@ -1,0 +1,1753 @@
+{
+  "generated_utc": "2026-11-30T14:03:23.597883+00:00",
+  "status": "complete",
+  "source_counts": {
+    "file_paths": 18067,
+    "unique_x86_pe": 5074,
+    "cx8_sites": 2437,
+    "components_with_cx8": 126,
+    "not_pe": 80,
+    "unsupported_static_sites": 65
+  },
+  "classifications": {
+    "CLR_metadata": 6,
+    "IL_only_managed_image_payload": 7,
+    "embedded_vftable_pointer_data": 1,
+    "linguistic_data_region_candidate": 42,
+    "unconfirmed_linear_disassembly_candidate": 9
+  },
+  "confirmed_additional_native_encoding_requirements": 0,
+  "unconfirmed_candidates_are_not_patched": true,
+  "alignment_cannot_be_inferred_statically": true,
+  "central_user_four_byte_fix_applies_to_all_admitted_encodings": true,
+  "driver_resident_four_byte_path_already_present": true,
+  "candidate_cases": 96,
+  "rows": [
+    {
+      "component": "StructuredQuery.dll",
+      "sha256": "f0deebab4b1827a502b05f5c18e0a7480c3c8eddab306575ac40fd7048827fc4",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_windowssearchengine-structuredquery_31bf3856ad364e35_7.0.7601.17514_none_d22dc8d4b889ee67\\StructuredQuery.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\StructuredQuery.dll"
+        }
+      ],
+      "site": {
+        "rva": 37868,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "rva": 37868,
+      "classification": "embedded_vftable_pointer_data",
+      "symbol": "CFormattedDateTime::`vftable'",
+      "table_rva": 37856,
+      "pointers": [
+        "0xf089cb2",
+        "0xf089cd3",
+        "0xf08c990",
+        "0xf08c70f"
+      ],
+      "pdb_identity_verified": true,
+      "needs_instruction_emulation": false,
+      "classification_confidence": "identified_data",
+      "nearest_verified_pdb_symbol": {
+        "rva": "0x93e0",
+        "name": "CFormattedDateTime::`vftable'",
+        "size": 0,
+        "tag": 10,
+        "displacement": "0xc"
+      }
+    },
+    {
+      "component": "AuthFWSnapin.dll",
+      "sha256": "7b02c9797b32e7020d6c684f57aa3c70395ee1eacaeb427345fb1ccf0e5a0a85",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_networking-mpssvc-admin_31bf3856ad364e35_6.1.7601.17514_none_a75997dee0110f15\\AuthFWSnapin.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\AuthFWSnapin.dll"
+        }
+      ],
+      "site": {
+        "rva": 795044,
+        "bytes": "0fc78c5f752d8eef",
+        "asm": "cmpxchg8b qword ptr [edi + ebx*2 - 0x1071d28b]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "rva": 795044,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "native_entrypoint_rva": 5062350,
+      "needs_instruction_emulation": false,
+      "classification_confidence": "identified_data"
+    },
+    {
+      "component": "AuthFWSnapin.dll",
+      "sha256": "7b02c9797b32e7020d6c684f57aa3c70395ee1eacaeb427345fb1ccf0e5a0a85",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_networking-mpssvc-admin_31bf3856ad364e35_6.1.7601.17514_none_a75997dee0110f15\\AuthFWSnapin.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\AuthFWSnapin.dll"
+        }
+      ],
+      "site": {
+        "rva": 3429486,
+        "bytes": "0fc78c5f752d8eef",
+        "asm": "cmpxchg8b qword ptr [edi + ebx*2 - 0x1071d28b]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "rva": 3429486,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "native_entrypoint_rva": 5062350,
+      "needs_instruction_emulation": false,
+      "classification_confidence": "identified_data"
+    },
+    {
+      "component": "sppsvc.exe",
+      "sha256": "7af4e03d751c951a4e5fba28200dabfe6b3bf055490163eeeea84eba4d0f368a",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-security-spp_31bf3856ad364e35_6.1.7601.17514_none_1c68c1637f350bf1\\sppsvc.exe"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\sppsvc.exe"
+        }
+      ],
+      "site": {
+        "rva": 84363,
+        "bytes": "0fc7899f4c387f",
+        "asm": "cmpxchg8b qword ptr [ecx + 0x7f384c9f]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "sppcext.dll",
+      "sha256": "6cf5a1495903dab6c623b675518bfdb8ce01397e9285ad5702fe7de98b2618df",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-security-spp-clientext_31bf3856ad364e35_6.1.7600.16385_none_cc9d4bf812728aae\\sppcext.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\sppcext.dll"
+        }
+      ],
+      "site": {
+        "rva": 70379,
+        "bytes": "0fc7899f4c387f",
+        "asm": "cmpxchg8b qword ptr [ecx + 0x7f384c9f]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation",
+      "nearest_verified_pdb_symbol": {
+        "rva": "0xf638",
+        "name": "SHA256Magic",
+        "size": 0,
+        "tag": 10,
+        "displacement": "0x1cb3"
+      }
+    },
+    {
+      "component": "sppcext.dll",
+      "sha256": "6cf5a1495903dab6c623b675518bfdb8ce01397e9285ad5702fe7de98b2618df",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-security-spp-clientext_31bf3856ad364e35_6.1.7600.16385_none_cc9d4bf812728aae\\sppcext.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\sppcext.dll"
+        }
+      ],
+      "site": {
+        "rva": 667122,
+        "bytes": "0fc78a78ac5162",
+        "asm": "cmpxchg8b qword ptr [edx + 0x6251ac78]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation",
+      "nearest_verified_pdb_symbol": {
+        "rva": "0x9ec90",
+        "name": "WARBIRD::Stub_HandleIndirectCall9",
+        "size": 0,
+        "tag": 10,
+        "displacement": "0x4162"
+      }
+    },
+    {
+      "component": "sppobjs.dll",
+      "sha256": "c2f0df431e526a8f6f3f521e1bd26838a6a7b5f8e5dbdd044871815dbc5ff6b1",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-s..y-spp-plugin-common_31bf3856ad364e35_6.1.7601.17514_none_c5183d28e49f7955\\sppobjs.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\sppobjs.dll"
+        }
+      ],
+      "site": {
+        "rva": 675564,
+        "bytes": "0fc74a65",
+        "asm": "cmpxchg8b qword ptr [edx + 0x65]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "spsys.sys",
+      "sha256": "11284fbae473325322da0ca6f9317b9a700a666d6d907bbbc812fd0e7be7fe67",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-s..ive-blackbox-driver_31bf3856ad364e35_6.1.7600.16385_none_0948d857092a4b6c\\spsys.sys"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\drivers\\spsys.sys"
+        }
+      ],
+      "site": {
+        "rva": 350169,
+        "bytes": "0fc78a525b276b",
+        "asm": "cmpxchg8b qword ptr [edx + 0x6b275b52]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "NlsData0001.dll",
+      "sha256": "c6ad8dff88b841399ee57a2e90f63fa8040e23d197d663ca1f46fbc9e178d2e3",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0001.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0001.dll"
+        }
+      ],
+      "site": {
+        "rva": 1729235,
+        "bytes": "0fc70dc90dd90f",
+        "asm": "cmpxchg8b qword ptr [0xfd90dc9]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x243423",
+      "classification_confidence": "data_region_not_proven_reachable_code",
+      "nearest_verified_pdb_symbol": {
+        "rva": "0xf1640",
+        "name": "_realbff0000000000000",
+        "size": 0,
+        "tag": 10,
+        "displacement": "0xb4c93"
+      }
+    },
+    {
+      "component": "NlsData000c.dll",
+      "sha256": "da7989dc0fcc4e093aee83c61a694474d2e7ece74d51f3bcda027e157ab0deae",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData000c.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData000c.dll"
+        }
+      ],
+      "site": {
+        "rva": 780059,
+        "bytes": "0fc70b",
+        "asm": "cmpxchg8b qword ptr [ebx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2539a2",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData000d.dll",
+      "sha256": "8a3d47107474bc2422c708cf1e974786f73c159eed5a47b44f14ea1cb8319790",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData000d.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData000d.dll"
+        }
+      ],
+      "site": {
+        "rva": 553463,
+        "bytes": "0fc709",
+        "asm": "cmpxchg8b qword ptr [ecx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x1c2a16",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData000d.dll",
+      "sha256": "8a3d47107474bc2422c708cf1e974786f73c159eed5a47b44f14ea1cb8319790",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData000d.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData000d.dll"
+        }
+      ],
+      "site": {
+        "rva": 998407,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x1c2a16",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0010.dll",
+      "sha256": "dc396350cfc48966ce8114ddfd7b56f9af2ee4d76acf706efc64aa72b2d6f3fa",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0010.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0010.dll"
+        }
+      ],
+      "site": {
+        "rva": 1577767,
+        "bytes": "0fc70c8b",
+        "asm": "cmpxchg8b qword ptr [ebx + ecx*4]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0010.dll",
+      "sha256": "dc396350cfc48966ce8114ddfd7b56f9af2ee4d76acf706efc64aa72b2d6f3fa",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0010.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0010.dll"
+        }
+      ],
+      "site": {
+        "rva": 1578329,
+        "bytes": "0fc70c7e",
+        "asm": "cmpxchg8b qword ptr [esi + edi*2]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0010.dll",
+      "sha256": "dc396350cfc48966ce8114ddfd7b56f9af2ee4d76acf706efc64aa72b2d6f3fa",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0010.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0010.dll"
+        }
+      ],
+      "site": {
+        "rva": 1579293,
+        "bytes": "0fc70ce56ab810a8",
+        "asm": "cmpxchg8b qword ptr [0xa810b86a]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0010.dll",
+      "sha256": "dc396350cfc48966ce8114ddfd7b56f9af2ee4d76acf706efc64aa72b2d6f3fa",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0010.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0010.dll"
+        }
+      ],
+      "site": {
+        "rva": 1585015,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0013.dll",
+      "sha256": "581151168608ae1567f3c99ecc9723ca91e1a6e772c41f43d9048614b80f303f",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0013.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0013.dll"
+        }
+      ],
+      "site": {
+        "rva": 219669,
+        "bytes": "0fc70ddc00dc00",
+        "asm": "cmpxchg8b qword ptr [0xdc00dc]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x318466",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0013.dll",
+      "sha256": "581151168608ae1567f3c99ecc9723ca91e1a6e772c41f43d9048614b80f303f",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0013.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0013.dll"
+        }
+      ],
+      "site": {
+        "rva": 1029127,
+        "bytes": "0fc709",
+        "asm": "cmpxchg8b qword ptr [ecx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x318466",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0013.dll",
+      "sha256": "581151168608ae1567f3c99ecc9723ca91e1a6e772c41f43d9048614b80f303f",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0013.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0013.dll"
+        }
+      ],
+      "site": {
+        "rva": 1784076,
+        "bytes": "660fc70f",
+        "asm": "cmpxchg8b qword ptr [edi]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x318466",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0013.dll",
+      "sha256": "581151168608ae1567f3c99ecc9723ca91e1a6e772c41f43d9048614b80f303f",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0013.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0013.dll"
+        }
+      ],
+      "site": {
+        "rva": 3005827,
+        "bytes": "0fc70cc7",
+        "asm": "cmpxchg8b qword ptr [edi + eax*8]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x318466",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0019.dll",
+      "sha256": "9162db378594f078d81b8eff9182ca888b36b6410153aa5e5ccf0a9b399da177",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0019.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0019.dll"
+        }
+      ],
+      "site": {
+        "rva": 1577767,
+        "bytes": "0fc70c8b",
+        "asm": "cmpxchg8b qword ptr [ebx + ecx*4]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0019.dll",
+      "sha256": "9162db378594f078d81b8eff9182ca888b36b6410153aa5e5ccf0a9b399da177",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0019.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0019.dll"
+        }
+      ],
+      "site": {
+        "rva": 1578329,
+        "bytes": "0fc70c7e",
+        "asm": "cmpxchg8b qword ptr [esi + edi*2]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0019.dll",
+      "sha256": "9162db378594f078d81b8eff9182ca888b36b6410153aa5e5ccf0a9b399da177",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0019.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0019.dll"
+        }
+      ],
+      "site": {
+        "rva": 1579293,
+        "bytes": "0fc70ce56ab810a8",
+        "asm": "cmpxchg8b qword ptr [0xa810b86a]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0019.dll",
+      "sha256": "9162db378594f078d81b8eff9182ca888b36b6410153aa5e5ccf0a9b399da177",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0019.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0019.dll"
+        }
+      ],
+      "site": {
+        "rva": 1585015,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fca",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData001d.dll",
+      "sha256": "d45bb18d103fba16a86203c6de397f3d8f8d8b7e8c9b6e67749a7f9e0d65f7dd",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData001d.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData001d.dll"
+        }
+      ],
+      "site": {
+        "rva": 1577775,
+        "bytes": "0fc70c8b",
+        "asm": "cmpxchg8b qword ptr [ebx + ecx*4]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fe1",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData001d.dll",
+      "sha256": "d45bb18d103fba16a86203c6de397f3d8f8d8b7e8c9b6e67749a7f9e0d65f7dd",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData001d.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData001d.dll"
+        }
+      ],
+      "site": {
+        "rva": 1578337,
+        "bytes": "0fc70c7e",
+        "asm": "cmpxchg8b qword ptr [esi + edi*2]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fe1",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData001d.dll",
+      "sha256": "d45bb18d103fba16a86203c6de397f3d8f8d8b7e8c9b6e67749a7f9e0d65f7dd",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData001d.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData001d.dll"
+        }
+      ],
+      "site": {
+        "rva": 1579301,
+        "bytes": "0fc70ce56ab810a8",
+        "asm": "cmpxchg8b qword ptr [0xa810b86a]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fe1",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData001d.dll",
+      "sha256": "d45bb18d103fba16a86203c6de397f3d8f8d8b7e8c9b6e67749a7f9e0d65f7dd",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData001d.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData001d.dll"
+        }
+      ],
+      "site": {
+        "rva": 1585023,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fe1",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0020.dll",
+      "sha256": "8888ebb6d7a7867b09183906f8c08fb28629cfe60f94d95ec52ed522251ebf58",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0020.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0020.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcc3",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0039.dll",
+      "sha256": "d4363daae390e5a5ddf630077ed1bba8acdcdbf0b98045727753d5438639e491",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0039.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0039.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcc3",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0045.dll",
+      "sha256": "c5a357ddc7b0258940c0d286b1eef0edc28e719f997cbd319b87287e75072550",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0045.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0045.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfccd",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0046.dll",
+      "sha256": "917b8827ec70a5e117cea73d5ad6f38a00f6cb23a68745c3f8717d3a92eecfd3",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0046.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0046.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfccd",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0047.dll",
+      "sha256": "8896ec445bc4fcbc426a7a2dc65ab1e80e3baad3814f548405062fc8812e5831",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0047.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0047.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfccd",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0049.dll",
+      "sha256": "9d6a72ac8661559d262ca7a43b5459e5bb1ab2c2c1599fdb98afc906b1f57157",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0049.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0049.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcd6",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData004a.dll",
+      "sha256": "9c2d0658e618d17d6a0f292e1b7c27ac69932c15aefcfe8898e7d936749da2e7",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData004a.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData004a.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcd6",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData004b.dll",
+      "sha256": "6a954bd644d9316dba659d5f1c72fa95799bb2609cd254f431827e5074910d5c",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData004b.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData004b.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcd6",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData004c.dll",
+      "sha256": "7627bb4fe0ab09aec5c801bf249c18f1bd5f23d922f865c6f282b9b17b66bf31",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData004c.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData004c.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcd6",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData004e.dll",
+      "sha256": "89b99da1c3426cfc2c28aa0f5f0fa1c5c24a93c35febfec1579c533f05703959",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData004e.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData004e.dll"
+        }
+      ],
+      "site": {
+        "rva": 910131,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x2bfcd6",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0414.dll",
+      "sha256": "6809305227c7dee1afe85c1bed7135f6c11139d3e59fe7c4215ca38694b55775",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0414.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0414.dll"
+        }
+      ],
+      "site": {
+        "rva": 1577767,
+        "bytes": "0fc70c8b",
+        "asm": "cmpxchg8b qword ptr [ebx + ecx*4]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fdb",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0414.dll",
+      "sha256": "6809305227c7dee1afe85c1bed7135f6c11139d3e59fe7c4215ca38694b55775",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0414.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0414.dll"
+        }
+      ],
+      "site": {
+        "rva": 1578329,
+        "bytes": "0fc70c7e",
+        "asm": "cmpxchg8b qword ptr [esi + edi*2]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fdb",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0414.dll",
+      "sha256": "6809305227c7dee1afe85c1bed7135f6c11139d3e59fe7c4215ca38694b55775",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0414.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0414.dll"
+        }
+      ],
+      "site": {
+        "rva": 1579293,
+        "bytes": "0fc70ce56ab810a8",
+        "asm": "cmpxchg8b qword ptr [0xa810b86a]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fdb",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0414.dll",
+      "sha256": "6809305227c7dee1afe85c1bed7135f6c11139d3e59fe7c4215ca38694b55775",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0414.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0414.dll"
+        }
+      ],
+      "site": {
+        "rva": 1585015,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fdb",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0416.dll",
+      "sha256": "5beee75356a3b228c3f9f5f677af0888ccd5847716813920654965f08bd3310d",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0416.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0416.dll"
+        }
+      ],
+      "site": {
+        "rva": 1577767,
+        "bytes": "0fc70c8b",
+        "asm": "cmpxchg8b qword ptr [ebx + ecx*4]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fda",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0416.dll",
+      "sha256": "5beee75356a3b228c3f9f5f677af0888ccd5847716813920654965f08bd3310d",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0416.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0416.dll"
+        }
+      ],
+      "site": {
+        "rva": 1578329,
+        "bytes": "0fc70c7e",
+        "asm": "cmpxchg8b qword ptr [esi + edi*2]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fda",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0416.dll",
+      "sha256": "5beee75356a3b228c3f9f5f677af0888ccd5847716813920654965f08bd3310d",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0416.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0416.dll"
+        }
+      ],
+      "site": {
+        "rva": 1579293,
+        "bytes": "0fc70ce56ab810a8",
+        "asm": "cmpxchg8b qword ptr [0xa810b86a]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fda",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0416.dll",
+      "sha256": "5beee75356a3b228c3f9f5f677af0888ccd5847716813920654965f08bd3310d",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0416.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0416.dll"
+        }
+      ],
+      "site": {
+        "rva": 1585015,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fda",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0816.dll",
+      "sha256": "7b780bbb1fb75e309bbb624237446ed3b56c1bb09cd23c5eec7d59f7c0ca6378",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0816.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0816.dll"
+        }
+      ],
+      "site": {
+        "rva": 1577767,
+        "bytes": "0fc70c8b",
+        "asm": "cmpxchg8b qword ptr [ebx + ecx*4]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fcf",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0816.dll",
+      "sha256": "7b780bbb1fb75e309bbb624237446ed3b56c1bb09cd23c5eec7d59f7c0ca6378",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0816.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0816.dll"
+        }
+      ],
+      "site": {
+        "rva": 1578329,
+        "bytes": "0fc70c7e",
+        "asm": "cmpxchg8b qword ptr [esi + edi*2]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fcf",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0816.dll",
+      "sha256": "7b780bbb1fb75e309bbb624237446ed3b56c1bb09cd23c5eec7d59f7c0ca6378",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0816.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0816.dll"
+        }
+      ],
+      "site": {
+        "rva": 1579293,
+        "bytes": "0fc70ce56ab810a8",
+        "asm": "cmpxchg8b qword ptr [0xa810b86a]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fcf",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "NlsData0816.dll",
+      "sha256": "7b780bbb1fb75e309bbb624237446ed3b56c1bb09cd23c5eec7d59f7c0ca6378",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-naturallanguage6_31bf3856ad364e35_6.1.7601.17514_none_9fe23e2588fdee38\\NlsData0816.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\NlsData0816.dll"
+        }
+      ],
+      "site": {
+        "rva": 1585015,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "linguistic_data_region_candidate",
+      "lang_data_call_rva": "0x408fcf",
+      "classification_confidence": "data_region_not_proven_reachable_code"
+    },
+    {
+      "component": "wmp.dll",
+      "sha256": "f370eb20189060f10342d09a76c585a708c3bcdfebe3853a3c07baaf0547ab10",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-mediaplayer-core_31bf3856ad364e35_6.1.7601.17514_none_0d712d0aad5bd2a0\\wmp.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\wmp.dll"
+        }
+      ],
+      "site": {
+        "rva": 7439504,
+        "bytes": "0fc70c3b",
+        "asm": "cmpxchg8b qword ptr [ebx + edi]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "wmp.dll",
+      "sha256": "f370eb20189060f10342d09a76c585a708c3bcdfebe3853a3c07baaf0547ab10",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_microsoft-windows-mediaplayer-core_31bf3856ad364e35_6.1.7601.17514_none_0d712d0aad5bd2a0\\wmp.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\System32\\wmp.dll"
+        }
+      ],
+      "site": {
+        "rva": 9129460,
+        "bytes": "0fc789c1ce1a94",
+        "asm": "cmpxchg8b qword ptr [ecx - 0x6be5313f]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "Mcx2Dvcs.dll",
+      "sha256": "426222c48a047d88ee2a904cdcf78bcf61da8e01357b54b1ed1da76826bc1dbd",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\x86_mcx2dvcs_31bf3856ad364e35_6.1.7601.17514_none_5115b79e1fa12528\\Mcx2Dvcs.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\ehome\\Mcx2Dvcs.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\GAC_32\\Mcx2Dvcs\\6.1.0.0__31bf3856ad364e35\\Mcx2Dvcs.dll"
+        }
+      ],
+      "site": {
+        "rva": 8719,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "CLR_metadata",
+      "metadata_start": "0x2020",
+      "metadata_end": "0x11528",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "System.Windows.Forms.dll",
+      "sha256": "1853402e89c7c8436747be26b023ef306edd1a1ad3f5ddccdd30504067d86e44",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\msil_system.windows.forms_b77a5c561934e089_6.1.7601.17514_none_054834d3002dd72d\\System.Windows.Forms.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\System.Windows.Forms.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\GAC_MSIL\\System.Windows.Forms\\2.0.0.0__b77a5c561934e089\\System.Windows.Forms.dll"
+        }
+      ],
+      "site": {
+        "rva": 2736380,
+        "bytes": "0fc70d000000c3",
+        "asm": "cmpxchg8b qword ptr [0xc3000000]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "System.Management.dll",
+      "sha256": "ad2d29169cc3a22d3f14914c803ebc14608d769b5320f9e06bcf0887da6b44a0",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\msil_system.management_b03f5f7f11d50a3a_6.1.7601.17514_none_f391cd7ec90fa718\\System.Management.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\System.Management.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\GAC_MSIL\\System.Management\\2.0.0.0__b03f5f7f11d50a3a\\System.Management.dll"
+        }
+      ],
+      "site": {
+        "rva": 205847,
+        "bytes": "0fc70a",
+        "asm": "cmpxchg8b qword ptr [edx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "mcstore.dll",
+      "sha256": "f7f9e40cbee505d6abf55bb942bbec0330541471a3a2358a2b9f3825c6cd5a55",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\msil_mcstore_31bf3856ad364e35_6.1.7601.17514_none_c7a00a3b9c15f4ce\\mcstore.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\ehome\\mcstore.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\GAC_MSIL\\mcstore\\6.1.0.0__31bf3856ad364e35\\mcstore.dll"
+        }
+      ],
+      "site": {
+        "rva": 196553,
+        "bytes": "0fc70d330ecc12",
+        "asm": "cmpxchg8b qword ptr [0x12cc0e33]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "mcepg.dll",
+      "sha256": "9f583b7dd854b039032b3b2a9639157faa5ba765cf90091fbe7bc87730bdcb5c",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\msil_mcepg_31bf3856ad364e35_6.1.7601.17514_none_f6d2d27dc18ae53b\\mcepg.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\ehome\\mcepg.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\GAC_MSIL\\mcepg\\6.1.0.0__31bf3856ad364e35\\mcepg.dll"
+        }
+      ],
+      "site": {
+        "rva": 472896,
+        "bytes": "670fc709",
+        "asm": "cmpxchg8b qword ptr [bx + di]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "ehiVidCtl.dll",
+      "sha256": "006769d9fe069be955bc761a7facac91ea95213b8a4a172cafc5c04ec79aa0a3",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\winsxs\\msil_ehividctl_31bf3856ad364e35_6.1.7600.16385_none_e8c48a69e74bcf5d\\ehiVidCtl.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\ehome\\ehiVidCtl.dll"
+        },
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\GAC_MSIL\\ehiVidCtl\\6.1.0.0__31bf3856ad364e35\\ehiVidCtl.dll"
+        }
+      ],
+      "site": {
+        "rva": 236935,
+        "bytes": "0fc709",
+        "asm": "cmpxchg8b qword ptr [ecx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "IL_only_managed_image_payload",
+      "clr_flags": "0x9",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "Microsoft.MediaCenter.UI.dll",
+      "sha256": "f88cbb2fe121f7aa0615a72933e6377d71317bc90b9a8f73586b0622e2a93e95",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\repository\\Microsoft.MediaCent#\\6069b4eb4a3b14406e1a2b9ceadd020f\\Microsoft.MediaCenter.UI.dll"
+        }
+      ],
+      "site": {
+        "rva": 4949804,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "Mcx2Dvcs.dll",
+      "sha256": "1aab86dd5d7f2839a7881e792207580ff465131edfafeb6e66e3f9fb69ba0e54",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\repository\\Mcx2Dvcs\\57ed6fd3446bfa214ea283a0d3f56a7c\\Mcx2Dvcs.dll"
+        }
+      ],
+      "site": {
+        "rva": 65811,
+        "bytes": "0fc70c06",
+        "asm": "cmpxchg8b qword ptr [esi + eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "CLR_metadata",
+      "metadata_start": "0xff24",
+      "metadata_end": "0x1f42c",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "mcstore.dll",
+      "sha256": "764d30bc77d92bb3d425db2f1faf46fd72d594325a4d53b4a3dfb67f04feaf4d",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\repository\\mcstore\\29cdb6bc497eb9efff031d89612d3487\\mcstore.dll"
+        }
+      ],
+      "site": {
+        "rva": 704921,
+        "bytes": "0fc70d330ecc12",
+        "asm": "cmpxchg8b qword ptr [0x12cc0e33]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "unconfirmed_linear_disassembly_candidate",
+      "classification_confidence": "requires_control_flow_validation"
+    },
+    {
+      "component": "mcepg.dll",
+      "sha256": "458c669d8eaebaa301b31903ced40b3f313c6c82ef32542f7e6383d57ed5debe",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\repository\\mcepg\\67a43a9547121a7b7921d8a7de618a19\\mcepg.dll"
+        }
+      ],
+      "site": {
+        "rva": 1412616,
+        "bytes": "670fc709",
+        "asm": "cmpxchg8b qword ptr [bx + di]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "CLR_metadata",
+      "metadata_start": "0xfd364",
+      "metadata_end": "0x199030",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "ehiVidCtl.dll",
+      "sha256": "9ae6ae6f8a29ab497bd33f2b6c106246c1e88d46aeb2a94e602ae60d46633e78",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\Microsoft.NET\\Framework\\v2.0.50727\\repository\\ehiVidCtl\\00d88c7c420af5be856995bc0a669b9a\\ehiVidCtl.dll"
+        }
+      ],
+      "site": {
+        "rva": 523803,
+        "bytes": "0fc709",
+        "asm": "cmpxchg8b qword ptr [ecx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "CLR_metadata",
+      "metadata_start": "0x58368",
+      "metadata_end": "0x96b20",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "System.Management.ni.dll",
+      "sha256": "a22ba41def7f29a53d039889521ac93afdcddd92ce51dde6b415cecdf0f12c88",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\NativeImages_v2.0.50727_32\\System.Management\\6f3b99ed0b791ff4d8aa52f2f0cd0bcf\\System.Management.ni.dll"
+        }
+      ],
+      "site": {
+        "rva": 182431,
+        "bytes": "0fc70a",
+        "asm": "cmpxchg8b qword ptr [edx]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "CLR_metadata",
+      "metadata_start": "0x23a1c",
+      "metadata_end": "0x570b4",
+      "classification_confidence": "identified_non_native_payload"
+    },
+    {
+      "component": "PresentationCore.ni.dll",
+      "sha256": "f2ba8119345900af09f75c6c651daed05839f131e20235caacd768a7ed15ab0e",
+      "locations": [
+        {
+          "wim": "install",
+          "index": 1,
+          "path": "Windows\\assembly\\NativeImages_v2.0.50727_32\\PresentationCore\\2ad23de8284d4594aa658dfb5e667d97\\PresentationCore.ni.dll"
+        }
+      ],
+      "site": {
+        "rva": 3978355,
+        "bytes": "0fc708",
+        "asm": "cmpxchg8b qword ptr [eax]",
+        "decoder_admitted": false
+      },
+      "confirmed_native_instruction": false,
+      "classification": "CLR_metadata",
+      "metadata_start": "0x2894bc",
+      "metadata_end": "0x4bb218",
+      "classification_confidence": "identified_non_native_payload"
+    }
+  ]
+}
