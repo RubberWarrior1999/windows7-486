@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-30T17:07:11.464359+00:00",
+  "source": "<WORKSPACE>\\windows7-486\\r4\\vm\\disk-before-nsi-trace.img",
+  "target": "<WORKSPACE>\\windows7-486\\r4\\clean-checkpoint-test\\disk.img",
+  "source_sha256": "ab375078eb1b03e02e0090c0661850556f078905c9a7687c8649cbb35ada68cd",
+  "target_sha256": "ab375078eb1b03e02e0090c0661850556f078905c9a7687c8649cbb35ada68cd",
+  "bytes": 21474754560,
+  "written_bytes": 5586812928,
+  "original_checkpoint_unchanged": true,
+  "current_vm_untouched": true,
+  "runtime_test_started": false
+}

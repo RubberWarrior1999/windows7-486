@@ -1,0 +1,3514 @@
+{
+  "generated_utc": "2026-11-30T20:27:19.931921+00:00",
+  "source_sha256": "edb828d596e43372f97dae1aada46428c4c45fb80646ddc64fad5f25c826cf63",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/ipnat.pdb/CD12160E0D8A4369B745D621B87566981/ipnat.pdb",
+  "pdb_guid": "cd12160e-0d8a-4369-b745-d621b8756698",
+  "pdb_age": 1,
+  "pdb_sha256": "d99eb96899a35fec109644234267a56bdba960c291f915e6ba7688cc273f1a23",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "cd12160e-0d8a-4369-b745-d621b8756698",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 71912,
+      "size": 70,
+      "tag": 5
+    },
+    "node_remove": {
+      "rva": 43078,
+      "size": 525,
+      "tag": 5
+    },
+    "node_insert": {
+      "rva": 44106,
+      "size": 783,
+      "tag": 5
+    },
+    "replicate": {
+      "rva": 43608,
+      "size": 450,
+      "tag": 5
+    },
+    "eliminate": {
+      "rva": 43016,
+      "size": 56,
+      "tag": 5
+    },
+    "_imp__NmrRegisterClient": {
+      "rva": 81984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 82192,
+      "size": 0,
+      "tag": 10
+    },
+    "tcpxsum_xmmi": {
+      "rva": 72684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 82220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAbsoluteToSelfRelativeSD": {
+      "rva": 82276,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateAddressPoolEntry": {
+      "rva": 29100,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteHandlerPptp": {
+      "rva": 33514,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeRedirectManagement": {
+      "rva": 37808,
+      "size": 0,
+      "tag": 10
+    },
+    "AddressFamilyInformation": {
+      "rva": 87096,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_buffer": {
+      "rva": 82784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetSaclSecurityDescriptor": {
+      "rva": 82228,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpQueryWmiRegInfo": {
+      "rva": 127100,
+      "size": 0,
+      "tag": 10
+    },
+    "ClearCache": {
+      "rva": 18158,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_ALL_buffer": {
+      "rva": 82824,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpSetGlobalInfo": {
+      "rva": 5750,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbAllocateAtDpcLevel": {
+      "rva": 79783,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateReadCreateClassCreationSettings": {
+      "rva": 129033,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilCreateWstrKey": {
+      "rva": 131823,
+      "size": 0,
+      "tag": 10
+    },
+    "wcschr": {
+      "rva": 73218,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShimFreeBuffer": {
+      "rva": 77379,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentProcessorNumberEx": {
+      "rva": 82308,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 72160,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupAddressPoolEntry": {
+      "rva": 28252,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseUdpNull": {
+      "rva": 60832,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 82104,
+      "size": 0,
+      "tag": 10
+    },
+    "NatOwnerProcessId": {
+      "rva": 122584,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetWstrString": {
+      "rva": 132329,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFileObjectCount": {
+      "rva": 122580,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsFreeNetBufferList0": {
+      "rva": 82016,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlAddAceToAcl": {
+      "rva": 129532,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceLuidToIndex": {
+      "rva": 78771,
+      "size": 0,
+      "tag": 10
+    },
+    "NatOutboundDataHandlerPptpServer": {
+      "rva": 35198,
+      "size": 0,
+      "tag": 10
+    },
+    "ReservedPortsLowerRange": {
+      "rva": 86216,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatLocalInFilter": {
+      "rva": 87192,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupEditor": {
+      "rva": 8150,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 86652,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatAlePortFilterCondition": {
+      "rva": 88136,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeregisterCallout": {
+      "rva": 74490,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 71187,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupAnyAssociatedRedirect": {
+      "rva": 39476,
+      "size": 0,
+      "tag": 10
+    },
+    "RC4Cleanup": {
+      "rva": 71170,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmTransactionBegin0": {
+      "rva": 82056,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryInformationMapping": {
+      "rva": 22892,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RX_buffer": {
+      "rva": 82888,
+      "size": 0,
+      "tag": 10
+    },
+    "TimerDpcObject": {
+      "rva": 88288,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShimPool": {
+      "rva": 123664,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeregisterNlClient": {
+      "rva": 76086,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingCacheInfo": {
+      "rva": 82620,
+      "size": 0,
+      "tag": 10
+    },
+    "EditorMappingLock": {
+      "rva": 122560,
+      "size": 0,
+      "tag": 10
+    },
+    "DisableBootTimeSecurity": {
+      "rva": 87153,
+      "size": 0,
+      "tag": 10
+    },
+    "ReservePort": {
+      "rva": 87140,
+      "size": 0,
+      "tag": 10
+    },
+    "IcmpLookasideList": {
+      "rva": 122432,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 71321,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupDirector": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "NatMappingDetachEditor": {
+      "rva": 9112,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateIp": {
+      "rva": 35726,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorDissociateSession": {
+      "rva": 9404,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownMappingManagement": {
+      "rva": 23992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindClearBits": {
+      "rva": 82080,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializePacketManagement": {
+      "rva": 70732,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 82148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 82136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateSymbolicLink": {
+      "rva": 82388,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 71252,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 123648,
+      "size": 0,
+      "tag": 10
+    },
+    "PacketDroppedEventGuid": {
+      "rva": 86552,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbFree": {
+      "rva": 79971,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupForwardMapping": {
+      "rva": 22524,
+      "size": 0,
+      "tag": 10
+    },
+    "rc4_key": {
+      "rva": 135517,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingList": {
+      "rva": 89304,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 82088,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 139640,
+      "size": 0,
+      "tag": 10
+    },
+    "DynamicTicketLock": {
+      "rva": 88464,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateMapping": {
+      "rva": 24090,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatLocalInFilterCondition": {
+      "rva": 87344,
+      "size": 0,
+      "tag": 10
+    },
+    "IoDevObjCreateDeviceSecure": {
+      "rva": 127623,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_RW_RES_R": {
+      "rva": 83292,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatAlePortFilter": {
+      "rva": 87984,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueSetFullBuffer": {
+      "rva": 131736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 82384,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 71982,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetFullBuffer": {
+      "rva": 131985,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInsertAddressPoolEntry": {
+      "rva": 28168,
+      "size": 0,
+      "tag": 10
+    },
+    "RegisterCallout": {
+      "rva": 74175,
+      "size": 0,
+      "tag": 10
+    },
+    "NatStartRedirectManagement": {
+      "rva": 39988,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibIoCreateDeviceSecure": {
+      "rva": 127399,
+      "size": 0,
+      "tag": 10
+    },
+    "NatManualWeight": {
+      "rva": 87072,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryDirectorTable": {
+      "rva": 4592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeviceObjectType": {
+      "rva": 82216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 81936,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 82332,
+      "size": 0,
+      "tag": 10
+    },
+    "CmpRegUtilAllocateUnicodeString": {
+      "rva": 132038,
+      "size": 0,
+      "tag": 10
+    },
+    "ComponentReference": {
+      "rva": 122528,
+      "size": 0,
+      "tag": 10
+    },
+    "NatStartTimer": {
+      "rva": 49212,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NDIS_MODULEID": {
+      "rva": 84988,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateDiscriptor": {
+      "rva": 87176,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientDetachProviderComplete": {
+      "rva": 80284,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAllocateFunction": {
+      "rva": 20676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 82264,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDereferenceAddressPoolEntry": {
+      "rva": 28452,
+      "size": 0,
+      "tag": 10
+    },
+    "NatSourceLookupForwardMapping": {
+      "rva": 20980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmTransactionCommit0": {
+      "rva": 82032,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCompareAddressMappingCallback": {
+      "rva": 18016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetOwnerSecurityDescriptor": {
+      "rva": 82236,
+      "size": 0,
+      "tag": 10
+    },
+    "ExpiredMappingCount": {
+      "rva": 122112,
+      "size": 0,
+      "tag": 10
+    },
+    "DefaultEndPort": {
+      "rva": 86228,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_IPV4_MODULEID": {
+      "rva": 84964,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCheckIsCustomLifetimeTicketValid": {
+      "rva": 46746,
+      "size": 0,
+      "tag": 10
+    },
+    "NatProcessDeleteTicket": {
+      "rva": 48712,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectRhizome": {
+      "rva": 88576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRaiseIrqlToDpcLevel": {
+      "rva": 81932,
+      "size": 0,
+      "tag": 10
+    },
+    "NatOutboundDataHandlerPptpClient": {
+      "rva": 33694,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 82164,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectionHandleCreate0": {
+      "rva": 80392,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpValidateHeader": {
+      "rva": 5610,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSddlSecurityDescriptorFromSDDL": {
+      "rva": 131048,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateIcmpEncapsulatedRequest": {
+      "rva": 13700,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardUdpNull": {
+      "rva": 54390,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupInterface": {
+      "rva": 19000,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_FLAGS": {
+      "rva": 84916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 82196,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeMappingManagement": {
+      "rva": 22406,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateMdl": {
+      "rva": 80344,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInsertForwardMapping": {
+      "rva": 20708,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpExecuteIoDeviceControl": {
+      "rva": 6064,
+      "size": 0,
+      "tag": 10
+    },
+    "DirectorMappingLock": {
+      "rva": 122592,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_KERNEL_ONLY_buffer": {
+      "rva": 82768,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatDiscardFilterIPv6": {
+      "rva": 87832,
+      "size": 0,
+      "tag": 10
+    },
+    "NatConfigureInterface": {
+      "rva": 19114,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingLookasideList": {
+      "rva": 89216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 82372,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 82096,
+      "size": 0,
+      "tag": 10
+    },
+    "constructRhizome": {
+      "rva": 42864,
+      "size": 0,
+      "tag": 10
+    },
+    "PptpLookasideList": {
+      "rva": 88992,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAllocatePublicPptpCallId": {
+      "rva": 31724,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateLoadSecurityDescriptor": {
+      "rva": 128682,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetUcString": {
+      "rva": 132282,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeInterfaceManagement": {
+      "rva": 18580,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryEditorTable": {
+      "rva": 9178,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectIoWorkItem": {
+      "rva": 88644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineClose0": {
+      "rva": 82024,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbDestroyPool": {
+      "rva": 79702,
+      "size": 0,
+      "tag": 10
+    },
+    "DefaultStartPort": {
+      "rva": 86224,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 71768,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCheckIsLocalSendTCPResponse": {
+      "rva": 51026,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFastIoDispatch": {
+      "rva": 86016,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownTimerManagement": {
+      "rva": 49202,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShimDestroyPool": {
+      "rva": 77358,
+      "size": 0,
+      "tag": 10
+    },
+    "ReleaseComponentReference": {
+      "rva": 27276,
+      "size": 0,
+      "tag": 10
+    },
+    "IpMappingLock": {
+      "rva": 88656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmTransactionAbort0": {
+      "rva": 82048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 82412,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceLock": {
+      "rva": 122120,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCloneNetBufferList": {
+      "rva": 80356,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 72058,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateReadStackCreationSettingsFromKey": {
+      "rva": 128711,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 82392,
+      "size": 0,
+      "tag": 10
+    },
+    "ReleaseInitialComponentReference": {
+      "rva": 10658,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRetreatNetBufferDataStart": {
+      "rva": 81944,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 80380,
+      "size": 0,
+      "tag": 10
+    },
+    "NatMappingDetachInterface": {
+      "rva": 18760,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpNotificationCancelRoutine": {
+      "rva": 27604,
+      "size": 0,
+      "tag": 10
+    },
+    "fwpkclnt_NULL_THUNK_DATA": {
+      "rva": 82064,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineOpen0": {
+      "rva": 80476,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPFORWARD_V4": {
+      "rva": 84868,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardTcpNull": {
+      "rva": 54108,
+      "size": 0,
+      "tag": 10
+    },
+    "NDIS_NULL_THUNK_DATA": {
+      "rva": 81952,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 71742,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpFirewallIcmp": {
+      "rva": 12872,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlSendDatagram": {
+      "rva": 76679,
+      "size": 0,
+      "tag": 10
+    },
+    "NatMappingAttachEditor": {
+      "rva": 8996,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 72144,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 82160,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFileObjectLock": {
+      "rva": 122588,
+      "size": 0,
+      "tag": 10
+    },
+    "WmilibContext": {
+      "rva": 89088,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 72144,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupInboundIpMapping": {
+      "rva": 35500,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 82184,
+      "size": 0,
+      "tag": 10
+    },
+    "IpNatParametersPath": {
+      "rva": 82464,
+      "size": 0,
+      "tag": 10
+    },
+    "PptpRegisterEditorServer": {
+      "rva": 88800,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupDirector": {
+      "rva": 4964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 82180,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateRedirectEx": {
+      "rva": 40108,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateStaticPortMapping": {
+      "rva": 30774,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 71754,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpRedirectDelayedCleanupWorkerRoutine": {
+      "rva": 38604,
+      "size": 0,
+      "tag": 10
+    },
+    "PptpMappingLock": {
+      "rva": 88964,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueGetDword": {
+      "rva": 131882,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearBits": {
+      "rva": 82072,
+      "size": 0,
+      "tag": 10
+    },
+    "NatGenerateIcmpErrorMessage": {
+      "rva": 76515,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEventObjectType": {
+      "rva": 82116,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionAbort0": {
+      "rva": 80500,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownRawIpManagement": {
+      "rva": 35708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___snwprintf": {
+      "rva": 82240,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpRedirectDeleteHandler": {
+      "rva": 38740,
+      "size": 0,
+      "tag": 10
+    },
+    "TimerObject": {
+      "rva": 88224,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlcCleanupNlProviderContext": {
+      "rva": 76471,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeregisterNsiClient": {
+      "rva": 78317,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 82204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimerEx": {
+      "rva": 82132,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbCreatePool": {
+      "rva": 79527,
+      "size": 0,
+      "tag": 10
+    },
+    "ParametersName": {
+      "rva": 86164,
+      "size": 0,
+      "tag": 10
+    },
+    "NatExecuteSystemControl": {
+      "rva": 26030,
+      "size": 0,
+      "tag": 10
+    },
+    "SeUtilSecurityInfoFromSecurityDescriptor": {
+      "rva": 127913,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 72152,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpWmiFunctionControl": {
+      "rva": 26902,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 82168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 82320,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlGetAclForString": {
+      "rva": 129903,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownNotificationManagement": {
+      "rva": 28020,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_IPPACKET_V4": {
+      "rva": 84804,
+      "size": 0,
+      "tag": 10
+    },
+    "NatForwardTcpStateCheck": {
+      "rva": 50086,
+      "size": 0,
+      "tag": 10
+    },
+    "DynamicTicketCount": {
+      "rva": 123656,
+      "size": 0,
+      "tag": 10
+    },
+    "ReservedPortsName": {
+      "rva": 86188,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatReservedPortRange": {
+      "rva": 87080,
+      "size": 0,
+      "tag": 10
+    },
+    "AcquireComponentReference": {
+      "rva": 27220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 82328,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpReceivePacket": {
+      "rva": 62768,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_R_buffer": {
+      "rva": 82960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIoCompletion": {
+      "rva": 82100,
+      "size": 0,
+      "tag": 10
+    },
+    "MmUserProbeAddress": {
+      "rva": 82400,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpFreeList": {
+      "rva": 79244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WmiSystemControl": {
+      "rva": 81996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 82332,
+      "size": 0,
+      "tag": 10
+    },
+    "DisablePPTPEditor": {
+      "rva": 87151,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterDeleteByKey0": {
+      "rva": 82060,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupEditor": {
+      "rva": 9496,
+      "size": 0,
+      "tag": 10
+    },
+    "CurrentStateAllocationInBytes": {
+      "rva": 87156,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlDaclFromSDDLString": {
+      "rva": 130670,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteMapping": {
+      "rva": 21932,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_R_RES_R": {
+      "rva": 83168,
+      "size": 0,
+      "tag": 10
+    },
+    "NatUpdateStatisticsMapping": {
+      "rva": 21140,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDiscardCalloutIPv6": {
+      "rva": 74099,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectList": {
+      "rva": 88544,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionBegin0": {
+      "rva": 80524,
+      "size": 0,
+      "tag": 10
+    },
+    "WMILIB_NULL_THUNK_DATA": {
+      "rva": 82004,
+      "size": 0,
+      "tag": 10
+    },
+    "NatComparePortMappingCallback": {
+      "rva": 18028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSplay": {
+      "rva": 82312,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShimCreatePool": {
+      "rva": 77331,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectLock": {
+      "rva": 88536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcessId": {
+      "rva": 82408,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlParseWideStringUlong": {
+      "rva": 129695,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInboundDataHandlerPptpClient": {
+      "rva": 35156,
+      "size": 0,
+      "tag": 10
+    },
+    "RC4Initialize": {
+      "rva": 70842,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterAdd0": {
+      "rva": 80512,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueGetFullBuffer": {
+      "rva": 131486,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 82280,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueGetFullBuffer": {
+      "rva": 131932,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetBits": {
+      "rva": 82076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 82144,
+      "size": 0,
+      "tag": 10
+    },
+    "PptpRegisterEditorClient": {
+      "rva": 88896,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 10502,
+      "size": 0,
+      "tag": 10
+    },
+    "NatRegistryPath": {
+      "rva": 122520,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLocalInCallout": {
+      "rva": 73387,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 139270,
+      "size": 0,
+      "tag": 10
+    },
+    "DirectorCount": {
+      "rva": 122608,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeWMI": {
+      "rva": 27088,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNsiClientDispatch": {
+      "rva": 84648,
+      "size": 0,
+      "tag": 10
+    },
+    "scopeid_unspecified": {
+      "rva": 84800,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpRedirectQueryHandler": {
+      "rva": 36634,
+      "size": 0,
+      "tag": 10
+    },
+    "ConnectionCreationEventGuid": {
+      "rva": 86520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 82424,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterClient": {
+      "rva": 80260,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NETIO": {
+      "rva": 139680,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceClassesEnabledName": {
+      "rva": 86236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDelete": {
+      "rva": 82200,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsnicmp": {
+      "rva": 73206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 82344,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLogConnectionDeletion": {
+      "rva": 26300,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTriggerTimer": {
+      "rva": 49164,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupAndQueryInformationMapping": {
+      "rva": 25482,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNlcHandle": {
+      "rva": 88172,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeComponentReference": {
+      "rva": 10602,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterClient": {
+      "rva": 80332,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteTicket": {
+      "rva": 48020,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxStateAllocationInBytesName": {
+      "rva": 86340,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlLookupAccessMaskInTable": {
+      "rva": 129423,
+      "size": 0,
+      "tag": 10
+    },
+    "NatMappingAttachInterface": {
+      "rva": 18654,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineClose0": {
+      "rva": 80440,
+      "size": 0,
+      "tag": 10
+    },
+    "INETADDR_SET_ADDRESS": {
+      "rva": 76039,
+      "size": 0,
+      "tag": 10
+    },
+    "TcpTimeoutSeconds": {
+      "rva": 86232,
+      "size": 0,
+      "tag": 10
+    },
+    "IcmpMappingLock": {
+      "rva": 122404,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreatePptpMapping": {
+      "rva": 32632,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAdjustMSSOption": {
+      "rva": 50226,
+      "size": 0,
+      "tag": 10
+    },
+    "UdpTimeoutSeconds": {
+      "rva": 86276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsInjectNetworkSendAsync0": {
+      "rva": 82040,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpSendPacket": {
+      "rva": 64416,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceMappingLock": {
+      "rva": 122116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsReassembleForwardFragmentGroup0": {
+      "rva": 82036,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlcNotify": {
+      "rva": 84496,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectIrpList": {
+      "rva": 88568,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectionHandleDestroy0": {
+      "rva": 80404,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializePptpManagement": {
+      "rva": 35240,
+      "size": 0,
+      "tag": 10
+    },
+    "removeRhizome": {
+      "rva": 44064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetDaclSecurityDescriptor": {
+      "rva": 82224,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_R_RES_R_buffer": {
+      "rva": 83056,
+      "size": 0,
+      "tag": 10
+    },
+    "IcsEnabled": {
+      "rva": 87149,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeIcmpManagement": {
+      "rva": 12800,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeviceObject": {
+      "rva": 87136,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpDequeueNotification": {
+      "rva": 27534,
+      "size": 0,
+      "tag": 10
+    },
+    "DisableTcpFlagChecks": {
+      "rva": 87150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeClearEvent": {
+      "rva": 82112,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_fwpkclnt": {
+      "rva": 139720,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceCount": {
+      "rva": 122136,
+      "size": 0,
+      "tag": 10
+    },
+    "NatRegisterCallout": {
+      "rva": 74748,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseTcpNull": {
+      "rva": 60550,
+      "size": 0,
+      "tag": 10
+    },
+    "StateAllocationBoundIsActive": {
+      "rva": 87152,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 73148,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryInformationRedirect": {
+      "rva": 37412,
+      "size": 0,
+      "tag": 10
+    },
+    "FirewalledInterfaceCount": {
+      "rva": 122400,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 139517,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeDirectorManagement": {
+      "rva": 4224,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingCache": {
+      "rva": 89344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrClientAttachProvider": {
+      "rva": 81960,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryInformationInterface": {
+      "rva": 19988,
+      "size": 0,
+      "tag": 10
+    },
+    "AllowInboundNonUnicastTraffic": {
+      "rva": 87148,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_IPPACKET_V4": {
+      "rva": 84852,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeDynamicTicketManagement": {
+      "rva": 48090,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSetSecurityAccessMask": {
+      "rva": 128093,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryMaximumProcessorCountEx": {
+      "rva": 82304,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeDriver": {
+      "rva": 10762,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 82352,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteExternalNaming": {
+      "rva": 127026,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullshr": {
+      "rva": 71718,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectInitializationLock": {
+      "rva": 88528,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 71360,
+      "size": 0,
+      "tag": 10
+    },
+    "_snwprintf": {
+      "rva": 73194,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSecurityDescriptor": {
+      "rva": 82248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 82172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 82416,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpSetWmiDataItem": {
+      "rva": 127270,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__GetBestRoute2": {
+      "rva": 81956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrDeregisterClient": {
+      "rva": 81972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterAdd0": {
+      "rva": 82052,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilOpenExistingUcKey": {
+      "rva": 131193,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpRedirectCreateHandler": {
+      "rva": 39684,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsReassembleForwardFragmentGroup0": {
+      "rva": 80368,
+      "size": 0,
+      "tag": 10
+    },
+    "NatForwardCallout": {
+      "rva": 73591,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NETWORK_LAYER_ID": {
+      "rva": 84932,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupReverseMapping": {
+      "rva": 22708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 82404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 82140,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilCreateUcKey": {
+      "rva": 131278,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupAndDeleteTicket": {
+      "rva": 48346,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibRtlInitUnicodeStringEx": {
+      "rva": 73055,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferList": {
+      "rva": 81976,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupInboundIcmpMapping": {
+      "rva": 11978,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 82188,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 86656,
+      "size": 0,
+      "tag": 10
+    },
+    "DisablePPTPEditorName": {
+      "rva": 86392,
+      "size": 0,
+      "tag": 10
+    },
+    "NatRegisterFwpsInjectionHandle": {
+      "rva": 74330,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardUdp": {
+      "rva": 66366,
+      "size": 0,
+      "tag": 10
+    },
+    "DynamicTicketList": {
+      "rva": 88472,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectCount": {
+      "rva": 88652,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpCleanupRedirect": {
+      "rva": 37968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoIsWdmVersionAvailable": {
+      "rva": 82256,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectIoCompletionPending": {
+      "rva": 88648,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WmiCompleteRequest": {
+      "rva": 82000,
+      "size": 0,
+      "tag": 10
+    },
+    "ConnectionDeletionEventGuid": {
+      "rva": 86536,
+      "size": 0,
+      "tag": 10
+    },
+    "NatUnloadDriver": {
+      "rva": 11632,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWaitTranslation": {
+      "rva": 10486,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 80452,
+      "size": 0,
+      "tag": 10
+    },
+    "TranslateRoutineTable": {
+      "rva": 122624,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceCacheInfo": {
+      "rva": 82604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 81920,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpSendNonUnicastPacket": {
+      "rva": 64140,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInjectDatagramComplete": {
+      "rva": 74397,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateTicket": {
+      "rva": 47298,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpForwardPacket": {
+      "rva": 68412,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLocalOutCallout": {
+      "rva": 73229,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDirectorQueryInfoSession": {
+      "rva": 4160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 81924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsInjectionHandleDestroy0": {
+      "rva": 82012,
+      "size": 0,
+      "tag": 10
+    },
+    "GetLoopbackIndex": {
+      "rva": 79015,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_KERNEL_ONLY": {
+      "rva": 82776,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpRedirectCancelRoutine": {
+      "rva": 38448,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 82364,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateIcmpMapping": {
+      "rva": 12190,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardTcpEdit": {
+      "rva": 67004,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNlProviderContext": {
+      "rva": 88164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsnicmp": {
+      "rva": 82260,
+      "size": 0,
+      "tag": 10
+    },
+    "ShellSortIndirect": {
+      "rva": 45096,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupNsiProviderContext": {
+      "rva": 78556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetGroupSecurityDescriptor": {
+      "rva": 82232,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLogDroppedPacket": {
+      "rva": 26568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 82288,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpBuildNextBlock": {
+      "rva": 79105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUserProbeAddress": {
+      "rva": 82400,
+      "size": 0,
+      "tag": 10
+    },
+    "RC4GetRandomBytes": {
+      "rva": 71140,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 82152,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingTree": {
+      "rva": 89200,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitiateTranslation": {
+      "rva": 10156,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterDeleteByKey0": {
+      "rva": 80464,
+      "size": 0,
+      "tag": 10
+    },
+    "gInjectionHandle": {
+      "rva": 87064,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAcquireFromAddressPool": {
+      "rva": 29822,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNsiNotify": {
+      "rva": 84652,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorTimeoutSession": {
+      "rva": 8856,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDispatch": {
+      "rva": 7470,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueSetUcString": {
+      "rva": 132108,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 72010,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 82336,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupDpcRoutine": {
+      "rva": 49044,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 139620,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteAddressPool": {
+      "rva": 29660,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupMapping": {
+      "rva": 21694,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDestinationLookupForwardMapping": {
+      "rva": 22178,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearAllBits": {
+      "rva": 82084,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpSetWmiDataBlock": {
+      "rva": 127236,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupDpcObject": {
+      "rva": 88352,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 71730,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientAttachProvider": {
+      "rva": 80272,
+      "size": 0,
+      "tag": 10
+    },
+    "GetInterfaceMTU": {
+      "rva": 78894,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlcSetSessionInformation": {
+      "rva": 76133,
+      "size": 0,
+      "tag": 10
+    },
+    "StateCounterLock": {
+      "rva": 122512,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpRedirectIoCompletionWorkerRoutine": {
+      "rva": 36396,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWmiLogHandles": {
+      "rva": 89152,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlSecurityDescriptorFromSDDLString": {
+      "rva": 130837,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorEditSession": {
+      "rva": 8402,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupStaticAddressPoolEntry": {
+      "rva": 28344,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpDirectPacket": {
+      "rva": 61048,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTimerRoutine": {
+      "rva": 49254,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeCache": {
+      "rva": 18122,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 82368,
+      "size": 0,
+      "tag": 10
+    },
+    "TimeIncrement": {
+      "rva": 88320,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 72033,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpReceiveNonUnicastPacket": {
+      "rva": 62442,
+      "size": 0,
+      "tag": 10
+    },
+    "AllowInboundNonUnicastTrafficName": {
+      "rva": 86280,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupAndReferenceDirector": {
+      "rva": 4266,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 82348,
+      "size": 0,
+      "tag": 10
+    },
+    "RoReferenceEx": {
+      "rva": 75995,
+      "size": 0,
+      "tag": 10
+    },
+    "PfnIoValidateDeviceIoControlAccess": {
+      "rva": 87172,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbAllocate": {
+      "rva": 80213,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilOpenExistingWstrKey": {
+      "rva": 131773,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLogConnectionCreation": {
+      "rva": 26084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 82420,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupDynamicTicket": {
+      "rva": 45784,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFreeBlockAndUpdateStateAllocationUsage": {
+      "rva": 11892,
+      "size": 0,
+      "tag": 10
+    },
+    "NatResetInterface": {
+      "rva": 18850,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNotifyCallout": {
+      "rva": 74165,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDiscardCallout": {
+      "rva": 73846,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueueDpc": {
+      "rva": 82128,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlcAttachNlProvider": {
+      "rva": 76277,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 139574,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseTcpEdit": {
+      "rva": 56116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdvanceNetBufferDataStart": {
+      "rva": 81948,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeTimerManagement": {
+      "rva": 50012,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingLock": {
+      "rva": 89296,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateInitEmptyCreationSettings": {
+      "rva": 128149,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_IPPACKET_V6_DISCARD": {
+      "rva": 84836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 82284,
+      "size": 0,
+      "tag": 10
+    },
+    "NatRegisterNsiClient": {
+      "rva": 78262,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpQueryWmiDataBlock": {
+      "rva": 127066,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceList": {
+      "rva": 122128,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownInterfaceManagement": {
+      "rva": 20566,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAttachNsiProvider": {
+      "rva": 78387,
+      "size": 0,
+      "tag": 10
+    },
+    "IpMappingList": {
+      "rva": 88672,
+      "size": 0,
+      "tag": 10
+    },
+    "EditorList": {
+      "rva": 122568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrWaitForClientDeregisterComplete": {
+      "rva": 81964,
+      "size": 0,
+      "tag": 10
+    },
+    "EditorLock": {
+      "rva": 122564,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectActiveRhizome": {
+      "rva": 88608,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_WMILIB": {
+      "rva": 139660,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAllocateBlockWithLimitCheck": {
+      "rva": 11776,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInboundDataHandlerPptpServer": {
+      "rva": 33652,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDestinationLookupReverseMapping": {
+      "rva": 22292,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWaitNlClient": {
+      "rva": 77274,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_INBOUND_IPPACKET_V4_DISCARD": {
+      "rva": 84820,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInsertReverseMapping": {
+      "rva": 20844,
+      "size": 0,
+      "tag": 10
+    },
+    "NatClientToServerDataHandlerPptp": {
+      "rva": 33026,
+      "size": 0,
+      "tag": 10
+    },
+    "NatServerToClientDataHandlerPptp": {
+      "rva": 33736,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupInboundPptpMapping": {
+      "rva": 31840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 82292,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateDynamicTicket": {
+      "rva": 46850,
+      "size": 0,
+      "tag": 10
+    },
+    "DirectorLock": {
+      "rva": 122596,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxStateAllocationInBytes": {
+      "rva": 87160,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_LOCAL_PORT": {
+      "rva": 84900,
+      "size": 0,
+      "tag": 10
+    },
+    "rc4": {
+      "rva": 135184,
+      "size": 0,
+      "tag": 10
+    },
+    "TraceClassesEnabled": {
+      "rva": 87144,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteDynamicTicket": {
+      "rva": 47878,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpTranslateLocalTraffic": {
+      "rva": 50766,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsInjectNetworkSendAsync0": {
+      "rva": 80428,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorEditShortSession": {
+      "rva": 32572,
+      "size": 0,
+      "tag": 10
+    },
+    "IopDevObjAdjustNewDeviceParameters": {
+      "rva": 127430,
+      "size": 0,
+      "tag": 10
+    },
+    "LoopbackIndex": {
+      "rva": 88196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineOpen0": {
+      "rva": 82044,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNlSessionState": {
+      "rva": 88168,
+      "size": 0,
+      "tag": 10
+    },
+    "NatRequestNotification": {
+      "rva": 27710,
+      "size": 0,
+      "tag": 10
+    },
+    "ExEventObjectType": {
+      "rva": 82116,
+      "size": 0,
+      "tag": 10
+    },
+    "GetLoopbackLuid": {
+      "rva": 78959,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 82244,
+      "size": 0,
+      "tag": 10
+    },
+    "NatProcessLookupTicket": {
+      "rva": 46284,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNlReferenceObject": {
+      "rva": 123668,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWmiGuidList": {
+      "rva": 86568,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateSysAllInherittedSecurityDescriptor": {
+      "rva": 86676,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorQueryInfoSession": {
+      "rva": 8782,
+      "size": 0,
+      "tag": 10
+    },
+    "WmiSystemControl": {
+      "rva": 72172,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateAddressPool": {
+      "rva": 30956,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 72084,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupAndRemoveTicket": {
+      "rva": 48404,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectRegisterDirector": {
+      "rva": 88480,
+      "size": 0,
+      "tag": 10
+    },
+    "DirectorList": {
+      "rva": 122600,
+      "size": 0,
+      "tag": 10
+    },
+    "NatSourceLookupReverseMapping": {
+      "rva": 21060,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 71208,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDirectorDissociateSession": {
+      "rva": 4806,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShimAllocateBuffer": {
+      "rva": 77416,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDetachNsiProvider": {
+      "rva": 78499,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseUdp": {
+      "rva": 55462,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL": {
+      "rva": 82816,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatLocalOutFilter": {
+      "rva": 87376,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_ALL": {
+      "rva": 82880,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForClientDeregisterComplete": {
+      "rva": 80320,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpsFreeNetBufferList0": {
+      "rva": 80416,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpAllocateNewPageAndBuildOneBlock": {
+      "rva": 79153,
+      "size": 0,
+      "tag": 10
+    },
+    "IoDeviceObjectType": {
+      "rva": 82216,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupOutboundIcmpMapping": {
+      "rva": 12080,
+      "size": 0,
+      "tag": 10
+    },
+    "NatMappingAttachDirector": {
+      "rva": 4418,
+      "size": 0,
+      "tag": 10
+    },
+    "WmiCompleteRequest": {
+      "rva": 72184,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NSI_ACCESS_ID": {
+      "rva": 84948,
+      "size": 0,
+      "tag": 10
+    },
+    "NatProcessCreateTicket": {
+      "rva": 46036,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 82156,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupOutboundPptpMapping": {
+      "rva": 31934,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTerminateTranslation": {
+      "rva": 10454,
+      "size": 0,
+      "tag": 10
+    },
+    "DisableTcpFlagChecksName": {
+      "rva": 86428,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteDirector": {
+      "rva": 5102,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateIcmp": {
+      "rva": 17112,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 85016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 82300,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullshr": {
+      "rva": 82324,
+      "size": 0,
+      "tag": 10
+    },
+    "ShellSort": {
+      "rva": 45278,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateOpenClassKey": {
+      "rva": 128182,
+      "size": 0,
+      "tag": 10
+    },
+    "SecurityDeviceObject": {
+      "rva": 88188,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateFreeStackCreationSettings": {
+      "rva": 128649,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatDiscardFilter": {
+      "rva": 87680,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmTransactionCommit0": {
+      "rva": 80488,
+      "size": 0,
+      "tag": 10
+    },
+    "ReservedPortsUpperRange": {
+      "rva": 86220,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorCreateTicket": {
+      "rva": 8208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 82340,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownEditorManagement": {
+      "rva": 9614,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateRedirect": {
+      "rva": 42746,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryStatisticsInterface": {
+      "rva": 20376,
+      "size": 0,
+      "tag": 10
+    },
+    "NatRegisterNlClient": {
+      "rva": 77159,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseTcpResize": {
+      "rva": 58640,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 71706,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDirectorDeregister": {
+      "rva": 5314,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpExecuteWmiMethod": {
+      "rva": 127066,
+      "size": 0,
+      "tag": 10
+    },
+    "NatReverseTcpStateCheck": {
+      "rva": 50836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateAndReferenceCloneNetBufferList": {
+      "rva": 81988,
+      "size": 0,
+      "tag": 10
+    },
+    "DisableBootTimeSecurityName": {
+      "rva": 86472,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWaitNsiClient": {
+      "rva": 78341,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 82376,
+      "size": 0,
+      "tag": 10
+    },
+    "NatpIsUnicastPacket": {
+      "rva": 50684,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferList": {
+      "rva": 80308,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupRedirect": {
+      "rva": 36202,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 82028,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAcquireEndpointFromAddressPool": {
+      "rva": 30188,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateIcmpRequest": {
+      "rva": 14774,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseTcp": {
+      "rva": 54582,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 139590,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCancelRedirect": {
+      "rva": 38838,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpsInjectionHandleCreate0": {
+      "rva": 82008,
+      "size": 0,
+      "tag": 10
+    },
+    "MappingCount": {
+      "rva": 89312,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_RW_RES_R_buffer": {
+      "rva": 83176,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWmiLock": {
+      "rva": 89120,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 86660,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFwpsInjectDatagram": {
+      "rva": 74435,
+      "size": 0,
+      "tag": 10
+    },
+    "TicketLookasideList": {
+      "rva": 88384,
+      "size": 0,
+      "tag": 10
+    },
+    "NatMappingDetachDirector": {
+      "rva": 4496,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 82296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 82360,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 85136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 82268,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibInit": {
+      "rva": 127304,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlcDispatch": {
+      "rva": 84568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 82252,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateInterface": {
+      "rva": 18208,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranlsateICMPEncapsulatedMessage": {
+      "rva": 16876,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RX": {
+      "rva": 82948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTagPriority": {
+      "rva": 82316,
+      "size": 0,
+      "tag": 10
+    },
+    "GetBestRoute2": {
+      "rva": 80296,
+      "size": 0,
+      "tag": 10
+    },
+    "NatNlcDetachNlProvider": {
+      "rva": 76425,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateReverseUdpEdit": {
+      "rva": 57524,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpScavengePool": {
+      "rva": 79299,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownPptpManagement": {
+      "rva": 32388,
+      "size": 0,
+      "tag": 10
+    },
+    "tcpxsum": {
+      "rva": 72208,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupFirewallTicket": {
+      "rva": 45842,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectCompletionList": {
+      "rva": 88560,
+      "size": 0,
+      "tag": 10
+    },
+    "ProbeCache": {
+      "rva": 21556,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectCompletionLock": {
+      "rva": 88532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteSymbolicLink": {
+      "rva": 82380,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownIcmpManagement": {
+      "rva": 13604,
+      "size": 0,
+      "tag": 10
+    },
+    "NETIO_NULL_THUNK_DATA": {
+      "rva": 81992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExGetPreviousMode": {
+      "rva": 82396,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupTicket": {
+      "rva": 45924,
+      "size": 0,
+      "tag": 10
+    },
+    "IopDevObjApplyPostCreationSettings": {
+      "rva": 127496,
+      "size": 0,
+      "tag": 10
+    },
+    "NatSendRoutingFailureNotification": {
+      "rva": 27906,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownDynamicTicketManagement": {
+      "rva": 46682,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_RWX_RES_RWX": {
+      "rva": 83432,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteAnyAssociatedInterface": {
+      "rva": 19882,
+      "size": 0,
+      "tag": 10
+    },
+    "InterlockedFlushSList": {
+      "rva": 73008,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 10552,
+      "size": 0,
+      "tag": 10
+    },
+    "IcmpMappingList": {
+      "rva": 122416,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFastIoDeviceControl": {
+      "rva": 7884,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupDriver": {
+      "rva": 10150,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardUdpEdit": {
+      "rva": 51082,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueGetDword": {
+      "rva": 131391,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObOpenObjectByPointer": {
+      "rva": 82212,
+      "size": 0,
+      "tag": 10
+    },
+    "NatAcquireFromPortPool": {
+      "rva": 28666,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteHandlerWorkItemPptp": {
+      "rva": 32248,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeRawIpManagement": {
+      "rva": 36130,
+      "size": 0,
+      "tag": 10
+    },
+    "IPNATMofResource": {
+      "rva": 86604,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupInterface": {
+      "rva": 18064,
+      "size": 0,
+      "tag": 10
+    },
+    "EditorCount": {
+      "rva": 122576,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteAnyAssociatedDynamicTicket": {
+      "rva": 47766,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfRaiseIrql": {
+      "rva": 81928,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateExternalNaming": {
+      "rva": 126982,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslatePptp": {
+      "rva": 34582,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrClientDetachProviderComplete": {
+      "rva": 81980,
+      "size": 0,
+      "tag": 10
+    },
+    "NatStopTimer": {
+      "rva": 49140,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryInterfaceMappingTable": {
+      "rva": 23056,
+      "size": 0,
+      "tag": 10
+    },
+    "NatQueryMappingTable": {
+      "rva": 23572,
+      "size": 0,
+      "tag": 10
+    },
+    "RC4InitializeContext": {
+      "rva": 70926,
+      "size": 0,
+      "tag": 10
+    },
+    "BaseInstanceName": {
+      "rva": 86640,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertIndexToInterfaceLuid": {
+      "rva": 78838,
+      "size": 0,
+      "tag": 10
+    },
+    "TicketCount": {
+      "rva": 123652,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorDeleteTicket": {
+      "rva": 8288,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupAndApplyDynamicTicket": {
+      "rva": 48150,
+      "size": 0,
+      "tag": 10
+    },
+    "NatBuildPseudoHeaderPptp": {
+      "rva": 32034,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateMdl": {
+      "rva": 81968,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateDirector": {
+      "rva": 5330,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_R": {
+      "rva": 83048,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateEncapsulatedRequest": {
+      "rva": 15856,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NDIS": {
+      "rva": 139700,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslatePacket": {
+      "rva": 69326,
+      "size": 0,
+      "tag": 10
+    },
+    "NatEditorDeregister": {
+      "rva": 9710,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 82120,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertSecondsToTicks": {
+      "rva": 79059,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 82092,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShimTranslatePacket": {
+      "rva": 77677,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeEditorManagement": {
+      "rva": 8954,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownDirectorManagement": {
+      "rva": 5218,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateUpdateStackCreationSettings": {
+      "rva": 128438,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireCancelSpinLock": {
+      "rva": 82068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnicodeStringToInteger": {
+      "rva": 82356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 82020,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 80530,
+      "size": 0,
+      "tag": 10
+    },
+    "SecurityFileObject": {
+      "rva": 88192,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateCache": {
+      "rva": 21612,
+      "size": 0,
+      "tag": 10
+    },
+    "searchRhizome": {
+      "rva": 42904,
+      "size": 0,
+      "tag": 10
+    },
+    "insertRhizome": {
+      "rva": 44894,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlGetSidForString": {
+      "rva": 129270,
+      "size": 0,
+      "tag": 10
+    },
+    "NatLookupOutboundIpMapping": {
+      "rva": 35600,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibInitialized": {
+      "rva": 87164,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNsiProviderContext": {
+      "rva": 88184,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNsiHandle": {
+      "rva": 88180,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCleanupAnyAssociatedNotification": {
+      "rva": 27348,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeterminePacketPath": {
+      "rva": 26536,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 82428,
+      "size": 0,
+      "tag": 10
+    },
+    "NatShutdownWMI": {
+      "rva": 26516,
+      "size": 0,
+      "tag": 10
+    },
+    "GetParameter": {
+      "rva": 78596,
+      "size": 0,
+      "tag": 10
+    },
+    "NotificationLock": {
+      "rva": 89072,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NAT_MODULEID": {
+      "rva": 84472,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeletePptpMapping": {
+      "rva": 32974,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 82108,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeleteInterface": {
+      "rva": 19716,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceCache": {
+      "rva": 122144,
+      "size": 0,
+      "tag": 10
+    },
+    "NatWmiEnabledEvents": {
+      "rva": 89184,
+      "size": 0,
+      "tag": 10
+    },
+    "IpLookasideList": {
+      "rva": 88704,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupDpcPending": {
+      "rva": 88324,
+      "size": 0,
+      "tag": 10
+    },
+    "NotificationList": {
+      "rva": 89080,
+      "size": 0,
+      "tag": 10
+    },
+    "NatCreateEditor": {
+      "rva": 9804,
+      "size": 0,
+      "tag": 10
+    },
+    "NatDeregisterFwpsInjectionHandle": {
+      "rva": 74368,
+      "size": 0,
+      "tag": 10
+    },
+    "PptpMappingList": {
+      "rva": 88976,
+      "size": 0,
+      "tag": 10
+    },
+    "IsNatCalloutActive": {
+      "rva": 87184,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardTcp": {
+      "rva": 65486,
+      "size": 0,
+      "tag": 10
+    },
+    "NatIsPacketDHCPRequestOnAutonetAddress": {
+      "rva": 50966,
+      "size": 0,
+      "tag": 10
+    },
+    "ExternalName": {
+      "rva": 86128,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatForwardFilter": {
+      "rva": 87528,
+      "size": 0,
+      "tag": 10
+    },
+    "NatIsPortUsedByTicket": {
+      "rva": 45640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 82176,
+      "size": 0,
+      "tag": 10
+    },
+    "NatFreeAssembledPacket": {
+      "rva": 74419,
+      "size": 0,
+      "tag": 10
+    },
+    "NatInitializeNotificationManagement": {
+      "rva": 27506,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetSecurityObject": {
+      "rva": 82208,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 72121,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 72154,
+      "size": 0,
+      "tag": 10
+    },
+    "PfnIoCreateDeviceSecure": {
+      "rva": 87168,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 72112,
+      "size": 0,
+      "tag": 10
+    },
+    "RedirectActiveList": {
+      "rva": 88552,
+      "size": 0,
+      "tag": 10
+    },
+    "NatTranslateForwardTcpResize": {
+      "rva": 52198,
+      "size": 0,
+      "tag": 10
+    },
+    "gNatNsiReferenceObject": {
+      "rva": 123660,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 81940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcschr": {
+      "rva": 82272,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 139740,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 82124,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_RWX_RES_RWX_buffer": {
+      "rva": 83304,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_ALE_RESOURCE_ASSIGNMENT_V4": {
+      "rva": 84884,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

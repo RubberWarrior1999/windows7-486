@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-30T17:02:32.123387+00:00",
+  "source": "r96/media/wims/install.wim index 1 /Windows/System32/config/SYSTEM",
+  "extracted_hive_sha256": "9f36f9af2628c58d56ddaf9b1124f393c0de0f04da40cc6d6069869a9fcf291f",
+  "read_only": true,
+  "aliases_match_clean_second_phase_checkpoint": true,
+  "aliases": [
+    {
+      "name": "lsass",
+      "aliases": [
+        "protected_storage",
+        "netlogon",
+        "lsarpc",
+        "samr"
+      ],
+      "sha256": "a6b459a14948ccd0d8e04dc35dfdcb32918e07dd1ce9dbe52b80491ddee53b41"
+    },
+    {
+      "name": "ntsvcs",
+      "aliases": [
+        "svcctl"
+      ],
+      "sha256": "9000ba6be2e110bb674bb5fc514d9754de0c97e6bcfbc245c57296aa683ec947"
+    }
+  ],
+  "account_repair_helper_not_integrated": true,
+  "general_oobe_success_not_yet_validated": true
+}

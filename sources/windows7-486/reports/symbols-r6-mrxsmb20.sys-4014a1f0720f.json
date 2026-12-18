@@ -1,0 +1,3954 @@
+{
+  "generated_utc": "2026-11-30T20:26:31.689380+00:00",
+  "source_sha256": "4014a1f0720f6d15a2fb0cf4f1f970595bc29929f92f461cdd68e4513f49563e",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/mrxsmb20.pdb/2E3E8B26BCD84EDE891EE4E5ADAA4AB82/mrxsmb20.pdb",
+  "pdb_guid": "2e3e8b26-bcd8-4ede-891e-e4e5adaa4ab8",
+  "pdb_age": 2,
+  "pdb_sha256": "382b2d85c279f4a9dd2886979c5b97babdee3c4f29d986a2b6f0b4c92e1b9209",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "2e3e8b26-bcd8-4ede-891e-e4e5adaa4ab8",
+    "info_age": 3,
+    "dbi_age": 2
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "InitializeBlockState": {
+      "rva": 16673,
+      "size": 33,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 7848,
+      "size": 70,
+      "tag": 5
+    },
+    "ProcessChunkAndUpdateBlockState": {
+      "rva": 16711,
+      "size": 201,
+      "tag": 5
+    },
+    "_imp___allmul": {
+      "rva": 82056,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2GenericFsControl": {
+      "rva": 60350,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbPreparseName": {
+      "rva": 81493,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeDisconnect_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 81960,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PrefetchInfo_Start": {
+      "rva": 91127,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InitializeInfoCache": {
+      "rva": 46229,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderId": {
+      "rva": 87904,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2HandOverSrvCall": {
+      "rva": 48949,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeInitiateExchange": {
+      "rva": 6561,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Lock_Receive": {
+      "rva": 8782,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SetEaInformation": {
+      "rva": 69071,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeReferenceServerEntry": {
+      "rva": 82584,
+      "size": 0,
+      "tag": 10
+    },
+    "RxGetRDBSSProcess": {
+      "rva": 81394,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ComputeDesiredLeaseState": {
+      "rva": 21108,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteDirectoryCacheEntry": {
+      "rva": 79471,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ValidateAndReconnectSrvOpen": {
+      "rva": 28620,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgSmb2BreakForFsInformation": {
+      "rva": 86508,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Write_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 87808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlValidateFileInformationBuffer": {
+      "rva": 82480,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Truncate": {
+      "rva": 63012,
+      "size": 0,
+      "tag": 10
+    },
+    "PopulateVolInfoCacheDispatch": {
+      "rva": 86904,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SetSecurityInformation": {
+      "rva": 69171,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIndicateChangeOfOplockStateWithCreateHint": {
+      "rva": 30997,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 81339,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 82012,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryInfo_Start": {
+      "rva": 55077,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeInitializeExchange": {
+      "rva": 82444,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryDir_Receive": {
+      "rva": 39509,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDLLLLL": {
+      "rva": 69716,
+      "size": 0,
+      "tag": 10
+    },
+    "WriteDispatch": {
+      "rva": 86824,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ExtendForNonCache": {
+      "rva": 38630,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateSingleFileInDirInfoCache": {
+      "rva": 25084,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ShouldUpdateFileInformationCache": {
+      "rva": 14813,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateVolumeInformationCache": {
+      "rva": 43086,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 87000,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SessionSetup_CopyData": {
+      "rva": 67339,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 6671,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2RequestResiliency": {
+      "rva": 63709,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIndicateChangeOfOplockState": {
+      "rva": 30893,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 6316,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbFinalizeSrvCall": {
+      "rva": 8771,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Create_Restart": {
+      "rva": 62797,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 82184,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReconnectOpen_Finalize": {
+      "rva": 40843,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbIsStreamFile": {
+      "rva": 82464,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_Finalize": {
+      "rva": 16944,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqxDZ": {
+      "rva": 79032,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Negotiate_Finalize": {
+      "rva": 36897,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFinishFcbInitialization": {
+      "rva": 82336,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateDirInfoCacheEx": {
+      "rva": 79696,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Negotiate_Receive": {
+      "rva": 37135,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryStatistics": {
+      "rva": 76904,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 54021,
+      "size": 0,
+      "tag": 10
+    },
+    "PrefetchDispatch": {
+      "rva": 86936,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ConstructDirCacheObject": {
+      "rva": 31541,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateDirCache_Receive": {
+      "rva": 31114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptDuplicateHash": {
+      "rva": 82416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxPostToWorkerThread": {
+      "rva": 82308,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProcessResponseCreateContextBuffer": {
+      "rva": 21422,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxForceScavengerToRun": {
+      "rva": 82264,
+      "size": 0,
+      "tag": 10
+    },
+    "RxRegisterSrvOpenWithBufferingManager": {
+      "rva": 30882,
+      "size": 0,
+      "tag": 10
+    },
+    "LeaseDispatch": {
+      "rva": 86476,
+      "size": 0,
+      "tag": 10
+    },
+    "PackStringIntoConnectInfo": {
+      "rva": 70517,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Read": {
+      "rva": 90117,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 81936,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2HashLength": {
+      "rva": 87132,
+      "size": 0,
+      "tag": 10
+    },
+    "VctMarkConnectionForLargeMtu": {
+      "rva": 52962,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDisableLocalBuffering": {
+      "rva": 81405,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InitializeSigning": {
+      "rva": 46711,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 87096,
+      "size": 0,
+      "tag": 10
+    },
+    "CloseDispatch": {
+      "rva": 86116,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 53952,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Close_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxTearDownDiagnosticLogger": {
+      "rva": 82248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheInitializeEx": {
+      "rva": 82232,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ForcedClose": {
+      "rva": 63012,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateSessionSetupSecurityBlob": {
+      "rva": 50886,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDqq": {
+      "rva": 75758,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCreateRxContext": {
+      "rva": 40009,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_cq": {
+      "rva": 62716,
+      "size": 0,
+      "tag": 10
+    },
+    "RxProcessFcbChangeBufferingStateRequest": {
+      "rva": 30904,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Logoff_Start": {
+      "rva": 9379,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeDereferenceExchange": {
+      "rva": 52951,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbDeallocateForFcb": {
+      "rva": 82508,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbRegisterSubRedirector": {
+      "rva": 46303,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Create_Finalize": {
+      "rva": 19502,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseSubmitBufferContext": {
+      "rva": 6594,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUpcaseUnicodeChar": {
+      "rva": 81964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetDebugInformation": {
+      "rva": 76624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 82116,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 7918,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeAllocateExchangeBuffer": {
+      "rva": 82468,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgCacheShareRootHandle": {
+      "rva": 86892,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheFetchEntry": {
+      "rva": 82284,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLowIoCompletion": {
+      "rva": 6814,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 82224,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TeardownResilientHandleDatabase": {
+      "rva": 80304,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 82160,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgTestLockReplay": {
+      "rva": 87108,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TranslateOplockLevel": {
+      "rva": 30843,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeReferenceExchange": {
+      "rva": 82452,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Oplock_Finalize": {
+      "rva": 35646,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 64432,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2GetConnectionCacheTimeout": {
+      "rva": 10878,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbGetShareRights": {
+      "rva": 82512,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryInformation": {
+      "rva": 56040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualUnicodeString": {
+      "rva": 81976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__GetSecurityUserInfo": {
+      "rva": 82388,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SubRdrGetDialectIndex": {
+      "rva": 82560,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeDisconnect_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbDeallocateForSrvOpen": {
+      "rva": 82636,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Fsctl_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateDirCache_Start": {
+      "rva": 33901,
+      "size": 0,
+      "tag": 10
+    },
+    "FsctlDispatch": {
+      "rva": 86308,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SubRdrBuildDialectRevisionNegotiateList": {
+      "rva": 82552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__toupper": {
+      "rva": 82188,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UninitializeDirCache": {
+      "rva": 79153,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCreateNetFobx": {
+      "rva": 14039,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FileIdentityCacheLock": {
+      "rva": 87360,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseInitializeBufferContext": {
+      "rva": 82432,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationEnabled": {
+      "rva": 87152,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TranslateShareCapabilities": {
+      "rva": 53307,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb20Stop": {
+      "rva": 64766,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 82200,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TranslateServerCaps": {
+      "rva": 48771,
+      "size": 0,
+      "tag": 10
+    },
+    "GetConnectInfoLevel3Fields": {
+      "rva": 70622,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 86016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 81924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__LsaFreeReturnBuffer": {
+      "rva": 82048,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2TreeConnect": {
+      "rva": 50520,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QuerySecurityInformation": {
+      "rva": 30926,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationTraceActivityPayload": {
+      "rva": 87156,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FileInfoCacheEntryDestructor": {
+      "rva": 6847,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfAcquirePushLockExclusive": {
+      "rva": 82156,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCrackPathName": {
+      "rva": 14017,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeDisconnect_Receive": {
+      "rva": 8782,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdd": {
+      "rva": 75758,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 82060,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2UndeferOpen": {
+      "rva": 62838,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2FsCtl": {
+      "rva": 11429,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryDir_Start": {
+      "rva": 39017,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxRegisterFcbWithBufferingManager": {
+      "rva": 82340,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ValidateAndProcessEcpList": {
+      "rva": 26316,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 82220,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckPath_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SessionSetup": {
+      "rva": 49855,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateFileNotFoundCacheEx": {
+      "rva": 25514,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxInitializeDiagnosticLogger": {
+      "rva": 82252,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FreeContextBuffer": {
+      "rva": 82376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCepCompleteExchangeLite": {
+      "rva": 82592,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SetFsInformation": {
+      "rva": 69249,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryDebugInformation": {
+      "rva": 37721,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReserveOperationSequenceBucket": {
+      "rva": 76184,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDDZ": {
+      "rva": 65176,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InitializeResilientHandleDatabase": {
+      "rva": 46937,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbDeregisterSubRedirector": {
+      "rva": 81471,
+      "size": 0,
+      "tag": 10
+    },
+    "ChangeNotifyDispatch": {
+      "rva": 86084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptGetProperty": {
+      "rva": 82396,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ProcessSmbCopyData": {
+      "rva": 6902,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2CompleteBufferingStateChangeRequest": {
+      "rva": 35680,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Write": {
+      "rva": 90326,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProcessOnDiskIdEcp": {
+      "rva": 26827,
+      "size": 0,
+      "tag": 10
+    },
+    "FlushDispatch": {
+      "rva": 86276,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateFileInfoCacheEntry": {
+      "rva": 24310,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbCancelRecurrentService": {
+      "rva": 82616,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Flush_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptFinishHash": {
+      "rva": 6722,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityTransfer": {
+      "rva": 83400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfReleasePushLockShared": {
+      "rva": 82072,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReconnectSrvOpenAsync": {
+      "rva": 39802,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qLs": {
+      "rva": 75665,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 7704,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PrefetchInfo_Receive": {
+      "rva": 42806,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SessionSetup_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeSetServerBufferSizes": {
+      "rva": 52874,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TranslateLeaseState": {
+      "rva": 30954,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLowIoGetBufferAddress": {
+      "rva": 13984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 82176,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 62161,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 7994,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseReleaseCompoundingKey": {
+      "rva": 30539,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 82196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__VctDereferenceEndpoint": {
+      "rva": 82568,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2NotifyDisconnectToResilientHandleDatabase": {
+      "rva": 60140,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2NotifyChangeDirectory": {
+      "rva": 61717,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Lock_Start": {
+      "rva": 44004,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeSuspendExchangeLite": {
+      "rva": 81592,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseAllocateCompoundingKey": {
+      "rva": 30517,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateResilientHandleDispatch": {
+      "rva": 86968,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DirCacheLock": {
+      "rva": 87348,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeReferenceServerEntry": {
+      "rva": 52940,
+      "size": 0,
+      "tag": 10
+    },
+    "SubRdrGetDialectIndex": {
+      "rva": 52885,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 81306,
+      "size": 0,
+      "tag": 10
+    },
+    "LockDispatch": {
+      "rva": 86348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbFinalizeSrvCall": {
+      "rva": 82524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 81948,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 60800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeWaitForCompletionAndFinalizeExchangeEx": {
+      "rva": 82440,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProcessLeaseRequestEcp": {
+      "rva": 27076,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2BuildCancelRequest": {
+      "rva": 60907,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 45351,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CreateShadowSrvOpen": {
+      "rva": 77915,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 60800,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 64314,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateVolInfoCache_Receive": {
+      "rva": 42116,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 87080,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcUnregisterCorrelationProviderEx": {
+      "rva": 64392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 82052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxGetRDBSSProcess": {
+      "rva": 82260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SecMakeSPNEx2": {
+      "rva": 82372,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptGetProperty": {
+      "rva": 46926,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ParseSmb2Header": {
+      "rva": 5062,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Oplock_Receive": {
+      "rva": 35608,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeAssociateExchangeWithCompoundingKey": {
+      "rva": 30528,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptCloseAlgorithmProvider": {
+      "rva": 81449,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDiagnosticTrace": {
+      "rva": 6660,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeConnect_Finalize": {
+      "rva": 50449,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFinishFcbInitialization": {
+      "rva": 14050,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDereferenceAndDeleteRxContext_Real": {
+      "rva": 82276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 82108,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProcessNegotiateResponse": {
+      "rva": 48282,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStop": {
+      "rva": 83384,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbGetConfigurationBlock": {
+      "rva": 6836,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 57631,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZZ": {
+      "rva": 78397,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2RegisterResilientHandle": {
+      "rva": 80386,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ChangeNotify_Start": {
+      "rva": 61042,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZZ": {
+      "rva": 75040,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DereferenceDirCacheObject": {
+      "rva": 29887,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidSid": {
+      "rva": 82084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 82168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCreateRxContext": {
+      "rva": 82272,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckFileExistsInDirCache": {
+      "rva": 15061,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Close_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindLeastSignificantBit": {
+      "rva": 82044,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Create_CopyData": {
+      "rva": 62649,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FinishPopulateFileInfoCache": {
+      "rva": 66094,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__InitializeSecurityContextW": {
+      "rva": 82360,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirDispatch": {
+      "rva": 86212,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetInfo_Finalize": {
+      "rva": 68426,
+      "size": 0,
+      "tag": 10
+    },
+    "MapSecurityError": {
+      "rva": 52863,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Write_Restart": {
+      "rva": 72281,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ComputeNewBufferingState": {
+      "rva": 30766,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 82120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseFinalizeBufferContext": {
+      "rva": 82428,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenFile": {
+      "rva": 82000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeSetServerBufferSizes": {
+      "rva": 82556,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 60808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 81920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbDeregisterDialect": {
+      "rva": 82640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 82172,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Remotefs_UTProviderHandle": {
+      "rva": 87024,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AttemptDeferredOpen": {
+      "rva": 23687,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb20InitializeObject": {
+      "rva": 52973,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWriteTransfer": {
+      "rva": 82068,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AttemptToUseCachedShareRootHandle": {
+      "rva": 38764,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb20Unload": {
+      "rva": 64568,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_Continue": {
+      "rva": 66969,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeDisconnect_Finalize": {
+      "rva": 8991,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Oplock_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CommandToString": {
+      "rva": 4960,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateOplockAndCachingState": {
+      "rva": 25630,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2EnumerateDirectoryFromCache": {
+      "rva": 28810,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SetFileInformation": {
+      "rva": 68648,
+      "size": 0,
+      "tag": 10
+    },
+    "VctDereferenceEndpoint": {
+      "rva": 52896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfReleasePushLock": {
+      "rva": 81988,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2IncrementActiveHandleCount": {
+      "rva": 14632,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 87092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForRead": {
+      "rva": 82136,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateSrvOpen": {
+      "rva": 12415,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 82160,
+      "size": 0,
+      "tag": 10
+    },
+    "SetInfoDispatch": {
+      "rva": 86620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptOpenAlgorithmProvider": {
+      "rva": 82400,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InitializeDirCache": {
+      "rva": 46257,
+      "size": 0,
+      "tag": 10
+    },
+    "PopulateDirCacheDispatch": {
+      "rva": 86244,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildWriteChunk": {
+      "rva": 59344,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbInitializeRecurrentService": {
+      "rva": 47009,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Write_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CompleteSrvOpenInitialization": {
+      "rva": 14421,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLowIoCompletion": {
+      "rva": 82348,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateFileIdentityCacheEntryEx": {
+      "rva": 90633,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 82016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbDeallocateForFobx": {
+      "rva": 82632,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseGetNextCompoundedBufferContext": {
+      "rva": 30469,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqqqsLLLDDDq": {
+      "rva": 69575,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ValidateResilientHandle_Finalize": {
+      "rva": 80341,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2HashObjectLength": {
+      "rva": 87128,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qiiL": {
+      "rva": 67660,
+      "size": 0,
+      "tag": 10
+    },
+    "EtwEx_tidActivityInfo": {
+      "rva": 67381,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeInitiateExchange": {
+      "rva": 82424,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdZD": {
+      "rva": 78917,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeConnectError": {
+      "rva": 82680,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 87100,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbPreparseName": {
+      "rva": 82628,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeConnectDispatch": {
+      "rva": 86020,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLockEnumerator": {
+      "rva": 82312,
+      "size": 0,
+      "tag": 10
+    },
+    "REMOTEFS_UT_PROVIDER_Context": {
+      "rva": 87032,
+      "size": 0,
+      "tag": 10
+    },
+    "StripSnapshotDesignationFromName": {
+      "rva": 62496,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptCreateHash": {
+      "rva": 52918,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryInfo_Finalize": {
+      "rva": 55777,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeConnect_Receive": {
+      "rva": 50074,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 46314,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckPath_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCepCompleteExchangeLite": {
+      "rva": 81581,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeSetConnectionKeepalive": {
+      "rva": 12673,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIndicateChangeOfOplockState": {
+      "rva": 82328,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UninitializeSigning": {
+      "rva": 75449,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 64519,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2GetInfoCacheTimeout": {
+      "rva": 26008,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryInfo_Receive": {
+      "rva": 55565,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CreateSuccessCompletion": {
+      "rva": 17779,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbDeviceObject": {
+      "rva": 82548,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DfsFsControl": {
+      "rva": 54770,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryFileInformation": {
+      "rva": 11058,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 82204,
+      "size": 0,
+      "tag": 10
+    },
+    "RxTearDownDiagnosticLogger": {
+      "rva": 30114,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheActivateEntry": {
+      "rva": 25953,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__AcquireCredentialsHandleW": {
+      "rva": 82364,
+      "size": 0,
+      "tag": 10
+    },
+    "FsRtlValidateFileInformationBuffer": {
+      "rva": 13973,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseDereferenceCompoundingKey": {
+      "rva": 82488,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeContextBuffer": {
+      "rva": 52929,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2LockCtrl": {
+      "rva": 44774,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FetchVolumeInfoFromCache": {
+      "rva": 42462,
+      "size": 0,
+      "tag": 10
+    },
+    "zzz_AsmCodeRange_End": {
+      "rva": 60810,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SessionSetup_Finalize": {
+      "rva": 51301,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbIsStreamFile": {
+      "rva": 13995,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfTryToWakePushLock": {
+      "rva": 82152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeQueryOptimalBufferSize": {
+      "rva": 82484,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateVolumeInfoCacheEntry": {
+      "rva": 41906,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheFinalize": {
+      "rva": 82236,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2PreprocessSmb": {
+      "rva": 6996,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Flush_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Create_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeReferenceExchange": {
+      "rva": 6627,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetInfo_Receive": {
+      "rva": 68354,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxRegisterSrvOpenWithBufferingManager": {
+      "rva": 82344,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseUpdateBufferContextStatus": {
+      "rva": 6429,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbDeregisterSubRedirector": {
+      "rva": 82504,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseInitializeBufferContext": {
+      "rva": 6605,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqqZ": {
+      "rva": 69798,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 62161,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 45186,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckPathDispatch": {
+      "rva": 86856,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationId": {
+      "rva": 83352,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseSubmitBufferContext": {
+      "rva": 82436,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgDisableExchangeRestart": {
+      "rva": 87116,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbDeallocateForFcb": {
+      "rva": 81526,
+      "size": 0,
+      "tag": 10
+    },
+    "InvalidateDirectoryCacheEntry": {
+      "rva": 79246,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbExtractNetRootName": {
+      "rva": 81548,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 91965,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_MupLog": {
+      "rva": 82728,
+      "size": 0,
+      "tag": 10
+    },
+    "LogoffDispatch": {
+      "rva": 86380,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ChangeNotify_Receive": {
+      "rva": 61381,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateEffectiveOplockLevelOnClose": {
+      "rva": 10533,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZd": {
+      "rva": 78808,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbDeallocateForSrvOpen": {
+      "rva": 81515,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Fsctl_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbCreateVNetRoot": {
+      "rva": 82536,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildSessionSetupSmb": {
+      "rva": 49073,
+      "size": 0,
+      "tag": 10
+    },
+    "StripDfsPrefixFromName": {
+      "rva": 67723,
+      "size": 0,
+      "tag": 10
+    },
+    "RxForceScavengerToRun": {
+      "rva": 81383,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ComputeSignatureInitial": {
+      "rva": 8330,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDispatchToWorkerThread": {
+      "rva": 81372,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InitiateFlushLocks": {
+      "rva": 64903,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FileNotFoundCacheLock": {
+      "rva": 87352,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DisableDurableHandles": {
+      "rva": 87104,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateVolInfoCache_Start": {
+      "rva": 41387,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeRecoverSessionEntryLite": {
+      "rva": 81460,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeBuildSmb2Header": {
+      "rva": 4734,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Negotiate_Start": {
+      "rva": 37304,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2GenerateFileIdString": {
+      "rva": 15483,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeSwitchConnectionObjectTransport": {
+      "rva": 82600,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateContainingDirInfoCacheEx": {
+      "rva": 79908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbUpdateNetRootState": {
+      "rva": 82532,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqddqddddDZ": {
+      "rva": 75820,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxClearMinirdrCancelRoutine": {
+      "rva": 82240,
+      "size": 0,
+      "tag": 10
+    },
+    "RxRegisterFcbWithBufferingManager": {
+      "rva": 25997,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 94234,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcRegisterCorrelationProviderEx": {
+      "rva": 45272,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_CopyData": {
+      "rva": 30561,
+      "size": 0,
+      "tag": 10
+    },
+    "SessionSetupError": {
+      "rva": 82664,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 92306,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlIsNameInExpression": {
+      "rva": 81984,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Create_Receive": {
+      "rva": 19190,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeWaitForCompletionAndFinalizeExchange": {
+      "rva": 6487,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__VctReferenceEndpoint": {
+      "rva": 82572,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheFetchEntry": {
+      "rva": 14028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfAcquirePushLockShared": {
+      "rva": 82076,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgExchangeRestartThreshold": {
+      "rva": 86656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDiagnosticTrace": {
+      "rva": 82300,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDZ": {
+      "rva": 64788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseEstimateRequiredCreditsLite": {
+      "rva": 82576,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Logoff_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetInfo_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckPath_Start": {
+      "rva": 72729,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeGetLastBufferContext": {
+      "rva": 52809,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 81944,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 80962,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 92501,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 82192,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateVolInfoCache_Finalize": {
+      "rva": 41271,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildSessionSetupSecurityBlob": {
+      "rva": 47020,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 82180,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SetQuotaInformation": {
+      "rva": 69145,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 87088,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseDereferenceCompoundingKey": {
+      "rva": 30506,
+      "size": 0,
+      "tag": 10
+    },
+    "CifsServiceName": {
+      "rva": 86580,
+      "size": 0,
+      "tag": 10
+    },
+    "OplockDispatch": {
+      "rva": 86444,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckStatelessOpenAndMarkForInvalidation": {
+      "rva": 12275,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheFinalize": {
+      "rva": 8749,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2GetScavengerSecondsToLive": {
+      "rva": 11009,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 82124,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 87004,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildPartialMdl": {
+      "rva": 82080,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeConnect_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ValidateAndReconnectResilientHandle": {
+      "rva": 80810,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRequestorProcess": {
+      "rva": 82128,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DxqD": {
+      "rva": 66461,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeRecoverSessionEntryLite": {
+      "rva": 82472,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Write_Finalize": {
+      "rva": 58612,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxx": {
+      "rva": 67603,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbGetConfigurationBlock": {
+      "rva": 82456,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheCheckEntry": {
+      "rva": 25986,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateDirectoryCacheEntry": {
+      "rva": 33494,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateDirCache_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 93105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 82216,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbEfsDisabled": {
+      "rva": 86340,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Write_Receive": {
+      "rva": 59120,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb20UninitializeObject": {
+      "rva": 8613,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 82028,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DeregisterResilientHandle": {
+      "rva": 80601,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Close_Finalize": {
+      "rva": 12684,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PrefetchInfo_CopyData": {
+      "rva": 65619,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MapSecurityError": {
+      "rva": 82368,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DecrementActiveHandleCount": {
+      "rva": 12556,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Close_Receive": {
+      "rva": 12869,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDereferenceAndDeleteRxContext_Real": {
+      "rva": 40832,
+      "size": 0,
+      "tag": 10
+    },
+    "REMOTEFS_UT_PROVIDER": {
+      "rva": 82648,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshl": {
+      "rva": 81328,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateFileInfoCacheEntry": {
+      "rva": 56557,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryDir_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDD": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLockEnumerator": {
+      "rva": 81350,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdD": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_RFSMon": {
+      "rva": 82744,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TranslateShareType": {
+      "rva": 53266,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadDispatch": {
+      "rva": 86548,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_Restart": {
+      "rva": 66524,
+      "size": 0,
+      "tag": 10
+    },
+    "ReconnectOpenDispatch": {
+      "rva": 86180,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 63977,
+      "size": 0,
+      "tag": 10
+    },
+    "NegotiateDispatch": {
+      "rva": 86412,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 7946,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateFileIdentityCacheEntryEx": {
+      "rva": 90991,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheCreateEntry": {
+      "rva": 25964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 82208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCancellableWaitForSingleObject": {
+      "rva": 81968,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2PreFinalizeExchange": {
+      "rva": 5957,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Negotiate_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Lock_SendComplete": {
+      "rva": 44950,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqL": {
+      "rva": 75758,
+      "size": 0,
+      "tag": 10
+    },
+    "CanDeferOpen": {
+      "rva": 21302,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2CleanupFobx": {
+      "rva": 10786,
+      "size": 0,
+      "tag": 10
+    },
+    "RxClearMinirdrCancelRoutine": {
+      "rva": 81427,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeAssociateExchangeWithCompoundingKey": {
+      "rva": 82476,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 6649,
+      "size": 0,
+      "tag": 10
+    },
+    "EnumerateDirectoryFromCache": {
+      "rva": 31878,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeDisconnect_Start": {
+      "rva": 9071,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ThunkFsCtl": {
+      "rva": 60622,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AllocateFcbExtension": {
+      "rva": 14233,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateSignatureWithMdl": {
+      "rva": 54962,
+      "size": 0,
+      "tag": 10
+    },
+    "hSigningAlg": {
+      "rva": 87124,
+      "size": 0,
+      "tag": 10
+    },
+    "VctReferenceEndpoint": {
+      "rva": 52907,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbFinalizeVNetRoot": {
+      "rva": 82516,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SessionSetup_Start": {
+      "rva": 49567,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FileInfoCacheLock": {
+      "rva": 87356,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbRegisterDialect": {
+      "rva": 46700,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2BuildCreateContext": {
+      "rva": 26136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeResumeSuspendedExchangesLite": {
+      "rva": 82604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeSetConnectionKeepalive": {
+      "rva": 82596,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Flush": {
+      "rva": 63315,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgSmb2BreakOnSignatureMismatch": {
+      "rva": 87120,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb20InitializeDispatchTables": {
+      "rva": 45395,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 81996,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LqLL": {
+      "rva": 75758,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AddSingleFileToDirInfoCache": {
+      "rva": 38408,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 7969,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2PackConnectionInfo": {
+      "rva": 72244,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeAcquireSpinLock": {
+      "rva": 6733,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbQueryResumeKey": {
+      "rva": 77190,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb20Start": {
+      "rva": 38998,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqLL": {
+      "rva": 75758,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ThunkFileInfo": {
+      "rva": 70233,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptCreateHash": {
+      "rva": 82404,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetInfo_Start": {
+      "rva": 67808,
+      "size": 0,
+      "tag": 10
+    },
+    "GlobalDirCacheObjectList": {
+      "rva": 87336,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgLockReplayDisconnectMod": {
+      "rva": 86344,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeWaitForCompletionAndFinalizeExchangeEx": {
+      "rva": 6638,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProbeAndReconnectResilientHandles": {
+      "rva": 59915,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryDir_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptCloseAlgorithmProvider": {
+      "rva": 82392,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbDeregisterDialect": {
+      "rva": 81482,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2IsFileNotFoundCached": {
+      "rva": 14061,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CommandNames": {
+      "rva": 86744,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgDisableCompounding": {
+      "rva": 87136,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2NamedPipeFsControl": {
+      "rva": 57642,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InvalidateSingleFileInDirInfoCache": {
+      "rva": 56963,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbCreateVNetRoot": {
+      "rva": 52841,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SessionSetup_Receive": {
+      "rva": 52145,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 94213,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqDZZ": {
+      "rva": 75212,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PrefetchInfo_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Logoff_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbInitializeRecurrentService": {
+      "rva": 82624,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TransitionDirCacheObject": {
+      "rva": 31778,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReconnectSrvOpenAsyncWorker": {
+      "rva": 76573,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdZ": {
+      "rva": 78288,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDZ": {
+      "rva": 78288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptDestroyHash": {
+      "rva": 82384,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2WaitForActiveSrvOpen": {
+      "rva": 9556,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb20DriverObject": {
+      "rva": 87364,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheActivateEntry": {
+      "rva": 82292,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Close": {
+      "rva": 11718,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeConnect_Start": {
+      "rva": 50633,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateFileError": {
+      "rva": 82696,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptOpenAlgorithmProvider": {
+      "rva": 46292,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptHashData": {
+      "rva": 6711,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeTranslateObjectState": {
+      "rva": 81570,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Fsctl_Receive": {
+      "rva": 53467,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetFileOrigin": {
+      "rva": 82020,
+      "size": 0,
+      "tag": 10
+    },
+    "RxQueryNetRootCachingMode": {
+      "rva": 25942,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryEaInformation": {
+      "rva": 65668,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Fsctl_Finalize": {
+      "rva": 53774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 82104,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseFinalizeBufferContext": {
+      "rva": 6616,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseReferenceCompoundingKey": {
+      "rva": 82608,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Lock_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2CollapseOpen": {
+      "rva": 28267,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeUnstackDetachProcess": {
+      "rva": 82148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 82112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeContinueExchange": {
+      "rva": 82564,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbActivateRecurrentService": {
+      "rva": 60168,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Logoff_Receive": {
+      "rva": 8782,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Flush_Finalize": {
+      "rva": 63268,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwWaitForSingleObject": {
+      "rva": 82008,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbUpdateNetRootState": {
+      "rva": 81559,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryQuotaInformation": {
+      "rva": 65752,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReconnectOpenAsync": {
+      "rva": 40020,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ChangeNotify_Finalize": {
+      "rva": 61571,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Flush_Receive": {
+      "rva": 63025,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AddCreateContextsToRequest": {
+      "rva": 22848,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheExpireEntry": {
+      "rva": 6974,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExIsResourceAcquiredExclusiveLite": {
+      "rva": 81992,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheExpireEntriesWithPrefix": {
+      "rva": 81416,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbDeallocateForFobx": {
+      "rva": 81504,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 82064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbExtractNetRootName": {
+      "rva": 82528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDispatchToWorkerThread": {
+      "rva": 82268,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb20SubRdrHandle": {
+      "rva": 87800,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeQueryOptimalBufferSize": {
+      "rva": 25975,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ValidateResilientHandle_Start": {
+      "rva": 80331,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmb2QueryConnectionPerformance": {
+      "rva": 82496,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateDirCache_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgLockReplayDisconnectCounter": {
+      "rva": 87112,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReferenceDirCacheObject": {
+      "rva": 31008,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2AssembleSmb": {
+      "rva": 4101,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 8020,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Negotiate": {
+      "rva": 37618,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryFsInformation": {
+      "rva": 30605,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qqq": {
+      "rva": 60816,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryInfo_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LL": {
+      "rva": 62161,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbFinalizeNetRoot": {
+      "rva": 8760,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 80919,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProcessMaximalAccessEcp": {
+      "rva": 26968,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qL": {
+      "rva": 62161,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 87084,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2InitializeSessionHash": {
+      "rva": 53332,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Logoff": {
+      "rva": 9245,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 6803,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateDispatch": {
+      "rva": 86148,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDq": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildReadChunk": {
+      "rva": 16140,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeSwitchConnectionObjectTransport": {
+      "rva": 12662,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qii": {
+      "rva": 67603,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb20HandleObjectDisconnection": {
+      "rva": 60127,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidRelativeSecurityDescriptor": {
+      "rva": 82092,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2TreeDisconnect": {
+      "rva": 8857,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForWrite": {
+      "rva": 82140,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeRuntimeContext": {
+      "rva": 82460,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ComputeOutgoingSignatureSimple": {
+      "rva": 75479,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2PackConnectionInfoDefault": {
+      "rva": 71380,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FindOrCreateDirCacheObject": {
+      "rva": 13690,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2VolumeInfoCacheLock": {
+      "rva": 87328,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetInfo_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb20DialectDispatch": {
+      "rva": 87392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInt64ToUnicodeString": {
+      "rva": 81956,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgSmb2BreakForFileInformation": {
+      "rva": 86512,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ValidateSignature": {
+      "rva": 8447,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateDirectoryCache": {
+      "rva": 34480,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FetchFileIdentityFromCacheEx": {
+      "rva": 90800,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Lock_Finalize": {
+      "rva": 45026,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqD": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 81932,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2GenericExchange_Restart": {
+      "rva": 69918,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 83416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIndicateChangeOfOplockStateWithCreateHint": {
+      "rva": 82324,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AllocateSrvOpenExtension": {
+      "rva": 14307,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 82144,
+      "size": 0,
+      "tag": 10
+    },
+    "EtwEx_tidActivityInfoTransfer": {
+      "rva": 67477,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ShouldFetchFileInformationFromCache": {
+      "rva": 14927,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseReferenceCompoundingKey": {
+      "rva": 30915,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSecurityUserInfo": {
+      "rva": 81438,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ExtendForCache": {
+      "rva": 69280,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedExchange": {
+      "rva": 81980,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDestroyHash": {
+      "rva": 6689,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Fsctl_Start": {
+      "rva": 54046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 62973,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryDir_Finalize": {
+      "rva": 39703,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TreeConnect_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxZ": {
+      "rva": 62336,
+      "size": 0,
+      "tag": 10
+    },
+    "LocateDirectoryCacheEntrySpecifyIndex": {
+      "rva": 79172,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryProtocolInformation": {
+      "rva": 91831,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Negotiate_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FsCtlHasSideEffects": {
+      "rva": 60179,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 6825,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FetchFileInfoFromCache": {
+      "rva": 27169,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PrefetchFileInformation": {
+      "rva": 91449,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2CheckForCollapsibleOpen": {
+      "rva": 28545,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbRegisterSubRedirector": {
+      "rva": 82544,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeAllocateExchangeBuffer": {
+      "rva": 14006,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeGetFirstBufferContext": {
+      "rva": 6456,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AttemptToCacheShareRootHandle": {
+      "rva": 13148,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CompleteSrvOpenReconnectionCallback": {
+      "rva": 40365,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDisableLocalBuffering": {
+      "rva": 82256,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PackCredentialsIntoConnectInfo": {
+      "rva": 70932,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2IsValidDirectory": {
+      "rva": 73613,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xxi": {
+      "rva": 77038,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFsControlFile": {
+      "rva": 82004,
+      "size": 0,
+      "tag": 10
+    },
+    "GlobalDirCacheObjectListLock": {
+      "rva": 87344,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgShouldCacheFileInformation": {
+      "rva": 86888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCreateNetFobx": {
+      "rva": 82332,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_Receive": {
+      "rva": 17283,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbActivateRecurrentService": {
+      "rva": 82620,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 87008,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgBreakOnZeroWindow": {
+      "rva": 87137,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDZ": {
+      "rva": 64788,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DeleteSingleFileInDirInfoCache": {
+      "rva": 43580,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Logoff_Finalize": {
+      "rva": 8991,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateDirCache_Finalize": {
+      "rva": 31332,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2IsLockRealizable": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CacheFileNotFound": {
+      "rva": 43355,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeUpdateExchangeStatus": {
+      "rva": 16917,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryFsInformationFromVolumeCache": {
+      "rva": 42298,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeInitializeExchange": {
+      "rva": 6572,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCrackPathName": {
+      "rva": 82352,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 81952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeSuspendExchangeLite": {
+      "rva": 82612,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 82036,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqL": {
+      "rva": 61904,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2TranslateShareFlags": {
+      "rva": 53198,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 82088,
+      "size": 0,
+      "tag": 10
+    },
+    "zzz_AsmCodeRange_Begin": {
+      "rva": 60768,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdqdd": {
+      "rva": 70368,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Create_Start": {
+      "rva": 20097,
+      "size": 0,
+      "tag": 10
+    },
+    "dbgShouldCacheDirInformation": {
+      "rva": 86896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLowIoGetBufferAddress": {
+      "rva": 82304,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 82096,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ChangeNotify_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Flush_Start": {
+      "rva": 63086,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbCancelRecurrentService": {
+      "rva": 81603,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbGetShareRights": {
+      "rva": 81537,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeGetObjectExtension": {
+      "rva": 4925,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeGetNextBufferContext": {
+      "rva": 6514,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateDirInfoCacheLifeTime": {
+      "rva": 80137,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeDereferenceExchange": {
+      "rva": 82448,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LZ": {
+      "rva": 61961,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ComputeOutgoingSignature": {
+      "rva": 8048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheCreateEntry": {
+      "rva": 82288,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZ": {
+      "rva": 67173,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdqddD": {
+      "rva": 70440,
+      "size": 0,
+      "tag": 10
+    },
+    "BCryptDuplicateHash": {
+      "rva": 6700,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_Correlation_EtwEnableCallback": {
+      "rva": 81614,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZ": {
+      "rva": 61961,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationHandle": {
+      "rva": 87144,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryFileInformationFromDirCache": {
+      "rva": 36411,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateVolInfoCache_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ReleaseOperationSequenceBucket": {
+      "rva": 76476,
+      "size": 0,
+      "tag": 10
+    },
+    "LsaFreeReturnBuffer": {
+      "rva": 81317,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryRemoteServerName": {
+      "rva": 63440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshl": {
+      "rva": 82040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__QueryContextAttributesW": {
+      "rva": 82380,
+      "size": 0,
+      "tag": 10
+    },
+    "SessionSetupDispatch": {
+      "rva": 86588,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FabricateOnDiskId": {
+      "rva": 57377,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__VctMarkConnectionForLargeMtu": {
+      "rva": 82580,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ShouldFetchInformationFromDirCache": {
+      "rva": 30321,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2FidOffset": {
+      "rva": 86664,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Write_Start": {
+      "rva": 58101,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheExpireEntriesWithPrefix": {
+      "rva": 82244,
+      "size": 0,
+      "tag": 10
+    },
+    "SubRdrBuildDialectRevisionNegotiateList": {
+      "rva": 6985,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryInfoDispatch": {
+      "rva": 86516,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeReleaseSpinLock": {
+      "rva": 6772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 81928,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmbFinalizeVNetRoot": {
+      "rva": 8846,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckPath_Finalize": {
+      "rva": 73450,
+      "size": 0,
+      "tag": 10
+    },
+    "RxInitializeDiagnosticLogger": {
+      "rva": 30550,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PopulateVolInfoCache_CopyData": {
+      "rva": 6964,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStart": {
+      "rva": 83368,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2QueryInfo_CopyData": {
+      "rva": 65619,
+      "size": 0,
+      "tag": 10
+    },
+    "RxPostToWorkerThread": {
+      "rva": 81361,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCeTranslateObjectState": {
+      "rva": 82588,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryNetworkOpenInformationByName": {
+      "rva": 74378,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2Create": {
+      "rva": 21678,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Read_Start": {
+      "rva": 15696,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2AreFilesAliased": {
+      "rva": 65542,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCseEstimateRequiredCreditsLite": {
+      "rva": 6583,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CheckPath_Receive": {
+      "rva": 73191,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ProcessErrorResponse": {
+      "rva": 34669,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2StartPopulateFileInfoCache": {
+      "rva": 65780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 81940,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xx": {
+      "rva": 62445,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2PreClaimSrvCall": {
+      "rva": 52796,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeResumeSuspendedExchangesLite": {
+      "rva": 40821,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlValidateReparsePointBuffer": {
+      "rva": 82164,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateFile": {
+      "rva": 82712,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2ChangeNotify_SendComplete": {
+      "rva": 6551,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Oplock_Start": {
+      "rva": 35380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxProcessFcbChangeBufferingStateRequest": {
+      "rva": 82320,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryConnectionPerformance": {
+      "rva": 25931,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ShouldRestartExchange": {
+      "rva": 5203,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2QueryDirectory": {
+      "rva": 30155,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2IoCtl": {
+      "rva": 63855,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2DirCacheObjectDestructor": {
+      "rva": 30125,
+      "size": 0,
+      "tag": 10
+    },
+    "TreeDisconnectDispatch": {
+      "rva": 86052,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UpdateServerEntryWithCapturedNegotiateResponse": {
+      "rva": 48816,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CancelSuspendedExchangeOnSrvOpen": {
+      "rva": 75970,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddZZ": {
+      "rva": 75212,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDDq": {
+      "rva": 62212,
+      "size": 0,
+      "tag": 10
+    },
+    "SmbCeContinueExchange": {
+      "rva": 30594,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 82032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxQueryNetRootCachingMode": {
+      "rva": 82316,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2SetInformation": {
+      "rva": 68499,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2UninitializeInfoCache": {
+      "rva": 75398,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 82100,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZqZ": {
+      "rva": 78636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptHashData": {
+      "rva": 82412,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Close_Start": {
+      "rva": 12955,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeStackAttachProcess": {
+      "rva": 82132,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbRegisterDialect": {
+      "rva": 82540,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZ": {
+      "rva": 78288,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqZ": {
+      "rva": 78288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MRxSmbFinalizeNetRoot": {
+      "rva": 82520,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqZ": {
+      "rva": 64788,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2Lease_Start": {
+      "rva": 65301,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseAllocateCompoundingKey": {
+      "rva": 82500,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqqZ": {
+      "rva": 64788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 82024,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2PrefetchInfo_Finalize": {
+      "rva": 91645,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_L": {
+      "rva": 75404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__BCryptFinishHash": {
+      "rva": 82408,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2SetFileInformationAtCleanup": {
+      "rva": 80331,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 60777,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 75404,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 75404,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 60810,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Z": {
+      "rva": 62064,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 60768,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2AllocateFobxExtension": {
+      "rva": 14747,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheCheckEntry": {
+      "rva": 82280,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 75404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUpcaseUnicodeString": {
+      "rva": 81972,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 92088,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNameCacheInitializeEx": {
+      "rva": 52852,
+      "size": 0,
+      "tag": 10
+    },
+    "MrxSmbGetSrvHandle": {
+      "rva": 77554,
+      "size": 0,
+      "tag": 10
+    },
+    "Smb2CloseShadowSrvOpen": {
+      "rva": 77095,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SmbCseReleaseCompoundingKey": {
+      "rva": 82492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNameCacheExpireEntry": {
+      "rva": 82296,
+      "size": 0,
+      "tag": 10
+    },
+    "MRxSmb2ProcessSmbReceive": {
+      "rva": 4997,
+      "size": 0,
+      "tag": 10
+    },
+    "ResDb": {
+      "rva": 87168,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

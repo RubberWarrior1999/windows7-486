@@ -1,0 +1,8549 @@
+{
+  "generated_utc": "2026-11-30T20:24:23.195044+00:00",
+  "source_sha256": "1892542e5a2acc76e92c81bd0b8d34d6e384cfe514d73a75704c78dab651bab2",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/netio.pdb/7A33726ABE884384BFDFB951F05D13AC2/netio.pdb",
+  "pdb_guid": "7a33726a-be88-4384-bfdf-b951f05d13ac",
+  "pdb_age": 2,
+  "pdb_sha256": "eb62fab5d3ba10d9a41f375de83b0f2c90780029b839b9f6a12a579c5a56742b",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "7a33726a-be88-4384-bfdf-b951f05d13ac",
+    "info_age": 3,
+    "dbi_age": 2
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "wcstoxlX": {
+      "rva": 184793,
+      "size": 469,
+      "tag": 5
+    },
+    "StringLengthWorkerW": {
+      "rva": 116373,
+      "size": 50,
+      "tag": 5
+    },
+    "StringLengthWorkerA": {
+      "rva": 116320,
+      "size": 48,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 89742,
+      "size": 70,
+      "tag": 5
+    },
+    "write_char": {
+      "rva": 51971,
+      "size": 53,
+      "tag": 5
+    },
+    "write_multi_char": {
+      "rva": 49085,
+      "size": 45,
+      "tag": 5
+    },
+    "swap": {
+      "rva": 40911,
+      "size": 34,
+      "tag": 5
+    },
+    "write_string": {
+      "rva": 49139,
+      "size": 81,
+      "tag": 5
+    },
+    "shortsort": {
+      "rva": 24075,
+      "size": 131,
+      "tag": 5
+    },
+    "KfdAleNotifyFlowDeletion": {
+      "rva": 15692,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInetInspectInjectReceive": {
+      "rva": 160079,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetCalloutContext": {
+      "rva": 168022,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdFreeEnumHandle": {
+      "rva": 149173,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContextEx": {
+      "rva": 188700,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAcquireReadEngineLock": {
+      "rva": 7314,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpIsAttachmentAllowed": {
+      "rva": 69246,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamRefCalloutContext": {
+      "rva": 167630,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF__IPV6_d_IPV6_ddD": {
+      "rva": 159416,
+      "size": 0,
+      "tag": 10
+    },
+    "MakeTimerWheelElementConsistent": {
+      "rva": 133220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferList": {
+      "rva": 189036,
+      "size": 0,
+      "tag": 10
+    },
+    "MIDL_user_allocate": {
+      "rva": 55065,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdFreePickledMemory": {
+      "rva": 55260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmSizeOfMdl": {
+      "rva": 188920,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetAnycastIpAddressEntry": {
+      "rva": 120624,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportError": {
+      "rva": 5988,
+      "size": 0,
+      "tag": 10
+    },
+    "WSKLIB_WSK_CLIENT_MODULEID": {
+      "rva": 194972,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleReleaseFlowHandleForFlow": {
+      "rva": 16156,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeNetBufferListNetBufferMdlAndDataPool": {
+      "rva": 110078,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetFirstBindingInfo": {
+      "rva": 137301,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListAdd": {
+      "rva": 61024,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCompleteCloneNetBufferListChain": {
+      "rva": 30602,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6ADDR_SETSOCKADDR": {
+      "rva": 43401,
+      "size": 0,
+      "tag": 10
+    },
+    "FilterMatch": {
+      "rva": 10509,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetSaclSecurityDescriptor": {
+      "rva": 188752,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNotifyLayerChangeClient": {
+      "rva": 56940,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashEmpty": {
+      "rva": 89286,
+      "size": 0,
+      "tag": 10
+    },
+    "WFP_MAX_TIMEOUT_VALUES": {
+      "rva": 206144,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAleModifyFlagsAtomicSet": {
+      "rva": 27431,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSizeTAdd": {
+      "rva": 156934,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiPersistentWriteMutex": {
+      "rva": 205728,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbAllocateAtDpcLevel": {
+      "rva": 7715,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 205088,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCleanupToeplitzHash": {
+      "rva": 115808,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiBootNicTable": {
+      "rva": 205024,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpAttachNsiClient": {
+      "rva": 85220,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeCloneNetBufferList": {
+      "rva": 28376,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceAliasToLuid": {
+      "rva": 117829,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckEqualConditionEnumMatch": {
+      "rva": 19211,
+      "size": 0,
+      "tag": 10
+    },
+    "wcschr": {
+      "rva": 184204,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 72590,
+      "size": 0,
+      "tag": 10
+    },
+    "SendRequestFlagToStreamFlags": {
+      "rva": 163229,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeCache": {
+      "rva": 156447,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDPP": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "WskRegister": {
+      "rva": 183708,
+      "size": 0,
+      "tag": 10
+    },
+    "suspend_HF_handle": {
+      "rva": 112374,
+      "size": 0,
+      "tag": 10
+    },
+    "WeightCompare": {
+      "rva": 11648,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIfEntry2": {
+      "rva": 132405,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckSpecialCasesConditionEnumMatch": {
+      "rva": 19414,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAddressChangeCallBack": {
+      "rva": 120888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFreeCalloutStack": {
+      "rva": 188504,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdSetVisibleFilterState": {
+      "rva": 55286,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentProcessorNumberEx": {
+      "rva": 188896,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 187697,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipDeregisterProviderNotificationListLock": {
+      "rva": 204916,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipAllocateAndInitializeNode": {
+      "rva": 52539,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdCheckAndCacheAcceptBypass": {
+      "rva": 46958,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSizeofWorkItem": {
+      "rva": 72182,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDeRefCalloutFlowContext": {
+      "rva": 148115,
+      "size": 0,
+      "tag": 10
+    },
+    "GetConditionComparisonType": {
+      "rva": 9728,
+      "size": 0,
+      "tag": 10
+    },
+    "WeightCompareEx": {
+      "rva": 27060,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCopyFilterConditions": {
+      "rva": 167822,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRegSyncQueryAndUpdateKeyValue": {
+      "rva": 74750,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 188588,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiRegisterChangeNotification": {
+      "rva": 66908,
+      "size": 0,
+      "tag": 10
+    },
+    "streamClassifySequenceIdSeed": {
+      "rva": 206204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeReassembledNetBufferList": {
+      "rva": 189024,
+      "size": 0,
+      "tag": 10
+    },
+    "revoke_ancient_HF_handles": {
+      "rva": 113322,
+      "size": 0,
+      "tag": 10
+    },
+    "GetValueInfo": {
+      "rva": 10956,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiRpcReconnecting": {
+      "rva": 206116,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventAbort": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListLibrary": {
+      "rva": 75893,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrProviderDetachClientComplete": {
+      "rva": 133973,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoDestroyIfUnused": {
+      "rva": 29714,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidSecurityDescriptor": {
+      "rva": 188716,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertKeyToKeyValueName": {
+      "rva": 53843,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceLuidToIndex": {
+      "rva": 54334,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpStopModule": {
+      "rva": 135891,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckAndSetDefaultAction": {
+      "rva": 9569,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAssociateContextToFlow": {
+      "rva": 155744,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipFindNmpContextByModuleId": {
+      "rva": 23797,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpNetEntry2": {
+      "rva": 128023,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDefaultClassifyCallback": {
+      "rva": 147613,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_IPV6_MODULEID": {
+      "rva": 189396,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamIsFilterPresentV4": {
+      "rva": 37699,
+      "size": 0,
+      "tag": 10
+    },
+    "expand_HF_table": {
+      "rva": 81607,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInjectStagedData": {
+      "rva": 170995,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpHasBinding": {
+      "rva": 68189,
+      "size": 0,
+      "tag": 10
+    },
+    "IsMatchingConnectEntry": {
+      "rva": 37589,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipGetAllInformationProviderParameters": {
+      "rva": 142721,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeCopyNetBufferList": {
+      "rva": 110112,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamTraceMdl": {
+      "rva": 182378,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamRequestNetBufferListCompletionFn": {
+      "rva": 160496,
+      "size": 0,
+      "tag": 10
+    },
+    "MdppAllocateNewPageAndBuildOneMdl": {
+      "rva": 44601,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcess": {
+      "rva": 188704,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRegSyncInterface": {
+      "rva": 72284,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdFilterFreeNotify": {
+      "rva": 60258,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIfTable2": {
+      "rva": 73274,
+      "size": 0,
+      "tag": 10
+    },
+    "PathKeySizeTable": {
+      "rva": 195224,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFreeToPerProcessorLookasideList": {
+      "rva": 163859,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiResetPersistentSetting": {
+      "rva": 85528,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 205880,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCompare": {
+      "rva": 25131,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetAllClientParameters": {
+      "rva": 137146,
+      "size": 0,
+      "tag": 10
+    },
+    "MIDL_user_free": {
+      "rva": 53529,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 7234,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpAllocateAndCopyModulePointerArrayFromList": {
+      "rva": 68360,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCloneNetBufferContext": {
+      "rva": 28439,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipReadExact": {
+      "rva": 61806,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchConditionOverlap": {
+      "rva": 18882,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioTeredoPortChangeCallBack": {
+      "rva": 132429,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapTruncateAfterOffset": {
+      "rva": 177941,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpCheckSubTrie": {
+      "rva": 133082,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpGetAllFilterParameters": {
+      "rva": 134753,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCreateDefaultSecurityDescriptor": {
+      "rva": 85900,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerFree": {
+      "rva": 7001,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyFilterHashtable": {
+      "rva": 156696,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleUpdateEndpointContextStatusPerEndpoint": {
+      "rva": 30070,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListCreate": {
+      "rva": 70047,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 188928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingUnbind": {
+      "rva": 189136,
+      "size": 0,
+      "tag": 10
+    },
+    "DllUnload": {
+      "rva": 212265,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongToUInt": {
+      "rva": 155873,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddS": {
+      "rva": 150613,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUINT32Add": {
+      "rva": 70465,
+      "size": 0,
+      "tag": 10
+    },
+    "_invalid_parameter": {
+      "rva": 187691,
+      "size": 0,
+      "tag": 10
+    },
+    "MdppBuildNextMdl": {
+      "rva": 44461,
+      "size": 0,
+      "tag": 10
+    },
+    "ClearPendingDeleteFlags": {
+      "rva": 143369,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpFindProvider": {
+      "rva": 134932,
+      "size": 0,
+      "tag": 10
+    },
+    "PtSetData": {
+      "rva": 89076,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataCat": {
+      "rva": 181733,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeAcceptBypassHash": {
+      "rva": 21281,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInspectActionToString": {
+      "rva": 163675,
+      "size": 0,
+      "tag": 10
+    },
+    "GetEpochCacheContextFromMetadata": {
+      "rva": 6969,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsV6OutTransportFastEmpty": {
+      "rva": 33352,
+      "size": 0,
+      "tag": 10
+    },
+    "IsRangeOverlap": {
+      "rva": 19542,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 47912,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInsertEntryLru": {
+      "rva": 22706,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipObjectProviderDispatch": {
+      "rva": 194512,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartHandleFactory": {
+      "rva": 233554,
+      "size": 0,
+      "tag": 10
+    },
+    "FillIfEntryWithInterfaceInfo": {
+      "rva": 73740,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdEnumLayer": {
+      "rva": 35421,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 188712,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCleanupPersistentStore": {
+      "rva": 129989,
+      "size": 0,
+      "tag": 10
+    },
+    "PplCreateLookasideList": {
+      "rva": 82576,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitializeToeplitzHash": {
+      "rva": 84110,
+      "size": 0,
+      "tag": 10
+    },
+    "WskDeregister": {
+      "rva": 183087,
+      "size": 0,
+      "tag": 10
+    },
+    "SignificantBitsToMask": {
+      "rva": 198520,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamBuildEmptyNetBufferList": {
+      "rva": 182959,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInetInspectInjectDisconnect": {
+      "rva": 160062,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNmClientHandle": {
+      "rva": 205396,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeMatchBufListInternal": {
+      "rva": 18132,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceNetBufferAndNetBufferList": {
+      "rva": 29651,
+      "size": 0,
+      "tag": 10
+    },
+    "if_nametoindex": {
+      "rva": 118566,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInvokeStartRoutines": {
+      "rva": 209866,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiLegacyHandlerReference": {
+      "rva": 204932,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioStackBlockProcessorAddHandler": {
+      "rva": 132785,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qLd": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestQueryDispatch": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "IsFilterBypassAvailable": {
+      "rva": 39642,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestMessage": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_TL_OFFLOAD_INTERFACE_ID": {
+      "rva": 194256,
+      "size": 0,
+      "tag": 10
+    },
+    "SetByteBlobRange": {
+      "rva": 153419,
+      "size": 0,
+      "tag": 10
+    },
+    "ResolveIpNetEntry2": {
+      "rva": 127485,
+      "size": 0,
+      "tag": 10
+    },
+    "PplpCreateOneLookasideList": {
+      "rva": 82861,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNmpList": {
+      "rva": 204968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 188740,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlIndicateTimerWheelEntryTimerStart": {
+      "rva": 32721,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 188848,
+      "size": 0,
+      "tag": 10
+    },
+    "WfppRemoveLruEntryFromList": {
+      "rva": 22316,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateFilterHashtable": {
+      "rva": 80089,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_teredoprefix_old": {
+      "rva": 201120,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInitializeBootNicAndTargets": {
+      "rva": 142039,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIfStackTable": {
+      "rva": 132170,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeMatchBufIndexList": {
+      "rva": 6921,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_ADDR_EQUAL": {
+      "rva": 118687,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCalloutProcessDisconnect": {
+      "rva": 174320,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 204824,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessCacheMiss": {
+      "rva": 20842,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrInformationObject": {
+      "rva": 194304,
+      "size": 0,
+      "tag": 10
+    },
+    "_flsbuf": {
+      "rva": 184771,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamClassify": {
+      "rva": 164311,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 47956,
+      "size": 0,
+      "tag": 10
+    },
+    "PtGetKey": {
+      "rva": 16446,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrClientCall2": {
+      "rva": 47937,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataInit": {
+      "rva": 179626,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdGetRefCallout": {
+      "rva": 148287,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerInitialize": {
+      "rva": 80522,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCachedRegistryKeyListLock": {
+      "rva": 205824,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbFree": {
+      "rva": 7570,
+      "size": 0,
+      "tag": 10
+    },
+    "GenerateFlowHandle": {
+      "rva": 14776,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCreateKey": {
+      "rva": 65337,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExRegisterCallback": {
+      "rva": 188416,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamHandleDataAfterEof": {
+      "rva": 174789,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpScavengeUsedPages": {
+      "rva": 44906,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertNaEnumerateObjectsAllParametersRequestToNmRequest": {
+      "rva": 25072,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestCloseEndpoint": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCheckAndMarkEof": {
+      "rva": 169770,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 188788,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteUnicastIpAddressEntry": {
+      "rva": 120494,
+      "size": 0,
+      "tag": 10
+    },
+    "IoQueueWorkItemEx": {
+      "rva": 17575,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingFree": {
+      "rva": 189144,
+      "size": 0,
+      "tag": 10
+    },
+    "NdrMesTypeDecode2": {
+      "rva": 55095,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataInject": {
+      "rva": 179989,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdStopModule": {
+      "rva": 212387,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamAllocateNetBufferList": {
+      "rva": 182159,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpGetTickCount": {
+      "rva": 4835,
+      "size": 0,
+      "tag": 10
+    },
+    "FeSetFilterVisibleFlags": {
+      "rva": 55382,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSelectPreferredAddresses": {
+      "rva": 119327,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoSet": {
+      "rva": 187649,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAdvanceNetBufferList": {
+      "rva": 22847,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPoolsInit": {
+      "rva": 82235,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListAndFirstNetBufferContext": {
+      "rva": 11767,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetUnicastIpAddressTable": {
+      "rva": 75109,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeSidValidate": {
+      "rva": 212692,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipGetBootFirmwareTableFromSystemInformation": {
+      "rva": 86796,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 188944,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoLibraryInit": {
+      "rva": 84815,
+      "size": 0,
+      "tag": 10
+    },
+    "ConstructNewCacheEntry": {
+      "rva": 20642,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF__IPV4_d_IPV4_d": {
+      "rva": 159225,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAnsiCharToUnicodeChar": {
+      "rva": 52305,
+      "size": 0,
+      "tag": 10
+    },
+    "FindCalloutContext": {
+      "rva": 145365,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportSysErrorAsHResult": {
+      "rva": 156810,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamResume": {
+      "rva": 177128,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamStaticInject": {
+      "rva": 176272,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAssociateQoSFlowWithNbl": {
+      "rva": 111988,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertValueToCondition": {
+      "rva": 20447,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_HdIqqL": {
+      "rva": 167144,
+      "size": 0,
+      "tag": 10
+    },
+    "FeNotifyFilter": {
+      "rva": 61340,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIncomingValueFromField": {
+      "rva": 11134,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdProcessBoottimePolicy": {
+      "rva": 210510,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddP": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCalloutProcessData": {
+      "rva": 174142,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveTimerWheelElement": {
+      "rva": 32140,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListContextPrimitive": {
+      "rva": 110589,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPdd": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "InvalidateFastCacheByLayer": {
+      "rva": 57549,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 189004,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF__IPV4_d_IPV4_ddD": {
+      "rva": 159285,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 188916,
+      "size": 0,
+      "tag": 10
+    },
+    "HandleFilterFree": {
+      "rva": 60720,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartNmProvider": {
+      "rva": 79617,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchRangeConditionsContainsNotEqual": {
+      "rva": 154097,
+      "size": 0,
+      "tag": 10
+    },
+    "FeInit": {
+      "rva": 87906,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetUnicastIpAddressEntry": {
+      "rva": 120414,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateCacheEntryLru": {
+      "rva": 26236,
+      "size": 0,
+      "tag": 10
+    },
+    "WFPInitializeLAEntry": {
+      "rva": 10188,
+      "size": 0,
+      "tag": 10
+    },
+    "IN4ADDR_SETSOCKADDR": {
+      "rva": 42238,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NDIS_MODULEID": {
+      "rva": 189372,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMidlObjectDecode": {
+      "rva": 55117,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientDetachProviderComplete": {
+      "rva": 134005,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpStartModule": {
+      "rva": 83527,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioUpdateNetBufferListContext": {
+      "rva": 110011,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnicodeStringToAnsiString": {
+      "rva": 188500,
+      "size": 0,
+      "tag": 10
+    },
+    "InterfaceNickTable": {
+      "rva": 195000,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpWaitForModuleDeregisterComplete": {
+      "rva": 134367,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDestinationScopeIdFromBestRouteKey": {
+      "rva": 42822,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeHash": {
+      "rva": 16961,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamConvertSendRequestToNetBufferList": {
+      "rva": 160688,
+      "size": 0,
+      "tag": 10
+    },
+    "mbtowc": {
+      "rva": 52242,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiSetAllParameters": {
+      "rva": 42286,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCleanupPersistentStore": {
+      "rva": 140558,
+      "size": 0,
+      "tag": 10
+    },
+    "IsEndpointCacheEnabled": {
+      "rva": 16802,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdCheckClassifyNeededAndUpdateEpoch": {
+      "rva": 11069,
+      "size": 0,
+      "tag": 10
+    },
+    "IoInitializeWorkItem": {
+      "rva": 72171,
+      "size": 0,
+      "tag": 10
+    },
+    "OptionalUpdateMatchForNotEqual": {
+      "rva": 14236,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInetInspectDisconnectComplete": {
+      "rva": 160017,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInitFastRWLockModule": {
+      "rva": 80585,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpSetAllFilterParameters": {
+      "rva": 135569,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeConnectBypassHash": {
+      "rva": 37493,
+      "size": 0,
+      "tag": 10
+    },
+    "SetRange": {
+      "rva": 18402,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIfEntry2": {
+      "rva": 130182,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_NETIO": {
+      "rva": 194160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 188736,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInitializeBootFirmwareTable": {
+      "rva": 79579,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpSwapWithSuccessor": {
+      "rva": 66994,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCopyNetBufferListEx": {
+      "rva": 110856,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyStableUnicastIpAddressTable": {
+      "rva": 121732,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInetInspectInjectRemoteDisconnect": {
+      "rva": 160096,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeAllocateCalloutStack": {
+      "rva": 188508,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmInitialize": {
+      "rva": 69803,
+      "size": 0,
+      "tag": 10
+    },
+    "assign_HF_handle": {
+      "rva": 77485,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDeregisterModule": {
+      "rva": 134208,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRpcReleaseHandle": {
+      "rva": 48511,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDestinationFromKey": {
+      "rva": 128673,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleInitializeFlowHandles": {
+      "rva": 86956,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipOpenKey": {
+      "rva": 45928,
+      "size": 0,
+      "tag": 10
+    },
+    "FeInitCalloutTable": {
+      "rva": 87498,
+      "size": 0,
+      "tag": 10
+    },
+    "SetIpForwardEntry2": {
+      "rva": 125382,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetModuleFromHandle": {
+      "rva": 134037,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpCreateLookasideListSimple": {
+      "rva": 88716,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeAccessCheckFromState": {
+      "rva": 188744,
+      "size": 0,
+      "tag": 10
+    },
+    "GetUnmatchedInfoForFilter": {
+      "rva": 34227,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 188484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd_IPV6_": {
+      "rva": 150741,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInitializeNmpContext": {
+      "rva": 77773,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateAllCachesLruTick": {
+      "rva": 25713,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddIq": {
+      "rva": 167218,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualString": {
+      "rva": 188572,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_IPV4_MODULEID": {
+      "rva": 189344,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6ADDR_SETV4MAPPED": {
+      "rva": 122540,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamIsFilterPresentV6": {
+      "rva": 36955,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PdIq": {
+      "rva": 167218,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBuffer": {
+      "rva": 189072,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertNaSetParameterRequestToNmRequest": {
+      "rva": 73121,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqPl": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIfTable2": {
+      "rva": 130105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRaiseIrqlToDpcLevel": {
+      "rva": 188984,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpRegisterModule": {
+      "rva": 68778,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_SESSION_LAYER_ID": {
+      "rva": 194224,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 204804,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAllocateCalloutEntry": {
+      "rva": 61166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 188912,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamApplyCalloutActionToDisconnect": {
+      "rva": 173950,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeFastCaching": {
+      "rva": 88483,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpCleanupNsiClientContext": {
+      "rva": 53529,
+      "size": 0,
+      "tag": 10
+    },
+    "wcsncmp": {
+      "rva": 184092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 188564,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPendInspection": {
+      "rva": 164041,
+      "size": 0,
+      "tag": 10
+    },
+    "gClassifyContextHandleValue": {
+      "rva": 206192,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStartTimerForLeftTime": {
+      "rva": 5124,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PqPPd": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDereferenceBinding": {
+      "rva": 133684,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddI": {
+      "rva": 167349,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddi": {
+      "rva": 167349,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCleanupNetBufferListInformation": {
+      "rva": 109951,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeNetBufferMdlAndDataPool": {
+      "rva": 110095,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioReferenceNetBufferListChain": {
+      "rva": 110040,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PdI": {
+      "rva": 167349,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCbPrintfW": {
+      "rva": 52441,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__I_RpcExceptionFilter": {
+      "rva": 189152,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceNameToLuidW": {
+      "rva": 117139,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeLookasideListEx": {
+      "rva": 188876,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqdd": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamFreeFilterConditions": {
+      "rva": 167514,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Pqdd": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestQueryDispatchEndpoint": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListDelete": {
+      "rva": 61125,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateMdl": {
+      "rva": 29255,
+      "size": 0,
+      "tag": 10
+    },
+    "FindMatchingEntries": {
+      "rva": 8176,
+      "size": 0,
+      "tag": 10
+    },
+    "gFastCacheType": {
+      "rva": 206128,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf_l": {
+      "rva": 52103,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAleIncrementWaitRef": {
+      "rva": 4201,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddIqd": {
+      "rva": 167281,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddIqD": {
+      "rva": 167281,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerPassiveCallback": {
+      "rva": 6699,
+      "size": 0,
+      "tag": 10
+    },
+    "GetNextFilter": {
+      "rva": 9065,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpPathEntry": {
+      "rva": 129381,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsV4OutTransportFastEmpty": {
+      "rva": 27539,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDeleteCacheFromLayer": {
+      "rva": 149916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetDmaChainCopyVirtualToVirtual": {
+      "rva": 189060,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchPrintfW": {
+      "rva": 72611,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmWriteEvent": {
+      "rva": 78832,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 188988,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInitSendRequestContext": {
+      "rva": 160113,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6ADDR_ISEQUAL": {
+      "rva": 118743,
+      "size": 0,
+      "tag": 10
+    },
+    "GetOffsetFromRouteKey": {
+      "rva": 42719,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpAllocateAndInitializeBinding": {
+      "rva": 67728,
+      "size": 0,
+      "tag": 10
+    },
+    "ScheduleLruTickWorkItem": {
+      "rva": 25994,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdFreeBatchUpdate": {
+      "rva": 56356,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdQueryLayerStats": {
+      "rva": 149262,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_idd": {
+      "rva": 167406,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeHashEntry": {
+      "rva": 60025,
+      "size": 0,
+      "tag": 10
+    },
+    "PWFP_BATCH_UPDATE_IOCTL_Decode": {
+      "rva": 56599,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpFindFilter": {
+      "rva": 134632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 188892,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 188796,
+      "size": 0,
+      "tag": 10
+    },
+    "_iswctype_l": {
+      "rva": 185855,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapInject": {
+      "rva": 179228,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiBindingHandleBound": {
+      "rva": 204801,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIfStackTable": {
+      "rva": 132357,
+      "size": 0,
+      "tag": 10
+    },
+    "dereference_HF_handle": {
+      "rva": 70367,
+      "size": 0,
+      "tag": 10
+    },
+    "AreAllEntriesInactiveConditionalCallouts": {
+      "rva": 34552,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF__HEX_": {
+      "rva": 182325,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpStopModule": {
+      "rva": 135926,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpDestroyNPagedLookasideList": {
+      "rva": 156917,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpConditionValueValidate": {
+      "rva": 208992,
+      "size": 0,
+      "tag": 10
+    },
+    "FeApplyModifiedLayerData": {
+      "rva": 147496,
+      "size": 0,
+      "tag": 10
+    },
+    "WFPQSort": {
+      "rva": 22022,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_TEREDO": {
+      "rva": 118794,
+      "size": 0,
+      "tag": 10
+    },
+    "FindConnectBypassCacheEntry": {
+      "rva": 37405,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInsertWorkQueue": {
+      "rva": 17586,
+      "size": 0,
+      "tag": 10
+    },
+    "IsValidIndex": {
+      "rva": 10231,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateLayerClassifyStat": {
+      "rva": 9221,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NMR_MODULEID": {
+      "rva": 193540,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NETIO_MODULEID": {
+      "rva": 190876,
+      "size": 0,
+      "tag": 10
+    },
+    "INETADDR_ISEQUAL": {
+      "rva": 118864,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertFilterToMatchBuf": {
+      "rva": 10020,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdQueryEnumFilters": {
+      "rva": 143103,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpPathTable": {
+      "rva": 128881,
+      "size": 0,
+      "tag": 10
+    },
+    "WINNSI_ClientIfHandle": {
+      "rva": 206124,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteNodeFromTree": {
+      "rva": 38288,
+      "size": 0,
+      "tag": 10
+    },
+    "IsFlagMatchType": {
+      "rva": 19368,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCompleteNetBufferAndNetBufferListChain": {
+      "rva": 29518,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_LOOPBACK": {
+      "rva": 42976,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbDestroyPool": {
+      "rva": 112265,
+      "size": 0,
+      "tag": 10
+    },
+    "FilterHashTableEmpty": {
+      "rva": 156573,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalDeleteUnicastIpAddressEntry": {
+      "rva": 120385,
+      "size": 0,
+      "tag": 10
+    },
+    "PplGenericFreeFunction": {
+      "rva": 185957,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddIP": {
+      "rva": 167218,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterProvider": {
+      "rva": 134336,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 188612,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 89598,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCleanupNmClient": {
+      "rva": 141794,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateHash": {
+      "rva": 6853,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInetInspectSendComplete": {
+      "rva": 159972,
+      "size": 0,
+      "tag": 10
+    },
+    "FindEnumFilterCondition": {
+      "rva": 17952,
+      "size": 0,
+      "tag": 10
+    },
+    "RecomputeTimerState": {
+      "rva": 32639,
+      "size": 0,
+      "tag": 10
+    },
+    "NlInitializeLocalUnicastAddressRw": {
+      "rva": 118927,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetAnycastIpAddressTable": {
+      "rva": 120651,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMacOutboundShim": {
+      "rva": 186897,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDeregisterChangeNotificationEx": {
+      "rva": 48718,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiCleanup": {
+      "rva": 140982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteKey": {
+      "rva": 188680,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlMappingSourceAddress": {
+      "rva": 204892,
+      "size": 0,
+      "tag": 10
+    },
+    "EvaluateNextExpirationTimerWheelTick": {
+      "rva": 32048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesWithReservedMapping": {
+      "rva": 188468,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceGuidToLuid": {
+      "rva": 63423,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceLuidToGuid": {
+      "rva": 72079,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferListPool": {
+      "rva": 189080,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dd": {
+      "rva": 139209,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 139209,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyBufferToMdlWithReservedMappingAtDpcLevel": {
+      "rva": 114571,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleAcquireEndpointContextFromFlow": {
+      "rva": 15759,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetModuleHandle": {
+      "rva": 69915,
+      "size": 0,
+      "tag": 10
+    },
+    "_wchartodigit": {
+      "rva": 185328,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 188960,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "NblpInitializeCount": {
+      "rva": 204800,
+      "size": 0,
+      "tag": 10
+    },
+    "RollbackBatchAdds": {
+      "rva": 143230,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF__IPV6_d_IPV6_d": {
+      "rva": 159355,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCloneNetBufferList": {
+      "rva": 30762,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SD": {
+      "rva": 139711,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sD": {
+      "rva": 159652,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sd": {
+      "rva": 159652,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStopTimer": {
+      "rva": 157336,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 89860,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrTableInitializerNpiIds": {
+      "rva": 233632,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetAllModuleParameters": {
+      "rva": 136908,
+      "size": 0,
+      "tag": 10
+    },
+    "WsklibNmrCallbackDetachProvider": {
+      "rva": 183620,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdCommitTransaction": {
+      "rva": 58365,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 188956,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlEnumerateNextTimerWheelEntry": {
+      "rva": 133433,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioExpandNetBuffer": {
+      "rva": 28521,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInitializeTimers": {
+      "rva": 70418,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAcquireFastWriteLockAtDPC": {
+      "rva": 34641,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertKeyValueNameToKey": {
+      "rva": 80680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRetreatNetBufferDataStart": {
+      "rva": 189120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualSid": {
+      "rva": 188748,
+      "size": 0,
+      "tag": 10
+    },
+    "WfppCleanupLeastRecentlyUsedList": {
+      "rva": 144471,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestEndpoint": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDerefNetBufferListChain": {
+      "rva": 182893,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPPPP": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckEmptyConditionMatch": {
+      "rva": 10684,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableGetNext": {
+      "rva": 157013,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipWaitNmClient": {
+      "rva": 141766,
+      "size": 0,
+      "tag": 10
+    },
+    "WfppLeastRecentlyUsedTimerRoutine": {
+      "rva": 5614,
+      "size": 0,
+      "tag": 10
+    },
+    "IsFilterVisible": {
+      "rva": 9776,
+      "size": 0,
+      "tag": 10
+    },
+    "handleTable": {
+      "rva": 205760,
+      "size": 0,
+      "tag": 10
+    },
+    "FeCleanupClassifyContext": {
+      "rva": 8372,
+      "size": 0,
+      "tag": 10
+    },
+    "PWFP_BOOTTIME_FILTER_Decode": {
+      "rva": 79748,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 188668,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateHashSizeInBits": {
+      "rva": 11513,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDetachProviderComplete": {
+      "rva": 133857,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 89932,
+      "size": 0,
+      "tag": 10
+    },
+    "HfDestroyFactory": {
+      "rva": 113882,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDefaultDacl": {
+      "rva": 204924,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateOpaquePerProcessorContext": {
+      "rva": 71990,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdReadAndApplyBoottimePolicy": {
+      "rva": 210656,
+      "size": 0,
+      "tag": 10
+    },
+    "qsort": {
+      "rva": 24201,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 89932,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessCallout": {
+      "rva": 11845,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 109795,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataClose": {
+      "rva": 181379,
+      "size": 0,
+      "tag": 10
+    },
+    "RealPredecessor": {
+      "rva": 115853,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 204808,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MesDecodeBufferHandleCreate": {
+      "rva": 189164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateFragmentNetBufferList": {
+      "rva": 189016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 188684,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeStackBlock": {
+      "rva": 132725,
+      "size": 0,
+      "tag": 10
+    },
+    "QosDereference": {
+      "rva": 111479,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpCleanupTimerManager": {
+      "rva": 157229,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamFreeNetBufferList": {
+      "rva": 182248,
+      "size": 0,
+      "tag": 10
+    },
+    "IsV6MaskCompareEqual": {
+      "rva": 153144,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioQueryNetBufferListTrafficClass": {
+      "rva": 111553,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioEnumerateAddress": {
+      "rva": 75139,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCommonInspect": {
+      "rva": 164849,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdDeleteIndex": {
+      "rva": 89120,
+      "size": 0,
+      "tag": 10
+    },
+    "FilterMatchEnumVisible": {
+      "rva": 18035,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpCreateTrieNode": {
+      "rva": 62935,
+      "size": 0,
+      "tag": 10
+    },
+    "WfppIncrementIndexAndPurgeEntries": {
+      "rva": 5699,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestReceive": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 188936,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashCreate": {
+      "rva": 66022,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFindConditionFromEnumTemplate": {
+      "rva": 17884,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetAllPersistentParametersWithMask": {
+      "rva": 138640,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 5375,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPPP": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataReInit": {
+      "rva": 179811,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidSid": {
+      "rva": 188760,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpRegisterModuleAndGetBindableCandidates": {
+      "rva": 68988,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeSomeCacheBucketEntries": {
+      "rva": 57084,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipValidateSetParameterRequest": {
+      "rva": 46466,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObLogSecurityDescriptor": {
+      "rva": 188636,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataFree": {
+      "rva": 181705,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeOpaquePerProcessorContext": {
+      "rva": 72860,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sqqq": {
+      "rva": 159832,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqq": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteHashTable": {
+      "rva": 188768,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartPersistentStore": {
+      "rva": 85763,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamNormalizeClassifyOut": {
+      "rva": 172148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetCallersAddress": {
+      "rva": 188560,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceVacantNetBufferList": {
+      "rva": 32922,
+      "size": 0,
+      "tag": 10
+    },
+    "SetIpNetEntry2": {
+      "rva": 128047,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferPool": {
+      "rva": 189088,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashFastEnum": {
+      "rva": 19812,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopNmClient": {
+      "rva": 141742,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmTerminate": {
+      "rva": 132895,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopCompleteFragmentNetBufferListChain": {
+      "rva": 45278,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInternalBlockData": {
+      "rva": 174707,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashAdd": {
+      "rva": 59862,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapSeekToOffset": {
+      "rva": 178167,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetMulticastIpAddressEntry": {
+      "rva": 120780,
+      "size": 0,
+      "tag": 10
+    },
+    "AdvanceIndexToLastDupeOnOrMatch": {
+      "rva": 152678,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapAdvancePastOffset": {
+      "rva": 178026,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 188948,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbCreatePool": {
+      "rva": 75998,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNmpListLock": {
+      "rva": 204960,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStreamInspectSend": {
+      "rva": 165769,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipFreeAndCleanupNode": {
+      "rva": 73213,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToBuffer": {
+      "rva": 21713,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCleanupTimerWheelEntry": {
+      "rva": 32186,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableRemove": {
+      "rva": 15321,
+      "size": 0,
+      "tag": 10
+    },
+    "InitDefaultCallout": {
+      "rva": 87616,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateClassifyOut": {
+      "rva": 9284,
+      "size": 0,
+      "tag": 10
+    },
+    "_wctype": {
+      "rva": 200560,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 89940,
+      "size": 0,
+      "tag": 10
+    },
+    "__lookuptable": {
+      "rva": 190672,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchCopyW": {
+      "rva": 116814,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpAdjustPrefixes": {
+      "rva": 62593,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamQueueDpc": {
+      "rva": 182803,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioGetAddress": {
+      "rva": 120001,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopHandleFactory": {
+      "rva": 212356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 188868,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 188952,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInitializeStringsInIscsiTarget": {
+      "rva": 141875,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiSetAllParametersEx": {
+      "rva": 36315,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddg": {
+      "rva": 150866,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceNameToLuidA": {
+      "rva": 118324,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamProcessCallout": {
+      "rva": 175304,
+      "size": 0,
+      "tag": 10
+    },
+    "InvalidateFlowContextTable": {
+      "rva": 15506,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlGetNextExpiredTimerWheelEntry": {
+      "rva": 4280,
+      "size": 0,
+      "tag": 10
+    },
+    "SubtractOneFromBlob": {
+      "rva": 153371,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyFilterAddPostCommit": {
+      "rva": 59556,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetAllParametersEx": {
+      "rva": 31203,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoAlloc": {
+      "rva": 29909,
+      "size": 0,
+      "tag": 10
+    },
+    "FinalHash": {
+      "rva": 10928,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamIsFilterPresent": {
+      "rva": 37145,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdGetNextFilter": {
+      "rva": 35492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 188820,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyFilterDeleteFailureHandler": {
+      "rva": 143302,
+      "size": 0,
+      "tag": 10
+    },
+    "AddFilterToFilterHashtable": {
+      "rva": 56043,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMacInboundShim": {
+      "rva": 186125,
+      "size": 0,
+      "tag": 10
+    },
+    "gWfpObjectManager": {
+      "rva": 205504,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalRegisterChangeNotification": {
+      "rva": 115910,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpFreeList": {
+      "rva": 114315,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeRelativeSecurityDescriptorValidate": {
+      "rva": 209705,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiUnloadEvent": {
+      "rva": 205632,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdFreeUnaddedFilters": {
+      "rva": 143181,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchConditionContains": {
+      "rva": 35809,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 204820,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetAllParameters": {
+      "rva": 31793,
+      "size": 0,
+      "tag": 10
+    },
+    "GetFlowId": {
+      "rva": 12182,
+      "size": 0,
+      "tag": 10
+    },
+    "PplGenericAllocateFunction": {
+      "rva": 185904,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDeleteCalloutContext": {
+      "rva": 167713,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 188916,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipGetNextNmpContext": {
+      "rva": 141299,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpCreateFilterAndGetDetachList": {
+      "rva": 135078,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAddCalloutEntry": {
+      "rva": 70768,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlIsTimerWheelSuspended": {
+      "rva": 4444,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerStart": {
+      "rva": 5284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRetreatNetBufferListDataStart": {
+      "rva": 189124,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataCreate": {
+      "rva": 181638,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupEntryHashTable": {
+      "rva": 188776,
+      "size": 0,
+      "tag": 10
+    },
+    "IsAddrInModule": {
+      "rva": 76821,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdGetOffloadEpoch": {
+      "rva": 16194,
+      "size": 0,
+      "tag": 10
+    },
+    "PathRodSizeTable": {
+      "rva": 195232,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInject": {
+      "rva": 176537,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipValidateEnumerateObjectsAllParametersRequest": {
+      "rva": 23391,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PqPP": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "INETADDR_SCOPE_ID": {
+      "rva": 42793,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipFindModuleGuidByModuleId": {
+      "rva": 141164,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFindAndDeRefFlowContext": {
+      "rva": 155533,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipDereferenceNmpContext": {
+      "rva": 24040,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDropConnection": {
+      "rva": 170429,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiSetAllPersistentParametersWithMask": {
+      "rva": 138829,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetMdlAndOffset": {
+      "rva": 171949,
+      "size": 0,
+      "tag": 10
+    },
+    "AcquireWriteLockForLayerChange": {
+      "rva": 78031,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoDispatchTableSet": {
+      "rva": 80629,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteAnycastIpAddressEntry": {
+      "rva": 120705,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportSysErrorAsWinError": {
+      "rva": 156734,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopPersistentStore": {
+      "rva": 141794,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipLookupCacheList": {
+      "rva": 23305,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdClearFastCalloutState": {
+      "rva": 56639,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCleanupBootFirmwareTable": {
+      "rva": 141800,
+      "size": 0,
+      "tag": 10
+    },
+    "GetBytesNeededForComplexValues": {
+      "rva": 144596,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamConvertDisconnectRequestToNetBufferList": {
+      "rva": 160841,
+      "size": 0,
+      "tag": 10
+    },
+    "GetCurrentThreadCompartmentId": {
+      "rva": 42103,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferList": {
+      "rva": 189100,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateNetBuffer": {
+      "rva": 41072,
+      "size": 0,
+      "tag": 10
+    },
+    "QoSClientNotify": {
+      "rva": 190840,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiReferenceCount": {
+      "rva": 205364,
+      "size": 0,
+      "tag": 10
+    },
+    "nu48tohu64": {
+      "rva": 150565,
+      "size": 0,
+      "tag": 10
+    },
+    "_flswbuf": {
+      "rva": 185880,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiEnumerateObjectsAllParameters": {
+      "rva": 54860,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsLayerEmpty": {
+      "rva": 7024,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdDeleteCache": {
+      "rva": 143666,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiAllocateAndGetTable": {
+      "rva": 54558,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCreateIpForwardEntry2": {
+      "rva": 124441,
+      "size": 0,
+      "tag": 10
+    },
+    "CopyArrayToMatchList": {
+      "rva": 28063,
+      "size": 0,
+      "tag": 10
+    },
+    "IsDummyCallout": {
+      "rva": 147673,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetAllProviderParameters": {
+      "rva": 137122,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAllocateDummyMdlChain": {
+      "rva": 115648,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamUnpublishClassifyData": {
+      "rva": 174878,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 204828,
+      "size": 0,
+      "tag": 10
+    },
+    "IsRangeContains": {
+      "rva": 36126,
+      "size": 0,
+      "tag": 10
+    },
+    "RmpStartModule": {
+      "rva": 78700,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCreateIpNetEntry2": {
+      "rva": 127140,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 188640,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCompleteCopyNetBufferListChain": {
+      "rva": 110716,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalRegisterFlChangeNotification": {
+      "rva": 116065,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFillNeighborRow": {
+      "rva": 125454,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdCheckConnectBypass": {
+      "rva": 38622,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 188908,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioNdisObject": {
+      "rva": 204872,
+      "size": 0,
+      "tag": 10
+    },
+    "PtInsertEntry": {
+      "rva": 62682,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRpcReconnect": {
+      "rva": 139260,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipDeregisterProviderNotificationList": {
+      "rva": 204952,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiRegisterLegacyHandler": {
+      "rva": 70163,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableIteratorGetNext": {
+      "rva": 157067,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamBuildInspectionCallContxt": {
+      "rva": 163934,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddD": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "errno": {
+      "rva": 206240,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertConditionToRange": {
+      "rva": 18204,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 6542,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpScavangeLeastRecentlyUsedList": {
+      "rva": 144191,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopStartStopRoutines": {
+      "rva": 229376,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetBestInterface": {
+      "rva": 124846,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 233741,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportAppErrorAsNtStatus": {
+      "rva": 5957,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeLayerProperties": {
+      "rva": 156412,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleAcquireFlowHandleForFlow": {
+      "rva": 16027,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioNetBufferAndNetBufferListPool": {
+      "rva": 204876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 188832,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRpcAcquireHandle": {
+      "rva": 48402,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdApplyBoottimePolicyCallback": {
+      "rva": 210743,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpFindOrAddRegisteredNpiId": {
+      "rva": 69297,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamVerifierBreak": {
+      "rva": 182847,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalSetUnicastIpAddressEntry": {
+      "rva": 120441,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamEmptyNetBufferListCompletionFn": {
+      "rva": 182936,
+      "size": 0,
+      "tag": 10
+    },
+    "MdpCreatePool": {
+      "rva": 83955,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsActiveCallout": {
+      "rva": 152303,
+      "size": 0,
+      "tag": 10
+    },
+    "FindLastMatchBuf": {
+      "rva": 18107,
+      "size": 0,
+      "tag": 10
+    },
+    "FeGetNextFilter": {
+      "rva": 35646,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 188488,
+      "size": 0,
+      "tag": 10
+    },
+    "FeGetWfpGlobalPtr": {
+      "rva": 79788,
+      "size": 0,
+      "tag": 10
+    },
+    "scopeid_unspecified": {
+      "rva": 189368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItemEx": {
+      "rva": 188544,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIpNetTable2": {
+      "rva": 125613,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInsertElementGenericTableBasicAvl": {
+      "rva": 38417,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 188676,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioUnInitializeNetBufferListLibrary": {
+      "rva": 110306,
+      "size": 0,
+      "tag": 10
+    },
+    "gPendingFilterAdds": {
+      "rva": 204836,
+      "size": 0,
+      "tag": 10
+    },
+    "GetBestInterfaceEx": {
+      "rva": 127458,
+      "size": 0,
+      "tag": 10
+    },
+    "Ipv4MulticastAddressScope": {
+      "rva": 122279,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 188460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateReassembledNetBufferList": {
+      "rva": 189052,
+      "size": 0,
+      "tag": 10
+    },
+    "CalloutStreamDataInit": {
+      "rva": 172002,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterClient": {
+      "rva": 134305,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReleaseObjectSecurity": {
+      "rva": 188628,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleUpdateEndpointContextStatus": {
+      "rva": 29982,
+      "size": 0,
+      "tag": 10
+    },
+    "QoSProviderContext": {
+      "rva": 204856,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetMulticastIpAddressTable": {
+      "rva": 120807,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamRequestInjectCallback": {
+      "rva": 161241,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpNsiProviderCharacteristics": {
+      "rva": 193504,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDetachList": {
+      "rva": 134165,
+      "size": 0,
+      "tag": 10
+    },
+    "MdppScavengePool": {
+      "rva": 29353,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpBalanceAfterDelete": {
+      "rva": 63882,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestConnect": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "gWfpNblInfoPool": {
+      "rva": 204940,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingFree": {
+      "rva": 187719,
+      "size": 0,
+      "tag": 10
+    },
+    "MigrateList": {
+      "rva": 59817,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpIsEqualNpiId": {
+      "rva": 68161,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamAbsorbData": {
+      "rva": 169457,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDestroyCalloutTable": {
+      "rva": 148389,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsnicmp": {
+      "rva": 184247,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpForwardEntry2": {
+      "rva": 125358,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdFreeAddIndexConfig": {
+      "rva": 142885,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDeregisterChangeNotification": {
+      "rva": 138918,
+      "size": 0,
+      "tag": 10
+    },
+    "INETADDR_ADDRESS": {
+      "rva": 42073,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipUnlockCacheListShared": {
+      "rva": 23283,
+      "size": 0,
+      "tag": 10
+    },
+    "CancelMibChangeNotify2": {
+      "rva": 116234,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpByteBlobValidate": {
+      "rva": 209427,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisDprReleaseReadWriteLock": {
+      "rva": 189040,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiClearOrResetPersistentSetting": {
+      "rva": 85565,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertUnmatchedInfoToMatchbuf": {
+      "rva": 34338,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpDoubleRotate": {
+      "rva": 63224,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_V4MAPPED": {
+      "rva": 43162,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpDereferenceClientContext": {
+      "rva": 134519,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableInsert": {
+      "rva": 15349,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeFragmentNetBufferList": {
+      "rva": 189020,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestSend": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NeedToInsertFilterToMatchbuf": {
+      "rva": 10423,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopPersistent": {
+      "rva": 212369,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchComplexCondition": {
+      "rva": 153243,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExCreateCallback": {
+      "rva": 188420,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamFlagsToDataType": {
+      "rva": 159181,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetNextBindingInfo": {
+      "rva": 137811,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlComputeToeplitzHash": {
+      "rva": 26979,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLockAtDpcLevel": {
+      "rva": 188724,
+      "size": 0,
+      "tag": 10
+    },
+    "_fputwc_nolock": {
+      "rva": 52022,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpCreatePerProcessorLookasideList": {
+      "rva": 82500,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Lq": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Pqqdd": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterClient": {
+      "rva": 68674,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlContractHashTable": {
+      "rva": 188824,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpDestroyTrieNode": {
+      "rva": 64100,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateFwpsFilter0": {
+      "rva": 208901,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiHandleFactory": {
+      "rva": 205400,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sq": {
+      "rva": 159652,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Pq": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "DoesInternalSpaceExist": {
+      "rva": 65959,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpSingleRotate": {
+      "rva": 63108,
+      "size": 0,
+      "tag": 10
+    },
+    "wcstolX": {
+      "rva": 185267,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 78365,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateCombinedHashTable": {
+      "rva": 71207,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInitializeLeastRecentlyUsedList": {
+      "rva": 83001,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRouteChangeCallBack": {
+      "rva": 124521,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableIteratorDestroy": {
+      "rva": 157110,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRefreshEntryLru": {
+      "rva": 22282,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioUnRegisterProcessorAddCallback": {
+      "rva": 114451,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSourceFromKey": {
+      "rva": 128641,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_FL6T_MODULEID": {
+      "rva": 194948,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeNetBufferAndNetBufferList": {
+      "rva": 7851,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeFilterHash": {
+      "rva": 56263,
+      "size": 0,
+      "tag": 10
+    },
+    "PWFP_MOVE_FILTER_IOCTL_Decode": {
+      "rva": 144556,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessFastCalloutClassify": {
+      "rva": 15008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitString": {
+      "rva": 188576,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetDpcQueue": {
+      "rva": 161087,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrMesTypeDecode2": {
+      "rva": 189156,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFindCalloutEntry": {
+      "rva": 17421,
+      "size": 0,
+      "tag": 10
+    },
+    "SeAccessCheckFromState": {
+      "rva": 11221,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioProtocolHeader1Pool": {
+      "rva": 204884,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioProtocolHeader2Pool": {
+      "rva": 204864,
+      "size": 0,
+      "tag": 10
+    },
+    "InvalidateCache": {
+      "rva": 57479,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStopStreamShim": {
+      "rva": 159952,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpLock": {
+      "rva": 67700,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpSpinLock": {
+      "rva": 204912,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCopyNetBufferListInformation": {
+      "rva": 109873,
+      "size": 0,
+      "tag": 10
+    },
+    "PromoteNode": {
+      "rva": 45712,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchRangeConditionOverlapNotEqual": {
+      "rva": 154342,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFreeCacheEntries": {
+      "rva": 58897,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamLiveInject": {
+      "rva": 176366,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertIncomingToTable": {
+      "rva": 16850,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoClone": {
+      "rva": 27242,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 210333,
+      "size": 0,
+      "tag": 10
+    },
+    "PtDestroyTable": {
+      "rva": 132934,
+      "size": 0,
+      "tag": 10
+    },
+    "_get_printf_count_output": {
+      "rva": 185301,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateBoottimeIndex": {
+      "rva": 81004,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceLuidToAlias": {
+      "rva": 117651,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAddSetDeleteAddress": {
+      "rva": 119675,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpDereferenceFilter": {
+      "rva": 134593,
+      "size": 0,
+      "tag": 10
+    },
+    "IsFlowContextTableAcceptingContexts": {
+      "rva": 17455,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNaProviderNotify": {
+      "rva": 190764,
+      "size": 0,
+      "tag": 10
+    },
+    "gNumPendingFilterAdds": {
+      "rva": 204840,
+      "size": 0,
+      "tag": 10
+    },
+    "GetModuleIdFromFamily": {
+      "rva": 42043,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeConditions": {
+      "rva": 20559,
+      "size": 0,
+      "tag": 10
+    },
+    "WsklibNmrCallbackAttachProvider": {
+      "rva": 183419,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBuffer": {
+      "rva": 189076,
+      "size": 0,
+      "tag": 10
+    },
+    "FillRouteEntry": {
+      "rva": 42379,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpAttachArray": {
+      "rva": 68884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 188864,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeWorkQueue": {
+      "rva": 72193,
+      "size": 0,
+      "tag": 10
+    },
+    "__wnullstring": {
+      "rva": 206164,
+      "size": 0,
+      "tag": 10
+    },
+    "CompareSids": {
+      "rva": 152839,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateHashTable": {
+      "rva": 188764,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlMappingTargetAddress": {
+      "rva": 204908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 188512,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAcquireFastWriteLock": {
+      "rva": 53614,
+      "size": 0,
+      "tag": 10
+    },
+    "KdDebuggerEnabled": {
+      "rva": 188732,
+      "size": 0,
+      "tag": 10
+    },
+    "PtGetLongestMatch": {
+      "rva": 16313,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpFindClient": {
+      "rva": 135005,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamTrimZeroLengthNbl": {
+      "rva": 162000,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdBeginEnumFilters": {
+      "rva": 142920,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 188712,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashDelete": {
+      "rva": 60895,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlDummyPageMdl": {
+      "rva": 204900,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalFindInterfaceByAddress": {
+      "rva": 121825,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetNextModule": {
+      "rva": 136520,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 33210,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamHandleStreamAction": {
+      "rva": 174572,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInactivateCaches": {
+      "rva": 57396,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpExpireAllTimersInWheel": {
+      "rva": 157548,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalDeleteAnycastIpAddressEntry": {
+      "rva": 120595,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchCondition": {
+      "rva": 9936,
+      "size": 0,
+      "tag": 10
+    },
+    "MdpAllocateAtDpcLevel": {
+      "rva": 29050,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddiD": {
+      "rva": 167218,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAleDisableWaitRef": {
+      "rva": 144001,
+      "size": 0,
+      "tag": 10
+    },
+    "$$VProc_ImageExportDirectory": {
+      "rva": 212992,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 233751,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSetBucketsToEmptyLru": {
+      "rva": 144079,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapTrimOffLeadingUnusedNbls": {
+      "rva": 178258,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCleanPersistentRoutes": {
+      "rva": 125147,
+      "size": 0,
+      "tag": 10
+    },
+    "gStreamPoolsComponent": {
+      "rva": 204984,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioExtendNetBuffer": {
+      "rva": 26953,
+      "size": 0,
+      "tag": 10
+    },
+    "HfCreateFactory": {
+      "rva": 84860,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_WSK_INTERFACE_ID": {
+      "rva": 193848,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPoolsLifecycleHandler": {
+      "rva": 82191,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 210138,
+      "size": 0,
+      "tag": 10
+    },
+    "GetFilterConditionFromField": {
+      "rva": 56831,
+      "size": 0,
+      "tag": 10
+    },
+    "ArbitrateAndEnforce": {
+      "rva": 8858,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertKeyValueDataToRw": {
+      "rva": 62102,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateIpNetEntry2": {
+      "rva": 128071,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_CCM_INTERFACE_ID": {
+      "rva": 193880,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCleanPersistentAddresses": {
+      "rva": 121970,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopDestroyProtocolHeaderPools": {
+      "rva": 110149,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdBatchUpdate": {
+      "rva": 58938,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateIpForwardEntry2": {
+      "rva": 125406,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qP": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioReplicateNetBufferContext": {
+      "rva": 45537,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiFreeTable": {
+      "rva": 54492,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUpdateCurrentTimerWheelTick": {
+      "rva": 4146,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryMaximumProcessorCountEx": {
+      "rva": 188904,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPPdd": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCleanPersistentNeighbors": {
+      "rva": 127822,
+      "size": 0,
+      "tag": 10
+    },
+    "GetTeredoPort": {
+      "rva": 132607,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPauseFlow": {
+      "rva": 171637,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpUninitializeNpiIdHashTable": {
+      "rva": 135944,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDeregisterLayerChangeCallback2": {
+      "rva": 152597,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiEnumerateObjectsAllPersistentParametersWithMask": {
+      "rva": 138732,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertNaGetAllParametersRequestToNmRequest": {
+      "rva": 31536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryKey": {
+      "rva": 188600,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiAttachNaClient": {
+      "rva": 69636,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfacePhysicalAddressToLuid": {
+      "rva": 116548,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeWFPFilter": {
+      "rva": 60763,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyIpInterfaceChange": {
+      "rva": 130587,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 188424,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeLayers": {
+      "rva": 149766,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateAndAddIndex": {
+      "rva": 65568,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipReadNext": {
+      "rva": 139949,
+      "size": 0,
+      "tag": 10
+    },
+    "FeReleaseReadEngineLock": {
+      "rva": 7374,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteFilterFromIndex": {
+      "rva": 60416,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDeleteQoSFlow": {
+      "rva": 111789,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRpcTryToReconnect": {
+      "rva": 139373,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 188620,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 184427,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 211560,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPublishClassifyData": {
+      "rva": 168588,
+      "size": 0,
+      "tag": 10
+    },
+    "FeGetRefCallout": {
+      "rva": 12273,
+      "size": 0,
+      "tag": 10
+    },
+    "GetBestInterface": {
+      "rva": 127365,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitAnsiString": {
+      "rva": 188496,
+      "size": 0,
+      "tag": 10
+    },
+    "SetUnicastIpAddressEntry": {
+      "rva": 120542,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpValueValidate": {
+      "rva": 209255,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDefaultNotifyCallback": {
+      "rva": 147663,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAceEx": {
+      "rva": 188644,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamHandleDataClassify": {
+      "rva": 169831,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 188972,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiAttachNmProvider": {
+      "rva": 77630,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipGetNextInformationObject": {
+      "rva": 142579,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferPool": {
+      "rva": 189092,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdCheckAndCacheConnectBypass": {
+      "rva": 40461,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapUpdateCurrentNbl": {
+      "rva": 179945,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipValidateSetAllParametersRequest": {
+      "rva": 36203,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 204816,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableCreateEx": {
+      "rva": 87031,
+      "size": 0,
+      "tag": 10
+    },
+    "MesDecodeBufferHandleCreate": {
+      "rva": 55106,
+      "size": 0,
+      "tag": 10
+    },
+    "MdpDestroyPool": {
+      "rva": 114370,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSizeTMultiply": {
+      "rva": 20109,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetNblLength": {
+      "rva": 161967,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInitializedFlags": {
+      "rva": 204920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetNextEntryHashTable": {
+      "rva": 188772,
+      "size": 0,
+      "tag": 10
+    },
+    "SetIpInterfaceEntry": {
+      "rva": 132079,
+      "size": 0,
+      "tag": 10
+    },
+    "__mb_cur_max": {
+      "rva": 206120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocateMappingAddress": {
+      "rva": 188448,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSourceFromBestRouteKey": {
+      "rva": 122678,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NETWORK_LAYER_ID": {
+      "rva": 194208,
+      "size": 0,
+      "tag": 10
+    },
+    "WskQueryProviderCharacteristics": {
+      "rva": 183287,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestIoControlEndpoint": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLockFromDpcLevel": {
+      "rva": 188720,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPS_BUILTIN_CALLOUT_LAYERS": {
+      "rva": 193784,
+      "size": 0,
+      "tag": 10
+    },
+    "handleTableLock": {
+      "rva": 204936,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpErrorToNtStatus": {
+      "rva": 6952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 188844,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListDestroyBoottimeIndex": {
+      "rva": 71604,
+      "size": 0,
+      "tag": 10
+    },
+    "InitLayers": {
+      "rva": 87710,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpNsiProviderHandle": {
+      "rva": 205392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUninitializeWorkItem": {
+      "rva": 188528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 188964,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 206156,
+      "size": 0,
+      "tag": 10
+    },
+    "FeClearPendingDeleteFlags": {
+      "rva": 148717,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildPartialMdl": {
+      "rva": 188472,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDerefFilter": {
+      "rva": 35613,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIpForwardEntry2": {
+      "rva": 123397,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlReturnTimerWheelEntry": {
+      "rva": 31993,
+      "size": 0,
+      "tag": 10
+    },
+    "QosReference": {
+      "rva": 111404,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeArrayValidate": {
+      "rva": 155968,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipUnlockCacheListExclusive": {
+      "rva": 23283,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdCommitTransaction": {
+      "rva": 58206,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateNetBufferMdlAndData": {
+      "rva": 38524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeUnlockSubjectContext": {
+      "rva": 188688,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqII": {
+      "rva": 152340,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDetachClientComplete": {
+      "rva": 133814,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamHandleNeedMoreData": {
+      "rva": 171197,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessDialOnDemandAddress": {
+      "rva": 121220,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpStartModule": {
+      "rva": 85358,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpInterfaceTable": {
+      "rva": 132052,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceLuidToNameW": {
+      "rva": 117457,
+      "size": 0,
+      "tag": 10
+    },
+    "MesHandleFree": {
+      "rva": 55249,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchPrintfW": {
+      "rva": 116925,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipFindInformationProvider": {
+      "rva": 142478,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopInitializedFlags": {
+      "rva": 204888,
+      "size": 0,
+      "tag": 10
+    },
+    "IncrementEpoch": {
+      "rva": 55350,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSourceInterfaceLuidFromBestRouteKey": {
+      "rva": 122742,
+      "size": 0,
+      "tag": 10
+    },
+    "WskReleaseProviderNPI": {
+      "rva": 183210,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 212163,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppStreamContinue": {
+      "rva": 158677,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_SITELOCAL": {
+      "rva": 42948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 189008,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDeregisterModuleAndGetDetachList": {
+      "rva": 134088,
+      "size": 0,
+      "tag": 10
+    },
+    "IsMatchingEntry": {
+      "rva": 26145,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckFlagsConditionEnumMatch": {
+      "rva": 19318,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppTruncateStreamDataAfterOffset": {
+      "rva": 159101,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInitializeBootFirmwareTableData": {
+      "rva": 72825,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableDestroy": {
+      "rva": 157139,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmCallback": {
+      "rva": 69868,
+      "size": 0,
+      "tag": 10
+    },
+    "GetSourceScopeIdFromBestRouteKey": {
+      "rva": 122710,
+      "size": 0,
+      "tag": 10
+    },
+    "NblpSpinLock": {
+      "rva": 204860,
+      "size": 0,
+      "tag": 10
+    },
+    "IN4_IS_ADDR_MC_SITELOCAL": {
+      "rva": 122187,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipObjectProviderContext": {
+      "rva": 205256,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeMatchBufEntry": {
+      "rva": 9837,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 188980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 188532,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_TRANSPORT_LAYER_ID": {
+      "rva": 193864,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingCreateW": {
+      "rva": 86688,
+      "size": 0,
+      "tag": 10
+    },
+    "CompareUnicodeStrings": {
+      "rva": 152758,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpReferenceClientContext": {
+      "rva": 85319,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleGetTableFromHandle": {
+      "rva": 15940,
+      "size": 0,
+      "tag": 10
+    },
+    "AddIndexToLayer": {
+      "rva": 65708,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRemoveContextFromFlow": {
+      "rva": 155283,
+      "size": 0,
+      "tag": 10
+    },
+    "PtGetData": {
+      "rva": 54226,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchValues": {
+      "rva": 9600,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDeRefCallout": {
+      "rva": 12430,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpDeleteFilterAndGetBindableCandidates": {
+      "rva": 135361,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDisableInspection": {
+      "rva": 163719,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalDeleteIpForwardEntry2": {
+      "rva": 124481,
+      "size": 0,
+      "tag": 10
+    },
+    "FlushIpPathTable": {
+      "rva": 129792,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyTeredoPortChange": {
+      "rva": 132476,
+      "size": 0,
+      "tag": 10
+    },
+    "FillIpPathEntry": {
+      "rva": 128693,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalDeleteIpNetEntry2": {
+      "rva": 127180,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataBlock": {
+      "rva": 180596,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 188592,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDeregisterLegacyHandler": {
+      "rva": 138549,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpBuildNextBlock": {
+      "rva": 31013,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRegSyncDefaultChangeHandler": {
+      "rva": 74885,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyCombinedHashTable": {
+      "rva": 156376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateCloneNetBufferList": {
+      "rva": 189064,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertNaGetParameterRequestToNmRequest": {
+      "rva": 33958,
+      "size": 0,
+      "tag": 10
+    },
+    "PWFP_ADD_CACHE_IOCTL_Decode": {
+      "rva": 71266,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAllocateFromPerProcessorLookasideList": {
+      "rva": 163736,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertTimerWheelElement": {
+      "rva": 32772,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SDD": {
+      "rva": 139827,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioGetStatsForQoSFlow": {
+      "rva": 111863,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateAnycastIpAddressEntry": {
+      "rva": 120681,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndInitializeStackBlock": {
+      "rva": 76353,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetClassifyDataFromCalloutContext": {
+      "rva": 168509,
+      "size": 0,
+      "tag": 10
+    },
+    "GetConditionValueInfo": {
+      "rva": 60169,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectManagerClose": {
+      "rva": 157662,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerInit": {
+      "rva": 87430,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppStreamInject": {
+      "rva": 158361,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleInitializeFlowTable": {
+      "rva": 14852,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForProviderDeregisterComplete": {
+      "rva": 134457,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCalloutProcessingLoop": {
+      "rva": 174389,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddLD": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 109458,
+      "size": 0,
+      "tag": 10
+    },
+    "AddFilterToIndex": {
+      "rva": 55744,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopCompleteVacantNetBufferListChain": {
+      "rva": 30146,
+      "size": 0,
+      "tag": 10
+    },
+    "_pwctype": {
+      "rva": 206184,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_WSK_RDMA_INTERFACE_ID": {
+      "rva": 194272,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 89812,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 188816,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAnsiStringToUnicodeString": {
+      "rva": 188492,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpComparePartialKeys": {
+      "rva": 16547,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataPermitEndOfStream": {
+      "rva": 181462,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDropConnectionDpc": {
+      "rva": 170212,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqPl": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 188552,
+      "size": 0,
+      "tag": 10
+    },
+    "DetachQoSProvider": {
+      "rva": 112078,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdNotifyFlowDeletion": {
+      "rva": 15658,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreePagesFromMdl": {
+      "rva": 188452,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveAndInsertTimerWheelElement": {
+      "rva": 32462,
+      "size": 0,
+      "tag": 10
+    },
+    "TickWorker": {
+      "rva": 26100,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmIsVerifierEnabled": {
+      "rva": 188852,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalSetAllParameters": {
+      "rva": 116132,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_DATALINK_LAYER_ID": {
+      "rva": 194176,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventInspect": {
+      "rva": 133596,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 188648,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestListen": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiInformationObject": {
+      "rva": 194524,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateEpochWithClassifyResults": {
+      "rva": 9169,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDeregisterLayerChangeCallback": {
+      "rva": 152465,
+      "size": 0,
+      "tag": 10
+    },
+    "_wtol": {
+      "rva": 184152,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCompleteData": {
+      "rva": 162354,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdStartModule": {
+      "rva": 210417,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateCache": {
+      "rva": 71028,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 4101,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoGet": {
+      "rva": 6901,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiEnumerateObjectsParameter": {
+      "rva": 139460,
+      "size": 0,
+      "tag": 10
+    },
+    "HfGetPointerFromHandle32": {
+      "rva": 70313,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientAttachProvider": {
+      "rva": 68551,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAcquireClassifyHandle": {
+      "rva": 145944,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupQoSProvider": {
+      "rva": 53529,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStreamEndpointCleanupBegin": {
+      "rva": 7001,
+      "size": 0,
+      "tag": 10
+    },
+    "PWFP_ADD_INDEX_IOCTL_Decode": {
+      "rva": 66347,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpPacketTagCountIncrement": {
+      "rva": 29844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 188604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 188616,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNaProviderHandle": {
+      "rva": 205404,
+      "size": 0,
+      "tag": 10
+    },
+    "GetLayerFromIdRead": {
+      "rva": 7252,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamOptionalSeparateDisconnectFromData": {
+      "rva": 173099,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpCheckTrieNode": {
+      "rva": 132981,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamHandleDatalessClassify": {
+      "rva": 168671,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldvrm": {
+      "rva": 51684,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyCacheEntry": {
+      "rva": 57183,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KdDebuggerEnabled": {
+      "rva": 188732,
+      "size": 0,
+      "tag": 10
+    },
+    "FilterMatchEnum": {
+      "rva": 18678,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterProvider": {
+      "rva": 69497,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlMappingAddressLock": {
+      "rva": 204904,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpInsertRegisteredList": {
+      "rva": 69180,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddx": {
+      "rva": 150866,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertConnectBypassCacheEntry": {
+      "rva": 39994,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 188536,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddH": {
+      "rva": 150803,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddh": {
+      "rva": 150803,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 89835,
+      "size": 0,
+      "tag": 10
+    },
+    "GetInvertedIfStackTable": {
+      "rva": 132381,
+      "size": 0,
+      "tag": 10
+    },
+    "gWfpNblInfoDispTable": {
+      "rva": 205440,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdGetLayerActionFromEnumTemplate": {
+      "rva": 39309,
+      "size": 0,
+      "tag": 10
+    },
+    "Ipv4AddressScope": {
+      "rva": 122365,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 189000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferMdlAndData": {
+      "rva": 189096,
+      "size": 0,
+      "tag": 10
+    },
+    "Ipv6AddressScope": {
+      "rva": 43369,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipLockedDereferenceNotificationContext": {
+      "rva": 53817,
+      "size": 0,
+      "tag": 10
+    },
+    "CompareBlobs": {
+      "rva": 11350,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 188432,
+      "size": 0,
+      "tag": 10
+    },
+    "DerefAndNotifyCalloutFilterDelete": {
+      "rva": 152403,
+      "size": 0,
+      "tag": 10
+    },
+    "RoReferenceEx": {
+      "rva": 64916,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioShutdownWorkQueue": {
+      "rva": 72988,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiReferenceModule": {
+      "rva": 85745,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbAllocate": {
+      "rva": 7912,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeCompareData": {
+      "rva": 154035,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeTestSpinLock": {
+      "rva": 188728,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestIoControl": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListContext": {
+      "rva": 6417,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamTraceNetBufferListChain": {
+      "rva": 182686,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpFilterSynchronizationMutex": {
+      "rva": 205696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 188476,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipFreeSid": {
+      "rva": 86400,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNotifyFlowContextDelete": {
+      "rva": 154565,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpNetTable2": {
+      "rva": 127996,
+      "size": 0,
+      "tag": 10
+    },
+    "FillAddressEntry": {
+      "rva": 75724,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInternalClassify": {
+      "rva": 170484,
+      "size": 0,
+      "tag": 10
+    },
+    "WskCaptureProviderNPI": {
+      "rva": 183913,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetBindingFromHandle": {
+      "rva": 68634,
+      "size": 0,
+      "tag": 10
+    },
+    "DeepCopyOnStackClassifyParams": {
+      "rva": 145421,
+      "size": 0,
+      "tag": 10
+    },
+    "PerformV6Mask": {
+      "rva": 152877,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_QOS_INTERFACE_ID": {
+      "rva": 190900,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueueDpc": {
+      "rva": 188856,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAllocFromNPagedLookasideList": {
+      "rva": 6580,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataAdvanceToDataStart": {
+      "rva": 178678,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateMemory": {
+      "rva": 67407,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopNaProvider": {
+      "rva": 139611,
+      "size": 0,
+      "tag": 10
+    },
+    "INETADDR_SETSOCKADDR": {
+      "rva": 42190,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashEnum": {
+      "rva": 19919,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateNetBufferMdlAndDataPool": {
+      "rva": 78504,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToBufferWithReservedMappingAtDpcLevel": {
+      "rva": 114846,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 233808,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalSetIpInterfaceEntry": {
+      "rva": 131287,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCleanupNaProvider": {
+      "rva": 139665,
+      "size": 0,
+      "tag": 10
+    },
+    "ReceiveFlagToStreamFlags": {
+      "rva": 163317,
+      "size": 0,
+      "tag": 10
+    },
+    "ClassifyContextCleanupRoutine": {
+      "rva": 145779,
+      "size": 0,
+      "tag": 10
+    },
+    "DisconnectRequestFlagToStreamFlags": {
+      "rva": 163270,
+      "size": 0,
+      "tag": 10
+    },
+    "MdpFree": {
+      "rva": 28911,
+      "size": 0,
+      "tag": 10
+    },
+    "GetMulticastIpAddressTable": {
+      "rva": 120861,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeMdl": {
+      "rva": 26920,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCloneNetBufferListEx": {
+      "rva": 28270,
+      "size": 0,
+      "tag": 10
+    },
+    "FamilyTable": {
+      "rva": 193896,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCleanupCachedRegistryList": {
+      "rva": 140470,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdvanceNetBufferDataStart": {
+      "rva": 189068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapLockedPages": {
+      "rva": 188456,
+      "size": 0,
+      "tag": 10
+    },
+    "IsActiveCallout": {
+      "rva": 38944,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoCleanup": {
+      "rva": 6108,
+      "size": 0,
+      "tag": 10
+    },
+    "IsCalloutEntryAvailable": {
+      "rva": 70983,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNacListLock": {
+      "rva": 204928,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListFree": {
+      "rva": 71476,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdGetLayerCacheEpoch": {
+      "rva": 7097,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUninitializeLeastRecentlyUsedList": {
+      "rva": 144105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreeMappingAddress": {
+      "rva": 188444,
+      "size": 0,
+      "tag": 10
+    },
+    "IsMatchingAcceptEntry": {
+      "rva": 21395,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCompute37Hash": {
+      "rva": 7169,
+      "size": 0,
+      "tag": 10
+    },
+    "PtGetNextShorterMatch": {
+      "rva": 54165,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppStreamDeleteDpcQueue": {
+      "rva": 27108,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartModule": {
+      "rva": 86431,
+      "size": 0,
+      "tag": 10
+    },
+    "AdjustMatchBuf": {
+      "rva": 9497,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdRegisterLayerChangeCallback2": {
+      "rva": 152441,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalSetIpNetEntry2": {
+      "rva": 127100,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetLayerId": {
+      "rva": 163636,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopIoWorkItemRoutine": {
+      "rva": 17481,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 188660,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipLockCacheListShared": {
+      "rva": 23258,
+      "size": 0,
+      "tag": 10
+    },
+    "FindCacheMatch": {
+      "rva": 16611,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPermitRemoveDataDpc": {
+      "rva": 162679,
+      "size": 0,
+      "tag": 10
+    },
+    "FlushIpNetTable2": {
+      "rva": 127220,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpPoolFree": {
+      "rva": 20223,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInterfaceChangeCallBack": {
+      "rva": 130485,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpTokenInformationValidate": {
+      "rva": 212762,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioQueryNsiForAddress": {
+      "rva": 118972,
+      "size": 0,
+      "tag": 10
+    },
+    "WsklibNmrCallbackCleanupProviderContext": {
+      "rva": 183655,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeHashContext": {
+      "rva": 11201,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiCleanupProviderContext": {
+      "rva": 141726,
+      "size": 0,
+      "tag": 10
+    },
+    "GetMulticastIpAddressEntry": {
+      "rva": 120837,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAssociateContextToFlowInternal": {
+      "rva": 154645,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_HHqqd": {
+      "rva": 167075,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeCacheEntry": {
+      "rva": 34669,
+      "size": 0,
+      "tag": 10
+    },
+    "release_HF_handle": {
+      "rva": 114013,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioValidateNetBuffer": {
+      "rva": 110367,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiCleanupNaClient": {
+      "rva": 53529,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInitDisconnectRequestContext": {
+      "rva": 160206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapReservedMapping": {
+      "rva": 188464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlStringFromGUID": {
+      "rva": 188436,
+      "size": 0,
+      "tag": 10
+    },
+    "SetPendingAdds": {
+      "rva": 56444,
+      "size": 0,
+      "tag": 10
+    },
+    "InitIndexes": {
+      "rva": 79799,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipWaitNaProvider": {
+      "rva": 139639,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppCopyStreamDataToBuffer": {
+      "rva": 158930,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 188556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeAccessCheck": {
+      "rva": 188692,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUpdateNextExpirationTick": {
+      "rva": 4112,
+      "size": 0,
+      "tag": 10
+    },
+    "FeInitClassifyContext": {
+      "rva": 8417,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpV4AddrAndMaskValidate": {
+      "rva": 212548,
+      "size": 0,
+      "tag": 10
+    },
+    "FilterMatchUnmatchedFields": {
+      "rva": 26386,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpV6AddrAndMaskValidate": {
+      "rva": 212628,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamFreeInspectionCallContxt": {
+      "rva": 164013,
+      "size": 0,
+      "tag": 10
+    },
+    "_woutput_l": {
+      "rva": 51121,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestCancel": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToMdlWithReservedMappingAtDpcLevel": {
+      "rva": 115121,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamAccumulateData": {
+      "rva": 169124,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddI": {
+      "rva": 150866,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddi": {
+      "rva": 150866,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDeleteCalloutEntry": {
+      "rva": 148243,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 188672,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 188940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryActiveProcessorCountEx": {
+      "rva": 188516,
+      "size": 0,
+      "tag": 10
+    },
+    "IsSDType": {
+      "rva": 153652,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchLengthA": {
+      "rva": 117019,
+      "size": 0,
+      "tag": 10
+    },
+    "SetBlobRangeBySize": {
+      "rva": 21097,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertTableToEnumTemplate": {
+      "rva": 20263,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeWstrValidate": {
+      "rva": 156227,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertStringToInterfacePhysicalAddress": {
+      "rva": 118151,
+      "size": 0,
+      "tag": 10
+    },
+    "EmptyCalloutTable": {
+      "rva": 148326,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDatapCoalesce": {
+      "rva": 178930,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCchLengthW": {
+      "rva": 117079,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiRpcBindingEvent": {
+      "rva": 205648,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteIpNetEntry2": {
+      "rva": 128095,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteIpForwardEntry2": {
+      "rva": 125430,
+      "size": 0,
+      "tag": 10
+    },
+    "gSkipQueueCount": {
+      "rva": 206200,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiSetParameter": {
+      "rva": 65424,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiEnumerateObjectsAllParametersEx": {
+      "rva": 24335,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListClassify": {
+      "rva": 10767,
+      "size": 0,
+      "tag": 10
+    },
+    "Ipv6UnicastAddressScope": {
+      "rva": 42853,
+      "size": 0,
+      "tag": 10
+    },
+    "Ipv4UnicastAddressScope": {
+      "rva": 122227,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectDereference": {
+      "rva": 145699,
+      "size": 0,
+      "tag": 10
+    },
+    "INET_SET_ADDRESS": {
+      "rva": 42155,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartPersistent": {
+      "rva": 233613,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRegGetUint32Value": {
+      "rva": 80160,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDeRefCallout": {
+      "rva": 148271,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDereferenceModule": {
+      "rva": 68952,
+      "size": 0,
+      "tag": 10
+    },
+    "SetWfpDeviceObject": {
+      "rva": 79657,
+      "size": 0,
+      "tag": 10
+    },
+    "ArbitrateAndEnforceQuery": {
+      "rva": 38825,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeNetBuffer": {
+      "rva": 8075,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCreateInformationObjectKey": {
+      "rva": 65076,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateAddressFamily": {
+      "rva": 74973,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCreateAnycastIpAddressEntry": {
+      "rva": 120566,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdGetCalloutType": {
+      "rva": 12396,
+      "size": 0,
+      "tag": 10
+    },
+    "QoSClientHandle": {
+      "rva": 205388,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KePulseEvent": {
+      "rva": 188860,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetForwardIpTable2": {
+      "rva": 122774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 188708,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NSI_MODULE_ID": {
+      "rva": 193568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetCoalescableTimer": {
+      "rva": 188836,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiSetParameterEx": {
+      "rva": 46108,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NL_PNP_EVENT_ACCESS_ID": {
+      "rva": 194240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdjustNetBufferCurrentMdl": {
+      "rva": 189116,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetParameterEx": {
+      "rva": 33631,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAcquireFastReadLockAtDPC": {
+      "rva": 16267,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeGenericObject": {
+      "rva": 189108,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAcquireReadWriteLock": {
+      "rva": 189056,
+      "size": 0,
+      "tag": 10
+    },
+    "PendContextCleanupRoutine": {
+      "rva": 145336,
+      "size": 0,
+      "tag": 10
+    },
+    "constructHandleFactory": {
+      "rva": 84962,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyRouteChange2": {
+      "rva": 124602,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpCompareFullKeys": {
+      "rva": 16483,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioNetBufferPool": {
+      "rva": 204880,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_teredoprefix": {
+      "rva": 201104,
+      "size": 0,
+      "tag": 10
+    },
+    "GetLayerFromIdWrite": {
+      "rva": 148504,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpDetachNsiClient": {
+      "rva": 134553,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlDeleteElementGenericTableBasicAvl": {
+      "rva": 38472,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeMdl": {
+      "rva": 7874,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCompleteNetBufferListChain": {
+      "rva": 41160,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcNsiParameterChange": {
+      "rva": 48030,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInjectRequestsToStack": {
+      "rva": 161371,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertMatchListToArray": {
+      "rva": 28133,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFindAndRefFlowContext": {
+      "rva": 17255,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdToggleBatchCommit": {
+      "rva": 57338,
+      "size": 0,
+      "tag": 10
+    },
+    "IsQuiet": {
+      "rva": 152217,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIfTable2Ex": {
+      "rva": 73300,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetAllBindingParameters": {
+      "rva": 138420,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateSortedAddressPairs": {
+      "rva": 128119,
+      "size": 0,
+      "tag": 10
+    },
+    "AttachQoSProvider": {
+      "rva": 78103,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStartMacShim": {
+      "rva": 80607,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRetreatNetBufferList": {
+      "rva": 7514,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 89886,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpProposeAttachment": {
+      "rva": 68233,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingBind": {
+      "rva": 67226,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopModule": {
+      "rva": 141012,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipReadPersistentData": {
+      "rva": 61697,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpRemoveRegisteredList": {
+      "rva": 136066,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpInitializeNpiIdHashTable": {
+      "rva": 83554,
+      "size": 0,
+      "tag": 10
+    },
+    "NotifyUnicastIpAddressChange": {
+      "rva": 121184,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataBlockEndOfStream": {
+      "rva": 181544,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_I": {
+      "rva": 143938,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 112211,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAcquireWriteEngineLock": {
+      "rva": 53554,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisDprAcquireReadWriteLock": {
+      "rva": 189044,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiRpcBinding": {
+      "rva": 205592,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStopNmProvider": {
+      "rva": 142451,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ql": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qL": {
+      "rva": 167463,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 204812,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 4856,
+      "size": 0,
+      "tag": 10
+    },
+    "HfResumeHandle32": {
+      "rva": 113966,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipDereferenceNacContext": {
+      "rva": 139527,
+      "size": 0,
+      "tag": 10
+    },
+    "QoSProviderReference": {
+      "rva": 204852,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpGetPacketTagCount": {
+      "rva": 187672,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddq": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeUnicastIpAddressEntry": {
+      "rva": 121768,
+      "size": 0,
+      "tag": 10
+    },
+    "InitLayer": {
+      "rva": 87816,
+      "size": 0,
+      "tag": 10
+    },
+    "PtDeleteEntry": {
+      "rva": 63967,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInjectReceiveToStack": {
+      "rva": 162089,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCachedRegistryKeyList": {
+      "rva": 205152,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipAllocateAndInitializeSid": {
+      "rva": 83777,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForClientDeregisterComplete": {
+      "rva": 134488,
+      "size": 0,
+      "tag": 10
+    },
+    "HfpCreateFactory": {
+      "rva": 84902,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetNextClassifySequenceNumber": {
+      "rva": 159931,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDefaultSecurityDescriptor": {
+      "rva": 205664,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidRelativeSecurityDescriptor": {
+      "rva": 188756,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiClearPersistentSetting": {
+      "rva": 138976,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdAddCache": {
+      "rva": 71663,
+      "size": 0,
+      "tag": 10
+    },
+    "NeighborKeySizeTable": {
+      "rva": 195216,
+      "size": 0,
+      "tag": 10
+    },
+    "QoScStartModule": {
+      "rva": 78605,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpAllocateNewPageAndBuildOneBlock": {
+      "rva": 44719,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpTimerDelayExecution": {
+      "rva": 158254,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObGetObjectSecurity": {
+      "rva": 188632,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitializeTimerWheelEnumeration": {
+      "rva": 133371,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestReleaseIndicationList": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceFragmentNetBufferList": {
+      "rva": 45413,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamAuditCallout": {
+      "rva": 172830,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpLoadFilters": {
+      "rva": 85410,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdMoveFilter": {
+      "rva": 143547,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocatePagesForMdlEx": {
+      "rva": 188440,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDetachNmProvider": {
+      "rva": 141515,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestDisconnect": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NSI_ACCESS_ID": {
+      "rva": 190800,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetParameter": {
+      "rva": 53689,
+      "size": 0,
+      "tag": 10
+    },
+    "DeleteIndexFromLayer": {
+      "rva": 66387,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventError": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "GetUnicastIpAddressEntry": {
+      "rva": 120518,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoInit": {
+      "rva": 6138,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStreamInspectReceive": {
+      "rva": 166430,
+      "size": 0,
+      "tag": 10
+    },
+    "NlInitializeInterfaceRw": {
+      "rva": 129937,
+      "size": 0,
+      "tag": 10
+    },
+    "FeReleaseCalloutContextList": {
+      "rva": 145738,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectRemove": {
+      "rva": 157931,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpNsiProviderDispatch": {
+      "rva": 194288,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsLsoOffloadPossibleV4": {
+      "rva": 36889,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipValidateGetAllParametersRequest": {
+      "rva": 31589,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdToggleFilterActivation": {
+      "rva": 149837,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqD": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInvokeStopRoutines": {
+      "rva": 212304,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 188608,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 201184,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPl": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "FindAcceptBypassCacheEntry": {
+      "rva": 21193,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 188932,
+      "size": 0,
+      "tag": 10
+    },
+    "RebalanceNode": {
+      "rva": 45635,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEnumerateEntryHashTable": {
+      "rva": 188808,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiLegacyHandler": {
+      "rva": 205368,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeFwpRangeValidate": {
+      "rva": 209463,
+      "size": 0,
+      "tag": 10
+    },
+    "FePendClassify": {
+      "rva": 146329,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpForwardTable2": {
+      "rva": 125331,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpInterfaceEntry": {
+      "rva": 63621,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpInsertBinding": {
+      "rva": 67823,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferListChain": {
+      "rva": 6212,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipConvertNaSetAllParametersRequestToNmRequest": {
+      "rva": 36563,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCleanupTimerWheel": {
+      "rva": 133302,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEndEnumerationHashTable": {
+      "rva": 188804,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipReadBootFirmwareTableData": {
+      "rva": 72729,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 139015,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIfTable2Ex": {
+      "rva": 130132,
+      "size": 0,
+      "tag": 10
+    },
+    "FindIntFilterNoLock": {
+      "rva": 59639,
+      "size": 0,
+      "tag": 10
+    },
+    "NblpStopModule": {
+      "rva": 110518,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQuerySystemInformation": {
+      "rva": 188568,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceNetBufferListNetBufferMdlAndData": {
+      "rva": 26826,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalNotifyStableUnicastIpAddressTable": {
+      "rva": 121282,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleInsertFlowContextTable": {
+      "rva": 14655,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUnregisterCallback": {
+      "rva": 188596,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdSetFastCalloutState": {
+      "rva": 57844,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalSetIpForwardEntry2": {
+      "rva": 124401,
+      "size": 0,
+      "tag": 10
+    },
+    "SetRangeEntry": {
+      "rva": 153696,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInsertNacContext": {
+      "rva": 69736,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStreamIsFilterPresent": {
+      "rva": 36619,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectInsert": {
+      "rva": 157973,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableFind": {
+      "rva": 15294,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpFreeToNPagedLookAsideList": {
+      "rva": 6664,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 6062,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNacAttachedList": {
+      "rva": 204976,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerCallback": {
+      "rva": 5432,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNaProviderDispatch": {
+      "rva": 189252,
+      "size": 0,
+      "tag": 10
+    },
+    "FeGetCalloutFlowDelete": {
+      "rva": 148180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeLockSubjectContext": {
+      "rva": 188696,
+      "size": 0,
+      "tag": 10
+    },
+    "_wtoi": {
+      "rva": 184191,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpFreeModule": {
+      "rva": 53529,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongAdd": {
+      "rva": 75045,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 188900,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUINT32Multiply": {
+      "rva": 70700,
+      "size": 0,
+      "tag": 10
+    },
+    "in6addr_v4mappedprefix": {
+      "rva": 201088,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCheckAndFlushUrgentData": {
+      "rva": 170787,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipEnumeratePersistentData": {
+      "rva": 62361,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferList": {
+      "rva": 21857,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRegisterInterfaceAddressChangeNotification": {
+      "rva": 120982,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioStringResultToStatus": {
+      "rva": 116428,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdApplyBoottimePolicy": {
+      "rva": 80772,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDestroyBoottimePolicy": {
+      "rva": 71913,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetBindingInfo": {
+      "rva": 137170,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdRegisterLayerChangeCallback": {
+      "rva": 77936,
+      "size": 0,
+      "tag": 10
+    },
+    "QoSMrswLock": {
+      "rva": 204944,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamGetCalloutAndDataContexts": {
+      "rva": 168324,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 188996,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdStartModuleEx": {
+      "rva": 210430,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeIncomingHash": {
+      "rva": 14486,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleRemoveFlowContextTable": {
+      "rva": 15539,
+      "size": 0,
+      "tag": 10
+    },
+    "HfFreeHandle32": {
+      "rva": 114268,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerQueuePassiveCallback": {
+      "rva": 5507,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSizeofWorkItem": {
+      "rva": 188524,
+      "size": 0,
+      "tag": 10
+    },
+    "IN4_UNCANONICALIZE_SCOPE_ID": {
+      "rva": 122422,
+      "size": 0,
+      "tag": 10
+    },
+    "FeShutdown": {
+      "rva": 150043,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dIq": {
+      "rva": 152621,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAcquireWritableLayerDataPointer": {
+      "rva": 146941,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestSendMessages": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopCompleteReassembledNetBufferListChain": {
+      "rva": 111039,
+      "size": 0,
+      "tag": 10
+    },
+    "__nullstring": {
+      "rva": 206160,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventDisconnect": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiLegacyHandlerDeregisterEvent": {
+      "rva": 206224,
+      "size": 0,
+      "tag": 10
+    },
+    "HfSuspendHandle32": {
+      "rva": 113919,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoLibraryShutdown": {
+      "rva": 187599,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 206168,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableCreate": {
+      "rva": 86993,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiParameterChange": {
+      "rva": 48073,
+      "size": 0,
+      "tag": 10
+    },
+    "FeRefCalloutFlowContext": {
+      "rva": 147990,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNmClientNotify": {
+      "rva": 194120,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdNotifyLayerChange": {
+      "rva": 58029,
+      "size": 0,
+      "tag": 10
+    },
+    "PWFP_BEGIN_ENUM_FILTERS_IOCTL_Decode": {
+      "rva": 144516,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartNmClient": {
+      "rva": 79505,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDereferenceModule": {
+      "rva": 140939,
+      "size": 0,
+      "tag": 10
+    },
+    "gProcessorCount": {
+      "rva": 204844,
+      "size": 0,
+      "tag": 10
+    },
+    "IsMatchingEntryHelper": {
+      "rva": 26277,
+      "size": 0,
+      "tag": 10
+    },
+    "PplpFreeOneLookasideList": {
+      "rva": 186011,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateValueKey": {
+      "rva": 188968,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventReceive": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlEndTimerWheelEnumeration": {
+      "rva": 133561,
+      "size": 0,
+      "tag": 10
+    },
+    "gOutstandingWfpNblInfoCount": {
+      "rva": 205376,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsV4InTransportFastEmpty": {
+      "rva": 27472,
+      "size": 0,
+      "tag": 10
+    },
+    "gBatchUpdate": {
+      "rva": 204832,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 188580,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisteredNpiIdTable": {
+      "rva": 206016,
+      "size": 0,
+      "tag": 10
+    },
+    "QoScStopModule": {
+      "rva": 112171,
+      "size": 0,
+      "tag": 10
+    },
+    "TRACE_DATA_BLOB": {
+      "rva": 182283,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAdvanceToLocationInNetBuffer": {
+      "rva": 43819,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventConnect": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoInitializeWorkItem": {
+      "rva": 188520,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpObjectFind": {
+      "rva": 157898,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 188584,
+      "size": 0,
+      "tag": 10
+    },
+    "CompareSecurityContexts": {
+      "rva": 13977,
+      "size": 0,
+      "tag": 10
+    },
+    "FeToggleFilterActivation": {
+      "rva": 148601,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPD": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPd": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpNotifyBindingDetach": {
+      "rva": 133900,
+      "size": 0,
+      "tag": 10
+    },
+    "SortMatchList": {
+      "rva": 27950,
+      "size": 0,
+      "tag": 10
+    },
+    "RpcBindingUnbind": {
+      "rva": 187708,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateUnicastIpAddressEntry": {
+      "rva": 120470,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 188428,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAddCacheToLayer": {
+      "rva": 71760,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqL": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 188652,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRegisterProcessorAddCallback": {
+      "rva": 76173,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyBufferToMdl": {
+      "rva": 27606,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 188656,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeUnmatchedState": {
+      "rva": 34419,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAddSetDeleteRoute": {
+      "rva": 123899,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdAbortTransaction": {
+      "rva": 143430,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAcquireReadLockAtDpcLevel": {
+      "rva": 23991,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReleaseReadWriteLock": {
+      "rva": 189048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTagPriority": {
+      "rva": 188924,
+      "size": 0,
+      "tag": 10
+    },
+    "GetBestRoute2": {
+      "rva": 41568,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStartStreamShim": {
+      "rva": 82028,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpProcessFlowDelete": {
+      "rva": 15404,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAddSetDeleteNeighbor": {
+      "rva": 126742,
+      "size": 0,
+      "tag": 10
+    },
+    "MapLayerToFastCacheId": {
+      "rva": 18159,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 188800,
+      "size": 0,
+      "tag": 10
+    },
+    "FsbpScavengePool": {
+      "rva": 28610,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipLockCacheListExclusive": {
+      "rva": 52883,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetModule": {
+      "rva": 136459,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceReassembledNetBufferList": {
+      "rva": 111197,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipLockedReferenceNotificationContext": {
+      "rva": 53797,
+      "size": 0,
+      "tag": 10
+    },
+    "gPacketTagCount": {
+      "rva": 205608,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpLruCallback": {
+      "rva": 25932,
+      "size": 0,
+      "tag": 10
+    },
+    "PplDestroyLookasideList": {
+      "rva": 186037,
+      "size": 0,
+      "tag": 10
+    },
+    "PerformV6MaskHighRange": {
+      "rva": 152995,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInvokeCalloutAndNormalizeAction": {
+      "rva": 173198,
+      "size": 0,
+      "tag": 10
+    },
+    "PtGetNumNodes": {
+      "rva": 45615,
+      "size": 0,
+      "tag": 10
+    },
+    "NblpStartModule": {
+      "rva": 78576,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckEmptyConditionEnumMatch": {
+      "rva": 19496,
+      "size": 0,
+      "tag": 10
+    },
+    "gModifiedLayers": {
+      "rva": 205920,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateNetBufferListNetBufferMdlAndDataPool": {
+      "rva": 78415,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpBreakOnDrop": {
+      "rva": 206112,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipOpenInformationObjectKey": {
+      "rva": 61505,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlGetNextExpirationTimerWheelTick": {
+      "rva": 7451,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_HHqq": {
+      "rva": 167012,
+      "size": 0,
+      "tag": 10
+    },
+    "WFPDelayExecution": {
+      "rva": 156534,
+      "size": 0,
+      "tag": 10
+    },
+    "MdpAllocate": {
+      "rva": 29206,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlResumeTimerWheel": {
+      "rva": 32400,
+      "size": 0,
+      "tag": 10
+    },
+    "RmpStopModule": {
+      "rva": 114499,
+      "size": 0,
+      "tag": 10
+    },
+    "FwppAdvanceStreamDataPastOffset": {
+      "rva": 159085,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpCreateFastRWLock": {
+      "rva": 65534,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataPermit": {
+      "rva": 180945,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPermitData": {
+      "rva": 162971,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStartTimer": {
+      "rva": 4965,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInitReceiveContext": {
+      "rva": 160384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAnsiCharToUnicodeChar": {
+      "rva": 188872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitEnumerationHashTable": {
+      "rva": 188812,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlRemoveEntryHashTable": {
+      "rva": 188780,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdCheckAcceptBypass": {
+      "rva": 21566,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpDeleteEntryLru": {
+      "rva": 38061,
+      "size": 0,
+      "tag": 10
+    },
+    "FeReleaseClassifyHandle": {
+      "rva": 146275,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyBoottimeIndex": {
+      "rva": 71547,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventNotify": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAnycastIpAddressTable": {
+      "rva": 120753,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 6621,
+      "size": 0,
+      "tag": 10
+    },
+    "FeAddCalloutEntry": {
+      "rva": 70858,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_IS_ADDR_LINKLOCAL": {
+      "rva": 43002,
+      "size": 0,
+      "tag": 10
+    },
+    "FeEnumLayer": {
+      "rva": 35209,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdResetState": {
+      "rva": 143861,
+      "size": 0,
+      "tag": 10
+    },
+    "IsAddressDialOnDemand": {
+      "rva": 119290,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeCloneNetBufferList": {
+      "rva": 189104,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportAppErrorAsWinError": {
+      "rva": 156886,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalSetTeredoPort": {
+      "rva": 132678,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRemoveNmpContext": {
+      "rva": 141101,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingBind": {
+      "rva": 189132,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_FRAMING_LAYER_ID": {
+      "rva": 194192,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddl": {
+      "rva": 159590,
+      "size": 0,
+      "tag": 10
+    },
+    "reinstate_HF_handle": {
+      "rva": 112442,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateCacheLruBucket": {
+      "rva": 25442,
+      "size": 0,
+      "tag": 10
+    },
+    "HfpDestroyFactory": {
+      "rva": 113843,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RpcBindingCreateW": {
+      "rva": 189140,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpGetFirstModule": {
+      "rva": 136843,
+      "size": 0,
+      "tag": 10
+    },
+    "FillIpInterfaceRow": {
+      "rva": 66551,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashFree": {
+      "rva": 89201,
+      "size": 0,
+      "tag": 10
+    },
+    "HfAllocateHandle32": {
+      "rva": 77431,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAleDecrementWaitRef": {
+      "rva": 4468,
+      "size": 0,
+      "tag": 10
+    },
+    "FindEntryFromFilterHashtable": {
+      "rva": 55606,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqPDPddd": {
+      "rva": 177859,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamRemoveDataHelper": {
+      "rva": 160994,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioNetBufferListPool": {
+      "rva": 204868,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDerefCalloutContext": {
+      "rva": 167659,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfRaiseIrql": {
+      "rva": 188992,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRestructureHashtableByOccupancy": {
+      "rva": 56789,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_RtlPrefetchMemoryNonTemporal": {
+      "rva": 188480,
+      "size": 0,
+      "tag": 10
+    },
+    "DllInitialize": {
+      "rva": 233477,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceIndexToLuid": {
+      "rva": 116479,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpRemoveBinding": {
+      "rva": 133617,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartNaProvider": {
+      "rva": 85651,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_SET_ADDR_V4MAPPED": {
+      "rva": 122482,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertRangeConditionsOnNotEqual": {
+      "rva": 153860,
+      "size": 0,
+      "tag": 10
+    },
+    "QoSClientDispatch": {
+      "rva": 194156,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiReferenceDefaultObjectSecurity": {
+      "rva": 140429,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInterfaceKey": {
+      "rva": 193960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertEntryHashTable": {
+      "rva": 188784,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAnycastIpAddressEntry": {
+      "rva": 120729,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessNonBufferedCallout": {
+      "rva": 12222,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToMdlIndirect": {
+      "rva": 43522,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipOpenInformationObjectKeyOrParent": {
+      "rva": 52974,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataFromExternalNblChain": {
+      "rva": 176130,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPermitDataHelper": {
+      "rva": 162556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteLookasideListEx": {
+      "rva": 188880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferAndNetBufferList": {
+      "rva": 189032,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsLsoOffloadPossibleV6": {
+      "rva": 31071,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpReportSysErrorAsNtStatus": {
+      "rva": 5912,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpGetFirstFilter": {
+      "rva": 136133,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipAccessCheck": {
+      "rva": 23540,
+      "size": 0,
+      "tag": 10
+    },
+    "FeDeleteCalloutEntry": {
+      "rva": 147701,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PqPPPdd": {
+      "rva": 177715,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleUninitializeFlowHandles": {
+      "rva": 143983,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpFreeBinding": {
+      "rva": 53529,
+      "size": 0,
+      "tag": 10
+    },
+    "FeCompleteClassify": {
+      "rva": 146799,
+      "size": 0,
+      "tag": 10
+    },
+    "IsContinueMatchOnOrFilter": {
+      "rva": 9808,
+      "size": 0,
+      "tag": 10
+    },
+    "INETADDR_PORT": {
+      "rva": 122653,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUpdateHash": {
+      "rva": 6853,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlDummyPage": {
+      "rva": 204896,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUninitializeWorkItem": {
+      "rva": 73061,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventSendBacklog": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeLayer": {
+      "rva": 149545,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiRegisterChangeNotificationEx": {
+      "rva": 47673,
+      "size": 0,
+      "tag": 10
+    },
+    "FindIntFilter": {
+      "rva": 55487,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeMibTable": {
+      "rva": 67437,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlFreeDummyMdlChain": {
+      "rva": 115756,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIpInterfaceEntry": {
+      "rva": 63645,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 188664,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdClassify": {
+      "rva": 8481,
+      "size": 0,
+      "tag": 10
+    },
+    "SortHashMatchList": {
+      "rva": 14624,
+      "size": 0,
+      "tag": 10
+    },
+    "MatchRangeValues": {
+      "rva": 14165,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveFilterFromFilterHashtable": {
+      "rva": 60282,
+      "size": 0,
+      "tag": 10
+    },
+    "INET_ADDR_EQUAL": {
+      "rva": 122606,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStreamInspectDisconnect": {
+      "rva": 166115,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeIncomingSignatureFromEnum": {
+      "rva": 19582,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpInitializeTimerManager": {
+      "rva": 87122,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpGetNextFilter": {
+      "rva": 136277,
+      "size": 0,
+      "tag": 10
+    },
+    "DerefFilterOnDelete": {
+      "rva": 35613,
+      "size": 0,
+      "tag": 10
+    },
+    "FeMoveFilter": {
+      "rva": 148822,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCloseDataContext": {
+      "rva": 167537,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInvalidateExpiredTimerWheelEntryTimers": {
+      "rva": 133310,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamCanPermitInline": {
+      "rva": 162880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisGetDataBuffer": {
+      "rva": 189028,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrfpNsiProviderCharacter": {
+      "rva": 193564,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamDataTruncateAfterDataLength": {
+      "rva": 178430,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateGenericObject": {
+      "rva": 189112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 188840,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertSecondsToTicks": {
+      "rva": 28780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 188792,
+      "size": 0,
+      "tag": 10
+    },
+    "CountMatchbufMatches": {
+      "rva": 27807,
+      "size": 0,
+      "tag": 10
+    },
+    "BfeSidAndAttributesValidate": {
+      "rva": 155923,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipStartStopRoutines": {
+      "rva": 229460,
+      "size": 0,
+      "tag": 10
+    },
+    "NdisAdjustNetBufferCurrentMdl": {
+      "rva": 112254,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerStop": {
+      "rva": 158188,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpUpdateLayerEpoch": {
+      "rva": 149201,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultEventReceiveMessages": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "MdppFreeList": {
+      "rva": 114315,
+      "size": 0,
+      "tag": 10
+    },
+    "GetCalloutEntry": {
+      "rva": 12334,
+      "size": 0,
+      "tag": 10
+    },
+    "PtEnumOverTable": {
+      "rva": 43931,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipIsBootStructureValid": {
+      "rva": 141934,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertInterfaceLuidToNameA": {
+      "rva": 118450,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIpNetEntry2": {
+      "rva": 126125,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MesHandleFree": {
+      "rva": 189160,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dI": {
+      "rva": 148453,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamFlagToSendRequestFlag": {
+      "rva": 161333,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PqP": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyMdlToMdl": {
+      "rva": 22463,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeIpInterfaceEntry": {
+      "rva": 132103,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsicmp": {
+      "rva": 184343,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeNetBufferList": {
+      "rva": 7851,
+      "size": 0,
+      "tag": 10
+    },
+    "QospDereferenceContext": {
+      "rva": 111311,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpPoolAllocNonPaged": {
+      "rva": 20177,
+      "size": 0,
+      "tag": 10
+    },
+    "MapAndNotifyCalloutFilterAdd": {
+      "rva": 59524,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertCacheEntryLru": {
+      "rva": 34767,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 188624,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_PqPPPd": {
+      "rva": 177643,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdAddIndex": {
+      "rva": 66188,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipUninitializeNmpContext": {
+      "rva": 141467,
+      "size": 0,
+      "tag": 10
+    },
+    "contract_HF_table": {
+      "rva": 112519,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqq": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Pqq": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sqq": {
+      "rva": 159739,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexListEnum": {
+      "rva": 20003,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqPlD": {
+      "rva": 177792,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NSI_MODULEID": {
+      "rva": 190816,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRegOpenKey": {
+      "rva": 80387,
+      "size": 0,
+      "tag": 10
+    },
+    "PtCheckTable": {
+      "rva": 133192,
+      "size": 0,
+      "tag": 10
+    },
+    "IN6_UNCANONICALIZE_SCOPE_ID": {
+      "rva": 43305,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRemoveNacContext": {
+      "rva": 139473,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToUInt": {
+      "rva": 84550,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpAllocateAndInitializeModule": {
+      "rva": 67945,
+      "size": 0,
+      "tag": 10
+    },
+    "destructHandleFactory": {
+      "rva": 112346,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitializeTimerWheel": {
+      "rva": 76549,
+      "size": 0,
+      "tag": 10
+    },
+    "CompareSublayers": {
+      "rva": 11722,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipWritePersistentData": {
+      "rva": 64191,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongToULong": {
+      "rva": 75000,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpSystemModuleInfo": {
+      "rva": 77317,
+      "size": 0,
+      "tag": 10
+    },
+    "iswctype": {
+      "rva": 185808,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInitDataContext": {
+      "rva": 167991,
+      "size": 0,
+      "tag": 10
+    },
+    "LogValue": {
+      "rva": 150929,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpDeleteNode": {
+      "rva": 135999,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdEndEnumFilters": {
+      "rva": 143113,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiDetachNaClient": {
+      "rva": 139561,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpHashtableIteratorCreate": {
+      "rva": 157030,
+      "size": 0,
+      "tag": 10
+    },
+    "if_indextoname": {
+      "rva": 118627,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeIpForwardEntry": {
+      "rva": 124779,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlSuspendTimerWheel": {
+      "rva": 32339,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpAcquireFastReadLock": {
+      "rva": 7406,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdIsV6InTransportFastEmpty": {
+      "rva": 33419,
+      "size": 0,
+      "tag": 10
+    },
+    "gStreamShimComponent": {
+      "rva": 205200,
+      "size": 0,
+      "tag": 10
+    },
+    "CacheClassify": {
+      "rva": 17103,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpCopyPartialKeys": {
+      "rva": 63058,
+      "size": 0,
+      "tag": 10
+    },
+    "IoctlKfdQueryLayerStatistics": {
+      "rva": 143704,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRetreatNetBuffer": {
+      "rva": 110531,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferListPool": {
+      "rva": 189084,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertAcceptBypassCacheEntry": {
+      "rva": 46610,
+      "size": 0,
+      "tag": 10
+    },
+    "gFeCallout": {
+      "rva": 205384,
+      "size": 0,
+      "tag": 10
+    },
+    "TlDefaultRequestResume": {
+      "rva": 133604,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 52069,
+      "size": 0,
+      "tag": 10
+    },
+    "eui48_broadcast": {
+      "rva": 201080,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioValidateNetBufferList": {
+      "rva": 110472,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeMatchBufList": {
+      "rva": 39737,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpExpireEntryLru": {
+      "rva": 144411,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipGetNmpContext": {
+      "rva": 23925,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeSomeCacheEntries": {
+      "rva": 57014,
+      "size": 0,
+      "tag": 10
+    },
+    "I_RpcExceptionFilter": {
+      "rva": 187730,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamApplyCalloutActionToData": {
+      "rva": 173662,
+      "size": 0,
+      "tag": 10
+    },
+    "CalculateMatchBufsFromCacheEntry": {
+      "rva": 26613,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalCreateUnicastIpAddressEntry": {
+      "rva": 120356,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamBuildStreamData": {
+      "rva": 163343,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateCacheLruTick": {
+      "rva": 25789,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 188888,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdDerefFilterContext": {
+      "rva": 35600,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerModuleShutdown": {
+      "rva": 158299,
+      "size": 0,
+      "tag": 10
+    },
+    "gWfpGlobal": {
+      "rva": 205408,
+      "size": 0,
+      "tag": 10
+    },
+    "FeCopyIncomingValues": {
+      "rva": 144836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 188548,
+      "size": 0,
+      "tag": 10
+    },
+    "PtpBalanceAfterInsert": {
+      "rva": 62833,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopCleanupNetBufferListLibrary": {
+      "rva": 110199,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceNetBufferList": {
+      "rva": 41018,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipRpcBindingHandleReference": {
+      "rva": 205360,
+      "size": 0,
+      "tag": 10
+    },
+    "WfppObjectFind": {
+      "rva": 157695,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiSetObjectSecurity": {
+      "rva": 79187,
+      "size": 0,
+      "tag": 10
+    },
+    "NetiopCreateProtocolHeaderPools": {
+      "rva": 83894,
+      "size": 0,
+      "tag": 10
+    },
+    "PtGetExactMatch": {
+      "rva": 30293,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetObjectSecurity": {
+      "rva": 140583,
+      "size": 0,
+      "tag": 10
+    },
+    "PtCreateTable": {
+      "rva": 78980,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpStreamInspectRemoteDisconnect": {
+      "rva": 166737,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitializeTimerWheelEntry": {
+      "rva": 38769,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpActivateCaches": {
+      "rva": 58663,
+      "size": 0,
+      "tag": 10
+    },
+    "KfdAleFindFlowContextTable": {
+      "rva": 15893,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInsertNmpContext": {
+      "rva": 77859,
+      "size": 0,
+      "tag": 10
+    },
+    "InternalGetIpInterfaceTable": {
+      "rva": 130752,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrIsEqualNpiModuleId": {
+      "rva": 23103,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 188540,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamPoolsShutdown": {
+      "rva": 182037,
+      "size": 0,
+      "tag": 10
+    },
+    "StreamInitRemoteDisconnectContext": {
+      "rva": 160302,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpSysTimerModuleInit": {
+      "rva": 88651,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpDestroyFastRWLock": {
+      "rva": 7001,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpRestructureHashtable": {
+      "rva": 23028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlExpandHashTable": {
+      "rva": 188828,
+      "size": 0,
+      "tag": 10
+    },
+    "IndexHashClassify": {
+      "rva": 14314,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioReferenceNetBufferList": {
+      "rva": 21995,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 89909,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCreateQoSFlow": {
+      "rva": 111648,
+      "size": 0,
+      "tag": 10
+    },
+    "AddOneToBlob": {
+      "rva": 153326,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 139054,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 139054,
+      "size": 0,
+      "tag": 10
+    },
+    "FeReleaseWriteEngineLock": {
+      "rva": 7374,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiNmClientDispatch": {
+      "rva": 190048,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 89942,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipCleanupNmpContext": {
+      "rva": 141558,
+      "size": 0,
+      "tag": 10
+    },
+    "LogIncomingValues": {
+      "rva": 152164,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 139099,
+      "size": 0,
+      "tag": 10
+    },
+    "NsipInsertCachedNode": {
+      "rva": 52658,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpTimerWheelTimeoutHandler": {
+      "rva": 4553,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 159488,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpNblInfoDispatchTableClear": {
+      "rva": 187627,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_P": {
+      "rva": 159488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPages": {
+      "rva": 188884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qPq": {
+      "rva": 159533,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdrClientCall2": {
+      "rva": 189148,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 209938,
+      "size": 0,
+      "tag": 10
+    },
+    "FeEnumIndex": {
+      "rva": 149393,
+      "size": 0,
+      "tag": 10
+    },
+    "GetUnicastIpAddressTable": {
+      "rva": 75082,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrpVerifyModule": {
+      "rva": 68045,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeCacheEntry": {
+      "rva": 57225,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

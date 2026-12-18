@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-30T06:33:31.168106+00:00",
+  "site_rva": 1484887,
+  "continuation_rva": 1484892,
+  "trampoline_rva": 4468736,
+  "ci_enabled_rva": 1281500,
+  "before": "8bc883c020",
+  "after": "e9a4872d00",
+  "enforcement_mask": 6,
+  "scope": "Guest only: native parser recognizes WIN7_486_CI_OFF and clears enforcement bits 1/2; default enforcement and native allocation retained",
+  "security_effect": "Explicit WIN7_486_CI_OFF disables guest kernel image-signature enforcement, including native NTDLL; no Microsoft signature is created",
+  "parent_sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+  "explicit_marker": "WIN7_486_CI_OFF",
+  "marker_rva": 4468828,
+  "previous_candidate_sha256": "7ffae75ba297c7b53341bb6b2cd7e322652ad396a2e21edfa42b1d3d2424a607",
+  "sha256": "95bac40dda79f7f059dbb9ee8ef989edd01bbe87ee3c83fa6d230374acab968d",
+  "effective_aliases": [
+    [
+      "boot",
+      1,
+      "Windows/System32/nt486krn.exe"
+    ],
+    [
+      "boot",
+      2,
+      "Windows/System32/nt486krn.exe"
+    ],
+    [
+      "install",
+      1,
+      "Windows/System32/nt486krn.exe"
+    ],
+    [
+      "winre",
+      1,
+      "Windows/System32/nt486krn.exe"
+    ]
+  ],
+  "host_registry_or_bcd_modified": false
+}

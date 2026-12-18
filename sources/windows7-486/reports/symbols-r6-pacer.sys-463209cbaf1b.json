@@ -1,0 +1,3344 @@
+{
+  "generated_utc": "2026-11-30T20:27:12.543947+00:00",
+  "source_sha256": "463209cbaf1b0e269dc8fc6fbdee5bb7e5adb5d3f024930bfd0b97e0a9678883",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/pacer.pdb/11A97D775FBC4D179DB709DDD1ABFF601/pacer.pdb",
+  "pdb_guid": "11a97d77-5fbc-4d17-9db7-09ddd1abff60",
+  "pdb_age": 1,
+  "pdb_sha256": "f16fc351a3ae945354989f69f97ac1df2f7cde664d58df893a507e52fa3da434",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "11a97d77-5fbc-4d17-9db7-09ddd1abff60",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "PcQoSPDeleteFlow": {
+      "rva": 31462,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateHoldHandle": {
+      "rva": 25730,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartTrace": {
+      "rva": 67472,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 49764,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkResetFlowStats": {
+      "rva": 42042,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 49696,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderId": {
+      "rva": 54768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferList": {
+      "rva": 49272,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpUpdateBoundary": {
+      "rva": 6862,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTcNotify": {
+      "rva": 32924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCleanupTimerWheel": {
+      "rva": 49400,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 45858,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FreeMibTable": {
+      "rva": 49404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSuspendTimerWheel": {
+      "rva": 49360,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUpdateCurrentTimerWheelTick": {
+      "rva": 49384,
+      "size": 0,
+      "tag": 10
+    },
+    "_real": {
+      "rva": 50096,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 69842,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 54496,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkSendNetBufferListComplete": {
+      "rva": 41924,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyGuaranteed": {
+      "rva": 53324,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrDeleteFlow": {
+      "rva": 8864,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgWfpEngineHandle": {
+      "rva": 54412,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopRegistryNotification": {
+      "rva": 69258,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDisableRegistryNotification": {
+      "rva": 68994,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgHoldHandle": {
+      "rva": 54624,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkQueryFlowStats": {
+      "rva": 42078,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgBoundaryPeriod": {
+      "rva": 54748,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQueryIfRegistryHiveExists": {
+      "rva": 69070,
+      "size": 0,
+      "tag": 10
+    },
+    "KeGetProcessorNumberFromIndex": {
+      "rva": 45094,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrProviderDetachClientComplete": {
+      "rva": 45382,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrIsRecomputePossible": {
+      "rva": 8168,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMixed64Add": {
+      "rva": 37976,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSetTokenSpec": {
+      "rva": 38622,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgScheduleComponents": {
+      "rva": 53396,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpGetTimeNeeded": {
+      "rva": 4438,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 54136,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkInitializeLine": {
+      "rva": 42126,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgMrkScheduleComponent": {
+      "rva": 51536,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 44957,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateFlowInstanceName": {
+      "rva": 25274,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterPnPEvent": {
+      "rva": 60648,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgNumberofScheduleComponent": {
+      "rva": 53412,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFilterDriverContext": {
+      "rva": 54656,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgEventTraceHandle": {
+      "rva": 54296,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsResetFlowStats": {
+      "rva": 40244,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEtwWriteFlowEvent": {
+      "rva": 42726,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFlowTypeToFeatureSet": {
+      "rva": 42242,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenConfigurationEx": {
+      "rva": 49216,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpReSetFlowStats": {
+      "rva": 30010,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcResetFlowStats": {
+      "rva": 10976,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWanReceive": {
+      "rva": 22828,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlAddFlow": {
+      "rva": 13322,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__GetUnicastIpAddressTable": {
+      "rva": 49408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeTimerWheel": {
+      "rva": 49396,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullrem": {
+      "rva": 49788,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_LOCAL_ADDRESS": {
+      "rva": 51936,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLineTableLen": {
+      "rva": 54388,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPQueryTrafficClass": {
+      "rva": 31654,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInvokeStartRoutines": {
+      "rva": 45370,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlIndicateTimerWheelEntryTimerStart": {
+      "rva": 45166,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterRequest": {
+      "rva": 24590,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcSendNetBufferListComplete": {
+      "rva": 10866,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 54192,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsSendNetBufferListComplete": {
+      "rva": 40146,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpInitializeTimerUnit": {
+      "rva": 11202,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFindFlowInstanceByName": {
+      "rva": 32408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlResumeTimerWheel": {
+      "rva": 49364,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsQueryFlowStats": {
+      "rva": 40218,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterStatusWanLineDown": {
+      "rva": 21936,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcQueryFlowStats": {
+      "rva": 11032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 49668,
+      "size": 0,
+      "tag": 10
+    },
+    "IoQueueWorkItemEx": {
+      "rva": 45118,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEtwWriteEvent": {
+      "rva": 42392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSemaphore": {
+      "rva": 49552,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterSetOptions": {
+      "rva": 20474,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 77924,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCounterSetCallback": {
+      "rva": 43178,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgTbcScheduleComponent": {
+      "rva": 50032,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcInitializeLine": {
+      "rva": 42126,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferListContext": {
+      "rva": 49268,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsInitializeLine": {
+      "rva": 40236,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterPause": {
+      "rva": 20360,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgMpsScheduleComponent": {
+      "rva": 51472,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEqualUnicodeString": {
+      "rva": 38028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 49680,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineDereference": {
+      "rva": 35736,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSetTimer": {
+      "rva": 6516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFSendNetBufferLists": {
+      "rva": 49192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 49172,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterIncrementIntercept": {
+      "rva": 23986,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgHoldCount": {
+      "rva": 54648,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 49492,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFindFlow": {
+      "rva": 12132,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterIncrementDetachCount": {
+      "rva": 18928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseSemaphore": {
+      "rva": 49544,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgQoSClientListLock": {
+      "rva": 54464,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NDIS_MODULEID": {
+      "rva": 52032,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsDeleteFlow": {
+      "rva": 40244,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcDeleteFlow": {
+      "rva": 8864,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDriverReference": {
+      "rva": 54548,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNormalizeNtStatus": {
+      "rva": 38890,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFilterDriverHandle": {
+      "rva": 54672,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFreeSid": {
+      "rva": 63098,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualUnicodeString": {
+      "rva": 49536,
+      "size": 0,
+      "tag": 10
+    },
+    "PacerPipeCounterSet": {
+      "rva": 73732,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_NETIO": {
+      "rva": 50240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 49528,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsIsRecomputePossible": {
+      "rva": 40022,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFlowListLock": {
+      "rva": 54616,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcIsRecomputePossible": {
+      "rva": 8168,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpUlongToHexString": {
+      "rva": 38818,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationEnabled": {
+      "rva": 54232,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineAllocId": {
+      "rva": 35850,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPDereferenceFlow": {
+      "rva": 31630,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeTimerWheelEntry": {
+      "rva": 49388,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRaiseIrqlToDpcLevel": {
+      "rva": 49160,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPQueryFlowSize": {
+      "rva": 31774,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 53248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 49496,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpAllocateFlow": {
+      "rva": 25466,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateFileHandle": {
+      "rva": 14842,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQueryFlowStats": {
+      "rva": 61528,
+      "size": 0,
+      "tag": 10
+    },
+    "PcWfpCallout": {
+      "rva": 32260,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_NONCONF_QTC": {
+      "rva": 49968,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgNblCadLookasideList": {
+      "rva": 54304,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___CIsqrt": {
+      "rva": 49784,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationTraceActivityPayload": {
+      "rva": 54236,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlDeleteFlow": {
+      "rva": 13666,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSetFlowTimer": {
+      "rva": 6368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 49780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReadConfiguration": {
+      "rva": 49284,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDeleteFlow": {
+      "rva": 29288,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_PACKET_DROP": {
+      "rva": 49952,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDispatch": {
+      "rva": 59248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCleanupTimerWheelEntry": {
+      "rva": 49392,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCloseFileHandle": {
+      "rva": 59002,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlModifyFlow": {
+      "rva": 58720,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWanSend": {
+      "rva": 22610,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 49176,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQueryFlowSize": {
+      "rva": 29742,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrResetFlowStats": {
+      "rva": 18202,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDriverUnloadEvent": {
+      "rva": 54592,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyDiffservConf": {
+      "rva": 53372,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwUnregister": {
+      "rva": 45142,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryKeyHiveList_buffer": {
+      "rva": 51760,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyUserPriority": {
+      "rva": 53388,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpConvertToInstanceName": {
+      "rva": 43084,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgWfpCalloutGuid": {
+      "rva": 51380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 49520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 49652,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrSendNetBufferListComplete": {
+      "rva": 17968,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkDeleteFlow": {
+      "rva": 8864,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpReadSettings": {
+      "rva": 59376,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityTransfer": {
+      "rva": 52144,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFSetAttributes": {
+      "rva": 49232,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkIsRecomputePossible": {
+      "rva": 41418,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 53416,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMoveList": {
+      "rva": 11942,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineClose0": {
+      "rva": 49452,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NsiGetParameter": {
+      "rva": 49412,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFlowTypeToFeatureFlagsMapping": {
+      "rva": 51632,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterProvider": {
+      "rva": 45418,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_REMOTE_ADDRESS": {
+      "rva": 51952,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgPolicyKeyHandle": {
+      "rva": 54204,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrQueryFlowStats": {
+      "rva": 18254,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFDeregisterFilterDriver": {
+      "rva": 49312,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferListPool": {
+      "rva": 49236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 49756,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrInitializeLine": {
+      "rva": 18400,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpConstructNetBufferListToSend": {
+      "rva": 4936,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDrrScheduleComponent": {
+      "rva": 50256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 49720,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpOidSet": {
+      "rva": 24218,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 45612,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_TBC_SCHEDULING": {
+      "rva": 50000,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDestroyTimerUnits": {
+      "rva": 11602,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpGetNetBufferCount": {
+      "rva": 39144,
+      "size": 0,
+      "tag": 10
+    },
+    "fwpkclnt_NULL_THUNK_DATA": {
+      "rva": 49472,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpInitializeFlow": {
+      "rva": 25628,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineOpen0": {
+      "rva": 45624,
+      "size": 0,
+      "tag": 10
+    },
+    "AddPacerPipeCounterSet": {
+      "rva": 62810,
+      "size": 0,
+      "tag": 10
+    },
+    "NDIS_NULL_THUNK_DATA": {
+      "rva": 49352,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 45058,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsUpdateLine": {
+      "rva": 40252,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcUpdateLine": {
+      "rva": 18570,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyNetworkControl": {
+      "rva": 53340,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTraceLineUpDownEvent": {
+      "rva": 18752,
+      "size": 0,
+      "tag": 10
+    },
+    "PcWfpNotify": {
+      "rva": 32374,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 31002,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDereferenceFlow": {
+      "rva": 4176,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 54176,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcUnregisterCorrelationProviderEx": {
+      "rva": 42352,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 49532,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterRequestComplete": {
+      "rva": 24768,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTcIndicateInterfaceChange": {
+      "rva": 33310,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRandomValue": {
+      "rva": 54480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 49628,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStop": {
+      "rva": 52128,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPQueryStatistics": {
+      "rva": 31950,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 45082,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTraceActivityIdStop": {
+      "rva": 25162,
+      "size": 0,
+      "tag": 10
+    },
+    "PcDetachQoSClient": {
+      "rva": 32140,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrCreateFlow": {
+      "rva": 16170,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_FLOW_PROVIDER_GUID": {
+      "rva": 50016,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPAssociateFlow": {
+      "rva": 31882,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsUninitializeFlow": {
+      "rva": 40244,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcUninitializeFlow": {
+      "rva": 7816,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 49692,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 49636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimerEx": {
+      "rva": 49768,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgQoSClientList": {
+      "rva": 54456,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryKeySoftwareHive_buffer": {
+      "rva": 51696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInvokeStartRoutines": {
+      "rva": 49424,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCleanupTimerWheelEntry": {
+      "rva": 45274,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 49776,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeCloneOidRequest": {
+      "rva": 49308,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPConfigureGlobalSetting": {
+      "rva": 31848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWriteTransfer": {
+      "rva": 49672,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlGetNextExpiredTimerWheelEntry": {
+      "rva": 45238,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFNetPnPEvent": {
+      "rva": 49348,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgSettings": {
+      "rva": 54688,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateWfpFilterConditionList": {
+      "rva": 57350,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDecrementHold": {
+      "rva": 25954,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblCadReassemble": {
+      "rva": 39742,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCleanupFlow": {
+      "rva": 26334,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullrem": {
+      "rva": 45034,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgHoldCloseWorkItem": {
+      "rva": 54608,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpComputeTokenSpec": {
+      "rva": 38080,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 49688,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkUpdateLine": {
+      "rva": 18570,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLastSendBoundary": {
+      "rva": 54752,
+      "size": 0,
+      "tag": 10
+    },
+    "_CIsqrt": {
+      "rva": 45046,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 54188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 49492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterDeleteByKey0": {
+      "rva": 49464,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDereferenceDriver": {
+      "rva": 4320,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblCadMarkNblAsComplete": {
+      "rva": 39884,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlIsTimerWheelSuspended": {
+      "rva": 45202,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTracePacketDropEvent": {
+      "rva": 4258,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQoSFlowTypeToPcFlowType": {
+      "rva": 42190,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyBestEffort": {
+      "rva": 53300,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStartTimerWheelEntryTimer": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFreeFlow": {
+      "rva": 25578,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQoSProviderDispatch": {
+      "rva": 51164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 49644,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgHoldLock": {
+      "rva": 54640,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkComputeMarking": {
+      "rva": 40652,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineFindByInstanceName": {
+      "rva": 37390,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcessId": {
+      "rva": 49708,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkUninitializeFlow": {
+      "rva": 41242,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLineListLock": {
+      "rva": 54408,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopWmi": {
+      "rva": 67078,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartWmi": {
+      "rva": 66948,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_STOP": {
+      "rva": 49920,
+      "size": 0,
+      "tag": 10
+    },
+    "EtwEx_tidActivityInfo": {
+      "rva": 24878,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferList": {
+      "rva": 49280,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterCancelSend": {
+      "rva": 23594,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterAdd0": {
+      "rva": 45576,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterDecrementPauseCount": {
+      "rva": 19028,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 54196,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpConfigureAppDSCPMarking": {
+      "rva": 31080,
+      "size": 0,
+      "tag": 10
+    },
+    "_ftol2_sse": {
+      "rva": 45440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrRegisterProvider": {
+      "rva": 49432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 49568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeStrings": {
+      "rva": 49508,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgNumberOfProcessors": {
+      "rva": 54744,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 49732,
+      "size": 0,
+      "tag": 10
+    },
+    "_fltused": {
+      "rva": 54144,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgNdisDeviceHandle": {
+      "rva": 54556,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrUpdateLine": {
+      "rva": 18570,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 38940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCopySendNetBufferListInfo": {
+      "rva": 49276,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQuerySetMiniport": {
+      "rva": 34842,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 64636,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterStatusWanLineUpdate": {
+      "rva": 20944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 49796,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateMemoryWithTag": {
+      "rva": 49252,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrWaitForProviderDeregisterComplete": {
+      "rva": 49436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItemEx": {
+      "rva": 49660,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryCompletionEvent": {
+      "rva": 54256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetProcessorNumberFromIndex": {
+      "rva": 49744,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryStateLock": {
+      "rva": 54272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 49716,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwUnregister": {
+      "rva": 49620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReleaseObjectSecurity": {
+      "rva": 49592,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFindInstanceByName": {
+      "rva": 65826,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NETIO": {
+      "rva": 77964,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartPacerCounters": {
+      "rva": 67572,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterSetModuleOptions": {
+      "rva": 23842,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTraceNonConformingQueryTrafficClassEvent": {
+      "rva": 40260,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrConsumeAvailableSends": {
+      "rva": 16516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeMemory": {
+      "rva": 49228,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyControlledLoad": {
+      "rva": 53316,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrUninitializeFlow": {
+      "rva": 16086,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeString": {
+      "rva": 49500,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWaitQoSProvider": {
+      "rva": 65080,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsCreateFlow": {
+      "rva": 40218,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCleanupFileHandle": {
+      "rva": 15228,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcCreateFlow": {
+      "rva": 7892,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLockAtDpcLevel": {
+      "rva": 49808,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDriverObject": {
+      "rva": 54552,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCleanup": {
+      "rva": 64528,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpComputeBoundaries": {
+      "rva": 6732,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRegisterDeviceEx": {
+      "rva": 49288,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 30614,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlDeleteFilter": {
+      "rva": 58564,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyMachine": {
+      "rva": 53292,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlReturnTimerWheelEntry": {
+      "rva": 49376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwRegister": {
+      "rva": 49624,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineDestroy": {
+      "rva": 36356,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEtwTransferFlowActivity": {
+      "rva": 42806,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineClose0": {
+      "rva": 45588,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationId": {
+      "rva": 52096,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcRandomSpread": {
+      "rva": 5384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrDeregisterProvider": {
+      "rva": 49440,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblCadComplete": {
+      "rva": 39950,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 62534,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDeReferenceQoScContext": {
+      "rva": 31152,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpGetCurrentTime": {
+      "rva": 4152,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_REMOTE_PORT": {
+      "rva": 52016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferListContext": {
+      "rva": 49336,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlEnumerateFlow": {
+      "rva": 13924,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterRestart": {
+      "rva": 60368,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopQoSProvider": {
+      "rva": 65112,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCancelTimer": {
+      "rva": 6462,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_fwpkclnt": {
+      "rva": 77984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeAreApcsDisabled": {
+      "rva": 49648,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 49656,
+      "size": 0,
+      "tag": 10
+    },
+    "PcAttachQoSClient": {
+      "rva": 31984,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisWaitEvent": {
+      "rva": 49256,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 18674,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPValidateAndReferenceFlow": {
+      "rva": 31804,
+      "size": 0,
+      "tag": 10
+    },
+    "PacerFlowCounterSet": {
+      "rva": 73728,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblCadAllocate": {
+      "rva": 39190,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkCreateFlow": {
+      "rva": 41278,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 77829,
+      "size": 0,
+      "tag": 10
+    },
+    "NetTrcRegisterCorrelationProviderEx": {
+      "rva": 42272,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineStart": {
+      "rva": 37122,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisDeregisterDeviceEx": {
+      "rva": 49292,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObSetSecurityObjectByPointer": {
+      "rva": 49588,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUpdateCurrentTimerWheelTick": {
+      "rva": 45250,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpOidGet": {
+      "rva": 24446,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgEnableWindowAdjustment": {
+      "rva": 54544,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyMaxOutstandingSends": {
+      "rva": 53356,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgQoSFlowTypeMapping": {
+      "rva": 51600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 49480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetNextExpirationTimerWheelTick": {
+      "rva": 49372,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 61930,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpAllocateAndInitializeSid": {
+      "rva": 62860,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDefaultFlow": {
+      "rva": 54732,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 49576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAceEx": {
+      "rva": 49608,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 49760,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpValidateAndReferenceFlowUmode": {
+      "rva": 29786,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterAdd0": {
+      "rva": 49448,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgTimerUnits": {
+      "rva": 54740,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 54184,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCollectNetworkAddressList": {
+      "rva": 32610,
+      "size": 0,
+      "tag": 10
+    },
+    "__fastflag": {
+      "rva": 54208,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDispatchIoctl": {
+      "rva": 59036,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLockFromDpcLevel": {
+      "rva": 49800,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrInitializeFlow": {
+      "rva": 16010,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 49704,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 49740,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpProcessSettingsChange": {
+      "rva": 15494,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSetConformanceTime": {
+      "rva": 4352,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterDecrementDetachCount": {
+      "rva": 18956,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDetermineShapeDiscardMode": {
+      "rva": 38508,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_CLEANUP_FLOW": {
+      "rva": 49936,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUuidCreate": {
+      "rva": 49724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 49640,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 54140,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpUninitializeFlow": {
+      "rva": 25692,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlReturnTimerWheelEntry": {
+      "rva": 45226,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgInitializedModules": {
+      "rva": 54472,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcStopLine": {
+      "rva": 18534,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsStopLine": {
+      "rva": 40244,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgStartStopRoutines": {
+      "rva": 51080,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterEnableIntercept": {
+      "rva": 23962,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisInitializeEvent": {
+      "rva": 49248,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 45600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCloseConfiguration": {
+      "rva": 49208,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToULong": {
+      "rva": 18624,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 62658,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 49168,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopTrace": {
+      "rva": 67416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 49164,
+      "size": 0,
+      "tag": 10
+    },
+    "PcWmiQueryAllData": {
+      "rva": 34196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 49540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIsTimerWheelSuspended": {
+      "rva": 49368,
+      "size": 0,
+      "tag": 10
+    },
+    "_ldused": {
+      "rva": 54148,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineUpdate": {
+      "rva": 36554,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_UPDATE_FLOW": {
+      "rva": 49888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSetOptionalHandlers": {
+      "rva": 49320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInvokeStopRoutines": {
+      "rva": 49420,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateRWLock": {
+      "rva": 49240,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDeleteDevice": {
+      "rva": 64496,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAcquireRWLockRead": {
+      "rva": 49204,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFreeFilter": {
+      "rva": 32220,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterDeleteByKey0": {
+      "rva": 45564,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_PACER_MODULEID": {
+      "rva": 52056,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForProviderDeregisterComplete": {
+      "rva": 45406,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 30664,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 49684,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwRegister": {
+      "rva": 45130,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEtwWriteEventUlongPtr": {
+      "rva": 42596,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgTimerUnitAssignmentIndex": {
+      "rva": 54760,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 77904,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 49676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFOidRequest": {
+      "rva": 49304,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgPolicyIosb": {
+      "rva": 54288,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPUpdateFlow": {
+      "rva": 31304,
+      "size": 0,
+      "tag": 10
+    },
+    "PcDeregisterQoSProviderComplete": {
+      "rva": 32246,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkStopLine": {
+      "rva": 18534,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 49604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeRWLock": {
+      "rva": 49220,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 45070,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcFrontalSpread": {
+      "rva": 5930,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLineList": {
+      "rva": 54400,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartRegistryNotification": {
+      "rva": 69470,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyNonConforming": {
+      "rva": 53308,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 49612,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkSetMarkingValues": {
+      "rva": 40334,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpValidateFlow": {
+      "rva": 12184,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpProcessFilterRequest": {
+      "rva": 24482,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterProvider": {
+      "rva": 45394,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSchedulerSendPacket": {
+      "rva": 30062,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgEventTraceEnabled": {
+      "rva": 54200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFIndicateReceiveNetBufferLists": {
+      "rva": 49328,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 49804,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateHoldHandleWorkerRoutine": {
+      "rva": 61500,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineCreate": {
+      "rva": 37584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 49156,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 49484,
+      "size": 0,
+      "tag": 10
+    },
+    "RoReferenceEx": {
+      "rva": 11788,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDeviceObject": {
+      "rva": 54476,
+      "size": 0,
+      "tag": 10
+    },
+    "PcWmiHandleSingleInstance": {
+      "rva": 66570,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeTestSpinLock": {
+      "rva": 49728,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFlowIndex": {
+      "rva": 54644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 49712,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblCadDisassemble": {
+      "rva": 39278,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_QOS_INTERFACE_ID": {
+      "rva": 52080,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsInitializeFlow": {
+      "rva": 40244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueueDpc": {
+      "rva": 49700,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcInitializeFlow": {
+      "rva": 7708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenConfigurationKeyByName": {
+      "rva": 49212,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpAssignSlot": {
+      "rva": 5276,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 77886,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PROVIDER_PACER": {
+      "rva": 49852,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEtwCallback": {
+      "rva": 42896,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSetNblStatus": {
+      "rva": 18720,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSelectSlot": {
+      "rva": 5202,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrStopLine": {
+      "rva": 18534,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpVerifyNetworkAddressListSize": {
+      "rva": 24146,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDeregisterCallOut": {
+      "rva": 65758,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFIndicateStatus": {
+      "rva": 49260,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartQoSProvider": {
+      "rva": 64972,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgDefaultProfile": {
+      "rva": 53424,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 49564,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQueryFlowStats2": {
+      "rva": 29626,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryKeySoftwareHive": {
+      "rva": 51752,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_TRANSPORT_V4": {
+      "rva": 51888,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpEtwTransferActivityIdGuid": {
+      "rva": 25100,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_TRANSPORT_V6": {
+      "rva": 51904,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_LOCAL_INTERFACE": {
+      "rva": 51968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 49516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyBufferToMdl": {
+      "rva": 49416,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrScheduleNetBufferList": {
+      "rva": 16578,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PcwAddInstance": {
+      "rva": 49616,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlZawEvent": {
+      "rva": 15896,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgPolicyNotifyCallbackWorkItem": {
+      "rva": 54240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetNextExpiredTimerWheelEntry": {
+      "rva": 49380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 49632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryActiveProcessorCountEx": {
+      "rva": 49736,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_LOCAL_PORT": {
+      "rva": 52000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFRegisterFilterDriver": {
+      "rva": 49316,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopTimerWheel": {
+      "rva": 11766,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_SUBLAYER_INSPECTION": {
+      "rva": 51920,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlRegisterClient": {
+      "rva": 14616,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterDetach": {
+      "rva": 20638,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineOpen0": {
+      "rva": 49468,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkInitializeFlow": {
+      "rva": 41208,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryPath": {
+      "rva": 54576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryPerformanceCounter": {
+      "rva": 49180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 49572,
+      "size": 0,
+      "tag": 10
+    },
+    "`PcpTraceLineUpDownEvent'::`2'::EmptyString": {
+      "rva": 51044,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateDevice": {
+      "rva": 64158,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFileCtxListLock": {
+      "rva": 54488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSetEvent": {
+      "rva": 49188,
+      "size": 0,
+      "tag": 10
+    },
+    "_ftol2": {
+      "rva": 45442,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpValidateAndReferenceFlow": {
+      "rva": 29922,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgWfpInitSemaphore": {
+      "rva": 54432,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLineTable": {
+      "rva": 54384,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWmiGetGuid": {
+      "rva": 32836,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpReferenceFlow": {
+      "rva": 11914,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpComputeNetBufferPeakConformanceTime": {
+      "rva": 4796,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 44978,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQueryGuidData": {
+      "rva": 33414,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyNonBestEffortLimit": {
+      "rva": 53364,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 54180,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateTimerUnits": {
+      "rva": 11438,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 45022,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyQualitative": {
+      "rva": 53332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisResetEvent": {
+      "rva": 49244,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpComputeNetBufferConformanceTime": {
+      "rva": 4562,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObGetObjectSecurity": {
+      "rva": 49560,
+      "size": 0,
+      "tag": 10
+    },
+    "NsiGetParameter": {
+      "rva": 45334,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLineTableNextId": {
+      "rva": 54390,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyTcpTraffic": {
+      "rva": 53348,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpBuildDeviceAcl": {
+      "rva": 63130,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInvokeStopRoutines": {
+      "rva": 45358,
+      "size": 0,
+      "tag": 10
+    },
+    "StartPriorityLevel": {
+      "rva": 53272,
+      "size": 0,
+      "tag": 10
+    },
+    "EtwEx_tidActivityInfoTransfer": {
+      "rva": 24974,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkSendNetBufferList": {
+      "rva": 41876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedExchange": {
+      "rva": 49812,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCleanupTimerWheel": {
+      "rva": 45298,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 18888,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 49548,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMakeNdisRequest": {
+      "rva": 61264,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsQueryFlowSize": {
+      "rva": 40226,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWmiEnableEvents": {
+      "rva": 66144,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 45106,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcQueryFlowSize": {
+      "rva": 18368,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterDecrementIntercept": {
+      "rva": 24088,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgGlobalTcLine": {
+      "rva": 54736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 49524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrProviderDetachClientComplete": {
+      "rva": 49428,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 49456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 49152,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopPacerCounters": {
+      "rva": 68958,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFSendNetBufferListsComplete": {
+      "rva": 49344,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrStartLine": {
+      "rva": 18470,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineLookupById": {
+      "rva": 37230,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlAddFilter": {
+      "rva": 58310,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWmiDisableEvents": {
+      "rva": 66202,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCreateFlow": {
+      "rva": 30166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateCloneOidRequest": {
+      "rva": 49300,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwNotifyChangeKey": {
+      "rva": 49476,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimerEx": {
+      "rva": 49752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTargetProcessorDpcEx": {
+      "rva": 49748,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpRegisterCallout": {
+      "rva": 65154,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpReadRegistryUlong": {
+      "rva": 67136,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsSendNetBufferList": {
+      "rva": 40030,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcSendNetBufferList": {
+      "rva": 8900,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgLineTableLock": {
+      "rva": 54392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 49792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 49664,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 49600,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyBufferToMdl": {
+      "rva": 45346,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 49596,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFlowPrefix": {
+      "rva": 51460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReleaseRWLock": {
+      "rva": 49200,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAcquireReadLockAtDpcLevel": {
+      "rva": 11832,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblChainRemove": {
+      "rva": 39092,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpSetDeviceSecurityDescriptor": {
+      "rva": 63518,
+      "size": 0,
+      "tag": 10
+    },
+    "NETIO_NULL_THUNK_DATA": {
+      "rva": 49444,
+      "size": 0,
+      "tag": 10
+    },
+    "AddPacerFlowCounterSet": {
+      "rva": 62760,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlGetNextExpirationTimerWheelTick": {
+      "rva": 45214,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_ALLOW_APP_DSCP_MARKING": {
+      "rva": 49984,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_ProviderHandle": {
+      "rva": 54216,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrUpdateFlow": {
+      "rva": 16270,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkQueryFlowSize": {
+      "rva": 18368,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlResumeTimerWheel": {
+      "rva": 45190,
+      "size": 0,
+      "tag": 10
+    },
+    "PcUnload": {
+      "rva": 64574,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrUninitializeLine": {
+      "rva": 42158,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpComputeFlowInfoLength": {
+      "rva": 25400,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUShortAdd": {
+      "rva": 35658,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_Correlation_EtwEnableCallback": {
+      "rva": 45636,
+      "size": 0,
+      "tag": 10
+    },
+    "PcwAddInstance": {
+      "rva": 45154,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_Networking_CorrelationHandle": {
+      "rva": 54224,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 38990,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpRemoveFilter": {
+      "rva": 12256,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterStatusWanLineUp": {
+      "rva": 21256,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_PROTOCOL": {
+      "rva": 51984,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIncrementHold": {
+      "rva": 26064,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartTimerWheel": {
+      "rva": 11676,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgSupportedGuids": {
+      "rva": 53432,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpUninitializeTimerUnit": {
+      "rva": 11396,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterStatus": {
+      "rva": 22278,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpInterlockedAddAndUpdateMax": {
+      "rva": 4218,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineFreeId": {
+      "rva": 36290,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStartFilter": {
+      "rva": 60678,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgHexChars": {
+      "rva": 54104,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWmiRegister": {
+      "rva": 65926,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpValidateFlowParameters": {
+      "rva": 26518,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterPnPEventNotify": {
+      "rva": 60618,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWmiDispatch": {
+      "rva": 35160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFOidRequestComplete": {
+      "rva": 49296,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_CREATE_FLOW": {
+      "rva": 49872,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeMibTable": {
+      "rva": 45310,
+      "size": 0,
+      "tag": 10
+    },
+    "PcCleanupQoSClient": {
+      "rva": 32220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAcquireRWLockWrite": {
+      "rva": 49196,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterAttach": {
+      "rva": 19072,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NDIS": {
+      "rva": 77944,
+      "size": 0,
+      "tag": 10
+    },
+    "ActivityStart": {
+      "rva": 52112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisGetDataBuffer": {
+      "rva": 49340,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkUpdateFlow": {
+      "rva": 41662,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrQueryFlowSize": {
+      "rva": 18368,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPCreateFlow": {
+      "rva": 31190,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 49772,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblChainInsert": {
+      "rva": 39040,
+      "size": 0,
+      "tag": 10
+    },
+    "PcRegKeyDiffservNonConf": {
+      "rva": 53380,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrComputeFlowPriority": {
+      "rva": 15912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeSetSecurityDescriptorInfo": {
+      "rva": 49584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFReturnNetBufferLists": {
+      "rva": 49324,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsStartLine": {
+      "rva": 40244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 49460,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcStartLine": {
+      "rva": 11166,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFlowList": {
+      "rva": 54632,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpLineReference": {
+      "rva": 35708,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpCloseHoldHandleWorkerRoutine": {
+      "rva": 61468,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkUninitializeLine": {
+      "rva": 42158,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgFileCtxList": {
+      "rva": 54568,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitializeTimerWheel": {
+      "rva": 45286,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpStopFilter": {
+      "rva": 61140,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPReferenceFlow": {
+      "rva": 31592,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpIoctlDeregisterClient": {
+      "rva": 14736,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlSuspendTimerWheel": {
+      "rva": 45178,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpUpdateFlow": {
+      "rva": 27848,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpNblCadFree": {
+      "rva": 39250,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferListPool": {
+      "rva": 49224,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgRegistryKeyHiveList": {
+      "rva": 51880,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 49816,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrDelayedEgressHandler": {
+      "rva": 18154,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgQoSProviderHandle": {
+      "rva": 54468,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDeleteAllFlows": {
+      "rva": 61668,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpRegistryNotificationCallback": {
+      "rva": 69276,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpFilterIncrementPauseCount": {
+      "rva": 19000,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpDrrSendNetBufferList": {
+      "rva": 17202,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpAddFilter": {
+      "rva": 12416,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterSendNetBufferListsComplete": {
+      "rva": 22420,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpWildcardMatch": {
+      "rva": 42920,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 49512,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTraceUpdateFlowEvent": {
+      "rva": 11998,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsUpdateFlow": {
+      "rva": 40252,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQueryGuidDataSize": {
+      "rva": 66266,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgWfpV6CalloutGuid": {
+      "rva": 51396,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcUpdateFlow": {
+      "rva": 8218,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlInitializeTimerWheelEntry": {
+      "rva": 45262,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIndicateTimerWheelEntryTimerStart": {
+      "rva": 49356,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpGetNetBuffersLength": {
+      "rva": 4394,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 49488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetFileObjectGenericMapping": {
+      "rva": 49580,
+      "size": 0,
+      "tag": 10
+    },
+    "TotalPriorityLevels": {
+      "rva": 53252,
+      "size": 0,
+      "tag": 10
+    },
+    "PcQoSPCopyFlow": {
+      "rva": 31488,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgEnableAvgStats": {
+      "rva": 54560,
+      "size": 0,
+      "tag": 10
+    },
+    "QOS_EVENT_PACER_START": {
+      "rva": 49904,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTimeoutHandler": {
+      "rva": 6958,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_L": {
+      "rva": 12086,
+      "size": 0,
+      "tag": 10
+    },
+    "PcgAllowAppDSCPMarking": {
+      "rva": 53420,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterSendNetBufferLists": {
+      "rva": 22986,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 12086,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMrkStartLine": {
+      "rva": 11166,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 49184,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 61708,
+      "size": 0,
+      "tag": 10
+    },
+    "GetUnicastIpAddressTable": {
+      "rva": 45322,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpTbcUninitializeLine": {
+      "rva": 42158,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcschr": {
+      "rva": 49504,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpMpsUninitializeLine": {
+      "rva": 40236,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 78004,
+      "size": 0,
+      "tag": 10
+    },
+    "PcpQoSProviderNotify": {
+      "rva": 51216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 49556,
+      "size": 0,
+      "tag": 10
+    },
+    "PcFilterReceiveNetBufferLists": {
+      "rva": 23624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFDevicePnPEventNotify": {
+      "rva": 49264,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFCancelSendNetBufferLists": {
+      "rva": 49332,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

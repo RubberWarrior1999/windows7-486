@@ -1,0 +1,64 @@
+{
+  "observed_utc": "2026-11-30T08:14:00.610489+00:00",
+  "vm_pid": 9968,
+  "read_only": true,
+  "guest_memory_or_drivers_modified": false,
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "setup_phase": "Completing installation / device specialization",
+  "last_logged_pnp_complete": 9,
+  "last_logged_pnp_total": 79,
+  "last_logged_pnp_percent": 11,
+  "ndis_remove_wait": [
+    {
+      "thread_id": 368,
+      "frame": "0x81ff8aac",
+      "device_object": "0x843e8028",
+      "irp": "0x846e4180",
+      "miniport": "0x843e80e0",
+      "remove_event": "0x81ff8a98",
+      "event_raw": "0000048400000000e0d05284e0d05284",
+      "ulong_ref_count": 1,
+      "frame_verified": true,
+      "remove_status": "0x0",
+      "PnPFlags": "0x20029033",
+      "PnPDeviceState": "0x5",
+      "OldPnPDeviceState": "0x1",
+      "NumOpens": "0x0",
+      "OpenQueue": "0x0",
+      "NsiOpenReferences": "0x0",
+      "UserModeOpenReferences": "0x0",
+      "BaseName": "NDISWANIPV6",
+      "MiniportName": "\\DEVICE\\NDISWANIPV6",
+      "ExportName": null,
+      "FdoName": "\\Device\\NDMP5",
+      "driver_object": "0x843e0880",
+      "driver_name": "\\Driver\\NdisWan"
+    }
+  ],
+  "loaded_ndis_pdb_identity": {
+    "guid": "4daaa54e-2c26-455d-b247-1d696bc8e6a6",
+    "age": 2
+  },
+  "ndis_remove_prolog_verified": true,
+  "active_process_sample": {
+    "address": "0x846cacc0",
+    "process": "0x8454e670",
+    "process_name": "sppsvc.exe",
+    "thread_id": 1468
+  },
+  "finding": "NDISWANIPV6 removal waits with one ULONG reference; no open protocol queue, user-mode opens, or NSI opens in that miniport snapshot. Cause of remaining reference is unresolved.",
+  "hypothesis_only": {
+    "microsoft_reference_counter_issue": "https://support.microsoft.com/en-gb/topic/computer-freezes-when-updating-network-driver-or-installing-network-filter-driver-in-windows-7-or-windows-server-2008-r2-0b8dc46a-7e4f-84af-7e6d-148d3e049a7e",
+    "same_cause_proven": false,
+    "hotfix_applied": false,
+    "catalog_query_found_no_updates": true
+  },
+  "r4_ci_and_bcd_fix_remains_valid": true,
+  "oobe_or_desktop_validated": false
+}

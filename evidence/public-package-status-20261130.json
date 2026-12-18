@@ -1,0 +1,18 @@
+{
+  "date_caracas": "2026-11-30",
+  "revision": "r4 RC4",
+  "recovered_desktop": true,
+  "dx2_without_native_cpuid_desktop": true,
+  "clean_install_validated": false,
+  "independent_checkpoint_booted": false,
+  "original_ntfs_corruption_trigger_resolved": false,
+  "hardware_validated": "86Box only",
+  "iso": {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc4-reproducible.iso",
+    "bytes": 2472192000,
+    "sha256": "3f0ac8bdef18eff0dc6760a1a1d217f11909a0011027b11c31b5624c43fce46d"
+  },
+  "iso_file_not_modified_by_documentation": true,
+  "new_cpu_dispatch_revision": "r5 candidate built; see tables/R5-STATUS.json for actual functional result",
+  "latest_release": "r6 RC2; see tables/R6-STATUS.json for actual runtime validation"
+}

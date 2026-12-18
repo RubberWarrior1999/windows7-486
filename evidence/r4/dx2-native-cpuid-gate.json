@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-30T18:32:09.631697+00:00",
+  "pid": 8876,
+  "created_filetime": 134405316635556896,
+  "read_only": true,
+  "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+  "host_module_base": "0x7ff6540b0000",
+  "host_cpuid_gate_rva": "0x4506d94",
+  "native_cpuid_gate_value": 0,
+  "native_cpuid_supported": false,
+  "gate_code_verified_against_pinned_exe": true,
+  "matching_interpreter_gate_functions": [
+    "0x74710",
+    "0x15a5e0"
+  ],
+  "configured_cpu": {
+    "cpu_family": "i486dx2",
+    "cpu_multi": "2",
+    "cpu_speed": "66666666",
+    "cpu_use_dynarec": "0",
+    "fpu_type": "internal",
+    "machine": "hot433a",
+    "mem_size": "262144",
+    "time_sync": "disabled"
+  },
+  "guest_global_ud_handler_is_a_separate_software_layer": true,
+  "host_or_guest_memory_modified": false
+}

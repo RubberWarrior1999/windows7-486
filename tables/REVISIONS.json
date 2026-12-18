@@ -1,0 +1,122 @@
+[
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r2.iso",
+    "bytes": 2472110080,
+    "sha256": "afc018349b277af78f51243044a499d7f63bf0d825082ea4e3216f60a0c37d3a",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r3-reconstruida.iso",
+    "bytes": 2472110080,
+    "sha256": "8ac715a23a7751db0893df129db51ffd7fed79f34724b4268aa134afdba6c0fb",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r3-reintegrada.iso",
+    "bytes": 2472110080,
+    "sha256": "4e4be23df119715bf666f41f8c4f5a5ffbfcf3481e1a561afe2ea45b05c6c1d6",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r3.iso",
+    "bytes": 2472110080,
+    "sha256": "1f80eafc851b58fe5f225c5f63823389a8a1f5bb493442072febd37b4347a939",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc2.iso",
+    "bytes": 2472116224,
+    "sha256": "de62f27fe0ab46188ef243196a632eaed038049a589a04ae7ecefa9e1d2dff78",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc3.iso",
+    "bytes": 2472116224,
+    "sha256": "e2f189c1ee9a62ff13f2464474a49cc555f03ada394365445c5ffa1547d1f2b1",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc4-reproducible-check.iso",
+    "bytes": 2472192000,
+    "sha256": "3f0ac8bdef18eff0dc6760a1a1d217f11909a0011027b11c31b5624c43fce46d",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc4-reproducible.iso",
+    "bytes": 2472192000,
+    "sha256": "3f0ac8bdef18eff0dc6760a1a1d217f11909a0011027b11c31b5624c43fce46d",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc4.iso",
+    "bytes": 2472116224,
+    "sha256": "f846847e0c552a5ee12d1be11aa382d1b51e87f1542985e7f4a826e956234fcb",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-reconstruida.iso",
+    "bytes": 2472116224,
+    "sha256": "dcabccdc38800ee75f3718f5cd4018de0cce5e28b2cf58ffec36d272468562a3",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-ACPI-r4.iso",
+    "bytes": 2472114176,
+    "sha256": "b41f89d3ba2312c2aa315d375391574061f91815d10afea028b6a5cc9118fae6",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r5-cpu-auto.iso",
+    "bytes": 4698910720,
+    "sha256": "a9466e841f621e0f75e83f3b871d7bc38be209f2e6ff776270b107ab66c7e451",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r5-rc2-cpu-auto.iso",
+    "bytes": 4698910720,
+    "sha256": "46ba8aeceef4cde2633b827c9581bae027602cacf81ef50f11448dbb21d7c6b0",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r5-rc3-cpu-auto.iso",
+    "bytes": 4698845184,
+    "sha256": "b680265a34390892b34edd8aa92bd2a91f1e53f8671b093cd6916d58aaeb18f4",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r5-rc4-cpu-auto-check.iso",
+    "bytes": 4698847232,
+    "sha256": "b44c10234fcd14a47756d40610d12a00755680cb7aaf331fd024efa8d3002953",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r5-rc4-cpu-auto.iso",
+    "bytes": 4698847232,
+    "sha256": "b44c10234fcd14a47756d40610d12a00755680cb7aaf331fd024efa8d3002953",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r6-rc1-direct-drivers-check.iso",
+    "bytes": 4704950272,
+    "sha256": "c1f1663ac9fadd1aef3b2026b949aebeebd035c976ce6952bf0afc6fb0d35d2d",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r6-rc1-direct-drivers.iso",
+    "bytes": 4704950272,
+    "sha256": "c1f1663ac9fadd1aef3b2026b949aebeebd035c976ce6952bf0afc6fb0d35d2d",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers-check.iso",
+    "bytes": 4704704512,
+    "sha256": "7ca23e0327296a484fd4bec009078b91b838ad44c36fcd5fe49819aaae1eb7a2",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  },
+  {
+    "file": "Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers.iso",
+    "bytes": 4704704512,
+    "sha256": "7ca23e0327296a484fd4bec009078b91b838ad44c36fcd5fe49819aaae1eb7a2",
+    "source": "retained ISO checksum sidecar; prior full readback recorded separately"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-30T17:07:11.687129+00:00",
+  "scope": "current recovered VM; not a proven general OOBE defect",
+  "current_hive_before_repair_sha256": "4a55ad0fde94577705e587916ea392adf69de0dfac0661bdebad6fcf8287d868",
+  "system_setup_in_progress": 0,
+  "rpc_and_sam_listening_probe_status": 0,
+  "net_user_query_and_add_status": 1722,
+  "missing_alias_key": "ControlSet001\\services\\Npfs\\Aliases",
+  "restored_alias_values": [
+    {
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "name": "lsass",
+      "kind": 7,
+      "data_hex": "700072006f007400650063007400650064005f00730074006f00720061006700650000006e00650074006c006f0067006f006e0000006c00730061007200700063000000730061006d00720000000000"
+    },
+    {
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "name": "ntsvcs",
+      "kind": 7,
+      "data_hex": "730076006300630074006c0000000000"
+    }
+  ],
+  "baseline_and_second_phase_checkpoint_agree": true,
+  "rc4_install_wim_aliases_already_present": true,
+  "samlib_client": {
+    "rva": "0x3FE5",
+    "function": "PSAMPR_SERVER_NAME_bind",
+    "calls": "RpcpBindRpc",
+    "endpoint_string_rva": "0x3FD4",
+    "transport_string_rva": "0x414C",
+    "transport": "ncacn_np",
+    "path": "\\PIPE\\samr"
+  },
+  "samsrv_server": {
+    "transport_registration_rva": "0x10EFC",
+    "named_pipe": "\\pipe\\lsass",
+    "lpc_endpoint": "samss lpc"
+  },
+  "causal_repair_runtime_result_pending": true,
+  "account_password_fields_read": false,
+  "system_hive_full_diff": "recovered-system-missing-metadata.json",
+  "filesystem_warning": "NTFS 55 events and 128 tmp.edb clusters marked free; native autochk running",
+  "original_corruption_trigger_still_unknown": true,
+  "general_iso_fix_validated": false
+}

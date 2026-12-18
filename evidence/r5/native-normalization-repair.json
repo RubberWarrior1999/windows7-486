@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "changed_native_components": [
+    {
+      "component": "halnat.dll",
+      "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+      "bytes": 130560,
+      "checksum": 171793,
+      "raw_sections_contiguous": true,
+      "unmapped_tail_bytes": 0
+    },
+    {
+      "component": "winload.exe",
+      "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+      "bytes": 497152,
+      "checksum": 530956,
+      "raw_sections_contiguous": true,
+      "unmapped_tail_bytes": 0
+    }
+  ],
+  "no_released_ISO_or_VM_disk_modified": true,
+  "original_kernel_ntdll_ci_unchanged": true,
+  "native_boot_after_fix_validated": false
+}

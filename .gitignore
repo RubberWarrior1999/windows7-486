@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.iso
+*.wim
+*.img
+*.bin
+*.exe
+*.dll
+*.pdb
+*.evtx

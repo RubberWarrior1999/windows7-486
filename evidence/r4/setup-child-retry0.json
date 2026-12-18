@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-11-30T12:11:26.825289+00:00",
+  "guest_only": true,
+  "backup": "<WORKSPACE>\\windows7-486\\r4\\hives\\SYSTEM-before-child-retry0",
+  "backup_sha256": "5335b0bcb35a4d315d07a8333fc8095a815217e3d959302bb83d700dce32353d",
+  "replacement": "<WORKSPACE>\\windows7-486\\r4\\hives\\SYSTEM-child-retry0",
+  "replacement_sha256": "912c732160b6764bd723b9a484408ca3fe9800ca0ba6b575399e9501bd86581e",
+  "keys_checked": 19215,
+  "values_checked": 55176,
+  "only_logical_value_changed": "Setup\\Status\\ChildCompletion\\setup.exe",
+  "before": 1,
+  "after": 0,
+  "completion_success_value_3_not_written": true,
+  "offreg_enum_source": "https://learn.microsoft.com/en-us/windows/win32/devnotes/orenumvalue",
+  "native_setup_retry_requested": true,
+  "retry_outcome_validated": false,
+  "branch_scope_correction": "setup-child-retry-tests.json"
+}

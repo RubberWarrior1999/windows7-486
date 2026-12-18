@@ -1,0 +1,6 @@
+# Preserve exact published SHA-256 on every platform.
+* -text
+*.png binary
+*.jpg binary
+*.w7p binary
+*.ZIP binary

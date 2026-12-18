@@ -1,0 +1,218 @@
+{
+  ".gitignore": {
+    "bytes": 83,
+    "sha256": "cc7c663b70357c59eeb0c5334b9900267cf47aba0b001a5cf2d0b61e3f75d70f"
+  },
+  "Abrir-aplicacion.cmd": {
+    "bytes": 72,
+    "sha256": "f062f16fd9580d5991bbdcb00a09054fba7f619481df26e7b3f866b0bdda92d4"
+  },
+  "build_exe.py": {
+    "bytes": 3470,
+    "sha256": "0e785c58fcd3215bf6812bc2d55f7d51abb58aac74d4c8ec0c21f08f540485fe"
+  },
+  "build_iso.py": {
+    "bytes": 4827,
+    "sha256": "ac7c4103485e2fdabcf6a20f66bab527fce0fb4120c03c03feecd0ae7e877350"
+  },
+  "EDITION-SUPPORT.md": {
+    "bytes": 5373,
+    "sha256": "bbcf5d4394fe6a386f1143465405decfba5539094dda9a1946c2e47c8bc15378"
+  },
+  "EDITION-VALIDATION.json": {
+    "bytes": 14638,
+    "sha256": "44d42afc6c4ccc7cfa672b7e615f97cd4964f47842cd12fb97bd7a1b45ab4635"
+  },
+  "EXECUTABLE-VALIDATION.json": {
+    "bytes": 3474,
+    "sha256": "9c66773a9a3736c825a0a280c4ff5186bf8ee2d04b48e1b954feb875d33e1af6"
+  },
+  "EXECUTABLE.md": {
+    "bytes": 5499,
+    "sha256": "ce537f8e5473827c25c4949d572245c91ce9891178c084613acf41bd3927ad70"
+  },
+  "helper-sources/486boot.c": {
+    "bytes": 5347,
+    "sha256": "47eec2c56fb58cb2ff6a78745a94720ebebf0adc08a6d653c673d3fcfbd2a7b7"
+  },
+  "helper-sources/vista/486boot.c": {
+    "bytes": 5368,
+    "sha256": "1b2aace6081e18182019c2d1816f853ad99ad0d2d464cffaed2e9f3a0634abdf"
+  },
+  "helper-sources/vista/vistanat.c": {
+    "bytes": 6171,
+    "sha256": "4fe61d883894a985999e23d5cc613555243c6f124cc6ebe9337e30c2f4433042"
+  },
+  "helper-sources/w7native.c": {
+    "bytes": 6297,
+    "sha256": "a2db5eed822522cf0e717434be274d41736ddf9b8f36fc9583127df31b9f7b4d"
+  },
+  "legacy_iso/__init__.py": {
+    "bytes": 83,
+    "sha256": "475e14a956f61afcdcdf04d627203fc822c4e143b459ce859001a3a48ba5b482"
+  },
+  "legacy_iso/automatic.py": {
+    "bytes": 4408,
+    "sha256": "6b7b707c8087d34fad9202378b637b2e029c535f3c4e10d73f53e3a0c8c144d9"
+  },
+  "legacy_iso/delta.py": {
+    "bytes": 2332,
+    "sha256": "747470ace7c6c82f67abcd472f81bb84710d1bb00dbd7b83754b7e02988707d2"
+  },
+  "legacy_iso/editions.py": {
+    "bytes": 8138,
+    "sha256": "bd73b3a5153d9f39ceb2e82357f4ec818eaacb8b9838049759a6556f30ac6555"
+  },
+  "legacy_iso/engine.py": {
+    "bytes": 26176,
+    "sha256": "78283c0628ba60d17cac185efba35d6f1eb055ef2d1793556f9b45db50fa27e4"
+  },
+  "legacy_iso/fixed_dates.py": {
+    "bytes": 1566,
+    "sha256": "e90e25b504b26894654e1a839a9701bb340f2a9bd44200f7046bacceb00ddcad"
+  },
+  "legacy_iso/gui.py": {
+    "bytes": 7228,
+    "sha256": "6967a4da9f1b583b50e5d5477f2ed80c86a67ebe3067d434248e92618ec5d177"
+  },
+  "legacy_iso/hive.py": {
+    "bytes": 5183,
+    "sha256": "3128e1543c693c4a329621373836eee93e42a81cb97855ad0fdd2897d3328b57"
+  },
+  "legacy_iso/media.py": {
+    "bytes": 7068,
+    "sha256": "6c2ddd401a822623a688ef7aa445e33516b45a61689a39675e971962086637a4"
+  },
+  "legacy_iso/profile.py": {
+    "bytes": 2818,
+    "sha256": "f5964de6c2addff712f0049e014cb7d87f08663c9caac7a69cb1f8a4113c4687"
+  },
+  "legacy_iso/standalone.py": {
+    "bytes": 3440,
+    "sha256": "23b1df87f411ae01c4740b1fc4c27908bec29ef7f335df463eb48a58d9e24891"
+  },
+  "legacy_iso/util.py": {
+    "bytes": 2855,
+    "sha256": "3a070bfc7e263fccf00ab31d23e195f69b346ffd8cd4f32d36c7e0b895196e33"
+  },
+  "legacy_iso/wim.py": {
+    "bytes": 6270,
+    "sha256": "f5cf0f6d23c7520597abbe7322bcfea17bc3561b7d8a0d4ec91d09dd8509eef6"
+  },
+  "LICENSE": {
+    "bytes": 1374,
+    "sha256": "3adad4541bbdc3aafc7e9f947f7bab8307bbd51a4e0fb4c6f090cca80ce1067f"
+  },
+  "NETWORK-CX8-VALIDATION.json": {
+    "bytes": 7286,
+    "sha256": "b39c83c84e539737dd6e79ebfb31120f18b795457386bf75a46177168b556b4b"
+  },
+  "NETWORK-CX8.md": {
+    "bytes": 4182,
+    "sha256": "e5e28292fd9e15371c1bb09defb7831732b50073eaf7b2f7707b0cefc862a189"
+  },
+  "patches/vista-network-cx8-v1.zip": {
+    "bytes": 3816,
+    "sha256": "ea6e8bda720c95330a6064a7993e8a1ee71e1bb7d90262b3fa0781b6e776163c"
+  },
+  "patches/Vista-SP2-x86-r14-RC2-components.vpatch": {
+    "bytes": 5462424,
+    "sha256": "fb74f0187187743c998e8c293e275f27331dd59faebd0b53eea4ffe858171e5f"
+  },
+  "patches/Windows7-486-R5-native-components.w7p": {
+    "bytes": 690575,
+    "sha256": "6ddc4625d3e20cef087f9084a5e417184014456b3323a01789f3542709b02449"
+  },
+  "patches/Windows7-486-R6-driver-components.w7p": {
+    "bytes": 49636,
+    "sha256": "f143022cf6938f061c0797df50874742a9016accdb818ba35d8d72cf41d4515d"
+  },
+  "patches/Windows7-486-RC4-components.w7p": {
+    "bytes": 4349304,
+    "sha256": "e0e88cd13538f34b34b572b3de0d1bd800b10a5e4c4d47d4d8124bfe2d9ac7db"
+  },
+  "patches/windows7-network-cx8-v1.zip": {
+    "bytes": 2670,
+    "sha256": "b9824e897fe161bcd483e23e36889f13046a5118d4c92bafa7f961a2011786fc"
+  },
+  "profiles/vista-editions.json": {
+    "bytes": 8831,
+    "sha256": "4e2aa4c3cc97bf68803dc912819bf42aac9337501f932b011f89f8e9d644a839"
+  },
+  "profiles/vista-registry-defaults.json": {
+    "bytes": 1658,
+    "sha256": "b32c67ce92ff2795f15bc683eac7954caf2cb43cbef831a51446871fc0a8f588"
+  },
+  "profiles/vista.json": {
+    "bytes": 360892,
+    "sha256": "b56cfc3001015bccdeda94d4d324f9ca5c0684a270cad39c76f83389f4683ecf"
+  },
+  "profiles/windows7-editions.json": {
+    "bytes": 5948,
+    "sha256": "228aca297e025afede1a9c16d2d696646eb7edd6e69679ceccb60036b84e0832"
+  },
+  "profiles/windows7-registry-defaults.json": {
+    "bytes": 2204,
+    "sha256": "03e5d28bde74c0c723f58e8033deff829fbd0d3c87e98b4adc4dfcaa948ef2fb"
+  },
+  "profiles/windows7.json": {
+    "bytes": 353419,
+    "sha256": "40512ad987c1271b14eb9402bb8d2a87b4b0a86c992d905390639baa690376ef"
+  },
+  "README.md": {
+    "bytes": 9347,
+    "sha256": "f5cc331ac46ac9fa9967f6c4215eb3c3a9990042bfcb97f4729c0104d42bfc81"
+  },
+  "requirements-build.txt": {
+    "bytes": 163,
+    "sha256": "a3f74cc773a951aea80ae0945e95de8f5bb2f263ea9eb7309041eb863c348cda"
+  },
+  "requirements.txt": {
+    "bytes": 16,
+    "sha256": "534257a111b3b8c04eaab948fafaa226576df1e7aed6796ec5f68bdf31b4a84c"
+  },
+  "STATUS.json": {
+    "bytes": 5894,
+    "sha256": "e3e85d681a472bf5835f4865cc5ff10cfea99976b67d76a44f714170852ead15"
+  },
+  "test_automatic.py": {
+    "bytes": 3758,
+    "sha256": "afa90df4e58ce9a1ab58334b1e0adf5c69b1dc6889d9c6b2b64a5352586c7a26"
+  },
+  "test_builder.py": {
+    "bytes": 10533,
+    "sha256": "c01f47ebccc85a66a98e252d46636db68d6f57fa79cfa691e6dc8793fb5ddbcd"
+  },
+  "test_editions.py": {
+    "bytes": 6231,
+    "sha256": "18e350af892e523cd9097752cecb802ffe78cde3eeac3a495e5c30efc4afc735"
+  },
+  "test_network_cx8.py": {
+    "bytes": 2212,
+    "sha256": "d30bc2940f5eec037de3e9c973c41e47751be6449e8f7b4094c1f1f6b215e792"
+  },
+  "test_vista_editions.py": {
+    "bytes": 6384,
+    "sha256": "f65b63a3d2d8b25687ddd8bac8d00d43d5f3ca737e11d29b3c1ff4825b8ed89a"
+  },
+  "verification/network-cx8-sites.json": {
+    "bytes": 3772,
+    "sha256": "92a9c6c7458acf60a102e246ec8b690ac4c6137eae23dfbc924f5a6fd0ab6818"
+  },
+  "verification/verify_network_cx8.py": {
+    "bytes": 7170,
+    "sha256": "8f27a2a7aca3765d7ea973455663685ade98e3d74519eb2663e016a86471d286"
+  },
+  "verify_delivery.py": {
+    "bytes": 1013,
+    "sha256": "dd579ff6fac1226fec3d9702c63a35867acc3d326dfbbb7f8a3862f1873e6f6d"
+  },
+  "VISTA-EDITION-VALIDATION.json": {
+    "bytes": 43966,
+    "sha256": "60f52bbbebccfc034b1df944b2bfa0401c51aeb5ba71f0e54142e35f483d53cc"
+  },
+  "VISTA-PROFILE.md": {
+    "bytes": 5656,
+    "sha256": "5e51e0e6cb8166188197418d854c187373e2f76f953e3e16a43162f01f41c269"
+  }
+}

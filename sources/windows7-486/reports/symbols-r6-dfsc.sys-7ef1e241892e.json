@@ -1,0 +1,2629 @@
+{
+  "generated_utc": "2026-11-30T20:26:54.301238+00:00",
+  "source_sha256": "7ef1e241892e098a472bca14c724dff1aaccf190954af1c4a38b6d542cc74bd2",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/dfsc.pdb/52BC36B80CED4847964EF156BC67E96E1/dfsc.pdb",
+  "pdb_guid": "52bc36b8-0ced-4847-964e-f156bc67e96e",
+  "pdb_age": 1,
+  "pdb_sha256": "31fa5b84289eeb9148953e8c17ddf8e45b6e5a50c4cebe36a1934ba6411628ea",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "52bc36b8-0ced-4847-964e-f156bc67e96e",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 11876,
+      "size": 70,
+      "tag": 5
+    },
+    "DfscGetDcListForDomain": {
+      "rva": 51868,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetServerName": {
+      "rva": 59214,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 16748,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 16688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 16488,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSqmGetReg": {
+      "rva": 8886,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCompletionRoutine": {
+      "rva": 10514,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetNormalReferral": {
+      "rva": 75354,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryInformationProcess": {
+      "rva": 16636,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmReleaseContext": {
+      "rva": 41064,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseCopyEnumEntry": {
+      "rva": 61260,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmEquivalentReferral": {
+      "rva": 72142,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTablePurge": {
+      "rva": 62960,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 21696,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 12276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateGetUncProviderDeviceObject": {
+      "rva": 16396,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFreeCalloutStack": {
+      "rva": 16628,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 12124,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 16536,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 78290,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableDump": {
+      "rva": 63182,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCreateRefContext": {
+      "rva": 67114,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnOpenIpcConnectionCallout": {
+      "rva": 34430,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 20872,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_ECP_DOMAIN_SERVICE_NAME_CONTEXT": {
+      "rva": 16956,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 11138,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogatePurgeNegativeCacheEntry": {
+      "rva": 12172,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetNormalizedDriveLetter": {
+      "rva": 46638,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimerPosted": {
+      "rva": 20940,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimerSet": {
+      "rva": 20952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SspiLocalFree": {
+      "rva": 16440,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmCompletionRoutine": {
+      "rva": 10514,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralGetPrimaryTarget": {
+      "rva": 67036,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 11321,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableFreeEntry": {
+      "rva": 39166,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateRegisterProvider": {
+      "rva": 12208,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetUseInfo": {
+      "rva": 8564,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredCopyNonCredEAs": {
+      "rva": 37182,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 16812,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmDataAccessState": {
+      "rva": 27994,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateSymbolicLink": {
+      "rva": 16684,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmInitializeContext": {
+      "rva": 41390,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 20912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIntegerToUnicodeString": {
+      "rva": 16736,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 11252,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 83698,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateDcContext": {
+      "rva": 44308,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbLengthW": {
+      "rva": 9072,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 16788,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 83788,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseIncrementOpenHandleCount": {
+      "rva": 9600,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsPathEqualString": {
+      "rva": 63432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 16496,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 11946,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmIterateState": {
+      "rva": 32332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 16384,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscLookupRootTarget": {
+      "rva": 31502,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 16860,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscInitializationStatus": {
+      "rva": 20924,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReleaseTreeConnectionHandle": {
+      "rva": 33626,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRewritePath": {
+      "rva": 77176,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmInitState": {
+      "rva": 29378,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlNumberGenericTableElementsAvl": {
+      "rva": 16568,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmValidateRootIterate": {
+      "rva": 32824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 16652,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPolicyReadRegistryParameters": {
+      "rva": 65404,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIterateAndGetReferral": {
+      "rva": 43998,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSetDomainNameDns": {
+      "rva": 50728,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscQueryInformationFile": {
+      "rva": 77792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 16776,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralIterate": {
+      "rva": 66624,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSurrogatePostProcess": {
+      "rva": 77734,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeAllocateCalloutStack": {
+      "rva": 16672,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableCredentialsConflictDetect": {
+      "rva": 63932,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCheckReferralString": {
+      "rva": 75870,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralRelease": {
+      "rva": 66318,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGenerateDomainReferralsFromResponse": {
+      "rva": 73016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 20480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 16832,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGlobalData": {
+      "rva": 21472,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SspiEncodeStringsAsAuthIdentity": {
+      "rva": 16432,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmReleaseHandleContext": {
+      "rva": 39688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 16744,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscDomainCacheLookup": {
+      "rva": 25418,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSetCurrentDcContext": {
+      "rva": 44756,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetCurrentDcContext": {
+      "rva": 44836,
+      "size": 0,
+      "tag": 10
+    },
+    "DFSC_DFS_SHARE_CHECK_ECP_GUID": {
+      "rva": 16940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyLuid": {
+      "rva": 16548,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmValidateState": {
+      "rva": 29970,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSurrogateCreate": {
+      "rva": 42080,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 16820,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateCheckNegativeCache": {
+      "rva": 12184,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSubAuthoritySid": {
+      "rva": 16660,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetIpcConnectionHandle": {
+      "rva": 35052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateResolvePrefix": {
+      "rva": 16420,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSetMatchingTarget": {
+      "rva": 71344,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnOpenIpcConnection": {
+      "rva": 34756,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateTreeConnectName": {
+      "rva": 48008,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReleaseDcContext": {
+      "rva": 44456,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctlPathTryCscErrorListCount": {
+      "rva": 20868,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCacheLookup": {
+      "rva": 24582,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 20832,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableFree": {
+      "rva": 63672,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 16868,
+      "size": 0,
+      "tag": 10
+    },
+    "IoGetIrpExtraCreateParameter": {
+      "rva": 11226,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 11732,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateCscEa": {
+      "rva": 46094,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dd": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateNetUseConnection": {
+      "rva": 48578,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZD": {
+      "rva": 7638,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 16848,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SD": {
+      "rva": 7522,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 12022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 16492,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDSS": {
+      "rva": 6386,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableInitialize": {
+      "rva": 64248,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableDelete": {
+      "rva": 38592,
+      "size": 0,
+      "tag": 10
+    },
+    "DfsLUIDDeviceMapsEnabled": {
+      "rva": 20928,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmValidateLinkGetParent": {
+      "rva": 33534,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 11706,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPolicyExtendReferral": {
+      "rva": 66452,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGenerateDomainDcReferralFromResponse": {
+      "rva": 74170,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 16836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlPrefixUnicodeString": {
+      "rva": 16596,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimerDpc": {
+      "rva": 21024,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimer": {
+      "rva": 20960,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 12108,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlCreateDriveLetter": {
+      "rva": 52640,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 12108,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 7392,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCacheStore": {
+      "rva": 25684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeGenericTableAvl": {
+      "rva": 16576,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 20896,
+      "size": 0,
+      "tag": 10
+    },
+    "SspiLocalFree": {
+      "rva": 12256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 16692,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscValidateReferral": {
+      "rva": 32942,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCacheExpire": {
+      "rva": 26616,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscInitVariables": {
+      "rva": 82556,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableAllocateEntry": {
+      "rva": 39136,
+      "size": 0,
+      "tag": 10
+    },
+    "MUP_NULL_THUNK_DATA": {
+      "rva": 16424,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 16616,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 11718,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeStringEx": {
+      "rva": 16540,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZZ": {
+      "rva": 10268,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsCharInString": {
+      "rva": 40306,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetCacheReferral": {
+      "rva": 67800,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscDeleteSymbolicLink": {
+      "rva": 47842,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableInitialize": {
+      "rva": 39370,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZqsZZD": {
+      "rva": 5348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 16484,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnAllocate": {
+      "rva": 34548,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DS": {
+      "rva": 8344,
+      "size": 0,
+      "tag": 10
+    },
+    "MapSecurityError": {
+      "rva": 12232,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableDelete": {
+      "rva": 62852,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_SS": {
+      "rva": 10068,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qS": {
+      "rva": 8344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 16608,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 12116,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetPathComponents": {
+      "rva": 64348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 16824,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseGetSearchKey": {
+      "rva": 62460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 16844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindUnicodePrefix": {
+      "rva": 16876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SspiMarshalAuthIdentity": {
+      "rva": 16436,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredExtractCredentialsFromIrp": {
+      "rva": 38042,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmIntegratedStringCheck": {
+      "rva": 76190,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInsertExtraCreateParameter": {
+      "rva": 16520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFindExtraCreateParameter": {
+      "rva": 16588,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralSetPrimaryTarget": {
+      "rva": 67084,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmGetLinkReferralState": {
+      "rva": 30990,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSetDomainNameFlat": {
+      "rva": 50434,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 20908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQuerySessionIdToken": {
+      "rva": 16704,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 16860,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSpecialSetDc": {
+      "rva": 58094,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscTimerDispatch": {
+      "rva": 11022,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmInterLinkState": {
+      "rva": 30828,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateRestoreFileNameInFileObject": {
+      "rva": 16416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertUnicodePrefix": {
+      "rva": 16828,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredCreateKeymgrCredentials": {
+      "rva": 36248,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPathNameLookasideList": {
+      "rva": 21344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 16784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeUnicodePrefix": {
+      "rva": 16856,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableStore": {
+      "rva": 62700,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZs": {
+      "rva": 5092,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCacheDelete": {
+      "rva": 25630,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_MUP": {
+      "rva": 83808,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSystemControl": {
+      "rva": 43960,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPopulateDomainNameCache": {
+      "rva": 44900,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 20916,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqZq": {
+      "rva": 9952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwMakeTemporaryObject": {
+      "rva": 16724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 16644,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZq": {
+      "rva": 9374,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 16740,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralGetClientInfoSize": {
+      "rva": 68632,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsPseudoServer": {
+      "rva": 40480,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRefCacheLookup": {
+      "rva": 25380,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscInitDfsPath": {
+      "rva": 64932,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredVerify": {
+      "rva": 36630,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscAgeOutExpiredCacheEntries": {
+      "rva": 25110,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDDd": {
+      "rva": 9890,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 83296,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralSetCurrentAccessStatus": {
+      "rva": 10472,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnFree": {
+      "rva": 34360,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCachePurge": {
+      "rva": 4454,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreatePathErrorListCount": {
+      "rva": 20804,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlRemoveUnicodePrefix": {
+      "rva": 16640,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGenerateReferralFromResponse": {
+      "rva": 74662,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 16804,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetReferral": {
+      "rva": 68172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenSymbolicLinkObject": {
+      "rva": 16728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeString": {
+      "rva": 16572,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateNameFromUnicodeString": {
+      "rva": 65154,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 16620,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscTearDownTimer": {
+      "rva": 10642,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetDomainDcReferral": {
+      "rva": 75714,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dq": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Zq": {
+      "rva": 7638,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbCopyW": {
+      "rva": 8136,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetActiveDcInfo": {
+      "rva": 51520,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 6968,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFileSystemControl": {
+      "rva": 59998,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmSetReferralType": {
+      "rva": 67572,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSqmGetData": {
+      "rva": 8944,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmSendSynchFsctlIrp": {
+      "rva": 72816,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCleanupGetClientInfoParameters": {
+      "rva": 67356,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCallDriver": {
+      "rva": 27158,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameter": {
+      "rva": 16524,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSurrogatePreProcess": {
+      "rva": 77918,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscValidateDomainStatesTable": {
+      "rva": 20484,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetLinkReferral": {
+      "rva": 69868,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateFileEx": {
+      "rva": 16516,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateResolvePrefix": {
+      "rva": 12148,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 43358,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_MupLog": {
+      "rva": 16972,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZD": {
+      "rva": 9374,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetRefCache": {
+      "rva": 58204,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZD": {
+      "rva": 7742,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSetActiveDcForDomain": {
+      "rva": 51022,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateGetUncProviderDeviceObject": {
+      "rva": 12136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__towupper": {
+      "rva": 16708,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsReservedShare": {
+      "rva": 40360,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSurrogateCreatePostProcess": {
+      "rva": 39830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 16716,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscValidateLinkStatesTable": {
+      "rva": 20500,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateCheckNegativeCache": {
+      "rva": 16408,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIrpExtraCreateParameter": {
+      "rva": 11238,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 83625,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmReferralTargetSortFunc": {
+      "rva": 72080,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFailoverErrorList": {
+      "rva": 20664,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmSetReferralTtl": {
+      "rva": 71216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupElementGenericTableFullAvl": {
+      "rva": 16552,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralGetType": {
+      "rva": 66484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZsZq": {
+      "rva": 5660,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 21792,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsErrorInList": {
+      "rva": 39540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObSetSecurityObjectByPointer": {
+      "rva": 16884,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralGetCurrentTarget": {
+      "rva": 66988,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDDZ": {
+      "rva": 5970,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZDD": {
+      "rva": 9484,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscDeRegisterWithMup": {
+      "rva": 77696,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 16756,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateRestoreFileNameInFileObject": {
+      "rva": 12160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 16880,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 11360,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 42754,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 16544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 16840,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 20904,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscValidateRootStatesTable": {
+      "rva": 20492,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscDomainCacheStore": {
+      "rva": 26912,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscDefaultLogString": {
+      "rva": 20656,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateSymbolicLink": {
+      "rva": 47682,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIrpExtraCreateParameter": {
+      "rva": 16600,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableStore": {
+      "rva": 38414,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscScavenger": {
+      "rva": 10780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 16448,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctlPathTryCscErrorList": {
+      "rva": 20836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 16816,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 16604,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 20876,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetNetUses": {
+      "rva": 54578,
+      "size": 0,
+      "tag": 10
+    },
+    "SspiMarshalAuthIdentity": {
+      "rva": 12220,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCleanup": {
+      "rva": 26992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateSymbolicLinkObject": {
+      "rva": 16720,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCompareStringsIgnoreTrailingChars": {
+      "rva": 40098,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCopyDcList": {
+      "rva": 49882,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnAllocatePath": {
+      "rva": 33764,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReleaseIpcConnection": {
+      "rva": 34474,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 43482,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 16388,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimerCompleteEvent": {
+      "rva": 20944,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmValidateRootGetParent": {
+      "rva": 33422,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 16456,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetLogonId": {
+      "rva": 46374,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MapSecurityError": {
+      "rva": 16428,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableDump": {
+      "rva": 38846,
+      "size": 0,
+      "tag": 10
+    },
+    "ShuffleFudgeFactor": {
+      "rva": 20932,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscAddEcpToIrp": {
+      "rva": 40630,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 8460,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 8460,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 8460,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_RFSMon": {
+      "rva": 16988,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseRelease": {
+      "rva": 60560,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 7054,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnOpenIpcConnectionCallin": {
+      "rva": 33952,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 11974,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 83768,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetEffectiveRequestorSessionId": {
+      "rva": 46440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCancellableWaitForSingleObject": {
+      "rva": 16468,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbPrintfW": {
+      "rva": 8248,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPackString": {
+      "rva": 46276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 16656,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetReferralFromPath": {
+      "rva": 6698,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetDomainDcReferralSize": {
+      "rva": 73388,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 11202,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredCreateCredentialsFromEAs": {
+      "rva": 37326,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetDriveLetterConnectionPath": {
+      "rva": 54182,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 16668,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 16888,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredCreateExplicitCredentials": {
+      "rva": 35272,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetDomainCacheNames": {
+      "rva": 51204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 16476,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctlPathErrorListCount": {
+      "rva": 20828,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCheckReferralTargetAddressSyntax": {
+      "rva": 10546,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 11997,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeSid": {
+      "rva": 16664,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnFreePath": {
+      "rva": 33890,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlNextUnicodePrefix": {
+      "rva": 16864,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmDoneState": {
+      "rva": 30978,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 16760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 16808,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscStateTextTable": {
+      "rva": 20552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 16712,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 83682,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableAllocateEntry": {
+      "rva": 63152,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateDeregisterProvider": {
+      "rva": 12196,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDZ": {
+      "rva": 4344,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZqD": {
+      "rva": 9484,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPathNameMaxDepth": {
+      "rva": 20920,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscApplyDeviceAcl": {
+      "rva": 81926,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 16648,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableLookup": {
+      "rva": 38314,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableCompareEntries": {
+      "rva": 39192,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCheckReferralSyntaxV34": {
+      "rva": 76526,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseCreate": {
+      "rva": 61014,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredGetKeymgrCredentials": {
+      "rva": 37640,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetDomainCache": {
+      "rva": 59732,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralNegativeCacheLookup": {
+      "rva": 67296,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlIsValidDriveLetterConnection": {
+      "rva": 54044,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEnumerateGenericTableAvl": {
+      "rva": 16564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 16612,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlGetClientInfo": {
+      "rva": 55728,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlStateTransition": {
+      "rva": 57992,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsSpecialShare": {
+      "rva": 40420,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredRelease": {
+      "rva": 36836,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqZdDDd": {
+      "rva": 6086,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlIsDfsPath": {
+      "rva": 52432,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreate": {
+      "rva": 35212,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetUseInfo": {
+      "rva": 46780,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctlPathErrorList": {
+      "rva": 20808,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscClose": {
+      "rva": 26992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeExtraCreateParameter": {
+      "rva": 16580,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetCoalescableTimer": {
+      "rva": 16796,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRemoveEcpFromIrp": {
+      "rva": 40540,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmDereferenceReferral": {
+      "rva": 70982,
+      "size": 0,
+      "tag": 10
+    },
+    "ksecdd_NULL_THUNK_DATA": {
+      "rva": 16444,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__qsort": {
+      "rva": 16772,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPathPrefixMatch": {
+      "rva": 6598,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameterList": {
+      "rva": 16528,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 12048,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimerWorkItem": {
+      "rva": 20936,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LL": {
+      "rva": 4188,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 11159,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 20900,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdq": {
+      "rva": 8460,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmIsTimeToRefresh": {
+      "rva": 72698,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmUnlinkReferral": {
+      "rva": 70700,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCacheInitialize": {
+      "rva": 25506,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableCompareEntries": {
+      "rva": 63712,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSetClientInfo": {
+      "rva": 56412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateRegisterProvider": {
+      "rva": 16400,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTablePurge": {
+      "rva": 38656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeExtraCreateParameterList": {
+      "rva": 16512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 16472,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsKnownDomainName": {
+      "rva": 66546,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlFlushDomainCache": {
+      "rva": 55440,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ksecdd": {
+      "rva": 83828,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 8460,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscSurrogateClose": {
+      "rva": 39756,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 17656,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseCheckPath": {
+      "rva": 61442,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetIrpExtraCreateParameter": {
+      "rva": 16592,
+      "size": 0,
+      "tag": 10
+    },
+    "g_OsVersionInfo": {
+      "rva": 21056,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConfigureIteratorPostValidate": {
+      "rva": 71312,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRefCacheStore": {
+      "rva": 26830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 16680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogatePurgeNegativeCacheEntry": {
+      "rva": 16412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 16780,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 11214,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseTableLookup": {
+      "rva": 62582,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeExpandKernelStackAndCalloutEx": {
+      "rva": 16532,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmCheckRefTypeState": {
+      "rva": 30150,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongAdd": {
+      "rva": 9026,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeletePagedLookasideList": {
+      "rva": 16632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializePagedLookasideList": {
+      "rva": 16676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReadStateEvent": {
+      "rva": 16460,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralGetServiceName": {
+      "rva": 66514,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableFreeEntry": {
+      "rva": 39166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFsControlFile": {
+      "rva": 16504,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRegisterMup": {
+      "rva": 77994,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 20880,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDZ": {
+      "rva": 5970,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferenceDcContext": {
+      "rva": 44724,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmAllocateReferral": {
+      "rva": 70910,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscPostProcessDataAccessState": {
+      "rva": 27514,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredCreateTargetNameCopy": {
+      "rva": 37116,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralGetClientInfoMarshall": {
+      "rva": 68900,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetUlongRegistryParameter": {
+      "rva": 65332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateDeregisterProvider": {
+      "rva": 16404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 16768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupElementGenericTableAvl": {
+      "rva": 16752,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscIsValidDriveLetter": {
+      "rva": 45894,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 16500,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 17776,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGenerateReferral": {
+      "rva": 73744,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetNormalReferralSize": {
+      "rva": 73584,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetDomainReferral": {
+      "rva": 75578,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteElementGenericTableAvl": {
+      "rva": 16560,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralIterateInitialize": {
+      "rva": 66946,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZsZ": {
+      "rva": 7914,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteSymbolicLink": {
+      "rva": 16624,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dSZ": {
+      "rva": 9174,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dsZ": {
+      "rva": 6220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDevice": {
+      "rva": 16480,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreatePathErrorList": {
+      "rva": 20780,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCheckReferralSyntaxV1": {
+      "rva": 75964,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverUnload": {
+      "rva": 43946,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZ": {
+      "rva": 4240,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZ": {
+      "rva": 4926,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseAdd": {
+      "rva": 61546,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZ": {
+      "rva": 4240,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscConnCloseIpcConnection": {
+      "rva": 33924,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscAgeOutOldestCacheEntries": {
+      "rva": 24928,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetDomainDCReferral": {
+      "rva": 70160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContext": {
+      "rva": 16700,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlRemoveDriveLetter": {
+      "rva": 54330,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscAddDfsShareCheckEcp": {
+      "rva": 41896,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmDispatchTable": {
+      "rva": 20512,
+      "size": 0,
+      "tag": 10
+    },
+    "DfsCheckLUIDDeviceMapsEnabled": {
+      "rva": 7470,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetVersion": {
+      "rva": 16764,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetRootReferral": {
+      "rva": 69580,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmValidateDomainGetParent": {
+      "rva": 32518,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCheckReferralSyntax": {
+      "rva": 76992,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralIsValid": {
+      "rva": 66420,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetReferralTtlTickCounts": {
+      "rva": 71070,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCancelIrp": {
+      "rva": 16464,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscInitializeTimer": {
+      "rva": 78044,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 16852,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmBuildFsctlIrp": {
+      "rva": 72516,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetRefCacheSizeLocked": {
+      "rva": 52224,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCreateNetUseTreeConnection": {
+      "rva": 47330,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFailoverErrorListCount": {
+      "rva": 20776,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 16792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 16800,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmCheckReferralSyntaxV2": {
+      "rva": 76248,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmGetPathConsumed": {
+      "rva": 70232,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetNormalizedDriveLetterUnicodeString": {
+      "rva": 46682,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlFlushRefCache": {
+      "rva": 54878,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmValidateLinkIterate": {
+      "rva": 32896,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCopyTargetAccessStatus": {
+      "rva": 71736,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetDomainReferral": {
+      "rva": 70076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 16872,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dqq": {
+      "rva": 8460,
+      "size": 0,
+      "tag": 10
+    },
+    "SspiEncodeStringsAsAuthIdentity": {
+      "rva": 12244,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_ECP_NETWORK_OPEN_CONTEXT": {
+      "rva": 16924,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralIterateCacheEnableCheck": {
+      "rva": 66600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQueryAuthenticationIdToken": {
+      "rva": 16696,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReferralReference": {
+      "rva": 10440,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetConnection": {
+      "rva": 45576,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscDeleteNetUseConnection": {
+      "rva": 49140,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 16892,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscFsctrlSetDcName": {
+      "rva": 50056,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmCreateHandleContext": {
+      "rva": 39606,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscInitUnwind": {
+      "rva": 43584,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmCreateCmContext": {
+      "rva": 40846,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCredTableFree": {
+      "rva": 39492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 16508,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DfscTimerSpinLock": {
+      "rva": 20948,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscNetUseEnum": {
+      "rva": 62106,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscGetIpcConnection": {
+      "rva": 34838,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscRmValidateDomainIterate": {
+      "rva": 32530,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZ": {
+      "rva": 4344,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertElementGenericTableFullAvl": {
+      "rva": 16556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 16452,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_L": {
+      "rva": 4142,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_l": {
+      "rva": 4142,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_h": {
+      "rva": 8518,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 12085,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 4142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemoveExtraCreateParameter": {
+      "rva": 16584,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 12118,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscReplaceFileObjectInformation": {
+      "rva": 27046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Z": {
+      "rva": 4828,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 12076,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 5238,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_s": {
+      "rva": 5888,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 4142,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 16392,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 42532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcschr": {
+      "rva": 16732,
+      "size": 0,
+      "tag": 10
+    },
+    "DfscCmGetRootReferralState": {
+      "rva": 30268,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 83848,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZsq": {
+      "rva": 4674,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

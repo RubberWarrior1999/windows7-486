@@ -1,0 +1,2289 @@
+{
+  "generated_utc": "2026-11-30T20:26:35.532084+00:00",
+  "source_sha256": "35284174a42039c3c1ff8a3c8bc187a5e067c7782fc62d19749c2cb28c4e36c7",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/wanarp.pdb/06690B68F2324037BDD47FC34F7034041/wanarp.pdb",
+  "pdb_guid": "06690b68-f232-4037-bdd4-7fc34f703404",
+  "pdb_age": 1,
+  "pdb_sha256": "7c9cbe04e263370f16ea129c82683dca4dd916fd53f686b071ff015f255cf2b7",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "06690b68-f232-4037-bdd4-7fc34f703404",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "RtlStringExValidateDestW": {
+      "rva": 9026,
+      "size": 45,
+      "tag": 5
+    },
+    "RtlStringCopyWorkerW": {
+      "rva": 9076,
+      "size": 82,
+      "tag": 5
+    },
+    "RtlStringExHandleOtherFlagsW": {
+      "rva": 9210,
+      "size": 146,
+      "tag": 5
+    },
+    "RtlStringValidateDestAndLengthW": {
+      "rva": 8974,
+      "size": 46,
+      "tag": 5
+    },
+    "RtlStringLengthWorkerW": {
+      "rva": 8918,
+      "size": 50,
+      "tag": 5
+    },
+    "RtlStringExHandleFillBehindNullW": {
+      "rva": 9164,
+      "size": 41,
+      "tag": 5
+    },
+    "_imp__NmrRegisterClient": {
+      "rva": 16528,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpLinkDownIndicationWorkItem": {
+      "rva": 43992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCompleteUnbindAdapterEx": {
+      "rva": 16488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 16760,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 16648,
+      "size": 0,
+      "tag": 10
+    },
+    "IsBindingPresent": {
+      "rva": 34102,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisStatus": {
+      "rva": 7798,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAbsoluteToSelfRelativeSD": {
+      "rva": 16816,
+      "size": 0,
+      "tag": 10
+    },
+    "GetTimeTicks": {
+      "rva": 7694,
+      "size": 0,
+      "tag": 10
+    },
+    "g_pServerAdapter": {
+      "rva": 22528,
+      "size": 0,
+      "tag": 10
+    },
+    "AddressFamilyInformation": {
+      "rva": 21264,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetSaclSecurityDescriptor": {
+      "rva": 16768,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::MFEHPKNE::`string'": {
+      "rva": 60362,
+      "size": 0,
+      "tag": 10
+    },
+    "FllwanpGetCompartmentInformation": {
+      "rva": 13214,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateReadCreateClassCreationSettings": {
+      "rva": 28397,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilCreateWstrKey": {
+      "rva": 31187,
+      "size": 0,
+      "tag": 10
+    },
+    "wcschr": {
+      "rva": 14272,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpInitiateOffload": {
+      "rva": 10910,
+      "size": 0,
+      "tag": 10
+    },
+    "FlCleanupNaProviderContext": {
+      "rva": 13744,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrpDeregisterV4Provider": {
+      "rva": 10104,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetWstrString": {
+      "rva": 31693,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 62922,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrProviderDetachClientComplete": {
+      "rva": 13916,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlAddAceToAcl": {
+      "rva": 28896,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpSetupWfpCallOuts": {
+      "rva": 58638,
+      "size": 0,
+      "tag": 10
+    },
+    "GetAdapterFromDeviceGuid": {
+      "rva": 34140,
+      "size": 0,
+      "tag": 10
+    },
+    "GetMTUSize": {
+      "rva": 35362,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 21256,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCloseNdisWan": {
+      "rva": 6280,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 13803,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpDeleteDialOutSubInterfaceComplete": {
+      "rva": 33528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisIfDeregisterProvider": {
+      "rva": 16456,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ModuleV4": {
+      "rva": 21824,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ModuleV6": {
+      "rva": 22112,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisIpPnPEventHandler": {
+      "rva": 24820,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpSendNeighborSolicitation": {
+      "rva": 10656,
+      "size": 0,
+      "tag": 10
+    },
+    "WfpMutex": {
+      "rva": 21760,
+      "size": 0,
+      "tag": 10
+    },
+    "ServerInterfaceGuid": {
+      "rva": 20480,
+      "size": 0,
+      "tag": 10
+    },
+    "FlNaStart": {
+      "rva": 13158,
+      "size": 0,
+      "tag": 10
+    },
+    "g_wrBindMutex": {
+      "rva": 22496,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 14620,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpUnmapInterface": {
+      "rva": 37944,
+      "size": 0,
+      "tag": 10
+    },
+    "WanFreeLuidIndex": {
+      "rva": 50300,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_DESTINATION_ADDRESS": {
+      "rva": 18788,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 31754,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_DESTINATION_INTERFACE_INDEX": {
+      "rva": 18820,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateSymbolicLink": {
+      "rva": 16696,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrpWaitV6Provider": {
+      "rva": 10706,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpMapAdapter": {
+      "rva": 38804,
+      "size": 0,
+      "tag": 10
+    },
+    "RtInitializeDebug": {
+      "rva": 7906,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrDeregisterProviderComplete": {
+      "rva": 10610,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 16636,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rgulConns": {
+      "rva": 22560,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 63020,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAdvanceNetBufferList": {
+      "rva": 13976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisFreeNetBufferListContext": {
+      "rva": 16432,
+      "size": 0,
+      "tag": 10
+    },
+    "IoDevObjCreateDeviceSecure": {
+      "rva": 26987,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_FL_WANARP_MODULEID": {
+      "rva": 18272,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueSetFullBuffer": {
+      "rva": 31100,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 16724,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpAddInterfaceComplete": {
+      "rva": 33382,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetFullBuffer": {
+      "rva": 31349,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpSetLookaheadComplete": {
+      "rva": 6842,
+      "size": 0,
+      "tag": 10
+    },
+    "g_fPagesLocked": {
+      "rva": 21704,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_INTERFACE_INDEX": {
+      "rva": 18804,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibIoCreateDeviceSecure": {
+      "rva": 26763,
+      "size": 0,
+      "tag": 10
+    },
+    "FlAttachNaProvider": {
+      "rva": 13554,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeviceObjectType": {
+      "rva": 16756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 16388,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 16620,
+      "size": 0,
+      "tag": 10
+    },
+    "CmpRegUtilAllocateUnicodeString": {
+      "rva": 31402,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrpDetachClientWorkerRoutine": {
+      "rva": 10496,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_NDIS_MODULEID": {
+      "rva": 18296,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateDiscriptor": {
+      "rva": 21744,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientDetachProviderComplete": {
+      "rva": 14108,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnicodeStringToAnsiString": {
+      "rva": 16844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 16804,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpFlushQueuedNetBufferLists": {
+      "rva": 55454,
+      "size": 0,
+      "tag": 10
+    },
+    "WanDeleteUserModeInterface": {
+      "rva": 54004,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCompleteBindAdapterEx": {
+      "rva": 16484,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCatExW": {
+      "rva": 9720,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCopyNetBufferListEx": {
+      "rva": 14072,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisIfQueryHandler": {
+      "rva": 5330,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrpDeregisterV6Provider": {
+      "rva": 10144,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetOwnerSecurityDescriptor": {
+      "rva": 16776,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpSendPackets": {
+      "rva": 55812,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 16616,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpStartModule": {
+      "rva": 7922,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSddlSecurityDescriptorFromSDDL": {
+      "rva": 30412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 16704,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateMdl": {
+      "rva": 13952,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 16396,
+      "size": 0,
+      "tag": 10
+    },
+    "FlNaStop": {
+      "rva": 13192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 16712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 16632,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrAttachClient": {
+      "rva": 10206,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDropNetbiosPacket": {
+      "rva": 11704,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateLoadSecurityDescriptor": {
+      "rva": 28046,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetUcString": {
+      "rva": 31646,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpParsePacket": {
+      "rva": 11608,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrpWaitV4Provider": {
+      "rva": 10674,
+      "size": 0,
+      "tag": 10
+    },
+    "ultoaW": {
+      "rva": 46532,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDriverCleanupNotification": {
+      "rva": 8838,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpInvalidateOffloadState": {
+      "rva": 10910,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineClose0": {
+      "rva": 16592,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DriverRefCountEvent": {
+      "rva": 21792,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpSetupExternalName": {
+      "rva": 25538,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterProvider": {
+      "rva": 13904,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_CONDITION_IP_REMOTE_ADDRESS": {
+      "rva": 18772,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisCloseAdapterComplete": {
+      "rva": 25020,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisUnbindAdapter": {
+      "rva": 25188,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpScheduleWorkItem": {
+      "rva": 10072,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpReturnNetBufferListChain": {
+      "rva": 57314,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCreateAdapter": {
+      "rva": 32774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 16856,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioAllocateAndReferenceCloneNetBufferList": {
+      "rva": 14012,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateReadStackCreationSettingsFromKey": {
+      "rva": 28075,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 16852,
+      "size": 0,
+      "tag": 10
+    },
+    "GetRcvLinkSpeed": {
+      "rva": 35454,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRetreatNetBufferDataStart": {
+      "rva": 16444,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCloseAdapterEx": {
+      "rva": 16480,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 14332,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rwlAdapterLock": {
+      "rva": 22400,
+      "size": 0,
+      "tag": 10
+    },
+    "FlNaWait": {
+      "rva": 13782,
+      "size": 0,
+      "tag": 10
+    },
+    "fwpkclnt_NULL_THUNK_DATA": {
+      "rva": 16612,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ulConnTableSize": {
+      "rva": 22592,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineOpen0": {
+      "rva": 14344,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPFORWARD_V4": {
+      "rva": 18740,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpIsConnectionTableEmpty": {
+      "rva": 40716,
+      "size": 0,
+      "tag": 10
+    },
+    "NDIS_NULL_THUNK_DATA": {
+      "rva": 16500,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 13892,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverCleanup": {
+      "rva": 8644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 16708,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpLinkUpIndication": {
+      "rva": 44734,
+      "size": 0,
+      "tag": 10
+    },
+    "ConvertGuidToString": {
+      "rva": 46720,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueGetDword": {
+      "rva": 31246,
+      "size": 0,
+      "tag": 10
+    },
+    "g_leMappedAdapterList": {
+      "rva": 22584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___snwprintf": {
+      "rva": 16780,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmLockPagableDataSection": {
+      "rva": 16656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 16744,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCatW": {
+      "rva": 9654,
+      "size": 0,
+      "tag": 10
+    },
+    "SeUtilSecurityInfoFromSecurityDescriptor": {
+      "rva": 27277,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 16848,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpAddSubnetFilters": {
+      "rva": 57424,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlGetAclForString": {
+      "rva": 29267,
+      "size": 0,
+      "tag": 10
+    },
+    "FlDetachNaProvider": {
+      "rva": 13698,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 16688,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpInitializeResource": {
+      "rva": 25724,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpCompleteNetBufferListChainHelper": {
+      "rva": 56968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 16620,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCompleteIrp": {
+      "rva": 50036,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlDaclFromSDDLString": {
+      "rva": 30034,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpClearPacketFilterComplete": {
+      "rva": 4232,
+      "size": 0,
+      "tag": 10
+    },
+    "WanStartStopQueuing": {
+      "rva": 48774,
+      "size": 0,
+      "tag": 10
+    },
+    "g_puipConnTable": {
+      "rva": 22516,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRouterLinkDownHandler": {
+      "rva": 43758,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlParseWideStringUlong": {
+      "rva": 29059,
+      "size": 0,
+      "tag": 10
+    },
+    "WanUnload": {
+      "rva": 25758,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rwlIfLock": {
+      "rva": 22432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioFreeMdl": {
+      "rva": 16544,
+      "size": 0,
+      "tag": 10
+    },
+    "g_lePendingV6NotificationList": {
+      "rva": 22536,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterAdd0": {
+      "rva": 14284,
+      "size": 0,
+      "tag": 10
+    },
+    "WanAllocLuidIndex": {
+      "rva": 50234,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpInitNdiswanAdapterInfo": {
+      "rva": 24582,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_IPPACKET_V6": {
+      "rva": 18724,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueGetFullBuffer": {
+      "rva": 30850,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrRegisterProvider": {
+      "rva": 16568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 16820,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioCompleteCopyNetBufferListChain": {
+      "rva": 14048,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueGetFullBuffer": {
+      "rva": 31296,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpCompleteNdisNetBufferListChain": {
+      "rva": 57146,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_IPFORWARD_V6": {
+      "rva": 18756,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 7544,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 61818,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeConnection": {
+      "rva": 7736,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_SYS_ALL_NS_ALL_buffer": {
+      "rva": 17356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrWaitForProviderDeregisterComplete": {
+      "rva": 16564,
+      "size": 0,
+      "tag": 10
+    },
+    "DereferenceDriver": {
+      "rva": 8560,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefReleaseSpinLockFromDpcLevel": {
+      "rva": 16736,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrDeregisterClient": {
+      "rva": 14096,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NETIO": {
+      "rva": 63040,
+      "size": 0,
+      "tag": 10
+    },
+    "g_llNotificationBlocks": {
+      "rva": 22304,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsnicmp": {
+      "rva": 14260,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteInterface": {
+      "rva": 47272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 16664,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisDeregisterProtocolDriver": {
+      "rva": 16468,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRemoveSubnetFilters": {
+      "rva": 58188,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpFreeDriverStructures": {
+      "rva": 8274,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterClient": {
+      "rva": 14084,
+      "size": 0,
+      "tag": 10
+    },
+    "sourceroute_unspecified": {
+      "rva": 18608,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlLookupAccessMaskInTable": {
+      "rva": 28787,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisCancelSendNetBufferLists": {
+      "rva": 16420,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmEngineClose0": {
+      "rva": 14308,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrDeregisterProvider": {
+      "rva": 16556,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDoNdisRequest": {
+      "rva": 4368,
+      "size": 0,
+      "tag": 10
+    },
+    "WanSetInterfaceSubnetInfo": {
+      "rva": 50356,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRegisterInterface": {
+      "rva": 36684,
+      "size": 0,
+      "tag": 10
+    },
+    "ComputeSizeOfSubnetFilterInfoRequired": {
+      "rva": 57348,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpGetLinkLayerSourceRoute": {
+      "rva": 10642,
+      "size": 0,
+      "tag": 10
+    },
+    "EnterModuleCode": {
+      "rva": 8040,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAllocateNetBufferListContext": {
+      "rva": 16428,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpPreparePacketsForSend": {
+      "rva": 55546,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetDaclSecurityDescriptor": {
+      "rva": 16764,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAdvanceNetBufferList": {
+      "rva": 16524,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpAddGroup": {
+      "rva": 7788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioInitializeNetBufferListContext": {
+      "rva": 16580,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_fwpkclnt": {
+      "rva": 63080,
+      "size": 0,
+      "tag": 10
+    },
+    "WanMapServerAdapter": {
+      "rva": 47708,
+      "size": 0,
+      "tag": 10
+    },
+    "OpenRegKey": {
+      "rva": 25648,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpClearPendingIrps": {
+      "rva": 8420,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 62690,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpTerminateOffload": {
+      "rva": 10910,
+      "size": 0,
+      "tag": 10
+    },
+    "g_lePendingV4NotificationList": {
+      "rva": 22520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrClientAttachProvider": {
+      "rva": 16516,
+      "size": 0,
+      "tag": 10
+    },
+    "FWPM_LAYER_OUTBOUND_IPPACKET_V4": {
+      "rva": 18708,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSetSecurityAccessMask": {
+      "rva": 27457,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpStopModule": {
+      "rva": 8726,
+      "size": 0,
+      "tag": 10
+    },
+    "FlNaClientNotify": {
+      "rva": 18232,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpQuerySubInterface": {
+      "rva": 10852,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 16680,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteInterfaceFromIp": {
+      "rva": 35068,
+      "size": 0,
+      "tag": 10
+    },
+    "_snwprintf": {
+      "rva": 14248,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrV4ProviderState": {
+      "rva": 20496,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpMapAddress": {
+      "rva": 7788,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrV6ProviderState": {
+      "rva": 20872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSecurityDescriptor": {
+      "rva": 16788,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 16672,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 16864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrDeregisterClient": {
+      "rva": 16552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterAdd0": {
+      "rva": 16608,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilOpenExistingUcKey": {
+      "rva": 30557,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpFreeNetBufferListChain": {
+      "rva": 11520,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCreateInterfaceContext": {
+      "rva": 36394,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisRegisterProtocolDriver": {
+      "rva": 16452,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 16676,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilCreateUcKey": {
+      "rva": 30642,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibRtlInitUnicodeStringEx": {
+      "rva": 14155,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferList": {
+      "rva": 16504,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverWait": {
+      "rva": 7912,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 21260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoIsWdmVersionAvailable": {
+      "rva": 16796,
+      "size": 0,
+      "tag": 10
+    },
+    "WanAddUserModeInterface": {
+      "rva": 51518,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 14320,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToULong": {
+      "rva": 7644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 16392,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rlConnTableLock": {
+      "rva": 22576,
+      "size": 0,
+      "tag": 10
+    },
+    "ExitModuleCode": {
+      "rva": 8180,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpSetProtocolTypeComplete": {
+      "rva": 6990,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpIpDeleteSubInterfaceCompleteWorkItem": {
+      "rva": 38374,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfLowerIrql": {
+      "rva": 16384,
+      "size": 0,
+      "tag": 10
+    },
+    "FwpmFilterDeleteById0": {
+      "rva": 14296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 16732,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpAddSubInterfaceComplete": {
+      "rva": 33456,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpv6NotifyDemandDialCallOut": {
+      "rva": 58528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsnicmp": {
+      "rva": 16800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetGroupSecurityDescriptor": {
+      "rva": 16772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 16828,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteAdapter": {
+      "rva": 34016,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteConnEntryPassive": {
+      "rva": 41152,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForProviderDeregisterComplete": {
+      "rva": 13928,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueSetUcString": {
+      "rva": 31472,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_WANARPV6_MODULEID": {
+      "rva": 18636,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpFreeBindResourcesAndReleaseLock": {
+      "rva": 24944,
+      "size": 0,
+      "tag": 10
+    },
+    "g_hNdisIfProviderHandle": {
+      "rva": 21700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 16660,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpDeleteInterfaceComplete": {
+      "rva": 33566,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 63000,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpv4ClassifyDemandDialCallOut": {
+      "rva": 58478,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpHandleDemandDialCallOutRequest": {
+      "rva": 54902,
+      "size": 0,
+      "tag": 10
+    },
+    "GetXmitLinkSpeed": {
+      "rva": 35404,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 13880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioDereferenceNetBufferListChain": {
+      "rva": 16576,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRemoveWfpCallOuts": {
+      "rva": 58538,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrClientAttachProvider": {
+      "rva": 14120,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpSendNeighborAdvertisement": {
+      "rva": 10656,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpInitializeDriverStructures": {
+      "rva": 61446,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlSecurityDescriptorFromSDDLString": {
+      "rva": 30201,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrRegisterProvider": {
+      "rva": 13940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 16728,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCopyExW": {
+      "rva": 9362,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 16684,
+      "size": 0,
+      "tag": 10
+    },
+    "RoReferenceEx": {
+      "rva": 13114,
+      "size": 0,
+      "tag": 10
+    },
+    "PfnIoValidateDeviceIoControlAccess": {
+      "rva": 21740,
+      "size": 0,
+      "tag": 10
+    },
+    "g_leIfList": {
+      "rva": 22448,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioInitializeNetBufferListContext": {
+      "rva": 14060,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilOpenExistingWstrKey": {
+      "rva": 31137,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KefAcquireSpinLockAtDpcLevel": {
+      "rva": 16740,
+      "size": 0,
+      "tag": 10
+    },
+    "WanDispatch": {
+      "rva": 26150,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 62747,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisOpenAdapterComplete": {
+      "rva": 25290,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpQueryOffloadState": {
+      "rva": 10910,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisPnPEvent": {
+      "rva": 24858,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdvanceNetBufferDataStart": {
+      "rva": 16440,
+      "size": 0,
+      "tag": 10
+    },
+    "WaitTillDriverDereferenced": {
+      "rva": 8602,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisSetOptions": {
+      "rva": 10664,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpReleaseResource": {
+      "rva": 8376,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateInitEmptyCreationSettings": {
+      "rva": 27513,
+      "size": 0,
+      "tag": 10
+    },
+    "g_rlStateLock": {
+      "rva": 22548,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpNdisCompleteBindAdapter": {
+      "rva": 25116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 16824,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpAddAdapterToIp": {
+      "rva": 37318,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrWaitForClientDeregisterComplete": {
+      "rva": 16512,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpFindInterfaceGivenIndex": {
+      "rva": 33948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyBufferToMdl": {
+      "rva": 16540,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeinitializeNdis": {
+      "rva": 25982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 16832,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 16624,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCreateConnEntry": {
+      "rva": 40318,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpv4NotifyDemandDialCallOut": {
+      "rva": 58528,
+      "size": 0,
+      "tag": 10
+    },
+    "WanCancelNotificationIrp": {
+      "rva": 49974,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpDummyInterfaceDeleteComplete": {
+      "rva": 49230,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRemoveAllAdaptersFromIp": {
+      "rva": 4586,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrpRegisterProviders": {
+      "rva": 62486,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ulNextConnIndex": {
+      "rva": 22416,
+      "size": 0,
+      "tag": 10
+    },
+    "IopDevObjAdjustNewDeviceParameters": {
+      "rva": 26794,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmEngineOpen0": {
+      "rva": 16604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 16784,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NSI_MODULE_ID": {
+      "rva": 18676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisAdjustNetBufferCurrentMdl": {
+      "rva": 16416,
+      "size": 0,
+      "tag": 10
+    },
+    "ReferenceDriver": {
+      "rva": 8540,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_MS_WANARPV4_MODULEID": {
+      "rva": 18612,
+      "size": 0,
+      "tag": 10
+    },
+    "WanProcessConnectionFailure": {
+      "rva": 47298,
+      "size": 0,
+      "tag": 10
+    },
+    "GetPacketIPInfo": {
+      "rva": 14355,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSetEvent": {
+      "rva": 16472,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateSysAllInherittedSecurityDescriptor": {
+      "rva": 21296,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioFreeMdl": {
+      "rva": 14036,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpv6ClassifyDemandDialCallOut": {
+      "rva": 58478,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOpenAdapterEx": {
+      "rva": 16476,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisIfSetHandler": {
+      "rva": 24930,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 16720,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisReceivePackets": {
+      "rva": 11808,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteRouterInterface": {
+      "rva": 53724,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioRetreatNetBufferList": {
+      "rva": 14000,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ulNumMappedAdapters": {
+      "rva": 22596,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioCompleteCopyNetBufferListChain": {
+      "rva": 16548,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 13824,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpLinkDownIndication": {
+      "rva": 46102,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpUnmapServerInterface": {
+      "rva": 33636,
+      "size": 0,
+      "tag": 10
+    },
+    "FlpCompleteNetBufferListChain": {
+      "rva": 57034,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisSendNetBufferLists": {
+      "rva": 16424,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteConnEntry": {
+      "rva": 41480,
+      "size": 0,
+      "tag": 10
+    },
+    "NmrWaitForClientDeregisterComplete": {
+      "rva": 14132,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisOidRequest": {
+      "rva": 16404,
+      "size": 0,
+      "tag": 10
+    },
+    "WanRecreateInterface": {
+      "rva": 49238,
+      "size": 0,
+      "tag": 10
+    },
+    "IoDeviceObjectType": {
+      "rva": 16756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioRetreatNetBufferList": {
+      "rva": 16508,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_NSI_ACCESS_ID": {
+      "rva": 18692,
+      "size": 0,
+      "tag": 10
+    },
+    "ksl_ref_debug": {
+      "rva": 21696,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpSetInterface": {
+      "rva": 10838,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 16628,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpAcquireResource": {
+      "rva": 8328,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateOpenClassKey": {
+      "rva": 27546,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateFreeStackCreationSettings": {
+      "rva": 28013,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisScheduleWorkItem": {
+      "rva": 16492,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpUpdateConnEntryWithLinkUpInfo": {
+      "rva": 40110,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferListChain": {
+      "rva": 13964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 16644,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpDeleteGroup": {
+      "rva": 10656,
+      "size": 0,
+      "tag": 10
+    },
+    "DereferenceAdapterContext": {
+      "rva": 4148,
+      "size": 0,
+      "tag": 10
+    },
+    "FlStartedModules": {
+      "rva": 22096,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 13868,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpQueryInterface": {
+      "rva": 10838,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateAndReferenceCloneNetBufferList": {
+      "rva": 16536,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongAdd": {
+      "rva": 4186,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpDeleteSubInterfaceComplete": {
+      "rva": 40038,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 16716,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioDereferenceNetBufferList": {
+      "rva": 13988,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrProviderDetachClientComplete": {
+      "rva": 16560,
+      "size": 0,
+      "tag": 10
+    },
+    "g_lePendingV4IrpList": {
+      "rva": 22464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateAndReferenceCopyNetBufferListEx": {
+      "rva": 16532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiCalloutUnregisterAndDeleteByKey0": {
+      "rva": 16596,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisIfDeregisterInterface": {
+      "rva": 16408,
+      "size": 0,
+      "tag": 10
+    },
+    "g_bQueueNotifications": {
+      "rva": 22412,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCreateAndRegisterInterface": {
+      "rva": 37032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 16836,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpIpDeleteSpecialSubInterfaceComplete": {
+      "rva": 38170,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisIfAllocateNetLuidIndex": {
+      "rva": 16464,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRemoveAllConnections": {
+      "rva": 46382,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpLastOidComplete": {
+      "rva": 6572,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 16652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 16808,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlCopyBufferToMdl": {
+      "rva": 14024,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpSetCloseEventIfRequired": {
+      "rva": 4282,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibInit": {
+      "rva": 26668,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 16792,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCreateNewAdapter": {
+      "rva": 34356,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpAddIpv6DemandDialFilter": {
+      "rva": 59644,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpQueueNetBufferLists": {
+      "rva": 10918,
+      "size": 0,
+      "tag": 10
+    },
+    "g_DriverRefCount": {
+      "rva": 22384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 16692,
+      "size": 0,
+      "tag": 10
+    },
+    "g_ulNumDialOutInterfaces": {
+      "rva": 22544,
+      "size": 0,
+      "tag": 10
+    },
+    "FlNaClientDispatch": {
+      "rva": 18268,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpRemoveAllAdapters": {
+      "rva": 5160,
+      "size": 0,
+      "tag": 10
+    },
+    "SDDL_SYS_ALL_NS_ALL": {
+      "rva": 17388,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteSymbolicLink": {
+      "rva": 16700,
+      "size": 0,
+      "tag": 10
+    },
+    "NETIO_NULL_THUNK_DATA": {
+      "rva": 16584,
+      "size": 0,
+      "tag": 10
+    },
+    "IopDevObjApplyPostCreationSettings": {
+      "rva": 26860,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpNdisOpenAdapter": {
+      "rva": 7138,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVCLASS_NETTRANS": {
+      "rva": 17396,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 7594,
+      "size": 0,
+      "tag": 10
+    },
+    "NPI_FRAMING_LAYER_ID": {
+      "rva": 18660,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisRequestComplete": {
+      "rva": 4520,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueGetDword": {
+      "rva": 30755,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObOpenObjectByPointer": {
+      "rva": 16752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NmrClientDetachProviderComplete": {
+      "rva": 16520,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpLinkUpIndicationWorkItem": {
+      "rva": 41548,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrDetachClient": {
+      "rva": 10738,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpDeleteConnEntryPostSubifDel": {
+      "rva": 40700,
+      "size": 0,
+      "tag": 10
+    },
+    "WanProcessNotification": {
+      "rva": 51280,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpCreateAdapterContext": {
+      "rva": 35504,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioAllocateMdl": {
+      "rva": 16572,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NDIS": {
+      "rva": 63060,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisGetDataBuffer": {
+      "rva": 16436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisIfRegisterInterface": {
+      "rva": 16496,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisSendComplete": {
+      "rva": 11244,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNdisBindAdapter": {
+      "rva": 7334,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 16640,
+      "size": 0,
+      "tag": 10
+    },
+    "NdisAdjustNetBufferCurrentMdl": {
+      "rva": 14144,
+      "size": 0,
+      "tag": 10
+    },
+    "WanNmrCleanupClientContext": {
+      "rva": 10574,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateUpdateStackCreationSettings": {
+      "rva": 27802,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireCancelSpinLock": {
+      "rva": 16668,
+      "size": 0,
+      "tag": 10
+    },
+    "ReversePszW": {
+      "rva": 46464,
+      "size": 0,
+      "tag": 10
+    },
+    "g_lePendingV6IrpList": {
+      "rva": 22456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpiCalloutRegisterAndAddWithoutDevice0": {
+      "rva": 16600,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpSetPacketFilterComplete": {
+      "rva": 6684,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlGetSidForString": {
+      "rva": 28634,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisIfRegisterProvider": {
+      "rva": 16448,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibInitialized": {
+      "rva": 21732,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FwpmFilterDeleteById0": {
+      "rva": 16588,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpCancelSendPackets": {
+      "rva": 56704,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpAllocateAndInitializeConnectionEntry": {
+      "rva": 40812,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 16868,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpIpAddSubInterface": {
+      "rva": 37644,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpAddIpv4DemandDialFilter": {
+      "rva": 59124,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisReturnNetBufferLists": {
+      "rva": 16412,
+      "size": 0,
+      "tag": 10
+    },
+    "WanpTransmitQueuedPackets": {
+      "rva": 56782,
+      "size": 0,
+      "tag": 10
+    },
+    "WanIpUpdateOffloadState": {
+      "rva": 10910,
+      "size": 0,
+      "tag": 10
+    },
+    "g_llConnBlocks": {
+      "rva": 22016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 16840,
+      "size": 0,
+      "tag": 10
+    },
+    "irqldebug": {
+      "rva": 21708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NdisIfFreeNetLuidIndex": {
+      "rva": 16460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetSecurityObject": {
+      "rva": 16748,
+      "size": 0,
+      "tag": 10
+    },
+    "PfnIoCreateDeviceSecure": {
+      "rva": 21736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUpcaseUnicodeString": {
+      "rva": 16860,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 16400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcschr": {
+      "rva": 16812,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 63100,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

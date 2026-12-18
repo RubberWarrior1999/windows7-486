@@ -1,0 +1,1066 @@
+[
+  {
+    "source": "r5/selector-native-tests.json",
+    "path": "evidence/r5/selector-native-tests.json",
+    "original_sha256": "2cd6edea4ec9a7b88948969daf2f0ab353bc014a8b5086501a33ecf36b6cd7b2",
+    "public_sha256": "eeff168375d72dc7d2a2bda3a2cf5ccbfcb86ce96f8604f907c4244c1b399971",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/grub-selector-tests.json",
+    "path": "evidence/r5/grub-selector-tests.json",
+    "original_sha256": "3fdf7fd9042bbd508a6a53483652593c176a36a3bcf47016f61c8ec3148d0c8a",
+    "public_sha256": "4aadc2d11a7de98b52a91d7d5d0bf57bcb2e49e018567e0430683af981c8fdc9",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-hal.json",
+    "path": "evidence/r5/native-hal.json",
+    "original_sha256": "541d9fc2008b8959c7de33c4d5aa731bead4b59d4b15437152a1ab4a33513a85",
+    "public_sha256": "a18a390ccb077c4753ba67b38135cdeb5f959422c0a4aeaf5bebfed7dd63613a",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/boot-failures.json",
+    "path": "evidence/r5/boot-failures.json",
+    "original_sha256": "e8ff28140f014cee5a85e603fb26bcf18c40cbd701915b297566133d5b0a5fdd",
+    "public_sha256": "d38efa5f99e6825f81f745021be84a7cf5ecc13bfc4c37f4ebe884f86cb7949d",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-normalization-repair.json",
+    "path": "evidence/r5/native-normalization-repair.json",
+    "original_sha256": "0841099899429a0425859423cbf4b339304630b32d9802392d406f5b7b661070",
+    "public_sha256": "ee7700210a24e963852a1a471f3065d865c0625a214bed57df1eb6dc6e5bcf5c",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-loader-policy-fix.json",
+    "path": "evidence/r5/native-loader-policy-fix.json",
+    "original_sha256": "737b75d73a7693f3744cd586a627526ab4c43af2be875c0f05ff2f1cf350d990",
+    "public_sha256": "74128c1ed9a349f98a0a4a205d4bb070d144143705d6c56773136bc927b65549",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-runtime-state-control.json",
+    "path": "evidence/r5/native-runtime-state-control.json",
+    "original_sha256": "0f438a061be99285bd6ac6dd6478af87f6d8af81c52c59e7654043d024d0df30",
+    "public_sha256": "bdd1e8d49ce93edd88930d2f1760241c28814a311296cb90393fca2e86a6accb",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-runtime-state.json",
+    "path": "evidence/r5/native-runtime-state.json",
+    "original_sha256": "ef41bd06ef4247cf217906e61eaa0cfd4358d0e6486beea8b5e59a6af3002554",
+    "public_sha256": "738ce3b019197af31e3ab5b3343e8e5b18ed08c7d1e1454d51e34e3c35053217",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-runtime-reader-correction.json",
+    "path": "evidence/r5/native-runtime-reader-correction.json",
+    "original_sha256": "f6437b6d5745ecdd9713ecbe2503e104f41522d0b7e3a0f123cd115760d7b980",
+    "public_sha256": "b60beb04c818a4ad7051b5ed6c8b17cfc8cfe4efbe571a27a41a2edf5a26dd84",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-installer-registry-check.json",
+    "path": "evidence/r5/native-installer-registry-check.json",
+    "original_sha256": "79bffe4ffc3f657634fbda8a8f74c18930743a18dc5c6be94bcdb03bd5698054",
+    "public_sha256": "215ee8a32aa94246bdadc9ffa3d2ac383f59ceb9caac530ec45755b1ee2dbbff",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-setup-screenshot.json",
+    "path": "evidence/r5/native-setup-screenshot.json",
+    "original_sha256": "29c0e4532328cae4da51913066641b92780598052d2a6c787281efd6c68a7e48",
+    "public_sha256": "82d8ec6e068b9a04e23c17d69e1e8bb0f9bf5325f16cb3be4464dfad6671ee59",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-setup-image-source-proof.json",
+    "path": "evidence/r5/native-setup-image-source-proof.json",
+    "original_sha256": "a68b0dac909a6fbd0dab14111e388057b9279a371668ce065b1d898562120589",
+    "public_sha256": "40776081c2c0c53a5071bac34343418ed1de9bf27aa93155c57d57213b3ca014",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/r5-reproducibility-proof.json",
+    "path": "evidence/r5/r5-reproducibility-proof.json",
+    "original_sha256": "6a5594644216ee2376b1b077187ad3eccdc48426bd21dec9d70e18b379a298f8",
+    "public_sha256": "e95bd9b00c811a77202d242c8c9d2954227adc3da1468e7abd834f570896ee57",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/cpu-auto-release.json",
+    "path": "evidence/r5/cpu-auto-release.json",
+    "original_sha256": "afe7495ef8a9bb5f01fa1b206e4c9aa1ea4d267f4d69682ca9857d55ec4e5f7b",
+    "public_sha256": "6715cba8e61e0047b2ce0bec873baa3e37b3a7601de12f3e672eafbaf533ac08",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native-boot-validation.json",
+    "path": "evidence/r5/native-boot-validation.json",
+    "original_sha256": "427d36cb7ad8f253039798b265b1566e6be1e1d0b95cf9e4339085cfe334b712",
+    "public_sha256": "8b5002a2cd811cf2b2430f5361a9d81d8f0371e3617097e99ad126e12eeddcbf",
+    "interpretation": "r5 candidate-specific result; consult current R5-STATUS.json"
+  },
+  {
+    "source": "r5/native/native-profile.json",
+    "path": "evidence/r5/native-profile.json",
+    "original_sha256": "9f6b6626133ae3df28d95b8c0f0d75864259007cec24d380dc968de592b28ba3",
+    "public_sha256": "9ad46ed4e5e1189d89c10af534247ae0b0a235fc1b2ec339bd2c4258d75b8d02",
+    "interpretation": "Native CPU profile, exact WIM identities and integration plans"
+  },
+  {
+    "source": "r6/direct-driver-release.json",
+    "path": "tables/R6-STATUS.json",
+    "original_sha256": "5c0a775757ced64e492ff1ec7cc4014c0fc74b1530a0ecde3b9b76eddc4e62e5",
+    "public_sha256": "a008bb793e10ae9e83aa94497d6fb4acb4991db7873524e251ad5b17cf6a0404",
+    "interpretation": "r6 current direct-driver release and validation limits"
+  },
+  {
+    "source": "r6/direct-driver-components.json",
+    "path": "evidence/r6/direct-driver-components.json",
+    "original_sha256": "898407b2a7cd16990e8be67bae0a75b21e37669de04e6e8a9d57b8d45e2b12f8",
+    "public_sha256": "25f5ea876b9d40e625734938c4db778c67834fe53985aed1b53e613b0ee52b07",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/direct-driver-tests.json",
+    "path": "evidence/r6/direct-driver-tests.json",
+    "original_sha256": "93e88fddf59681ad0c79aff02cf2cce40512c67b5208b3af84d76cb167447ec9",
+    "public_sha256": "7ed84f65396d02cfab79c092a551ff700ec84eecbf776f28a039f4a9271e42b5",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/driver-wim-build.json",
+    "path": "evidence/r6/driver-wim-build.json",
+    "original_sha256": "7b37e4193e74817b69ea4f7cdca76cf84c11eb30fd222ac61d3c62e66effe2ad",
+    "public_sha256": "17602b66c152f99190c7cd6edba09147351c24240873ba339fab2ad222b00937",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/direct-driver-runtime-proof.json",
+    "path": "evidence/r6/direct-driver-runtime-proof.json",
+    "original_sha256": "cfc8a73384a990de7838b9b2c1438876d3d24a5e51d6e79b85eb7c56ad3acdcc",
+    "public_sha256": "941f58529e1274595308d0f4a1c17d6b082225b0c78bb51df804674fe4fbc0a4",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/driver-probe-validation.json",
+    "path": "evidence/r6/driver-probe-validation.json",
+    "original_sha256": "79e12ec7f5bfde26cbe9e81fd6df2549ed435ba4b30b6be79da59383aac31bb9",
+    "public_sha256": "558e77afc16b37a63c5ae4510d05df9fca91fe26df8ede438bae3c0e3c047500",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/driver-probe-history.json",
+    "path": "evidence/r6/driver-probe-history.json",
+    "original_sha256": "6fc14618386f62c1e89261431ae328a2a8faaaacf08d537e22175d5e955569d3",
+    "public_sha256": "3e9f321765fd1c50c27b4f8aab22425591118195d534974cc98d464b0a218773",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/r6-reproducibility-proof.json",
+    "path": "evidence/r6/r6-reproducibility-proof.json",
+    "original_sha256": "80b746edf1c1915f42064659eb00284b4a3f54e924e3b6473bd07529eb4c36b9",
+    "public_sha256": "0d8988aa9fa95466b958d9939d2ee13753ee90e4db4e38a96122afbdab0776ff",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/rc1-D1-diagnosis.json",
+    "path": "evidence/r6/rc1-D1-diagnosis.json",
+    "original_sha256": "89945513ed105ad0e008db3cc87d69f5022979f12cdf11d34477d53ce19e4f1e",
+    "public_sha256": "ddc0747c46d939d50ea978bad9fd256dc6f928134782520c58635f910b9f4679",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/rc2-fix-verification.json",
+    "path": "evidence/r6/rc2-fix-verification.json",
+    "original_sha256": "9d9e934081473d869bdc7a12649abc4e4ae6a838aa49214e50c6d45c5a0b3917",
+    "public_sha256": "d193cd62bdde94c801f7adfaf518e66ab8fa823b5dea7a85aec217851b29949b",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/runtime-reader-correction.json",
+    "path": "evidence/r6/runtime-reader-correction.json",
+    "original_sha256": "2451ead9839987c2444342063f9c8e84da3e845e7c98f50590640f2ab4b9a33f",
+    "public_sha256": "9d55fc1dd05dfa036d261ae539e7ebe48c6692b2f7f2c2a341cf91f2b550c3db",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "r6/rc2-setup-screenshot.json",
+    "path": "evidence/r6/rc2-setup-screenshot.json",
+    "original_sha256": "424bfef124d040c213aa12f71d0b03365a0250e555eef9eb8c38603e4f554c39",
+    "public_sha256": "94099d774de7575a350d7b080860646e4999c2cc4f6e613ebc9dcf39bab25702",
+    "interpretation": "r6 direct-driver construction, tests or bounded runtime evidence"
+  },
+  {
+    "source": "reports/symbols-r6-netvsc60.sys-d91dcef02d28.json",
+    "path": "sources/windows7-486/reports/symbols-r6-netvsc60.sys-d91dcef02d28.json",
+    "original_sha256": "db74c69a3bcea14455fcb21517dadb9c2b6225045d82efa8b26a603e665c6781",
+    "public_sha256": "7609169c6dabc7b6c1535676bfb7a0716be839d3ecac692e96c0ab2708b10ef4",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-volsnap.sys-dae544ed99d2.json",
+    "path": "sources/windows7-486/reports/symbols-r6-volsnap.sys-dae544ed99d2.json",
+    "original_sha256": "853aed1dde1ef7fec22bc789f647b7fa93f31f9cd49e9285527c1af2565fbc86",
+    "public_sha256": "c343d63f0c568671d67bf43846c091f784c1a951d300c45337bdd3dd7c54349b",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-vhdmp.sys-2721d0659aa8.json",
+    "path": "sources/windows7-486/reports/symbols-r6-vhdmp.sys-2721d0659aa8.json",
+    "original_sha256": "f9e1059f8b73dd8e3ffbcb882a85a214a0426e92526563b0d030fe37153d4fbf",
+    "public_sha256": "cd457a70074a737803d3b00ef08889b103c260b786dc3fb69b0d1be2d5194106",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-fwpkclnt.sys-428ee8d67a83.json",
+    "path": "sources/windows7-486/reports/symbols-r6-fwpkclnt.sys-428ee8d67a83.json",
+    "original_sha256": "91e0f835d9442ab82c385ebc213679e6871c98d9e6ec4baa0fe0d326fb612ba8",
+    "public_sha256": "c70099339ef6e7fbaa9701ea96e06b5bf0a4ea21a1cb42fa6dde790b543a824f",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-tcpip.sys-fdda99b7501c.json",
+    "path": "sources/windows7-486/reports/symbols-r6-tcpip.sys-fdda99b7501c.json",
+    "original_sha256": "60fa9c28e204162244274aab1c31ea6cb24624da8631e7415b80bd0cb3e38a88",
+    "public_sha256": "803df04e3349b76dce1a48ed74cc1e7473e1edb9ff8252d293a3e179e4e11329",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-mrxsmb20.sys-4014a1f0720f.json",
+    "path": "sources/windows7-486/reports/symbols-r6-mrxsmb20.sys-4014a1f0720f.json",
+    "original_sha256": "2d02c251844d1f3197beacd77a3828b91f15c9051e4047f6dfa3481da20cbdeb",
+    "public_sha256": "78f4d9f472a900567ad9f49d06abc8027c05fa5e3c5379e16cd793ec0ffe34d2",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-wanarp.sys-35284174a420.json",
+    "path": "sources/windows7-486/reports/symbols-r6-wanarp.sys-35284174a420.json",
+    "original_sha256": "713a90946119bbdbbf9e2e179541b88cff9f8e782b22fdbab35b25020b85b266",
+    "public_sha256": "6503f09f1f0008ca9af089fc4c91e72a549a2c7123bc44203da71fd45ed1fa00",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-ntfs.sys-de46c7a53c36.json",
+    "path": "sources/windows7-486/reports/symbols-r6-ntfs.sys-de46c7a53c36.json",
+    "original_sha256": "6f2d374120588d15e053e58a87071f1798cce5d53575288120ec65785f932de2",
+    "public_sha256": "e72a72413a6ee5725fe62739d0cf9614e03c047f38662c76ba29d68b736460a3",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-netio.sys-1892542e5a2a.json",
+    "path": "sources/windows7-486/reports/symbols-r6-netio.sys-1892542e5a2a.json",
+    "original_sha256": "1770a73fd73431623fa7be4b3fd7364e22b9768aa08ae1ba2f6f3ffbb3ee45a3",
+    "public_sha256": "bf3bfb79e5f50a596a34396f028a57f68285e47307dd41e064179d9365d31452",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-cng.sys-a55c41b2b343.json",
+    "path": "sources/windows7-486/reports/symbols-r6-cng.sys-a55c41b2b343.json",
+    "original_sha256": "691d21d586974688840f7635fc3dde4bc832c19e7aa7d8ca24744424f1fd6e77",
+    "public_sha256": "f898d3fd6036f678735b88275c8d3cd7830dceec3a4be8a877b7bd195967f922",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-fltmgr.sys-6ec65511b483.json",
+    "path": "sources/windows7-486/reports/symbols-r6-fltmgr.sys-6ec65511b483.json",
+    "original_sha256": "a9d45a1eaf2ca0e21783599ccad311cba9a58f97193fc16a8b0b7f78fa3dcf92",
+    "public_sha256": "149c6a033c7a6f8477b2eecfc4b34ce4f42f40e9d51567c79a06fef70f792e39",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-fileinfo.sys-f65f35324a2f.json",
+    "path": "sources/windows7-486/reports/symbols-r6-fileinfo.sys-f65f35324a2f.json",
+    "original_sha256": "26c0c0bad9aabad43580f2c400b4f9d2713c25dfa88620100a95898eeeec151b",
+    "public_sha256": "9a7ff7187506a1eb3fe8e780ba793c3604409c08e5fb0d3782b0a3b9154a6d1a",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-dfsc.sys-7ef1e241892e.json",
+    "path": "sources/windows7-486/reports/symbols-r6-dfsc.sys-7ef1e241892e.json",
+    "original_sha256": "56177bf91aade51330680f813ee8b596642348b444f693466f798250a9fa1269",
+    "public_sha256": "6e1e757c0199feceae7560339d44223828d990e7383322871e34a15f108e82d1",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-dmvsc.sys-c83511685ee1.json",
+    "path": "sources/windows7-486/reports/symbols-r6-dmvsc.sys-c83511685ee1.json",
+    "original_sha256": "86c8f3d97a990aee51964a39fa7cecdde95bbb29c6409abd59faa073515f3c4a",
+    "public_sha256": "6dfe7aaae0fd44a62f70e9eedb27c6c435ed1c5edc3c61b84698afd854a3e841",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-tsusbhub.sys-c1cddf7dabae.json",
+    "path": "sources/windows7-486/reports/symbols-r6-tsusbhub.sys-c1cddf7dabae.json",
+    "original_sha256": "5dd6f02882ad19916220fd5157a5ed319c1731c44186570cb6514eebe57ab429",
+    "public_sha256": "28b386c1b88ccda3617a1bcd36f5732ed607dd500454e752ae4575f5a9395251",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-synth3dvsc.sys-fac91e940d37.json",
+    "path": "sources/windows7-486/reports/symbols-r6-synth3dvsc.sys-fac91e940d37.json",
+    "original_sha256": "bb461b03e7ba8f0731c0145b31c98c50488754664bfaba26637f27e747ef3794",
+    "public_sha256": "6df177e0d73e8185e1ce5561d278bbc7dadd1e8f07c7a2bc2c951d4e0dbaacb4",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-rdvgkmd.sys-b4dd0ac69604.json",
+    "path": "sources/windows7-486/reports/symbols-r6-rdvgkmd.sys-b4dd0ac69604.json",
+    "original_sha256": "0580adf58bab7d6fa32f5b6fe0a70932f143b4373134368bc99f02608e4b4770",
+    "public_sha256": "2d01b4105636d30ee66104ceb82de22927e27e2da388191866dd1a402e1293c0",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-msdsm.sys-c2c9fd1f6130.json",
+    "path": "sources/windows7-486/reports/symbols-r6-msdsm.sys-c2c9fd1f6130.json",
+    "original_sha256": "5dbf636a90a7663f123b7a9732442a60d85ec55ed40e137585d534f920c4254c",
+    "public_sha256": "049fa3d7f6e24fd0f51813a103a5bf430cc101ef32b7826d42afd71a2a59449a",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-usbrpm.sys-84a04e669bca.json",
+    "path": "sources/windows7-486/reports/symbols-r6-usbrpm.sys-84a04e669bca.json",
+    "original_sha256": "17f9a41d82ede8bd2757c4177876fd7679f10d31dc00b01f216ea70807420e84",
+    "public_sha256": "a5e270fce12cbe250af37f7ce55f1e6b035a29c91a01dcff19b3c8693500599f",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-tunnel.sys-0146931b733c.json",
+    "path": "sources/windows7-486/reports/symbols-r6-tunnel.sys-0146931b733c.json",
+    "original_sha256": "49fbe12fe5f6b20e3c4b76c6a9be704d83ffff91b81f753feb6bd17f0862a18e",
+    "public_sha256": "b460d8813b4d4a1559cfd13b9f21893a2c120dbafeffaa45cf83080d2bbcc508",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-discache.sys-79d74f4679a2.json",
+    "path": "sources/windows7-486/reports/symbols-r6-discache.sys-79d74f4679a2.json",
+    "original_sha256": "7fd17294768660676976b29a17e88c4211705a452ba85c95fa271408292f845c",
+    "public_sha256": "5216b6dc7f9bdc22eb9b7d6dcdb58c963379aa9a9fa838715f87f40b54dfc348",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-srvnet.sys-25a68a6f943f.json",
+    "path": "sources/windows7-486/reports/symbols-r6-srvnet.sys-25a68a6f943f.json",
+    "original_sha256": "b6f52face0f5e7e7e914bd9212347ff7f24986ada14bc98f94ac773b512bf168",
+    "public_sha256": "b9588d31fb6e9dc4fb6203de92a5e266919a5e7d2aa23836b4512f07ffde4394",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-rmcast.sys-b6fd3fd29ce3.json",
+    "path": "sources/windows7-486/reports/symbols-r6-rmcast.sys-b6fd3fd29ce3.json",
+    "original_sha256": "58ceeb7f129eb540be0935e260c8b892389db8198ac5276bebc15ad2944b3fc6",
+    "public_sha256": "176fb568b1c00bd2399b7854141a3bfa0e4984797d258264956e103b4aa520a4",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-pacer.sys-463209cbaf1b.json",
+    "path": "sources/windows7-486/reports/symbols-r6-pacer.sys-463209cbaf1b.json",
+    "original_sha256": "df95d89f7f1a4d5e6bce2aad23a8f29f843db2dcdbb70306c4733015db73bf3e",
+    "public_sha256": "7e6e08552ff19dce9dd3b9b8751fe8bf4631c09a4767383031964312881ec618",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-csc.sys-98575cbd0664.json",
+    "path": "sources/windows7-486/reports/symbols-r6-csc.sys-98575cbd0664.json",
+    "original_sha256": "87939d0abef3c0b98d64fa4d1707de7d3c8207e82b4a071a947c49632220ec45",
+    "public_sha256": "184233995ddc2effdbcab57cc326cf181f98800a37d394bd31e75ca1a369d995",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-dxgmms1.sys-0655202d1c6e.json",
+    "path": "sources/windows7-486/reports/symbols-r6-dxgmms1.sys-0655202d1c6e.json",
+    "original_sha256": "408e5c01f251af01739df61abfdf29c6184b48334a83a6bb65168e8e0ad79926",
+    "public_sha256": "495787c7358493751bd5d04c214be36a47851dbeb7eb9c0f59b798bdbe22aef5",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-ipnat.sys-edb828d596e4.json",
+    "path": "sources/windows7-486/reports/symbols-r6-ipnat.sys-edb828d596e4.json",
+    "original_sha256": "20e086d6df7996d764b48352ab6bc4f92cae224376e8115cae605ff8127d6f25",
+    "public_sha256": "658a736c6ae680185e82e29bbea7ea25225c2e029f35263ab1372f1da4fb8654",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "reports/symbols-r6-http.sys-30c702008d0e.json",
+    "path": "sources/windows7-486/reports/symbols-r6-http.sys-30c702008d0e.json",
+    "original_sha256": "5957ccd5955c86b23618dbf2561767113b8d1cee034d2244f73520785efd293b",
+    "public_sha256": "3652ffce032e386093b208c1f8e7f1834f136cc70052d539436f49a0ec75ab92",
+    "interpretation": "Matched public symbol labels used to prove r6 driver hook boundaries; no PDB binary included"
+  },
+  {
+    "source": "r6/benchmark/results.json",
+    "path": "evidence/r6/benchmark/results.json",
+    "original_sha256": "43e7961c903a273a4b087c362da6643542f999b599c916591da46f64ad5ffc18",
+    "public_sha256": "74458189cb1b1140770509c636e97a8f748ff7a9d13af35afbe6b5eba4cbbc5c",
+    "interpretation": "CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance"
+  },
+  {
+    "source": "r6/benchmark/harness-tests.json",
+    "path": "evidence/r6/benchmark/harness-tests.json",
+    "original_sha256": "a8a86fb27abdb52daf45f73e76998abb0280815596300b02669e5845ee5cb3c4",
+    "public_sha256": "62ced5d22099c16b3f4f6c37a79e75ad742fb6dc8268882c8853a09410c8e427",
+    "interpretation": "CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance"
+  },
+  {
+    "source": "r6/benchmark/driver.json",
+    "path": "evidence/r6/benchmark/driver.json",
+    "original_sha256": "e717d99e89f1445f22549e42e201346a267fe31b2c15a8356caf784253e4f553",
+    "public_sha256": "5e2977a35a365a7773096a9f3d8c5b2d96ae93b901a5a701928845c5066d7a9f",
+    "interpretation": "CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance"
+  },
+  {
+    "source": "r6/benchmark/media.json",
+    "path": "evidence/r6/benchmark/media.json",
+    "original_sha256": "8a2c4d6a77f7eeed5f2c2525bbb9de66ada7e242a90b7c6b853edc56cfc9eb58",
+    "public_sha256": "4b4fae618ca54149ebf6665cde0d6fe252cd011f2ec09101d4dbebab597e8677",
+    "interpretation": "CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance"
+  },
+  {
+    "source": "r6/benchmark/memory-cost.json",
+    "path": "evidence/r6/benchmark/memory-cost.json",
+    "original_sha256": "a9ab5ba16afee09ffc4f100ec8d1cebee26d66e69245289aa5e76d642715b5e6",
+    "public_sha256": "55f992f25eeadda66ad499aad889584b4f4ff259b5e6350dee2da97da5d35d61",
+    "interpretation": "CAS64 benchmark in a separate actual DX4 VM; distinguish guest QPC timings from hardware or full-system performance"
+  },
+  {
+    "source": "r6/benchmark-full/results.json",
+    "path": "evidence/r6/benchmark-full/results.json",
+    "original_sha256": "065ae7cfb99cf03fa0af9e46a7febd48559d475492d13ca4a205d8967a60f27c",
+    "public_sha256": "a4c66d112f83f086a208298aa156dd00ca887b0320897764b7dbd2ab051f60e5",
+    "interpretation": "Real DX4 comparison including representative site detour and register-preservation cost"
+  },
+  {
+    "source": "r6/benchmark-full/harness-tests.json",
+    "path": "evidence/r6/benchmark-full/harness-tests.json",
+    "original_sha256": "15ed4d58c4ee2190469b6a35b1f1c241c20ee97c128b5d5702aec6a4855c5b2b",
+    "public_sha256": "8817b8d29e85bf9a4aa716c6a24742c54b1731bcd577a4e37a3bd27c91fc5a05",
+    "interpretation": "Real DX4 comparison including representative site detour and register-preservation cost"
+  },
+  {
+    "source": "r6/benchmark-full/driver.json",
+    "path": "evidence/r6/benchmark-full/driver.json",
+    "original_sha256": "bc8c84f2e3caa69b2defac3f7a545c1ae4ce9bd5b591e3fa215ca35ede343650",
+    "public_sha256": "d91d4e5a3d54e7cb93b492d9c703886dd9f59c7b6ac8b3e3659b48f0fbc2dd21",
+    "interpretation": "Real DX4 comparison including representative site detour and register-preservation cost"
+  },
+  {
+    "source": "r6/benchmark-full/media.json",
+    "path": "evidence/r6/benchmark-full/media.json",
+    "original_sha256": "6511cad65cd97558c16726c16f28db7dbb796d2f51d66862923b38c816a62e59",
+    "public_sha256": "f991bc0187d89e2913100f1b9252af3a0a6938ba57e0f882e1453961cac53256",
+    "interpretation": "Real DX4 comparison including representative site detour and register-preservation cost"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/ARCHIVOS-INSTALADOS-r3.json",
+    "path": "evidence/history/r3/ARCHIVOS-INSTALADOS-r3.json",
+    "original_sha256": "e889e3cf056f37f2c467fdef7844e97764514083c522132e76aa14de8295fb3b",
+    "public_sha256": "eb7437ddc7ca4164253a5b0cc6c93c7d7c97d3af82d9916a951b5b70e58d7c34",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/BCD-INSTALADO-r3.json",
+    "path": "evidence/history/r3/BCD-INSTALADO-r3.json",
+    "original_sha256": "32ab7a722d3e6133b6151df9f3918404ec50a07ff3ab31a6599aa6997662ebb5",
+    "public_sha256": "f99b6a53064e012917492fd80623ddc8f6cb835c61f1e22d5bcca3296d18169f",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/CAMBIOS-RVA.json",
+    "path": "evidence/history/r3/CAMBIOS-RVA.json",
+    "original_sha256": "01568787828be8bd98e42eb6e4542ea7c7dd9531c7aaf3048e0ba774706d1171",
+    "public_sha256": "d4e013bbb15f44c264be9d6403f87bfa861fe1151d5e0003bcd78c3a0109e5db",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/COMPONENTES-HASHES.json",
+    "path": "evidence/history/r3/COMPONENTES-HASHES.json",
+    "original_sha256": "7dd384c4ad40374f487ddc446ad5fe4db257f7de84887736421576fa61784f0e",
+    "public_sha256": "40148518dd8f656f10a69f23127c17887dd95a72f05177bd9f7ad494a92e4347",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/CONSTRUCCION-ENTRADAS.json",
+    "path": "evidence/history/r3/CONSTRUCCION-ENTRADAS.json",
+    "original_sha256": "e4e9b6d259c94f7bfbd4061ce61bbf649cc0918426a3c8d7129242b36e5e56c6",
+    "public_sha256": "782316358d9018d27d9e6671b858d98a2d8208bcef804e20d1e73ed12aa16cec",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/COPIAS-INTEGRADAS.json",
+    "path": "evidence/history/r3/COPIAS-INTEGRADAS.json",
+    "original_sha256": "d251f79a7bda86ffc8b82b5398398a3063419340e48d8c927a3728a4fd830b12",
+    "public_sha256": "f69b0ecc076406266e12bca6e21f1199848e133578b4bd3ba134cf6e7a4a57d5",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/DELTA-VERIFICACION.json",
+    "path": "evidence/history/r3/DELTA-VERIFICACION.json",
+    "original_sha256": "9a4b3333df3c6cd322d6f76bcf838247e55b544a9f7a7cc82124781c2f265c96",
+    "public_sha256": "18758d9742e7c029a1881243827cf969bcda4c3a38a024e67de13a93557a916c",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/DOCUMENTACION-VERIFICACION.json",
+    "path": "evidence/history/r3/DOCUMENTACION-VERIFICACION.json",
+    "original_sha256": "6e7cde7f79ea25ce0527ebec1318baca9d9c223964d07cfbe589cf5d71494453",
+    "public_sha256": "644fcae66912e09958925ad7a90ea19a70f1b66664d072bc7809f73be690bcf9",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/ESTADO-CIERRE-r3.json",
+    "path": "evidence/history/r3/ESTADO-CIERRE-r3.json",
+    "original_sha256": "9a11dab299927ab72761abdb8b0bfcfc330267bd8dd9d26b2f6013529005ef3a",
+    "public_sha256": "b3a6887ab793e3a4c20e722e3afed54be0acfef2c08d7367746a6cdb0ece7c1b",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/ESTRUCTURAS-OFFSETS.json",
+    "path": "evidence/history/r3/ESTRUCTURAS-OFFSETS.json",
+    "original_sha256": "0fce824c832b4083ba76051b2c2b3dd9b280d69e420827eb42d399e67719141e",
+    "public_sha256": "5ee3078a89bafc59e67055ffd21dae27b7e322bb8376e515dbba722674ac8fa0",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/ETIQUETAS-RVA.json",
+    "path": "evidence/history/r3/ETIQUETAS-RVA.json",
+    "original_sha256": "5be1978dcfeb973adf76a17663daff3f5d0d4db70dfcfb0d4a557fc10dbbdc22",
+    "public_sha256": "374d42764508785042faae1d911ed6a2d2bc1fd5cdf1238e41d1a6f8fc5e5718",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/FALLO-0x78-r2.json",
+    "path": "evidence/history/r3/FALLO-0x78-r2.json",
+    "original_sha256": "ed2662e5ae1d5d2009ef489bf5d3a2d5a6053957f555378d5ff57d65e398bd17",
+    "public_sha256": "91c08ffcea2e3fb6cd3bca531948367e15b04a1e9b27fdbf0b26e411b95f7531",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/FALLO-PROCESS1-r3.json",
+    "path": "evidence/history/r3/FALLO-PROCESS1-r3.json",
+    "original_sha256": "e7438ca7f4216a77e59bf512c83cafa55ef0edb1cb320d0980e8c57c807076d5",
+    "public_sha256": "350b5f4a3c73c95da0346628bf5a31ae2e50740c7273aff6b1e0d6207249cd60",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/OFFSETS-CLAVE.json",
+    "path": "evidence/history/r3/OFFSETS-CLAVE.json",
+    "original_sha256": "5971a809be4b9f2aef2607b0ca121b4954c3bdfb5444a1e437fa9ff2da6a25a9",
+    "public_sha256": "aee26419765dc820dd97477ecb1a069c660ea171a4716267019db4c361f94248",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/PIT-ACARREO-r3.json",
+    "path": "evidence/history/r3/PIT-ACARREO-r3.json",
+    "original_sha256": "99ab71d5b60115d3c709e9b47105f002eabbb075f9bbf3ceb2c976f98289fe40",
+    "public_sha256": "b1e5906382004d621a46d6456824ee7370e485c774889abd321359d7ecffe183",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/R90-RECONSTRUCCION-VERIFICADA.json",
+    "path": "evidence/history/r3/R90-RECONSTRUCCION-VERIFICADA.json",
+    "original_sha256": "3b2e16ce911fa23d686227c2bfb2aef963a998f9eb53d9353b93c66fd9920405",
+    "public_sha256": "e90e488c77dbaf0539764e6b6d923af9d8daaf51c31f5d2d67a67f902f9e84c2",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/R91-RECONSTRUCCION-VERIFICADA.json",
+    "path": "evidence/history/r3/R91-RECONSTRUCCION-VERIFICADA.json",
+    "original_sha256": "1bee7959daaf2e0322567f89693a7e1ec6a5c529dc50f17610e1b0e61cb8d17f",
+    "public_sha256": "039fcab318c1308a0bb868e955617c67df9e83f51aa8bb89c2ef3d2894f2ecf8",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/SCRIPTS-INVENTARIO.json",
+    "path": "evidence/history/r3/SCRIPTS-INVENTARIO.json",
+    "original_sha256": "7240bf52fe27a756f1e160630ed5a2ca10fc41b9a59892e3e52ef7a55df88705",
+    "public_sha256": "1eafc4d6783f05e328cbe60adafe11e5d4568b9ac4837aea36769398f48b91ea",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "documentacion-r3-primera-etapa/SECCIONES-PE.json",
+    "path": "evidence/history/r3/SECCIONES-PE.json",
+    "original_sha256": "9c728573347a608613950691e87f0d8a5110fad6e7fb00c33bc7d1359f396dfa",
+    "public_sha256": "a70633546d31a60ea2869a7ccb9746e0d36defca4b45f5283d0870fd2744db84",
+    "interpretation": "Frozen r3 first-stage record; later progress is in the consolidated report"
+  },
+  {
+    "source": "r4/rc4-offsets.json",
+    "path": "evidence/r4/rc4-offsets.json",
+    "original_sha256": "b36be5c421824b1e132601b4b547df37fff989896d94c6a11705647f343024c3",
+    "public_sha256": "095ceeec9485efd0e69507fb24e95611e93c8fdbedab5dec8fb87a9c99bc3353",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/ci-policy-correction.json",
+    "path": "evidence/r4/ci-policy-correction.json",
+    "original_sha256": "c65f15fd60c9d67751088f9b22677b6e95b3cd8de839f741a02cf31e57c1cebf",
+    "public_sha256": "1302d08617caf821909d7bdf74f9ef7794dc482d8f25021054fad2dcda5a9aa5",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/ci-policy-offsets.json",
+    "path": "evidence/r4/ci-policy-offsets.json",
+    "original_sha256": "95839f2e33509d145ee627d60bd175566ee85a814da549ebcdf6b42997588d6e",
+    "public_sha256": "4bc991283cc9343f3aa56a26f66724f79683a5364bd544373c148652d582b122",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/kernel-byte-diff-vs-r3.json",
+    "path": "evidence/r4/kernel-byte-diff-vs-r3.json",
+    "original_sha256": "3d034f22fdbf92d5f4e5914d203a5fca85873a5d778ce210e9cc96752636ab88",
+    "public_sha256": "9f292dccf52eddc08a60bda07bb8dc317ad51a99a3d974346f6119e7de339586",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/ci-policy-runtime-evidence.json",
+    "path": "evidence/r4/ci-policy-runtime-evidence.json",
+    "original_sha256": "8b1bd33654f92ea07e7e0072bd5b634af2311794eba94d458360a6afd9df99c8",
+    "public_sha256": "711715c7271f05034ffb8183d79d42dc52a5c912c20ef6b7895e2e69fa602027",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/process1-correction-runtime-proof.json",
+    "path": "evidence/r4/process1-correction-runtime-proof.json",
+    "original_sha256": "85b2e2f05cbf9e4d79be0ce6d2eb498d4992c802307bb03deeada31748f800b9",
+    "public_sha256": "c4e12e4e52af1e4bc3500f3c70f1ad551c3fab143e6825a0cbe7d9043a61be2e",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/rc3-specialize-bcd-success.json",
+    "path": "evidence/r4/rc3-specialize-bcd-success.json",
+    "original_sha256": "f07b0691e5a585153f46430963d05f3ef22996b09b70ea144b8f530131a644d5",
+    "public_sha256": "818cd6bf46ed8dcc33c73fbaac0c1ed2f8aba9086d01cba0fde68498f14ca0d8",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/rc3-native-loader-paths.json",
+    "path": "evidence/r4/rc3-native-loader-paths.json",
+    "original_sha256": "5c45332a8cf9ecbd5bfbc17aceefb27e7137adc417b31c7bac41cb0adc30484a",
+    "public_sha256": "2f34494c4f98948545093717bbe35422887a87a90a2dc5dc1816d18dbe9b7cbb",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/pnp-ndis-remove-wait.json",
+    "path": "evidence/r4/pnp-ndis-remove-wait.json",
+    "original_sha256": "2563750cf906d1c3315d5e622e2bd82c488bbd226099d68b0238600de8c64886",
+    "public_sha256": "47778b8cbc5a121c95196ffa3b72de58905ad1b7ea759f2a6a66bbb601298e0d",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/pnp-continuation-analysis.json",
+    "path": "evidence/r4/pnp-continuation-analysis.json",
+    "original_sha256": "ab3d30904cb13fd757ae75ceef33cd16a93dc28cde80bb069dbb4df7264e1d14",
+    "public_sha256": "1b3731c7829369bfa498d81b682561acac7ff41cdced5d46dba3cd52b5a26483",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/cpu-control-outcome.json",
+    "path": "evidence/r4/cpu-control-outcome.json",
+    "original_sha256": "0c98028fd97b2afa6b9de5c5a2cb65de40f5843755c183eea3a81385a6d587fb",
+    "public_sha256": "a9a77fba84aad2037b0be9c16e98c8faffcbda19b16e6b3fc73188346e138c93",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/setup-child-retry0.json",
+    "path": "evidence/r4/setup-child-retry0.json",
+    "original_sha256": "cb4e2b0841b06c9c28291234efa76407802cc4ec1b17ae1463d11a97ba8ef708",
+    "public_sha256": "944f3ce3f1102b14a874dd7ee05c19d473c8c931cb928a5944c427fd72d8b7e1",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/setup-child-retry-tests.json",
+    "path": "evidence/r4/setup-child-retry-tests.json",
+    "original_sha256": "445ea2e2c91386df279b1929777b14671dbada8e6d1c47bbbee413271f6d1c93",
+    "public_sha256": "dca7f3ed62f2419f7eb8bdf9de3d2944ba4844fa5992d0d9597622d09f76bca9",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/nsi-cas-fault-context.json",
+    "path": "evidence/r4/nsi-cas-fault-context.json",
+    "original_sha256": "14ee2310128ada94acbb04f4f5d0440e905dadb31e8a4b3a616dbf5d21312f39",
+    "public_sha256": "d8094f947698461694250daa20d63d0ec4a2deb4cb4fd54d554349f93af5dfcf",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/nsi-orphan-lock-analysis.json",
+    "path": "evidence/r4/nsi-orphan-lock-analysis.json",
+    "original_sha256": "b535cb804d85dd38274b2d25e710e66bb9ad08a3f9ede11ec62de6596e6ed580",
+    "public_sha256": "bca68c10f7dc34665b95fc16ed30b40fd6ff83e002ac9d68ee3de9e6edb8e2ae",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/retry0-pptp-rpc-owner.json",
+    "path": "evidence/r4/retry0-pptp-rpc-owner.json",
+    "original_sha256": "369556db141b0856d8cfe33ff87a983ba10d47010985ee1e60d95801f75b5b2b",
+    "public_sha256": "eed1b6ffcf4ffe12d706132d8d8e4f0a02c341c49bbe4f38f51882111e60c9a6",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/user-cas-alignment-candidate-tests.json",
+    "path": "evidence/r4/user-cas-alignment-candidate-tests.json",
+    "original_sha256": "e0848b3058084e11797f58cb6d52f8b3b44a13f643a6cc7ff4b04e511b51d339",
+    "public_sha256": "c5cef0bead2b90d39fc4a7b42c41361f23e90001ac2f1833260eefadee224648",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/ci-policy-tests-cas4.json",
+    "path": "evidence/r4/ci-policy-tests-cas4.json",
+    "original_sha256": "a0eec4dbf97599f8f7355d59ed2083a33664f7bd17c950abc1bb589eba635cba",
+    "public_sha256": "2535e2e6dbd2c033729047fcf415888c3b22798ab8adc0fc43217ff317518207",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/all-components-cas-classified.json",
+    "path": "evidence/r4/all-components-cas-classified.json",
+    "original_sha256": "0bccfa7b1e893f22221984c98763dc61e681b4406b8855d30f73a4ee30d36669",
+    "public_sha256": "916421a867ceb717025571620792f130ac17a5793a07a7c144cb5df97e966483",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/all-components-cas-audit.json",
+    "path": "evidence/r4/all-components-cas-audit.json",
+    "original_sha256": "3a756ad45ff7f035cedc542df94093355072f0c84ac92724e2cf7f3f8b0ba91d",
+    "public_sha256": "fd76f57c0b3d87f0fc616a092b405b7021a6a23b365c7e128cb1f26856c7fd3b",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/temp-corruption-diagnosis.json",
+    "path": "evidence/r4/temp-corruption-diagnosis.json",
+    "original_sha256": "a7afe7d3081cdfa522ce6c9a535a0935d1aef8803ce4e0427d22782cf724a765",
+    "public_sha256": "333816140366cdb26c33dc32a8a173765f06e85e97ae774206f736b1052cbcd7",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/temp-corruption-cluster-owners.json",
+    "path": "evidence/r4/temp-corruption-cluster-owners.json",
+    "original_sha256": "d7671cc46f35d8fa130c3b85f351a52f61feae8e314c6efd128e632c0647e6e1",
+    "public_sha256": "911139f0f689f583f7c6f53d766cdf35b3c9c4d81db7c713356ecf62899d5be6",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/temp-corruption-raw-index-comparison.json",
+    "path": "evidence/r4/temp-corruption-raw-index-comparison.json",
+    "original_sha256": "2e582e1ba10dccb80a31b8358d60ca3f15243bbddcdcd7deaa43415fec14c6f1",
+    "public_sha256": "8214de50b171a4864af62bde0a5e0a59a00fd7e6cf7cc1e3bbdb299596a67135",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/post-chkdsk-system-recovery-plan.json",
+    "path": "evidence/r4/post-chkdsk-system-recovery-plan.json",
+    "original_sha256": "507d1f35554a21b09f9526484f4ae33b1a3fdb8a76fea6c4d665dd2b4e39dfe7",
+    "public_sha256": "c5397190c4205eef30ab55187af1f5a32f8310187fb7dbb69fa077aa2b2d4e48",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/post-chkdsk-system-recovery-applied.json",
+    "path": "evidence/r4/post-chkdsk-system-recovery-applied.json",
+    "original_sha256": "8e8dd4e9522b9808ff1297951a12363833e27edd2f549de1d44263409f13714a",
+    "public_sha256": "8e8dd4e9522b9808ff1297951a12363833e27edd2f549de1d44263409f13714a",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/sam-alias-recovery-diagnosis.json",
+    "path": "evidence/r4/sam-alias-recovery-diagnosis.json",
+    "original_sha256": "969fd4b63f19f89e3edb1dccf5a31afcc8da1b7ffe37089744c94f01c8e4c135",
+    "public_sha256": "2e55b4bc2c0a582cb572168b2b45348942d8ac5ae962cb7c88492b7136b8502f",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/account-recovery-success.json",
+    "path": "evidence/r4/account-recovery-success.json",
+    "original_sha256": "6f11b185acb6adf94bc09a0d6504e6545ed237182ba80de1709b4d3d30bbe235",
+    "public_sha256": "09dded42632644c306dac1f8242c6ef42ea738540c830a0dfc3b9aaea4682c9d",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/iso-sam-alias-baseline.json",
+    "path": "evidence/r4/iso-sam-alias-baseline.json",
+    "original_sha256": "d9b09b511ce0d08d4c293eba3a9cb56c2b58f64b58c547224becd6eb7b81fb3e",
+    "public_sha256": "5a10cedf78ab0a8f4c5a8eb48773449f6680fd48f4037ce93e00aa59fed92b6a",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/after-alias-check-reboot-proof.json",
+    "path": "evidence/r4/after-alias-check-reboot-proof.json",
+    "original_sha256": "cf1e492403b454acbbfbde3ebb7243a5e3463320dd742e78dbeee8b8282fbf6b",
+    "public_sha256": "b56c7f3bb8c2e7cf6d8c43d3c7fd6e9f2110952b3b4b9db7260949dbc9251cfc",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/first-desktop-search-wait.json",
+    "path": "evidence/r4/first-desktop-search-wait.json",
+    "original_sha256": "1ef146c844feb62e3b9819c32d8a536c2f8846f38c8931a7bb89ac1f0d3e5c2c",
+    "public_sha256": "9319db632808aad7e2eeef0caf7791f080ec5dd1cd7fd944bae99202690f6536",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/first-logon-worker-command-lines.json",
+    "path": "evidence/r4/first-logon-worker-command-lines.json",
+    "original_sha256": "8b72047c867d7b9d3290452afb5da54d95ba754710aeda927473d28f33aeee74",
+    "public_sha256": "3a1ff5e3d749ce8980022c1d50c24d646839bff6f66144e7aefa6ae9c6948653",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/current-vm-desktop-validated.json",
+    "path": "evidence/r4/current-vm-desktop-validated.json",
+    "original_sha256": "693e37b9925491eee10f3ecf847d269001328e9b1847c12b46eb3b83e489c694",
+    "public_sha256": "69fafa3eec142c6e12f59be2e59069e8a7a1e3a6641691c24e8d265510de144b",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/dx2-native-cpuid-gate.json",
+    "path": "evidence/r4/dx2-native-cpuid-gate.json",
+    "original_sha256": "f8331c8efe2f49f512d47935e9d884e607d69c2ff7f9dd7c3085631d28ba09e6",
+    "public_sha256": "226d5ab691f4088b9c3c3c969992cb99cab66e382e086ab24f1fccf40c17538f",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/86box-cpuid-gate-location.json",
+    "path": "evidence/r4/86box-cpuid-gate-location.json",
+    "original_sha256": "5215ed6c7a719b4e2e1702d109fd16cac85afb0557f9fe6a8b53d78967ceca74",
+    "public_sha256": "a40bc8a74448bebd83bb5179cde0ff842e35a4cba02f9e0bb49762ce43325ada",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/dx2-no-cpuid-desktop-proof.json",
+    "path": "evidence/r4/dx2-no-cpuid-desktop-proof.json",
+    "original_sha256": "16ad7451f68e42269b1220a50e1392c691930738e161393187628a18e29b3dde",
+    "public_sha256": "a7ffa5e740c530f0d8d612f41b31e2553e35dcafd8bbeb8ccd296547669fd4e1",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/desktop-session-identity-dx2-no-cpuid-explorer.json",
+    "path": "evidence/r4/desktop-session-identity-dx2-no-cpuid-explorer.json",
+    "original_sha256": "e3c140bd8a03c03ea3658b660dcbbfdde5f3556ae7aaf7035a86adeecaa708a3",
+    "public_sha256": "51628a94149c0343184e5e6ad9e87f85c9bdcfdb569592dab198a09fb268e9f5",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/system-properties-screenshot.json",
+    "path": "evidence/r4/system-properties-screenshot.json",
+    "original_sha256": "f4d16d6fe05fd55a92c17d83e520273ff5f26ddc79a884d2a63a885aa9d83972",
+    "public_sha256": "5a06a6e525fa7ecae7920158afff5c9f96977d16a15807e6d3c8c0e3d8f647c1",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/dx2-system-properties-screenshot.json",
+    "path": "evidence/r4/dx2-system-properties-screenshot.json",
+    "original_sha256": "baa2b794dfac8ed1ff6a26f4203899a2d6855e70d4ed15b9d2828b703ea4fb35",
+    "public_sha256": "d7d2eb9f7ac3e1e9841a432d1940f1c45331a9bdcedaae0841abab834dd26834",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/rc4-reproducibility-proof.json",
+    "path": "evidence/r4/rc4-reproducibility-proof.json",
+    "original_sha256": "a78452e8485dcf2fbf4e5ed43dda46c1b635cec095ac587f6dbf7d2dfe4bc00c",
+    "public_sha256": "a47ad4146aa1fdb9bd3102385d6e1d5d02cd1c6ba7f9d96d39c7c7075bf8c343",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/clean-checkpoint-cloned.json",
+    "path": "evidence/r4/clean-checkpoint-cloned.json",
+    "original_sha256": "5fd82538c511a98c7a167153552b69c8fe7b922d5151ef0a7598591212945bea",
+    "public_sha256": "082034c2bab7a3448bc9aef39b6c01a0fe9a067395e653215191d6af5953ed67",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/clean-checkpoint-applied.json",
+    "path": "evidence/r4/clean-checkpoint-applied.json",
+    "original_sha256": "82257e2586377b811d1a72b904047175e9ea1a8ab23803257fc15430896fb146",
+    "public_sha256": "82257e2586377b811d1a72b904047175e9ea1a8ab23803257fc15430896fb146",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r4/clean-checkpoint-test-plan.json",
+    "path": "evidence/r4/clean-checkpoint-test-plan.json",
+    "original_sha256": "d3594d4f2d2b5f29acff6a63760539fbcf6564085d8ec74b04d37e80a264f9c1",
+    "public_sha256": "5d3a92b37079ab9777cb909834b899ae604066c4f6fda7acc094a9f90a450dd5",
+    "interpretation": "Time-specific observation; later observations may supersede pending flags"
+  },
+  {
+    "source": "r3/process1-failure-analysis.json",
+    "path": "evidence/r3/process1-failure-analysis.json",
+    "original_sha256": "e7438ca7f4216a77e59bf512c83cafa55ef0edb1cb320d0980e8c57c807076d5",
+    "public_sha256": "350b5f4a3c73c95da0346628bf5a31ae2e50740c7273aff6b1e0d6207249cd60",
+    "interpretation": "Historical revision evidence"
+  },
+  {
+    "source": "reports/validation.json",
+    "path": "evidence/reports/validation.json",
+    "original_sha256": "6524c976003f7c0ad906f39498773d8f12d6b6692d4b03c1746731103eb68261",
+    "public_sha256": "0f437cb2c979b07a8415f84d6cffbde3a31a39585badb9005060e3cef1523f1a",
+    "interpretation": "Historical revision evidence"
+  },
+  {
+    "source": "inputs.json",
+    "path": "sources/windows7-486/inputs.json",
+    "original_sha256": "cd10ad1f2314094f21c941b068f2907b10cff52a5995f459110f7c2b7e1acbd9",
+    "public_sha256": "6dc8e96007ddcb502791e14cfb46c76ebdeb3abb620506c49c8bc1ee8b5265ef",
+    "interpretation": "Original input identities; public path markers are informational"
+  },
+  {
+    "source": "bootmgr-input.json",
+    "path": "sources/windows7-486/bootmgr-input.json",
+    "original_sha256": "56a0db35f0015d18e42af7a2c9e8b69e85f429e87cf0565ce489e2fe0137c731",
+    "public_sha256": "4e412bd3e516ce942425bfcc210763ca6be8032d5f8f0f4120edbb5eb3843123",
+    "interpretation": "Original input identities; public path markers are informational"
+  },
+  {
+    "source": "installer-registry-defaults.json",
+    "path": "sources/windows7-486/installer-registry-defaults.json",
+    "original_sha256": "02b3f2a03743d90f123d7f60cefcb31fdf45565786076884f750ebe6a62278ac",
+    "public_sha256": "03e5d28bde74c0c723f58e8033deff829fbd0d3c87e98b4adc4dfcaa948ef2fb",
+    "interpretation": "Original input identities; public path markers are informational"
+  },
+  {
+    "source": "r2/components.json",
+    "path": "sources/windows7-486/r2/components.json",
+    "original_sha256": "c5efdeffbd4128c41e14d44aaf9498c291675a9f512ca7c6701170556f0ca6ca",
+    "public_sha256": "a72fa0903d23a452e2520b9273e9d983fff9b5335a06e88b237e58f40833a3d3",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r2/bootstrap.json",
+    "path": "sources/windows7-486/r2/bootstrap.json",
+    "original_sha256": "87818165a5ee9eccf092f6c0750eb8d869ca084dd689f108b4206429c57842e0",
+    "public_sha256": "bcb08e7ad82f1649eb857c73f67497f59a4e253a79f273137a956df672220b7f",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r2/media-plan.json",
+    "path": "sources/windows7-486/r2/media-plan.json",
+    "original_sha256": "cb709393424d83d3ebf3f23acde242d48bb3f10eb5c2e10ab7bff0d072cda96b",
+    "public_sha256": "cad486e6a74e7635449ae5b0b6995198cfdc8975133f6af2eeab0ec63709f879",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r2/final-media-plan.json",
+    "path": "sources/windows7-486/r2/final-media-plan.json",
+    "original_sha256": "13fa446439f1f2c04367fdbb3aebe343e5d065dd6d3545f7da2d8cf109d3407d",
+    "public_sha256": "0e9a97b91d2e7ea6ad85e34ffeac0b2225d103c5804618ddd6558c57c02edb1b",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r2/source-wims.json",
+    "path": "sources/windows7-486/r2/source-wims.json",
+    "original_sha256": "2467b6d80f7a8cf8c76e28e6daa97f6141f0132e19a5348354f3054d3325da34",
+    "public_sha256": "450af94ced5f1188e41c36eca52c0a012da5110fad0aa509379f4af6d4663a32",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r2/wim-build.json",
+    "path": "sources/windows7-486/r2/wim-build.json",
+    "original_sha256": "68c013031fe7744752fa078a3c28c7ade6354f2b3a8298aea3d3752fb911bb80",
+    "public_sha256": "bb860e1cf7b641c3789eba33d92dfaf8b8e6e79f7ae2bd686ab2d7cf8bc77ee6",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r2/admission-tests.json",
+    "path": "sources/windows7-486/r2/admission-tests.json",
+    "original_sha256": "3d6b3974eb3258bd890d8bda88afe8dbc8f74fcadda9a8928451b3bb624b1441",
+    "public_sha256": "20999beeea702b7a85ed256c839edada868adc83d52a58919105ba41a78272b4",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/components.json",
+    "path": "sources/windows7-486/r3/components.json",
+    "original_sha256": "a0602d160e485708168291b34714a67e5f126546785379cc32b0fcc24e233a14",
+    "public_sha256": "f9844005ac9befea047011152fffbb008bf8f97e1fbc1774277720ec534b283e",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/bootstrap.json",
+    "path": "sources/windows7-486/r3/bootstrap.json",
+    "original_sha256": "87818165a5ee9eccf092f6c0750eb8d869ca084dd689f108b4206429c57842e0",
+    "public_sha256": "bcb08e7ad82f1649eb857c73f67497f59a4e253a79f273137a956df672220b7f",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/media-plan.json",
+    "path": "sources/windows7-486/r3/media-plan.json",
+    "original_sha256": "adbb10f053b50b30861240c36b2b2ac05a79d62285f25b94763189546e3cd013",
+    "public_sha256": "b8a3485e550f02711f3434e666fd041a5a1096d0a66cdc02e7fefd24784461fd",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/final-media-plan.json",
+    "path": "sources/windows7-486/r3/final-media-plan.json",
+    "original_sha256": "56f6965f73fccb02492b519b19d42382c7dacf1c64d03fe71e61f62aa7092aaf",
+    "public_sha256": "6362dfbb3a7da60038831c0f086e7af1e15d956e6a69897f5f3df47089e327e1",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/source-wims.json",
+    "path": "sources/windows7-486/r3/source-wims.json",
+    "original_sha256": "2467b6d80f7a8cf8c76e28e6daa97f6141f0132e19a5348354f3054d3325da34",
+    "public_sha256": "450af94ced5f1188e41c36eca52c0a012da5110fad0aa509379f4af6d4663a32",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/wim-build.json",
+    "path": "sources/windows7-486/r3/wim-build.json",
+    "original_sha256": "92c81e70db0748d411cd9057106ca2a987758c67065936c98d16190178af5d28",
+    "public_sha256": "2e78ec3e957f97b9f5176426a1aa4844d5f647d2976f109521be25dc0fc0a579",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r3/admission-tests.json",
+    "path": "sources/windows7-486/r3/admission-tests.json",
+    "original_sha256": "3d6b3974eb3258bd890d8bda88afe8dbc8f74fcadda9a8928451b3bb624b1441",
+    "public_sha256": "20999beeea702b7a85ed256c839edada868adc83d52a58919105ba41a78272b4",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/components.json",
+    "path": "sources/windows7-486/r4/components.json",
+    "original_sha256": "568b335b6b5c95fb8b1e7782ba16965bdc20654977197363e2e38289efa2f3f5",
+    "public_sha256": "b2f3e010fe6114bcbf21e751eb970c9b85f2b4631dbe88eb5ab51dfa86183d45",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/bootstrap.json",
+    "path": "sources/windows7-486/r4/bootstrap.json",
+    "original_sha256": "87818165a5ee9eccf092f6c0750eb8d869ca084dd689f108b4206429c57842e0",
+    "public_sha256": "bcb08e7ad82f1649eb857c73f67497f59a4e253a79f273137a956df672220b7f",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/media-plan.json",
+    "path": "sources/windows7-486/r4/media-plan.json",
+    "original_sha256": "2b6abcb9e6f0cd3a3d83b4c4ce6d4c8480eac5c038eb8cab7ceb72a9b6d1adca",
+    "public_sha256": "dd74d2953c3d23f146bf82c9f598cb96cb482005709e05773fb40e34413e87c3",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/final-media-plan.json",
+    "path": "sources/windows7-486/r4/final-media-plan.json",
+    "original_sha256": "3645910db4be04d818256555b35e06db9a28d13092e0fff5ee1de0dbbc563659",
+    "public_sha256": "8447bff19a12b93b626799ee687d6f90efeda2cba803ead317e36c61e5088e8e",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/source-wims.json",
+    "path": "sources/windows7-486/r4/source-wims.json",
+    "original_sha256": "2467b6d80f7a8cf8c76e28e6daa97f6141f0132e19a5348354f3054d3325da34",
+    "public_sha256": "450af94ced5f1188e41c36eca52c0a012da5110fad0aa509379f4af6d4663a32",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/wim-build.json",
+    "path": "sources/windows7-486/r4/wim-build.json",
+    "original_sha256": "d00feaa11d009a0c7546559ef501eb718896a2955bb60f89e438fff31e2070d6",
+    "public_sha256": "5cfabe7dba294e46a9227aa0b5f8d2c358efd80c9eeedd275d2f079e1ef12929",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  },
+  {
+    "source": "r4/admission-tests.json",
+    "path": "sources/windows7-486/r4/admission-tests.json",
+    "original_sha256": "3d6b3974eb3258bd890d8bda88afe8dbc8f74fcadda9a8928451b3bb624b1441",
+    "public_sha256": "20999beeea702b7a85ed256c839edada868adc83d52a58919105ba41a78272b4",
+    "interpretation": "Historical build manifest; requires retained original payloads"
+  }
+]

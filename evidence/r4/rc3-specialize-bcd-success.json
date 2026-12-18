@@ -1,0 +1,31 @@
+{
+  "observed_utc": "2026-11-30T07:36:27.691925+00:00",
+  "vm_pid": 9968,
+  "candidate": "r4 RC3",
+  "source_sha256": "cdcea84d5ca7ec91d6cba30b9472063005a6c51538c9b4eba3f51393815e8128",
+  "guest_log": "/Windows/Panther/setupact.log",
+  "lines": [
+    "1980-01-01 11:48:13, Info       [0x0f008b] SYSPRP RunRegistryDlls:Found entrypoint in registry at SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Setup\\SysPrep\\Specialize\\{b20d9e76-ba82-1249-30fc-1a64408619ba}; will try to launch 'C:\\Windows\\System32\\spbcd.dll,Sysprep_Specialize_Bcd'",
+    "1980-01-01 11:48:21, Info       [0x0f0080] SYSPRP LaunchDll:Found 'C:\\Windows\\System32\\spbcd.dll,Sysprep_Specialize_Bcd'; executing it",
+    "1980-01-01 11:48:21, Info                  TOOL   GeneralizeBcdStore: Found the memory tester object.",
+    "1980-01-01 11:48:25, Info                  TOOL   SpecializeBcdStore: Found the resume object {bee8c4a0-5443-11bd-9701-a7754d2c9726} for the OS loader.",
+    "1980-01-01 11:48:26, Info                  UI     AppWindow has layout style 0",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully specialized {9dea862c-5cdd-4e70-acc1-f32b344d4795} application device. Status = [0x0]",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully specialized {b2721d73-1db4-4c62-bf78-c548a880142d} application device. Status = [0x0]",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully specialized {fa926493-6f1c-4193-a414-58f0b2456d1e} application device. Status = [0x0]",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully set the {fa926493-6f1c-4193-a414-58f0b2456d1e} OS device to the boot partition. Status = [0x0]",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully removed /detecthal switch from {fa926493-6f1c-4193-a414-58f0b2456d1e}.",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully specialized {bee8c4a0-5443-11bd-9701-a7754d2c9726} application device. Status = [0x0]",
+    "1980-01-01 11:48:26, Info                  TOOL   SpecializeBcdStore: Successfully set the {bee8c4a0-5443-11bd-9701-a7754d2c9726} hiberfile device to the boot partition. Status = [0x0]",
+    "1980-01-01 11:48:26, Info                  TOOL   Sysprep_Specialize_Bcd: Successfully specialized the bcd store. Status=[0x0]",
+    "1980-01-01 11:48:26, Info       [0x0f0081] SYSPRP LaunchDll:Successfully executed 'C:\\Windows\\System32\\spbcd.dll,Sysprep_Specialize_Bcd' without error",
+    "1980-01-01 11:48:26, Info       [0x0f008b] SYSPRP RunRegistryDlls:Found entrypoint in registry at SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Setup\\SysPrep\\Specialize\\{c15690f3-5908-1929-35a2-cee9227ca977}; will try to launch 'C:\\Windows\\system32\\msdtcprx.dll,SysPrepDtcSpecialize'",
+    "1980-01-01 11:48:28, Info       [0x0f0080] SYSPRP LaunchDll:Found 'C:\\Windows\\system32\\msdtcprx.dll,SysPrepDtcSpecialize'; executing it"
+  ],
+  "status": "0x0",
+  "extra_acpi_hdd_attached": false,
+  "specialize_bcd_success": true,
+  "all_setup_completed": false,
+  "spbcd_modified": false,
+  "interpretation": "Clean retry with original disk order passes BCD specialization without another Windows binary patch; first extra-HDD failure retained as confounded evidence."
+}

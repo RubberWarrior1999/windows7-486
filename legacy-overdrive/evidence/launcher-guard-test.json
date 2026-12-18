@@ -1,0 +1,9 @@
+{
+  "checked_utc": "2026-10-22T01:14:00.4312873Z",
+  "blocked_second_emulator": true,
+  "running_pids_unchanged": true,
+  "pids": [
+    26176
+  ],
+  "new_emulator_started": false
+}

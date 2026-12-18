@@ -1,0 +1,102 @@
+{
+  "SYSTEM_sha256": "9f36f9af2628c58d56ddaf9b1124f393c0de0f04da40cc6d6069869a9fcf291f",
+  "builtin_account_names_rids_only": {
+    "Administrator": 500,
+    "Guest": 501
+  },
+  "host_registry_modified": false,
+  "note": "Build invariant verification; these stock defaults were missing in the recovered VM, not in the RC4 source image.",
+  "precreated_regular_accounts": false,
+  "required_registry_values": [
+    {
+      "data_hex": "700072006f007400650063007400650064005f00730074006f00720061006700650000006e00650074006c006f0067006f006e0000006c00730061007200700063000000730061006d00720000000000",
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "kind": 7,
+      "name": "lsass",
+      "verified": true
+    },
+    {
+      "data_hex": "730076006300630074006c0000000000",
+      "key": "ControlSet001\\services\\Npfs\\Aliases",
+      "kind": 7,
+      "name": "ntsvcs",
+      "verified": true
+    },
+    {
+      "data_hex": "49004d0053006500720076006900630065004d00610069006e000000",
+      "key": "ControlSet001\\services\\p2pimsvc\\Parameters",
+      "kind": 1,
+      "name": "ServiceMain",
+      "verified": true
+    },
+    {
+      "data_hex": "2500530079007300740065006d0052006f006f00740025005c00730079007300740065006d00330032005c0070006e00720070007300760063002e0064006c006c000000",
+      "key": "ControlSet001\\services\\p2pimsvc\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "verified": true
+    },
+    {
+      "data_hex": "2500730079007300740065006d0072006f006f00740025005c00730079007300740065006d00330032005c006e00730069007300760063002e0064006c006c000000",
+      "key": "ControlSet001\\services\\nsi\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "verified": true
+    },
+    {
+      "data_hex": "2500530079007300740065006d0052006f006f00740025005c00530079007300740065006d00330032005c006e006c0061007300760063002e0064006c006c000000",
+      "key": "ControlSet001\\services\\NlaSvc\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "verified": true
+    },
+    {
+      "data_hex": "2500530079007300740065006d0052006f006f00740025005c00530079007300740065006d00330032005c006e0065007400700072006f0066006d002e0064006c006c000000",
+      "key": "ControlSet001\\services\\netprofm\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "verified": true
+    },
+    {
+      "data_hex": "2500530079007300740065006d0052006f006f00740025005c00530079007300740065006d00330032005c006e00650074006d0061006e002e0064006c006c000000",
+      "key": "ControlSet001\\services\\Netman\\Parameters",
+      "kind": 2,
+      "name": "ServiceDll",
+      "verified": true
+    }
+  ],
+  "runtime_hive_corruption_repair_claimed": false,
+  "schema": 1,
+  "service_dlls": [
+    {
+      "image_path": "Windows/System32/pnrpsvc.dll",
+      "sha256": "c4e34571edd57c7fbb3d736b5fe8bd154624705b5c8ea2ec898f19f75b9a5942",
+      "verified": true
+    },
+    {
+      "image_path": "Windows/System32/nsisvc.dll",
+      "sha256": "3477bd9686c5777a93251c154512671aaa7533b18c536df51f7b1d6d28e7f8a5",
+      "verified": true
+    },
+    {
+      "image_path": "Windows/System32/nlasvc.dll",
+      "sha256": "99b8cd043df531d4b9725ed167f63ced220608b2fed3ee8250c217d15762dfd7",
+      "verified": true
+    },
+    {
+      "image_path": "Windows/System32/netprofm.dll",
+      "sha256": "0d08a47cd403eda5e8cad7409bbbbcdc29a9861d2dc41d42b68b22b1aa1ebdd6",
+      "verified": true
+    },
+    {
+      "image_path": "Windows/System32/netman.dll",
+      "sha256": "bb9e4f8fabbf596d888e6d303cb54a336d9dff95b36aea9369d2ed787ddc4b5d",
+      "verified": true
+    }
+  ],
+  "source": "/NATIVEX/install.wim index 1; r5 native CPU profile",
+  "source_wim_sha256": "2c07599370d75e7c13e992ce86417038280fc0e3221afc19d1c31976bc7a3f1c",
+  "user_name_and_password_chosen_by_native_oobe": true,
+  "values_already_present_in_rc4": true,
+  "vm_recovery_helper_in_image": false
+}

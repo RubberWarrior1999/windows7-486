@@ -1,0 +1,2539 @@
+{
+  "generated_utc": "2026-11-30T20:27:10.710426+00:00",
+  "source_sha256": "b6fd3fd29ce337cd3d50495e4988c49a3bda4aaf20384c969ea7209611db20a4",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/rmcast.pdb/4254C5A3BA6C4F199CFB9B542BECCDDC1/rmcast.pdb",
+  "pdb_guid": "4254c5a3-ba6c-4f19-9cfb-9b542beccddc",
+  "pdb_age": 1,
+  "pdb_sha256": "185789da57a9e59632dc8f1c0503247ad7d48529ddd1df95ae89dd8f86570047",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "4254c5a3-ba6c-4f19-9cfb-9b542beccddc",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 90784,
+      "size": 70,
+      "tag": 5
+    },
+    "ReadRegistryStringValue": {
+      "rva": 34356,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmIndicateToClient": {
+      "rva": 55940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 94584,
+      "size": 0,
+      "tag": 10
+    },
+    "tcpxsum_xmmi": {
+      "rva": 4588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 94416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshr": {
+      "rva": 94556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiRegisterPnPHandlers": {
+      "rva": 94244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 94340,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeNakContext": {
+      "rva": 49446,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpInterfaceInfoForDevice": {
+      "rva": 35356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__strncmp": {
+      "rva": 94324,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiSetEventHandler": {
+      "rva": 88584,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDispatchClose": {
+      "rva": 25448,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 169504,
+      "size": 0,
+      "tag": 10
+    },
+    "InitPgm": {
+      "rva": 177348,
+      "size": 0,
+      "tag": 10
+    },
+    "InvertMatrix": {
+      "rva": 31274,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 91032,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmAddMCastReceiveIf": {
+      "rva": 16402,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 94648,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDelMCastReceiveIf": {
+      "rva": 16834,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSQMProvider": {
+      "rva": 94716,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiSendDatagram": {
+      "rva": 89018,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iiii": {
+      "rva": 70488,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 91656,
+      "size": 0,
+      "tag": 10
+    },
+    "SrcIsUs": {
+      "rva": 35064,
+      "size": 0,
+      "tag": 10
+    },
+    "ExtractNakNcfSequences": {
+      "rva": 45946,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qiii": {
+      "rva": 5166,
+      "size": 0,
+      "tag": 10
+    },
+    "gFECExp": {
+      "rva": 167488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentProcess": {
+      "rva": 94624,
+      "size": 0,
+      "tag": 10
+    },
+    "InitDataSpmHeader": {
+      "rva": 71714,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 101432,
+      "size": 0,
+      "tag": 10
+    },
+    "GetNextPacketOptionsAndData": {
+      "rva": 76534,
+      "size": 0,
+      "tag": 10
+    },
+    "CloseAddressHandles": {
+      "rva": 178396,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 90048,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddidii": {
+      "rva": 70048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 94452,
+      "size": 0,
+      "tag": 10
+    },
+    "SenderWorkerThread": {
+      "rva": 84670,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckAndAddNakRequests": {
+      "rva": 46666,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 90181,
+      "size": 0,
+      "tag": 10
+    },
+    "AdjustNcfRDataResponseTimes": {
+      "rva": 43830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 94632,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendNak": {
+      "rva": 45054,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 94368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 94640,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmUnload": {
+      "rva": 173386,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddDd": {
+      "rva": 70258,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddddD": {
+      "rva": 70258,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddddd": {
+      "rva": 70258,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddddZ": {
+      "rva": 34944,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 101488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIntegerToUnicodeString": {
+      "rva": 94344,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sdddd": {
+      "rva": 70708,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 169552,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiMapUserRequest": {
+      "rva": 91140,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 90112,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetMCastTtl": {
+      "rva": 11432,
+      "size": 0,
+      "tag": 10
+    },
+    "FindFirstEntry": {
+      "rva": 30152,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 180684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 94304,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 90854,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryWindowAdvanceRate": {
+      "rva": 8822,
+      "size": 0,
+      "tag": 10
+    },
+    "GetRandomInteger": {
+      "rva": 89694,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiCopyMdlToBuffer": {
+      "rva": 91188,
+      "size": 0,
+      "tag": 10
+    },
+    "InitDataSpmOptions": {
+      "rva": 70814,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultReceiveHandler": {
+      "rva": 94272,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 179768,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCleanupAddress": {
+      "rva": 6492,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertInPendingList": {
+      "rva": 28208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 94208,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmAssociateAddress": {
+      "rva": 13904,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 94564,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetWindowSizeAndSendRate": {
+      "rva": 7100,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_CtlGuid": {
+      "rva": 94752,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCancelDisconnectIrp": {
+      "rva": 22362,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDereferenceDevice": {
+      "rva": 177178,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCreateConnection": {
+      "rva": 172038,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetEventHandler": {
+      "rva": 15676,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadMaxPacketInfoFromRegistry": {
+      "rva": 34046,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 94472,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 94460,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDeregisterPnPHandlers": {
+      "rva": 91128,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryFecInfo": {
+      "rva": 11094,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendODataCompletion": {
+      "rva": 76038,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendSpm": {
+      "rva": 72534,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmInitialize": {
+      "rva": 91224,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendRDataCompletion": {
+      "rva": 73086,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 94456,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmConnect": {
+      "rva": 20192,
+      "size": 0,
+      "tag": 10
+    },
+    "pPgmRegistryConfig": {
+      "rva": 101496,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 98328,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 94568,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateSpmIntervalInformation": {
+      "rva": 44158,
+      "size": 0,
+      "tag": 10
+    },
+    "AnyRequestPending": {
+      "rva": 28104,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddi": {
+      "rva": 69990,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddDq": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqdD": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dqdd": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqDD": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDisassociateAddress": {
+      "rva": 14792,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDd": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sqDD": {
+      "rva": 5312,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 94444,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultSendPossibleHandler": {
+      "rva": 91044,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDereferenceAddress": {
+      "rva": 13486,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddiii": {
+      "rva": 70124,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmWriteEvent": {
+      "rva": 91212,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 94212,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioSqmTerminate": {
+      "rva": 94224,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_idd": {
+      "rva": 70378,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 94336,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiRcvDatagramHandler": {
+      "rva": 67132,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetFECInfo": {
+      "rva": 10644,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDispatchDeviceControl": {
+      "rva": 26050,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultErrorHandler": {
+      "rva": 94268,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 94548,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmNewInboundConnection": {
+      "rva": 65214,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 98344,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDsdd": {
+      "rva": 41074,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 94516,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 90640,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iD": {
+      "rva": 70326,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_id": {
+      "rva": 70326,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dD": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dd": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDereferenceControl": {
+      "rva": 87332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQueryInformationToken": {
+      "rva": 94500,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiSendDatagramCompletion": {
+      "rva": 88892,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZD": {
+      "rva": 33534,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 94636,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sd": {
+      "rva": 41440,
+      "size": 0,
+      "tag": 10
+    },
+    "ListenOnAllInterfaces": {
+      "rva": 36238,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 90930,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 94652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualSid": {
+      "rva": 94628,
+      "size": 0,
+      "tag": 10
+    },
+    "FilterAndAddNaksToList": {
+      "rva": 29080,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 90602,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 94616,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 91016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 94384,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 91016,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 23632,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 101472,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 94552,
+      "size": 0,
+      "tag": 10
+    },
+    "ReAllocateDataBuffer": {
+      "rva": 49342,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqddd": {
+      "rva": 70258,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqddD": {
+      "rva": 70258,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateDataBuffer": {
+      "rva": 49216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 94312,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 90578,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwUnmapViewOfSection": {
+      "rva": 94360,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeDataBuffer": {
+      "rva": 49018,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 94544,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqD": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultErrorHandler": {
+      "rva": 91092,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqqq": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "NetioSqmTerminate": {
+      "rva": 91200,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_TDI": {
+      "rva": 180704,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetHighSpeedOptimization": {
+      "rva": 12032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 94348,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultDisconnectHandler": {
+      "rva": 91104,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ss": {
+      "rva": 5506,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmGetUserInfo": {
+      "rva": 178278,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 94300,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiBindHandler": {
+      "rva": 38000,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 91024,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultConnectHandler": {
+      "rva": 94260,
+      "size": 0,
+      "tag": 10
+    },
+    "FEC_COPYRIGHT_STRING2": {
+      "rva": 99856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 94572,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 94580,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendNcf": {
+      "rva": 74966,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 94620,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiClientHandle": {
+      "rva": 101516,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmReceive": {
+      "rva": 69176,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 101484,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 94564,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueueForDelayedExecution": {
+      "rva": 89858,
+      "size": 0,
+      "tag": 10
+    },
+    "gFECInverse": {
+      "rva": 167232,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendRData": {
+      "rva": 73792,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmStaticConfig": {
+      "rva": 169312,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiMapUserRequest": {
+      "rva": 94252,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 94540,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryAddressCompletion": {
+      "rva": 39702,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateRealTimeWindowInformation": {
+      "rva": 44234,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 101492,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 94464,
+      "size": 0,
+      "tag": 10
+    },
+    "SenderProcessNakPacket": {
+      "rva": 75506,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dddd": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddDd": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddd": {
+      "rva": 40954,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 27436,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sDDD": {
+      "rva": 5312,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sddd": {
+      "rva": 5312,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 180230,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiAddressDeletion": {
+      "rva": 39118,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiErrorHandler": {
+      "rva": 87274,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCancelSendIrp": {
+      "rva": 84750,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmUnmapAndCloseDataFile": {
+      "rva": 173830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 94448,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildDecodeMatrix": {
+      "rva": 31884,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxPacketsPendingNaks": {
+      "rva": 101532,
+      "size": 0,
+      "tag": 10
+    },
+    "TDI_NULL_THUNK_DATA": {
+      "rva": 94292,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 94432,
+      "size": 0,
+      "tag": 10
+    },
+    "CreateFECContext": {
+      "rva": 32468,
+      "size": 0,
+      "tag": 10
+    },
+    "SqmLoggedOnce": {
+      "rva": 169024,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_NETIO": {
+      "rva": 180724,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqsdd": {
+      "rva": 41074,
+      "size": 0,
+      "tag": 10
+    },
+    "MatrixMultiply": {
+      "rva": 30774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 94412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateSection": {
+      "rva": 94376,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryProviderCompletion": {
+      "rva": 39956,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqdd": {
+      "rva": 70258,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dq": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dq": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpInterfaceIndexFromAddress": {
+      "rva": 35270,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 5046,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 23244,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultRcvDatagramHandler": {
+      "rva": 91068,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendRequestFromClient": {
+      "rva": 85160,
+      "size": 0,
+      "tag": 10
+    },
+    "MultiplyAndAdd": {
+      "rva": 30900,
+      "size": 0,
+      "tag": 10
+    },
+    "GetRandomData": {
+      "rva": 89584,
+      "size": 0,
+      "tag": 10
+    },
+    "pPgmDeviceObject": {
+      "rva": 101504,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCreateDevice": {
+      "rva": 176746,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveEntry": {
+      "rva": 26968,
+      "size": 0,
+      "tag": 10
+    },
+    "AdvanceWindow": {
+      "rva": 79668,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 173160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultSendPossibleHandler": {
+      "rva": 94284,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshr": {
+      "rva": 90626,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiRegisterPnPHandlers": {
+      "rva": 91164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiCopyMdlToBuffer": {
+      "rva": 94288,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateInitialPgmStructures": {
+      "rva": 176700,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQuerySenderStats": {
+      "rva": 12346,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddddii": {
+      "rva": 69910,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeClearEvent": {
+      "rva": 94320,
+      "size": 0,
+      "tag": 10
+    },
+    "ConfiguredMaxPacketSize": {
+      "rva": 101428,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 94380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioSqmInitialize": {
+      "rva": 94232,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 94632,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdddi": {
+      "rva": 5098,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 180588,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmExecuteWorker": {
+      "rva": 89752,
+      "size": 0,
+      "tag": 10
+    },
+    "FECDecode": {
+      "rva": 33364,
+      "size": 0,
+      "tag": 10
+    },
+    "DecodeParityPackets": {
+      "rva": 58232,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCleanupAdminSecurityDescriptor": {
+      "rva": 69796,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyRDataInfo": {
+      "rva": 26648,
+      "size": 0,
+      "tag": 10
+    },
+    "FEC_COPYRIGHT_STRING1": {
+      "rva": 98352,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Zqi": {
+      "rva": 33638,
+      "size": 0,
+      "tag": 10
+    },
+    "pgPgmDevice": {
+      "rva": 101500,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 94404,
+      "size": 0,
+      "tag": 10
+    },
+    "ReadRegistryDwordValue": {
+      "rva": 34550,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 94508,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 90208,
+      "size": 0,
+      "tag": 10
+    },
+    "GetNextNakIndex": {
+      "rva": 26824,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 172556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 94408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 94600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 94660,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessNakOption": {
+      "rva": 41818,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetRcvBufferLength": {
+      "rva": 19422,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupInit": {
+      "rva": 23710,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqddsd": {
+      "rva": 41328,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDdddq": {
+      "rva": 69838,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 101480,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiCopyBufferToMdl": {
+      "rva": 91176,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDispatchCreate": {
+      "rva": 24718,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiOpenAddressHandle": {
+      "rva": 178542,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCancelReceiveIrp": {
+      "rva": 48720,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExfInterlockedInsertTailList": {
+      "rva": 94576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 94604,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 94440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 94296,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 101436,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendNcfCompletion": {
+      "rva": 74810,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmReadRegistryParameters": {
+      "rva": 176356,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveAllEntries": {
+      "rva": 28872,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiEnumerateAddresses": {
+      "rva": 91152,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 173284,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 94216,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDispatchInternalDeviceControl": {
+      "rva": 25750,
+      "size": 0,
+      "tag": 10
+    },
+    "SrcIsOnLocalSubnet": {
+      "rva": 35166,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCleanupConnection": {
+      "rva": 19890,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 94316,
+      "size": 0,
+      "tag": 10
+    },
+    "ReceiverAddMCastIf": {
+      "rva": 6618,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultDisconnectHandler": {
+      "rva": 94264,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmIoComplete": {
+      "rva": 24530,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 94400,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshl": {
+      "rva": 90614,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDd": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DdD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Ddd": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDd": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 94388,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDd": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveRedundantNaks": {
+      "rva": 51044,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 23294,
+      "size": 0,
+      "tag": 10
+    },
+    "ClearNakIndices": {
+      "rva": 26718,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 90882,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 94612,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 180664,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDdddddd": {
+      "rva": 18724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 94476,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryTcpInfo": {
+      "rva": 87930,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 90590,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 94504,
+      "size": 0,
+      "tag": 10
+    },
+    "Shuffle": {
+      "rva": 31160,
+      "size": 0,
+      "tag": 10
+    },
+    "AppendPendingReceiverEntry": {
+      "rva": 27344,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxPacketsBuffered": {
+      "rva": 101524,
+      "size": 0,
+      "tag": 10
+    },
+    "InitDynamicPgmConfig": {
+      "rva": 176062,
+      "size": 0,
+      "tag": 10
+    },
+    "FindEA": {
+      "rva": 24238,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 94608,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 90905,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryWindowSizeAndSendRate": {
+      "rva": 8236,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_SET_DWORD": {
+      "rva": 94736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 94396,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 94524,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateSampleTimeWindowInformation": {
+      "rva": 44338,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSecurityDescriptor": {
+      "rva": 101508,
+      "size": 0,
+      "tag": 10
+    },
+    "StopListeningOnAllInterfacesExcept": {
+      "rva": 35732,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 180645,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmTdiOpenControl": {
+      "rva": 179426,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iiis": {
+      "rva": 70550,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultRcvDatagramHandler": {
+      "rva": 94276,
+      "size": 0,
+      "tag": 10
+    },
+    "AnyMoreNaks": {
+      "rva": 26922,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 94468,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryReceiverStats": {
+      "rva": 12856,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultConnectHandler": {
+      "rva": 91116,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetMCastOutIf": {
+      "rva": 15294,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetWindowAdvanceRate": {
+      "rva": 8552,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessOptions": {
+      "rva": 41956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDefaultRcvExpeditedHandler": {
+      "rva": 94280,
+      "size": 0,
+      "tag": 10
+    },
+    "InitReceiverData": {
+      "rva": 27100,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendSpmCompletion": {
+      "rva": 72378,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeAccessCheck": {
+      "rva": 94496,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_didd": {
+      "rva": 70194,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeUnstackDetachProcess": {
+      "rva": 94352,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendNakCompletion": {
+      "rva": 44882,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 94308,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeviceIoControlFile": {
+      "rva": 94532,
+      "size": 0,
+      "tag": 10
+    },
+    "FECInitGlobals": {
+      "rva": 32032,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetTcpInfo": {
+      "rva": 87402,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetNextMessageBoundary": {
+      "rva": 10268,
+      "size": 0,
+      "tag": 10
+    },
+    "InvertVdm": {
+      "rva": 30374,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSendNextOData": {
+      "rva": 78086,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxPacketGroupsPendingClient": {
+      "rva": 101520,
+      "size": 0,
+      "tag": 10
+    },
+    "FindReceiverEntry": {
+      "rva": 27264,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckForSessionTimeout": {
+      "rva": 45764,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 94560,
+      "size": 0,
+      "tag": 10
+    },
+    "SendNextPacket": {
+      "rva": 82544,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 90956,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessReceiveCompletionRoutine": {
+      "rva": 48500,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessDataPacket": {
+      "rva": 62002,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_i": {
+      "rva": 41640,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 90069,
+      "size": 0,
+      "tag": 10
+    },
+    "SendSessionTimeout": {
+      "rva": 83416,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_x": {
+      "rva": 41640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwMapViewOfSection": {
+      "rva": 94372,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 101476,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 90566,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDereferenceSessionCommon": {
+      "rva": 19628,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qii": {
+      "rva": 70650,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmIndicateGroup": {
+      "rva": 57626,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckIndicateDisconnect": {
+      "rva": 49980,
+      "size": 0,
+      "tag": 10
+    },
+    "gFECLog2": {
+      "rva": 101536,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCheckSetCancelRoutine": {
+      "rva": 24380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 94328,
+      "size": 0,
+      "tag": 10
+    },
+    "gFECLog": {
+      "rva": 168000,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqxs": {
+      "rva": 18806,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "InsertEntry": {
+      "rva": 28624,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDispatchCleanup": {
+      "rva": 25152,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCloseConnection": {
+      "rva": 19058,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqD": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 95152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 94420,
+      "size": 0,
+      "tag": 10
+    },
+    "SetTdiHandlers": {
+      "rva": 177712,
+      "size": 0,
+      "tag": 10
+    },
+    "CleanupPendingNaks": {
+      "rva": 49530,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 4960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 94392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 94428,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmTdiCompletionRoutine": {
+      "rva": 87196,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 90554,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryHighSpeedOptimization": {
+      "rva": 11800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 94332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlMapGenericMask": {
+      "rva": 94488,
+      "size": 0,
+      "tag": 10
+    },
+    "BuildPgmDataFileName": {
+      "rva": 173462,
+      "size": 0,
+      "tag": 10
+    },
+    "ReceiverProcessNakNcfPacket": {
+      "rva": 47502,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetLateJoinerPercentage": {
+      "rva": 9114,
+      "size": 0,
+      "tag": 10
+    },
+    "CoalesceSelectiveNaksIntoGroups": {
+      "rva": 54404,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmHandleNewData": {
+      "rva": 59476,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 101440,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmBuildAdminSecurityDescriptor": {
+      "rva": 177914,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmProcessIncomingPacket": {
+      "rva": 64480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlExtendedMagicDivide": {
+      "rva": 94596,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDdDdd": {
+      "rva": 69838,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddddd": {
+      "rva": 69838,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 94588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 94356,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 95264,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 94480,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddddd": {
+      "rva": 69838,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 94484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sdddDd": {
+      "rva": 41528,
+      "size": 0,
+      "tag": 10
+    },
+    "RemoveAllPendingReceiverEntries": {
+      "rva": 27592,
+      "size": 0,
+      "tag": 10
+    },
+    "StopListeningOnInterface": {
+      "rva": 38588,
+      "size": 0,
+      "tag": 10
+    },
+    "AdjustReceiveBufferLists": {
+      "rva": 50502,
+      "size": 0,
+      "tag": 10
+    },
+    "RemovePendingReceiverEntry": {
+      "rva": 27486,
+      "size": 0,
+      "tag": 10
+    },
+    "tcpxsum": {
+      "rva": 4112,
+      "size": 0,
+      "tag": 10
+    },
+    "AddSelectiveNakToList": {
+      "rva": 26754,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryInformation": {
+      "rva": 40174,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmBuildParityPacket": {
+      "rva": 73358,
+      "size": 0,
+      "tag": 10
+    },
+    "NETIO_NULL_THUNK_DATA": {
+      "rva": 94236,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCancelAllSends": {
+      "rva": 79026,
+      "size": 0,
+      "tag": 10
+    },
+    "RemovePendingIrps": {
+      "rva": 41686,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiPnPPowerHandler": {
+      "rva": 38218,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddddddd": {
+      "rva": 41180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiEnumerateAddresses": {
+      "rva": 94248,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZ": {
+      "rva": 34840,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dZ": {
+      "rva": 34840,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDynamicConfig": {
+      "rva": 169088,
+      "size": 0,
+      "tag": 10
+    },
+    "InterlockedFlushSList": {
+      "rva": 4912,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdddddd": {
+      "rva": 41180,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultRcvExpeditedHandler": {
+      "rva": 91056,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 27542,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiCopyBufferToMdl": {
+      "rva": 94240,
+      "size": 0,
+      "tag": 10
+    },
+    "FindEntry": {
+      "rva": 28134,
+      "size": 0,
+      "tag": 10
+    },
+    "ReceiveTimerTimeout": {
+      "rva": 53336,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckSendPendingNaks": {
+      "rva": 51422,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshl": {
+      "rva": 94424,
+      "size": 0,
+      "tag": 10
+    },
+    "gFECMultTable": {
+      "rva": 101696,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckForTermination": {
+      "rva": 81132,
+      "size": 0,
+      "tag": 10
+    },
+    "SetSenderMCastOutIf": {
+      "rva": 5936,
+      "size": 0,
+      "tag": 10
+    },
+    "InitStaticPgmConfig": {
+      "rva": 175700,
+      "size": 0,
+      "tag": 10
+    },
+    "CheckIndicatePendedData": {
+      "rva": 59170,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmOpenRegistryParameters": {
+      "rva": 33798,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NetioSqmWriteEvent": {
+      "rva": 94228,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDisconnect": {
+      "rva": 22636,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmFipsInitialize": {
+      "rva": 175378,
+      "size": 0,
+      "tag": 10
+    },
+    "GetIpAddress": {
+      "rva": 5638,
+      "size": 0,
+      "tag": 10
+    },
+    "UpdateRDataTrailingEdge": {
+      "rva": 27068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 94436,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDdii": {
+      "rva": 41258,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCreateAddress": {
+      "rva": 17494,
+      "size": 0,
+      "tag": 10
+    },
+    "fPrintCopyright": {
+      "rva": 101512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimer": {
+      "rva": 94656,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyFECContext": {
+      "rva": 33082,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateEvent": {
+      "rva": 94536,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCloseAddress": {
+      "rva": 13734,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryWindowAdvanceMethod": {
+      "rva": 9972,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireCancelSpinLock": {
+      "rva": 94592,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiDefaultReceiveHandler": {
+      "rva": 91080,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 94512,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sqq": {
+      "rva": 5412,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dqq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqq": {
+      "rva": 41016,
+      "size": 0,
+      "tag": 10
+    },
+    "CompleteDispatchIrp": {
+      "rva": 24626,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmDestroyAddress": {
+      "rva": 6404,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongToULong": {
+      "rva": 33748,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__NtWaitForSingleObject": {
+      "rva": 94528,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCleanupSession": {
+      "rva": 18912,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 94664,
+      "size": 0,
+      "tag": 10
+    },
+    "TdiAddressArrival": {
+      "rva": 36836,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 94644,
+      "size": 0,
+      "tag": 10
+    },
+    "InitRDataInfo": {
+      "rva": 27664,
+      "size": 0,
+      "tag": 10
+    },
+    "ProcessSpmPacket": {
+      "rva": 62656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeStackAttachProcess": {
+      "rva": 94364,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSqmContext": {
+      "rva": 169056,
+      "size": 0,
+      "tag": 10
+    },
+    "DestroyEntry": {
+      "rva": 28826,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmSetWindowAdvanceMethod": {
+      "rva": 9686,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxPacketsPendingIndicate": {
+      "rva": 101528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 94520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetFileObjectGenericMapping": {
+      "rva": 94492,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCreateDataFileAndMapSection": {
+      "rva": 174050,
+      "size": 0,
+      "tag": 10
+    },
+    "FECEncode": {
+      "rva": 33156,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ii": {
+      "rva": 70436,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 90993,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 5000,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 5000,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 91026,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Z": {
+      "rva": 34742,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 90984,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_s": {
+      "rva": 5230,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmQueryLateJoinerPercentage": {
+      "rva": 9394,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 5000,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 94220,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 172334,
+      "size": 0,
+      "tag": 10
+    },
+    "PgmCancelCancelRoutine": {
+      "rva": 24468,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddqqqq": {
+      "rva": 69838,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 180744,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__TdiDeregisterPnPHandlers": {
+      "rva": 94256,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

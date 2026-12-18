@@ -1,0 +1,277 @@
+{
+  "version": "0.1.1",
+  "executable": {
+    "executable": "Legacy-ISO-Builder-0.1.1-win64.exe",
+    "bytes": 26853693,
+    "sha256": "664b8d11e4f240c1e93a600928d7020cd5fcdff56375c5b76be06186976b7e2e",
+    "pyinstaller": "6.22.3",
+    "pycdlib": "1.22.0",
+    "python": "3.14.7",
+    "frozen_bundle_files": 121
+  },
+  "app_tests_passed": 31,
+  "selftest": {
+    "status": "pass",
+    "frozen": true,
+    "embedded_python": "3.14.7",
+    "gui_initialized": true,
+    "bundled_files_verified": 121,
+    "embedded_patch_packages_verified": 6,
+    "supported_editions": {
+      "windows7": [
+        "Starter",
+        "HomeBasic",
+        "HomePremium",
+        "Professional",
+        "Ultimate"
+      ],
+      "vista": [
+        "Business",
+        "HomeBasic",
+        "HomePremium",
+        "Ultimate",
+        "HomeBasicN",
+        "BusinessN",
+        "Starter"
+      ]
+    }
+  },
+  "instruction_tests": [
+    {
+      "system": "vista",
+      "driver": "netio.sys",
+      "sha256": "84f766872ae64b8fd0accf874a88095b92880af17fe1eb9e670b1781ec96e7ed",
+      "hook_rvas": [
+        "0x6a36",
+        "0x8522"
+      ],
+      "cases": 126
+    },
+    {
+      "system": "vista",
+      "driver": "rmcast.sys",
+      "sha256": "4afbf2a24c395fac7ef355d5dac82896928d7ae8075d719ff16ad123c200cbb5",
+      "hook_rvas": [
+        "0x134d"
+      ],
+      "cases": 63
+    },
+    {
+      "system": "windows7",
+      "driver": "netio.sys",
+      "sha256": "f9d4a318a4a96ec3f9fad39a64336daf784ef244cfcecc5d32ba584c22c674a4",
+      "hook_rvas": [
+        "0x39e2",
+        "0x74be",
+        "0x269c5",
+        "0x894f"
+      ],
+      "cases": 252
+    }
+  ],
+  "ring_0_paging_tests": [
+    {
+      "system": "vista",
+      "driver": "netio.sys",
+      "sha256": "84f766872ae64b8fd0accf874a88095b92880af17fe1eb9e670b1781ec96e7ed",
+      "cpu": "486",
+      "rva": "0x8522",
+      "route": "software",
+      "readback_counter": 2,
+      "comparisons": [
+        "match",
+        "mismatch"
+      ],
+      "paging": true,
+      "CR0_WP": true
+    },
+    {
+      "system": "vista",
+      "driver": "netio.sys",
+      "sha256": "84f766872ae64b8fd0accf874a88095b92880af17fe1eb9e670b1781ec96e7ed",
+      "cpu": "pentium",
+      "rva": "0x8522",
+      "route": "native",
+      "readback_counter": 2,
+      "comparisons": [
+        "match",
+        "mismatch"
+      ],
+      "paging": true,
+      "CR0_WP": true
+    },
+    {
+      "system": "vista",
+      "driver": "rmcast.sys",
+      "sha256": "4afbf2a24c395fac7ef355d5dac82896928d7ae8075d719ff16ad123c200cbb5",
+      "cpu": "486",
+      "rva": "0x134d",
+      "route": "software",
+      "readback_counter": 2,
+      "comparisons": [
+        "match",
+        "mismatch"
+      ],
+      "paging": true,
+      "CR0_WP": true
+    },
+    {
+      "system": "vista",
+      "driver": "rmcast.sys",
+      "sha256": "4afbf2a24c395fac7ef355d5dac82896928d7ae8075d719ff16ad123c200cbb5",
+      "cpu": "pentium",
+      "rva": "0x134d",
+      "route": "native",
+      "readback_counter": 2,
+      "comparisons": [
+        "match",
+        "mismatch"
+      ],
+      "paging": true,
+      "CR0_WP": true
+    },
+    {
+      "system": "windows7",
+      "driver": "netio.sys",
+      "sha256": "f9d4a318a4a96ec3f9fad39a64336daf784ef244cfcecc5d32ba584c22c674a4",
+      "cpu": "486",
+      "rva": "0x894f",
+      "route": "software",
+      "readback_counter": 2,
+      "comparisons": [
+        "match",
+        "mismatch"
+      ],
+      "paging": true,
+      "CR0_WP": true
+    },
+    {
+      "system": "windows7",
+      "driver": "netio.sys",
+      "sha256": "f9d4a318a4a96ec3f9fad39a64336daf784ef244cfcecc5d32ba584c22c674a4",
+      "cpu": "pentium",
+      "rva": "0x894f",
+      "route": "native",
+      "readback_counter": 2,
+      "comparisons": [
+        "match",
+        "mismatch"
+      ],
+      "paging": true,
+      "CR0_WP": true
+    }
+  ],
+  "pe_checks": [
+    {
+      "system": "vista",
+      "driver": "netio.sys",
+      "sha256": "84f766872ae64b8fd0accf874a88095b92880af17fe1eb9e670b1781ec96e7ed",
+      "SEC_IMAGE_NO_EXECUTE": "pass",
+      "original_IAT_entries_retained": 165,
+      "additional_IAT_entries": 1,
+      "private_code_and_data_permissions": "pass"
+    },
+    {
+      "system": "vista",
+      "driver": "rmcast.sys",
+      "sha256": "4afbf2a24c395fac7ef355d5dac82896928d7ae8075d719ff16ad123c200cbb5",
+      "SEC_IMAGE_NO_EXECUTE": "pass",
+      "original_IAT_entries_retained": 108,
+      "additional_IAT_entries": 1,
+      "private_code_and_data_permissions": "pass"
+    },
+    {
+      "system": "windows7",
+      "driver": "netio.sys",
+      "sha256": "f9d4a318a4a96ec3f9fad39a64336daf784ef244cfcecc5d32ba584c22c674a4",
+      "SEC_IMAGE_NO_EXECUTE": "pass",
+      "original_IAT_entries_retained": 185,
+      "additional_IAT_entries": 1,
+      "private_code_and_data_permissions": "pass"
+    }
+  ],
+  "media": {
+    "vista": {
+      "sha256": "7852c0619a2c526c071f4ed96edb5bd17412152890f7da1470705a7ec712fee0",
+      "bytes": 6049599488,
+      "files": 745,
+      "namespaces": [
+        "ISO9660",
+        "Joliet"
+      ],
+      "driver_readbacks": 60,
+      "recipe_regression": "only requested driver resources, original checks and package changed",
+      "input": "original multiedition SP2 x86 ISO"
+    },
+    "windows7": {
+      "sha256": "f21bdaff9d1b7909d3fc4eadc27f5671a220eaa05b4be755dd28a116445cdfa9",
+      "bytes": 4964839424,
+      "files": 884,
+      "namespaces": [
+        "ISO9660",
+        "Joliet",
+        "UDF"
+      ],
+      "driver_readbacks": 32,
+      "recipe_regression": "only requested driver resources, original checks and package changed",
+      "input": "complete reconstructed DVD tree, 877 files"
+    }
+  },
+  "guests": {
+    "vista": {
+      "final_iso_HOT433A": {
+        "system": "vista",
+        "iso": "Vista-MultiEdition-SP2-x86-486.iso",
+        "cpu": "Intel DX4",
+        "reciprocal_modules": 111,
+        "checked": [
+          {
+            "driver": "netio.sys",
+            "sha256": "84f766872ae64b8fd0accf874a88095b92880af17fe1eb9e670b1781ec96e7ed",
+            "mode": 0,
+            "software": 0,
+            "native": 0,
+            "fallback": 0
+          }
+        ]
+      },
+      "diagnostic_stock_WinPE": {
+        "cpu": "Core 2 Duo, QEMU",
+        "verified_loaded": [
+          "netio.sys",
+          "rmcast.sys"
+        ],
+        "rmcast_source": "installation WIM driver supplied to diagnostic WinPE"
+      },
+      "final_iso_generic_QEMU_486": "boot loader TRAP 6 before paging"
+    },
+    "windows7": {
+      "final_iso_HOT433A": {
+        "system": "windows7",
+        "iso": "Windows7-SP1-x86-CX8.iso",
+        "cpu": "Intel DX4",
+        "reciprocal_modules": 89,
+        "checked": [
+          {
+            "driver": "netio.sys",
+            "sha256": "f9d4a318a4a96ec3f9fad39a64336daf784ef244cfcecc5d32ba584c22c674a4",
+            "mode": 0,
+            "software": 0,
+            "native": 0,
+            "fallback": 0
+          }
+        ]
+      },
+      "diagnostic_stock_WinPE": {
+        "cpu": "Core 2 Duo, QEMU",
+        "verified_loaded": [
+          "netio.sys"
+        ],
+        "rmcast_source": null
+      },
+      "final_iso_generic_QEMU_486": "boot loader TRAP 6 before paging"
+    }
+  },
+  "new_full_installations": 0,
+  "live_multicast_traffic_tested": false
+}

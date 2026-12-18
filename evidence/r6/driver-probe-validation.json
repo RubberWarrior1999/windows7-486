@@ -1,0 +1,39 @@
+{
+  "status": "kernel_WinPE_services_and_setup_process_observed_without_D1",
+  "iso": {
+    "path": "<WORKSPACE>\\Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers.iso",
+    "bytes": 4704704512,
+    "sha256": "7ca23e0327296a484fd4bec009078b91b838ad44c36fcd5fe49819aaae1eb7a2"
+  },
+  "pid": 24952,
+  "observed_utc": "2026-11-30T21:07:22.391239+00:00",
+  "CPU": "Intel DX4 100 MHz interpreter",
+  "loaded_patched_drivers_verified": 8,
+  "direct_software_calls_observed": 57,
+  "nonresident_new_state": [],
+  "processes": [
+    "System",
+    "smss.exe",
+    "csrss.exe",
+    "csrss.exe",
+    "wininit.exe",
+    "winlogon.exe",
+    "services.exe",
+    "lsass.exe",
+    "lsm.exe",
+    "svchost.exe",
+    "svchost.exe",
+    "winpeshl.exe",
+    "svchost.exe",
+    "486boot.exe",
+    "setup.exe"
+  ],
+  "Setup_GUI_observed": true,
+  "boot_validated": true,
+  "clean_install_validated": false,
+  "performance_results_separate": "benchmark/results.json",
+  "current_user_disk_connected": false,
+  "Setup_GUI_phase": "Language/time/keyboard selection",
+  "GUI_observed_utc": "2026-11-30T21:18:04.375647+00:00",
+  "screenshot": "rc2-setup-language.jpg"
+}

@@ -1,0 +1,13 @@
+{
+  "packed_source": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\bootmgr",
+  "packed_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+  "compression": {
+    "header": 23520,
+    "compressed_bytes": 352057,
+    "expanded_bytes": 523648,
+    "start": 31728
+  },
+  "file": "bootmgr-app.exe",
+  "sha256": "9fb2640c7dfa492a50d3c79e0447028d8a94aac94cc5ab63a68b594d608729b3",
+  "bytes": 523648
+}

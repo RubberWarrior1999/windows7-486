@@ -1,0 +1,47 @@
+{
+  "binary_sha256": "73069976f170b37b449713036fc0556a5c0df6df880d2891826465c74a7cc484",
+  "isolated_cases": [
+    {
+      "case": "marked-C",
+      "passed": true
+    },
+    {
+      "case": "marked-E",
+      "passed": true
+    },
+    {
+      "case": "no-marker",
+      "passed": true
+    },
+    {
+      "case": "wrong-marker",
+      "passed": true
+    },
+    {
+      "case": "duplicate-marker",
+      "passed": true
+    },
+    {
+      "case": "small-volume",
+      "passed": true
+    },
+    {
+      "case": "large-volume",
+      "passed": true
+    },
+    {
+      "case": "low-free",
+      "passed": true
+    },
+    {
+      "case": "reused-pagefile",
+      "passed": true
+    },
+    {
+      "case": "pagefile-failure",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "guest_runtime_pagefile_validated": false
+}

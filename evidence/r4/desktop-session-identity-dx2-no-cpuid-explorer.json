@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T18:32:10.250391+00:00",
+  "snapshot": "dx2-no-cpuid-explorer",
+  "read_only": true,
+  "matching_pdb_types": true,
+  "token_fields_read": [
+    "UserAndGroupCount",
+    "UserAndGroups first SID"
+  ],
+  "passwords_credentials_and_token_privileges_not_read": true,
+  "process_user_sids": [
+    {
+      "process": "explorer.exe",
+      "pid": 1320,
+      "user_sid": "<GUEST-SID>-1000",
+      "rid": 1000
+    },
+    {
+      "process": "dwm.exe",
+      "pid": 1328,
+      "user_sid": "<GUEST-SID>-1000",
+      "rid": 1000
+    }
+  ],
+  "all_shell_processes_use_rid_1000": true
+}

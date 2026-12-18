@@ -1,0 +1,688 @@
+{
+  "observed_utc": "2026-11-30T06:45:26.342478+00:00",
+  "pid": 25544,
+  "read_only": true,
+  "snapshot_not_atomic": true,
+  "page_directory": "0x185000",
+  "kernel_base": "0x8145d000",
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "processes": [
+    {
+      "address": "0x835e3420",
+      "name": "System",
+      "UniqueProcessId": 4,
+      "ActiveThreads": 52,
+      "VirtualSize": 1445888,
+      "KernelTime": 1165,
+      "UserTime": 0
+    },
+    {
+      "address": "0x843db140",
+      "name": "smss.exe",
+      "UniqueProcessId": 220,
+      "ActiveThreads": 2,
+      "VirtualSize": 4149248,
+      "KernelTime": 0,
+      "UserTime": 0
+    },
+    {
+      "address": "0x84495d40",
+      "name": "setupcl.exe",
+      "UniqueProcessId": 280,
+      "ActiveThreads": 1,
+      "VirtualSize": 3305472,
+      "KernelTime": 0,
+      "UserTime": 0
+    }
+  ],
+  "modules": [
+    {
+      "base": "0x8145d000",
+      "bytes": 4472832,
+      "name": "ntoskrnl.exe"
+    },
+    {
+      "base": "0x8141b000",
+      "bytes": 270336,
+      "name": "hal.dll"
+    },
+    {
+      "base": "0x8138a000",
+      "bytes": 32768,
+      "name": "kdcom.dll"
+    },
+    {
+      "base": "0x8540c000",
+      "bytes": 69632,
+      "name": "PSHED.dll"
+    },
+    {
+      "base": "0x8541d000",
+      "bytes": 32768,
+      "name": "BOOTVID.dll"
+    },
+    {
+      "base": "0x85425000",
+      "bytes": 270336,
+      "name": "CLFS.SYS"
+    },
+    {
+      "base": "0x85467000",
+      "bytes": 704512,
+      "name": "CI.dll"
+    },
+    {
+      "base": "0x85513000",
+      "bytes": 462848,
+      "name": "Wdf01000.sys"
+    },
+    {
+      "base": "0x85584000",
+      "bytes": 57344,
+      "name": "WDFLDR.SYS"
+    },
+    {
+      "base": "0x85592000",
+      "bytes": 294912,
+      "name": "ACPI.sys"
+    },
+    {
+      "base": "0x855da000",
+      "bytes": 36864,
+      "name": "WMILIB.SYS"
+    },
+    {
+      "base": "0x855e3000",
+      "bytes": 32768,
+      "name": "msisadrv.sys"
+    },
+    {
+      "base": "0x855eb000",
+      "bytes": 172032,
+      "name": "pci.sys"
+    },
+    {
+      "base": "0x85615000",
+      "bytes": 45056,
+      "name": "vdrvroot.sys"
+    },
+    {
+      "base": "0x85620000",
+      "bytes": 61440,
+      "name": "isapnp.sys"
+    },
+    {
+      "base": "0x8562f000",
+      "bytes": 147456,
+      "name": "mpio.sys"
+    },
+    {
+      "base": "0x85653000",
+      "bytes": 69632,
+      "name": "partmgr.sys"
+    },
+    {
+      "base": "0x85664000",
+      "bytes": 65536,
+      "name": "volmgr.sys"
+    },
+    {
+      "base": "0x85674000",
+      "bytes": 307200,
+      "name": "volmgrx.sys"
+    },
+    {
+      "base": "0x856bf000",
+      "bytes": 28672,
+      "name": "intelide.sys"
+    },
+    {
+      "base": "0x856c6000",
+      "bytes": 57344,
+      "name": "PCIIDEX.SYS"
+    },
+    {
+      "base": "0x856d4000",
+      "bytes": 28672,
+      "name": "aliide.sys"
+    },
+    {
+      "base": "0x856db000",
+      "bytes": 28672,
+      "name": "amdide.sys"
+    },
+    {
+      "base": "0x856e2000",
+      "bytes": 32768,
+      "name": "cmdide.sys"
+    },
+    {
+      "base": "0x856ea000",
+      "bytes": 32768,
+      "name": "compbatt.sys"
+    },
+    {
+      "base": "0x856f2000",
+      "bytes": 45056,
+      "name": "BATTC.SYS"
+    },
+    {
+      "base": "0x856fd000",
+      "bytes": 90112,
+      "name": "mountmgr.sys"
+    },
+    {
+      "base": "0x85713000",
+      "bytes": 131072,
+      "name": "msdsm.sys"
+    },
+    {
+      "base": "0x85733000",
+      "bytes": 126976,
+      "name": "nvraid.sys"
+    },
+    {
+      "base": "0x85752000",
+      "bytes": 151552,
+      "name": "CLASSPNP.SYS"
+    },
+    {
+      "base": "0x85777000",
+      "bytes": 28672,
+      "name": "pciide.sys"
+    },
+    {
+      "base": "0x8577e000",
+      "bytes": 32768,
+      "name": "viaide.sys"
+    },
+    {
+      "base": "0x85786000",
+      "bytes": 172032,
+      "name": "vmbus.sys"
+    },
+    {
+      "base": "0x857b0000",
+      "bytes": 73728,
+      "name": "winhv.sys"
+    },
+    {
+      "base": "0x85805000",
+      "bytes": 897024,
+      "name": "iaStorV.sys"
+    },
+    {
+      "base": "0x858e0000",
+      "bytes": 36864,
+      "name": "atapi.sys"
+    },
+    {
+      "base": "0x858e9000",
+      "bytes": 143360,
+      "name": "ataport.SYS"
+    },
+    {
+      "base": "0x8590c000",
+      "bytes": 98304,
+      "name": "lsi_sas.sys"
+    },
+    {
+      "base": "0x85924000",
+      "bytes": 294912,
+      "name": "storport.sys"
+    },
+    {
+      "base": "0x8596c000",
+      "bytes": 77824,
+      "name": "HpSAMD.sys"
+    },
+    {
+      "base": "0x8597f000",
+      "bytes": 434176,
+      "name": "adp94xx.sys"
+    },
+    {
+      "base": "0x859e9000",
+      "bytes": 311296,
+      "name": "adpahci.sys"
+    },
+    {
+      "base": "0x85a35000",
+      "bytes": 155648,
+      "name": "adpu320.sys"
+    },
+    {
+      "base": "0x85a5b000",
+      "bytes": 81920,
+      "name": "djsvs.sys"
+    },
+    {
+      "base": "0x85a6f000",
+      "bytes": 155648,
+      "name": "SCSIPORT.SYS"
+    },
+    {
+      "base": "0x85a95000",
+      "bytes": 94208,
+      "name": "amdsata.sys"
+    },
+    {
+      "base": "0x85aac000",
+      "bytes": 249856,
+      "name": "amdsbs.sys"
+    },
+    {
+      "base": "0x85ae9000",
+      "bytes": 36864,
+      "name": "amdxata.sys"
+    },
+    {
+      "base": "0x85af2000",
+      "bytes": 90112,
+      "name": "arc.sys"
+    },
+    {
+      "base": "0x85b08000",
+      "bytes": 98304,
+      "name": "arcsas.sys"
+    },
+    {
+      "base": "0x85b20000",
+      "bytes": 471040,
+      "name": "elxstor.sys"
+    },
+    {
+      "base": "0x85b93000",
+      "bytes": 65536,
+      "name": "iirsp.sys"
+    },
+    {
+      "base": "0x85ba3000",
+      "bytes": 106496,
+      "name": "lsi_fc.sys"
+    },
+    {
+      "base": "0x85bbd000",
+      "bytes": 65536,
+      "name": "lsi_sas2.sys"
+    },
+    {
+      "base": "0x85bcd000",
+      "bytes": 106496,
+      "name": "lsi_scsi.sys"
+    },
+    {
+      "base": "0x85be7000",
+      "bytes": 45056,
+      "name": "megasas.sys"
+    },
+    {
+      "base": "0x85c19000",
+      "bytes": 598016,
+      "name": "MegaSR.sys"
+    },
+    {
+      "base": "0x85cab000",
+      "bytes": 40960,
+      "name": "msahci.sys"
+    },
+    {
+      "base": "0x85cb5000",
+      "bytes": 57344,
+      "name": "nfrd960.sys"
+    },
+    {
+      "base": "0x85cc3000",
+      "bytes": 151552,
+      "name": "nvstor.sys"
+    },
+    {
+      "base": "0x85ce8000",
+      "bytes": 1568768,
+      "name": "ql2300.sys"
+    },
+    {
+      "base": "0x85e67000",
+      "bytes": 348160,
+      "name": "ql40xx.sys"
+    },
+    {
+      "base": "0x85ebc000",
+      "bytes": 53248,
+      "name": "SiSRaid2.sys"
+    },
+    {
+      "base": "0x85ec9000",
+      "bytes": 90112,
+      "name": "sisraid4.sys"
+    },
+    {
+      "base": "0x85edf000",
+      "bytes": 151552,
+      "name": "vsmraid.sys"
+    },
+    {
+      "base": "0x85f04000",
+      "bytes": 212992,
+      "name": "fltmgr.sys"
+    },
+    {
+      "base": "0x85f38000",
+      "bytes": 69632,
+      "name": "fileinfo.sys"
+    },
+    {
+      "base": "0x86029000",
+      "bytes": 1241088,
+      "name": "Ntfs.sys"
+    },
+    {
+      "base": "0x86158000",
+      "bytes": 176128,
+      "name": "msrpc.sys"
+    },
+    {
+      "base": "0x86183000",
+      "bytes": 77824,
+      "name": "ksecdd.sys"
+    },
+    {
+      "base": "0x86196000",
+      "bytes": 380928,
+      "name": "cng.sys"
+    },
+    {
+      "base": "0x861f3000",
+      "bytes": 57344,
+      "name": "pcw.sys"
+    },
+    {
+      "base": "0x86201000",
+      "bytes": 45056,
+      "name": "storvsc.sys"
+    },
+    {
+      "base": "0x8620c000",
+      "bytes": 36864,
+      "name": "Fs_Rec.sys"
+    },
+    {
+      "base": "0x86215000",
+      "bytes": 749568,
+      "name": "ndis.sys"
+    },
+    {
+      "base": "0x862cc000",
+      "bytes": 253952,
+      "name": "NETIO.SYS"
+    },
+    {
+      "base": "0x8630a000",
+      "bytes": 151552,
+      "name": "ksecpkg.sys"
+    },
+    {
+      "base": "0x86403000",
+      "bytes": 1351680,
+      "name": "tcpip.sys"
+    },
+    {
+      "base": "0x8654d000",
+      "bytes": 200704,
+      "name": "fwpkclnt.sys"
+    },
+    {
+      "base": "0x8657e000",
+      "bytes": 36864,
+      "name": "vmstorfl.sys"
+    },
+    {
+      "base": "0x86587000",
+      "bytes": 32768,
+      "name": "wd.sys"
+    },
+    {
+      "base": "0x8658f000",
+      "bytes": 258048,
+      "name": "volsnap.sys"
+    },
+    {
+      "base": "0x865ce000",
+      "bytes": 36864,
+      "name": "stexstor.sys"
+    },
+    {
+      "base": "0x865d7000",
+      "bytes": 32768,
+      "name": "spldr.sys"
+    },
+    {
+      "base": "0x865df000",
+      "bytes": 98304,
+      "name": "sbp2port.sys"
+    },
+    {
+      "base": "0x865f7000",
+      "bytes": 184320,
+      "name": "rdyboost.sys"
+    },
+    {
+      "base": "0x86624000",
+      "bytes": 65536,
+      "name": "mup.sys"
+    },
+    {
+      "base": "0x86634000",
+      "bytes": 32768,
+      "name": "hwpolicy.sys"
+    },
+    {
+      "base": "0x8663c000",
+      "bytes": 204800,
+      "name": "fvevol.sys"
+    },
+    {
+      "base": "0x8666e000",
+      "bytes": 69632,
+      "name": "disk.sys"
+    },
+    {
+      "base": "0x8667f000",
+      "bytes": 126976,
+      "name": "cdrom.sys"
+    },
+    {
+      "base": "0x8669e000",
+      "bytes": 28672,
+      "name": "Null.SYS"
+    },
+    {
+      "base": "0x866a5000",
+      "bytes": 28672,
+      "name": "Beep.SYS"
+    },
+    {
+      "base": "0x866ac000",
+      "bytes": 49152,
+      "name": "vga.sys"
+    },
+    {
+      "base": "0x866b8000",
+      "bytes": 135168,
+      "name": "VIDEOPRT.SYS"
+    },
+    {
+      "base": "0x866d9000",
+      "bytes": 53248,
+      "name": "watchdog.sys"
+    },
+    {
+      "base": "0x866e6000",
+      "bytes": 32768,
+      "name": "RDPCDD.sys"
+    },
+    {
+      "base": "0x866ee000",
+      "bytes": 32768,
+      "name": "rdpencdd.sys"
+    },
+    {
+      "base": "0x866f6000",
+      "bytes": 32768,
+      "name": "rdprefmp.sys"
+    },
+    {
+      "base": "0x866fe000",
+      "bytes": 45056,
+      "name": "Msfs.SYS"
+    },
+    {
+      "base": "0x86709000",
+      "bytes": 57344,
+      "name": "Npfs.SYS"
+    },
+    {
+      "base": "0x86717000",
+      "bytes": 94208,
+      "name": "tdx.sys"
+    },
+    {
+      "base": "0x8672e000",
+      "bytes": 49152,
+      "name": "TDI.SYS"
+    },
+    {
+      "base": "0x8673a000",
+      "bytes": 368640,
+      "name": "afd.sys"
+    },
+    {
+      "base": "0x86794000",
+      "bytes": 204800,
+      "name": "netbt.sys"
+    },
+    {
+      "base": "0x867c6000",
+      "bytes": 28672,
+      "name": "wfplwf.sys"
+    },
+    {
+      "base": "0x867cd000",
+      "bytes": 126976,
+      "name": "pacer.sys"
+    },
+    {
+      "base": "0x867ec000",
+      "bytes": 57344,
+      "name": "netbios.sys"
+    },
+    {
+      "base": "0x8632f000",
+      "bytes": 77824,
+      "name": "wanarp.sys"
+    },
+    {
+      "base": "0x86342000",
+      "bytes": 69632,
+      "name": "termdd.sys"
+    },
+    {
+      "base": "0x86353000",
+      "bytes": 266240,
+      "name": "rdbss.sys"
+    },
+    {
+      "base": "0x86394000",
+      "bytes": 40960,
+      "name": "nsiproxy.sys"
+    },
+    {
+      "base": "0x863a8000",
+      "bytes": 49152,
+      "name": "discache.sys"
+    },
+    {
+      "base": "0x85f49000",
+      "bytes": 409600,
+      "name": "csc.sys"
+    },
+    {
+      "base": "0x863b4000",
+      "bytes": 57344,
+      "name": "blbdrive.sys"
+    },
+    {
+      "base": "0x863c2000",
+      "bytes": 98304,
+      "name": "dfsc.sys"
+    },
+    {
+      "base": "0x863da000",
+      "bytes": 53248,
+      "name": "CompositeBus.sys"
+    },
+    {
+      "base": "0x863e7000",
+      "bytes": 73728,
+      "name": "AgileVpn.sys"
+    },
+    {
+      "base": "0x86000000",
+      "bytes": 98304,
+      "name": "rasl2tp.sys"
+    },
+    {
+      "base": "0x86018000",
+      "bytes": 45056,
+      "name": "ndistapi.sys"
+    },
+    {
+      "base": "0x85fad000",
+      "bytes": 139264,
+      "name": "ndiswan.sys"
+    },
+    {
+      "base": "0x85fcf000",
+      "bytes": 98304,
+      "name": "raspppoe.sys"
+    },
+    {
+      "base": "0x85fe7000",
+      "bytes": 94208,
+      "name": "raspptp.sys"
+    },
+    {
+      "base": "0x85c00000",
+      "bytes": 94208,
+      "name": "rassstp.sys"
+    },
+    {
+      "base": "0x85bf2000",
+      "bytes": 53248,
+      "name": "kbdclass.sys"
+    },
+    {
+      "base": "0x857c2000",
+      "bytes": 53248,
+      "name": "mouclass.sys"
+    },
+    {
+      "base": "0x867fa000",
+      "bytes": 8192,
+      "name": "swenum.sys"
+    },
+    {
+      "base": "0x8981c000",
+      "bytes": 212992,
+      "name": "ks.sys"
+    }
+  ],
+  "auxiliary_pagefile_read_only": false,
+  "bytes_read_from_pagefile": 0
+}

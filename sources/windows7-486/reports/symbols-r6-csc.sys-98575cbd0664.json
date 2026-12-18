@@ -1,0 +1,9649 @@
+{
+  "generated_utc": "2026-11-30T20:27:14.206331+00:00",
+  "source_sha256": "98575cbd0664586e6211d02e71bdd52cbaa149a1658573550e29e74e5f7b1553",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/csc.pdb/A6CAEC9D41C74DECA0E523C20AAB9A4F2/csc.pdb",
+  "pdb_guid": "a6caec9d-41c7-4dec-a0e5-23c20aab9a4f",
+  "pdb_age": 2,
+  "pdb_sha256": "6eb585902d5637d0d08cbb510b7371cfbbbf2da4bacb6207e6ee1a5cdc744300",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "a6caec9d-41c7-4dec-a0e5-23c20aab9a4f",
+    "info_age": 3,
+    "dbi_age": 2
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "CscEnMergeTreeForRenamepDerefEmbeddedContext": {
+      "rva": 338816,
+      "size": 42,
+      "tag": 5
+    },
+    "CscDclpUpcallReceive": {
+      "rva": 219734,
+      "size": 547,
+      "tag": 5
+    },
+    "CscRegistrypLoadParam": {
+      "rva": 45946,
+      "size": 108,
+      "tag": 5
+    },
+    "CscPqpLinkEntry": {
+      "rva": 348304,
+      "size": 439,
+      "tag": 5
+    },
+    "CscEnpEntryGetChildTunnelPinSummary": {
+      "rva": 18740,
+      "size": 126,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepSetIgnoreEntry": {
+      "rva": 282092,
+      "size": 413,
+      "tag": 5
+    },
+    "CscEnpFillNotifyInfo": {
+      "rva": 106482,
+      "size": 91,
+      "tag": 5
+    },
+    "CscBitmappCreateOrOpen": {
+      "rva": 368535,
+      "size": 91,
+      "tag": 5
+    },
+    "CscEnRebootRenamepSplitFirstTwoComponents": {
+      "rva": 86038,
+      "size": 158,
+      "tag": 5
+    },
+    "CscStorepLowIoPost": {
+      "rva": 12837,
+      "size": 212,
+      "tag": 5
+    },
+    "CscDclpConnectionLockRelease": {
+      "rva": 220286,
+      "size": 21,
+      "tag": 5
+    },
+    "CscCredpCreateCredentialObject": {
+      "rva": 70560,
+      "size": 109,
+      "tag": 5
+    },
+    "CscStorepLowIoReadWriteFilePoster": {
+      "rva": 39978,
+      "size": 121,
+      "tag": 5
+    },
+    "StringExValidateDestW": {
+      "rva": 30973,
+      "size": 45,
+      "tag": 5
+    },
+    "CscEnpDestroyNamespace": {
+      "rva": 80197,
+      "size": 242,
+      "tag": 5
+    },
+    "CscStorepLowIoQueryDirectoryFilePostedRoutine": {
+      "rva": 49765,
+      "size": 47,
+      "tag": 5
+    },
+    "CscCredpOrphanCredentialObjectEx": {
+      "rva": 70945,
+      "size": 180,
+      "tag": 5
+    },
+    "CscEnpUserAddUserInfo": {
+      "rva": 361473,
+      "size": 280,
+      "tag": 5
+    },
+    "CscRegistrypWriteParam": {
+      "rva": 70130,
+      "size": 278,
+      "tag": 5
+    },
+    "CscEnpUserMergeUserInfoOp": {
+      "rva": 115757,
+      "size": 31,
+      "tag": 5
+    },
+    "CscDclpInitializeFsctlContext": {
+      "rva": 182470,
+      "size": 1183,
+      "tag": 5
+    },
+    "CscStTupInitializeTunnelCache": {
+      "rva": 41831,
+      "size": 84,
+      "tag": 5
+    },
+    "CscEnpRead": {
+      "rva": 93204,
+      "size": 1874,
+      "tag": 5
+    },
+    "CscPqpDestroyHandle": {
+      "rva": 107645,
+      "size": 94,
+      "tag": 5
+    },
+    "CscSidMappCreateFile": {
+      "rva": 233086,
+      "size": 94,
+      "tag": 5
+    },
+    "CscStorepLowIoQueryEaFile": {
+      "rva": 33261,
+      "size": 149,
+      "tag": 5
+    },
+    "CscUnpinPage": {
+      "rva": 117458,
+      "size": 82,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 14152,
+      "size": 70,
+      "tag": 5
+    },
+    "CscPathPrefixpDeletePrefixList": {
+      "rva": 216260,
+      "size": 62,
+      "tag": 5
+    },
+    "CscPqpCreateHandle": {
+      "rva": 31493,
+      "size": 193,
+      "tag": 5
+    },
+    "CscSidMappLoad": {
+      "rva": 232467,
+      "size": 614,
+      "tag": 5
+    },
+    "CscEnpRenameFixNames": {
+      "rva": 85443,
+      "size": 259,
+      "tag": 5
+    },
+    "CscEnpReadQid": {
+      "rva": 292151,
+      "size": 583,
+      "tag": 5
+    },
+    "CscEnpCreateVersionString": {
+      "rva": 34319,
+      "size": 136,
+      "tag": 5
+    },
+    "CscDclMRx_GetStoreOpenHandleEx": {
+      "rva": 243266,
+      "size": 184,
+      "tag": 5
+    },
+    "FreeRequest": {
+      "rva": 27139,
+      "size": 93,
+      "tag": 5
+    },
+    "CscCredpIsCredentialConflict": {
+      "rva": 70864,
+      "size": 76,
+      "tag": 5
+    },
+    "CscDclpMarshallSidAccessList": {
+      "rva": 371941,
+      "size": 357,
+      "tag": 5
+    },
+    "CscPqpCommandEntry": {
+      "rva": 350131,
+      "size": 809,
+      "tag": 5
+    },
+    "CscEnpDisableUndoableEntry": {
+      "rva": 101774,
+      "size": 226,
+      "tag": 5
+    },
+    "CscBitmappMapPinPage": {
+      "rva": 366435,
+      "size": 269,
+      "tag": 5
+    },
+    "CscDclpUpcallConnect": {
+      "rva": 233185,
+      "size": 189,
+      "tag": 5
+    },
+    "UpdateUserBuffer": {
+      "rva": 28068,
+      "size": 644,
+      "tag": 5
+    },
+    "CscSidMappAddSid": {
+      "rva": 344482,
+      "size": 527,
+      "tag": 5
+    },
+    "CscEnpQuotaComputeCharge": {
+      "rva": 354417,
+      "size": 213,
+      "tag": 5
+    },
+    "CscEnpUserQuerySetUserInfo": {
+      "rva": 362965,
+      "size": 647,
+      "tag": 5
+    },
+    "CscStorepFindOrCreateEntryEx": {
+      "rva": 199670,
+      "size": 640,
+      "tag": 5
+    },
+    "CscStTupPurgeDirTunnelInfo": {
+      "rva": 112039,
+      "size": 134,
+      "tag": 5
+    },
+    "CscStTupRetrieveTunnelInfo": {
+      "rva": 351733,
+      "size": 426,
+      "tag": 5
+    },
+    "StringExHandleOtherFlagsW": {
+      "rva": 78026,
+      "size": 146,
+      "tag": 5
+    },
+    "CscEnpGetUpdatedUnpinnedQuota": {
+      "rva": 113235,
+      "size": 55,
+      "tag": 5
+    },
+    "CscPqpWriteLinks": {
+      "rva": 109105,
+      "size": 336,
+      "tag": 5
+    },
+    "CscGetStoreShareUpdateFromLViewState": {
+      "rva": 60046,
+      "size": 65,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepShouldIgnoreEntry": {
+      "rva": 281880,
+      "size": 207,
+      "tag": 5
+    },
+    "CscBitmappSetState": {
+      "rva": 365813,
+      "size": 617,
+      "tag": 5
+    },
+    "CscEnpQuotaApplyChange": {
+      "rva": 352321,
+      "size": 201,
+      "tag": 5
+    },
+    "CscPostWorkItemForCscStore": {
+      "rva": 54528,
+      "size": 44,
+      "tag": 5
+    },
+    "CscEnpEnableUndoableEntry": {
+      "rva": 101554,
+      "size": 215,
+      "tag": 5
+    },
+    "CscSetEcp": {
+      "rva": 284920,
+      "size": 339,
+      "tag": 5
+    },
+    "CscDclpUpcallUpdateCancelRoutine": {
+      "rva": 219643,
+      "size": 86,
+      "tag": 5
+    },
+    "CscStorepLowIoQueryDirectoryFile": {
+      "rva": 49447,
+      "size": 201,
+      "tag": 5
+    },
+    "CscEnpFindChild": {
+      "rva": 18329,
+      "size": 64,
+      "tag": 5
+    },
+    "CscEnpSetLocalInformationEntryEx": {
+      "rva": 328053,
+      "size": 1734,
+      "tag": 5
+    },
+    "CscGetBooleanEcp": {
+      "rva": 152545,
+      "size": 139,
+      "tag": 5
+    },
+    "CscStorepLowIoCreateFilePostedRoutine": {
+      "rva": 13124,
+      "size": 154,
+      "tag": 5
+    },
+    "CscEnpCreateChild": {
+      "rva": 297023,
+      "size": 2263,
+      "tag": 5
+    },
+    "CscEnpSetTunneledInformationOnEntry": {
+      "rva": 289846,
+      "size": 490,
+      "tag": 5
+    },
+    "CscEnpWritePinUpdate": {
+      "rva": 323949,
+      "size": 246,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepDeleteListEntry": {
+      "rva": 281701,
+      "size": 66,
+      "tag": 5
+    },
+    "CscEnpEntryToTunnel": {
+      "rva": 84530,
+      "size": 140,
+      "tag": 5
+    },
+    "CscEnpQueryDirectoryProcessSingleEntry": {
+      "rva": 208555,
+      "size": 1050,
+      "tag": 5
+    },
+    "CscSetFcbStoreEntry": {
+      "rva": 222653,
+      "size": 64,
+      "tag": 5
+    },
+    "CscEnpUserEaFillUserInfo": {
+      "rva": 360110,
+      "size": 86,
+      "tag": 5
+    },
+    "CscStorepLowIoRenameFileIrp": {
+      "rva": 104894,
+      "size": 347,
+      "tag": 5
+    },
+    "CscEnRebootRenamepGetLastComponent": {
+      "rva": 85879,
+      "size": 154,
+      "tag": 5
+    },
+    "CscEnMergeTreeForRenamepItemCallback": {
+      "rva": 339541,
+      "size": 560,
+      "tag": 5
+    },
+    "CscEnpTunnelToEntry": {
+      "rva": 84827,
+      "size": 96,
+      "tag": 5
+    },
+    "CscEnpDestroyVersionString": {
+      "rva": 80162,
+      "size": 30,
+      "tag": 5
+    },
+    "CscEnpCheckUpdateEpoch": {
+      "rva": 224398,
+      "size": 357,
+      "tag": 5
+    },
+    "CscCheckTargetAccess": {
+      "rva": 265350,
+      "size": 180,
+      "tag": 5
+    },
+    "CscLViewUpdateInfoWorker": {
+      "rva": 264080,
+      "size": 565,
+      "tag": 5
+    },
+    "CscGetLViewStateFromStoreShareStatus": {
+      "rva": 59961,
+      "size": 80,
+      "tag": 5
+    },
+    "CscStorepLowIoRenameFile_WithOwnIrp": {
+      "rva": 346956,
+      "size": 599,
+      "tag": 5
+    },
+    "CscStorepLowIoWorker": {
+      "rva": 104270,
+      "size": 43,
+      "tag": 5
+    },
+    "CscPathPrefixInsertEntriespValidate": {
+      "rva": 217505,
+      "size": 104,
+      "tag": 5
+    },
+    "CscEnpGetTunnelInformationForEntry": {
+      "rva": 290341,
+      "size": 1805,
+      "tag": 5
+    },
+    "CscEnpEvictAttemptManualcacheEviction": {
+      "rva": 310136,
+      "size": 95,
+      "tag": 5
+    },
+    "CscEnMergeTreeForRenamepPostItemCallback": {
+      "rva": 339125,
+      "size": 411,
+      "tag": 5
+    },
+    "CscEnpUserUpdateNegativeCacheInMemory": {
+      "rva": 116044,
+      "size": 66,
+      "tag": 5
+    },
+    "CscStorepLowIoRenameFilePostedRoutine": {
+      "rva": 105465,
+      "size": 55,
+      "tag": 5
+    },
+    "CscEnpQuotaCheckLimit": {
+      "rva": 352527,
+      "size": 237,
+      "tag": 5
+    },
+    "write_char": {
+      "rva": 40449,
+      "size": 53,
+      "tag": 5
+    },
+    "CscEnpQueryChildNames": {
+      "rva": 81002,
+      "size": 366,
+      "tag": 5
+    },
+    "CscEnpParseCommonExEa_1": {
+      "rva": 288020,
+      "size": 207,
+      "tag": 5
+    },
+    "CscEnpGetEaForTombstoneParseSetEa": {
+      "rva": 335203,
+      "size": 149,
+      "tag": 5
+    },
+    "CscDclpConnectionLockAcquire": {
+      "rva": 219614,
+      "size": 24,
+      "tag": 5
+    },
+    "CscCreateTombstone": {
+      "rva": 265162,
+      "size": 183,
+      "tag": 5
+    },
+    "CscEnpIsMatchingPqInfo": {
+      "rva": 81687,
+      "size": 328,
+      "tag": 5
+    },
+    "CscStringTablepIsInUnicodeString": {
+      "rva": 222087,
+      "size": 60,
+      "tag": 5
+    },
+    "CscPqpReadHeader": {
+      "rva": 38345,
+      "size": 328,
+      "tag": 5
+    },
+    "CscStorepLowIoSetEaFilePostedRoutine": {
+      "rva": 104431,
+      "size": 26,
+      "tag": 5
+    },
+    "CscEnpWrite": {
+      "rva": 95083,
+      "size": 2220,
+      "tag": 5
+    },
+    "CscPqpInitializeFile": {
+      "rva": 107744,
+      "size": 237,
+      "tag": 5
+    },
+    "CscEnpQuotapUpdateDbInfo": {
+      "rva": 355310,
+      "size": 720,
+      "tag": 5
+    },
+    "CscPqpUnlinkEntry": {
+      "rva": 109516,
+      "size": 374,
+      "tag": 5
+    },
+    "CscEnpReadEpochEa": {
+      "rva": 224760,
+      "size": 277,
+      "tag": 5
+    },
+    "CscBitmappCreateOrOpen_Callout": {
+      "rva": 119740,
+      "size": 24,
+      "tag": 5
+    },
+    "CscEnpUpdateSuspendedInformationEntry": {
+      "rva": 102163,
+      "size": 301,
+      "tag": 5
+    },
+    "CscStorepLowIoPost_Callout": {
+      "rva": 13054,
+      "size": 22,
+      "tag": 5
+    },
+    "CscEnpDestroyEntry": {
+      "rva": 296525,
+      "size": 493,
+      "tag": 5
+    },
+    "CscEnpEvictAcquireShared": {
+      "rva": 87592,
+      "size": 14,
+      "tag": 5
+    },
+    "CscEnpQuotaCheckChangeLimits": {
+      "rva": 352769,
+      "size": 385,
+      "tag": 5
+    },
+    "CscStTupFreeStaleEntries": {
+      "rva": 111868,
+      "size": 166,
+      "tag": 5
+    },
+    "CscPqpChangePqHeaderState": {
+      "rva": 107986,
+      "size": 200,
+      "tag": 5
+    },
+    "CscDclpUpcallCancelRoutine": {
+      "rva": 124709,
+      "size": 89,
+      "tag": 5
+    },
+    "CscCredpDestroyCredentialObject": {
+      "rva": 70674,
+      "size": 77,
+      "tag": 5
+    },
+    "CscStorepLowIoQueryEaFilePostedRoutine": {
+      "rva": 33206,
+      "size": 50,
+      "tag": 5
+    },
+    "CscEnpQueryDirectoryDumpSingleEntry": {
+      "rva": 333319,
+      "size": 227,
+      "tag": 5
+    },
+    "CscEnpParseCommonEa": {
+      "rva": 287685,
+      "size": 330,
+      "tag": 5
+    },
+    "CscEnpEnumFreeEnumStackContext": {
+      "rva": 333859,
+      "size": 169,
+      "tag": 5
+    },
+    "CscDclpGetFsctlOperationString": {
+      "rva": 371027,
+      "size": 724,
+      "tag": 5
+    },
+    "CscEnpUserMergeUserInfo": {
+      "rva": 360201,
+      "size": 209,
+      "tag": 5
+    },
+    "CscGetEcp": {
+      "rva": 152407,
+      "size": 133,
+      "tag": 5
+    },
+    "CscEnpEvictpChangeDbStatus": {
+      "rva": 88207,
+      "size": 51,
+      "tag": 5
+    },
+    "CscPqpGetLastFullyValidRange": {
+      "rva": 109895,
+      "size": 209,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepFindDeepPrefixEntry": {
+      "rva": 173023,
+      "size": 101,
+      "tag": 5
+    },
+    "CscEnpUserUpdateNegativeCacheInMemoryAndPq": {
+      "rva": 116141,
+      "size": 25,
+      "tag": 5
+    },
+    "CscBitmappCreateOrOpen_Real": {
+      "rva": 366709,
+      "size": 292,
+      "tag": 5
+    },
+    "CscEnpEvictpCreateThread": {
+      "rva": 38274,
+      "size": 66,
+      "tag": 5
+    },
+    "LookupRequest": {
+      "rva": 28718,
+      "size": 137,
+      "tag": 5
+    },
+    "CscCheckOrAddVNetRootLogicalViewCache": {
+      "rva": 263280,
+      "size": 241,
+      "tag": 5
+    },
+    "CscEnpCreateEntry": {
+      "rva": 225042,
+      "size": 849,
+      "tag": 5
+    },
+    "CscDclpUpcallFreeCallback": {
+      "rva": 123220,
+      "size": 62,
+      "tag": 5
+    },
+    "CscPathPrefixpIsPrefix": {
+      "rva": 285691,
+      "size": 164,
+      "tag": 5
+    },
+    "CscEnpUserUpdateInMemoryAndPqEx": {
+      "rva": 360618,
+      "size": 130,
+      "tag": 5
+    },
+    "CscPathPrefixpFindUserInList": {
+      "rva": 218997,
+      "size": 55,
+      "tag": 5
+    },
+    "CscCredpFindCredentialObject": {
+      "rva": 15166,
+      "size": 108,
+      "tag": 5
+    },
+    "write_multi_char": {
+      "rva": 37487,
+      "size": 45,
+      "tag": 5
+    },
+    "CscBitmappOpenGetNextState": {
+      "rva": 117545,
+      "size": 19,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepCreateListEntry": {
+      "rva": 281435,
+      "size": 261,
+      "tag": 5
+    },
+    "CscEnpWriteCommonEas": {
+      "rva": 82618,
+      "size": 359,
+      "tag": 5
+    },
+    "CscEnpDeletePQEntry": {
+      "rva": 82332,
+      "size": 281,
+      "tag": 5
+    },
+    "CscOfflineLviewCacheAddEntryEx": {
+      "rva": 282510,
+      "size": 459,
+      "tag": 5
+    },
+    "CscStorepLowIoRenameFile_WithIoManagerIrp": {
+      "rva": 105246,
+      "size": 214,
+      "tag": 5
+    },
+    "CscStorepLowIoReadWriteFileEx": {
+      "rva": 38719,
+      "size": 148,
+      "tag": 5
+    },
+    "CscEnpParseCommonExEa": {
+      "rva": 288232,
+      "size": 321,
+      "tag": 5
+    },
+    "CscEnpEnablePqUpdateOnUndoableEntry": {
+      "rva": 102005,
+      "size": 153,
+      "tag": 5
+    },
+    "CscCredpDerefCredentialObject": {
+      "rva": 70756,
+      "size": 103,
+      "tag": 5
+    },
+    "CscEnpWriteChildrenCountInformation": {
+      "rva": 336618,
+      "size": 189,
+      "tag": 5
+    },
+    "CscStorepLowIoQueryInformationFilePostedRoutine": {
+      "rva": 33533,
+      "size": 32,
+      "tag": 5
+    },
+    "CscPqpWriteEntry": {
+      "rva": 108595,
+      "size": 200,
+      "tag": 5
+    },
+    "CscStOrphanerpCreateHandle": {
+      "rva": 41383,
+      "size": 165,
+      "tag": 5
+    },
+    "CscDclMRxpEnumerateScopesQueue": {
+      "rva": 179400,
+      "size": 961,
+      "tag": 5
+    },
+    "CscStorepLowIoSetEaFile": {
+      "rva": 104318,
+      "size": 108,
+      "tag": 5
+    },
+    "CscSetInfopGetNRNameFromAbsoluteName": {
+      "rva": 265535,
+      "size": 453,
+      "tag": 5
+    },
+    "CscDclpInitializeFsctlBufferContext": {
+      "rva": 180440,
+      "size": 1511,
+      "tag": 5
+    },
+    "CscStorepLowIoClosePostedRoutine": {
+      "rva": 47374,
+      "size": 20,
+      "tag": 5
+    },
+    "CscEnpUserFindInMemory": {
+      "rva": 360753,
+      "size": 301,
+      "tag": 5
+    },
+    "CscEnpFreeChildNames": {
+      "rva": 80943,
+      "size": 54,
+      "tag": 5
+    },
+    "CscStOrphanerpDestroyHandle": {
+      "rva": 110680,
+      "size": 109,
+      "tag": 5
+    },
+    "CscEnpUserIsDifferentVisibilityPqInfo": {
+      "rva": 115891,
+      "size": 79,
+      "tag": 5
+    },
+    "CscDclpCreateUpcallScopeInformation": {
+      "rva": 372303,
+      "size": 312,
+      "tag": 5
+    },
+    "CscRegistrypInitDefault": {
+      "rva": 46059,
+      "size": 31,
+      "tag": 5
+    },
+    "CscStringTablepTrimString": {
+      "rva": 44397,
+      "size": 281,
+      "tag": 5
+    },
+    "CscStorepLowIoIrpCompletionRoutine": {
+      "rva": 31381,
+      "size": 35,
+      "tag": 5
+    },
+    "CscDclpUpcallDisconnect": {
+      "rva": 373119,
+      "size": 232,
+      "tag": 5
+    },
+    "CscRebootRenamepAddToKey": {
+      "rva": 280237,
+      "size": 508,
+      "tag": 5
+    },
+    "CscSetInfopCanFlowRenameToServer": {
+      "rva": 265993,
+      "size": 1215,
+      "tag": 5
+    },
+    "CscDclpUpcallNotify": {
+      "rva": 220312,
+      "size": 256,
+      "tag": 5
+    },
+    "CscEnpUserSortCacheInMemory": {
+      "rva": 116171,
+      "size": 33,
+      "tag": 5
+    },
+    "CscStorepLowIoSetInformationFilePostedRoutine": {
+      "rva": 48470,
+      "size": 29,
+      "tag": 5
+    },
+    "CscEnpUserUpdateInMemory": {
+      "rva": 115975,
+      "size": 64,
+      "tag": 5
+    },
+    "CscEnpFillUserMetadataFromStoreMetadata": {
+      "rva": 116246,
+      "size": 79,
+      "tag": 5
+    },
+    "CscEnMergeTreeForRenamepPreItemCallback": {
+      "rva": 338863,
+      "size": 257,
+      "tag": 5
+    },
+    "CscStorepLowIoFreeRenameInformation": {
+      "rva": 104755,
+      "size": 29,
+      "tag": 5
+    },
+    "CscEnpAcquireRenameLocks": {
+      "rva": 84928,
+      "size": 361,
+      "tag": 5
+    },
+    "CscEnpDereferenceEntryInternal": {
+      "rva": 152796,
+      "size": 382,
+      "tag": 5
+    },
+    "CscSidMappDestroySidArray": {
+      "rva": 103315,
+      "size": 72,
+      "tag": 5
+    },
+    "CscBitmappGetStatusFromException": {
+      "rva": 117294,
+      "size": 6,
+      "tag": 5
+    },
+    "CscPqpUpdateEnumHandles": {
+      "rva": 109446,
+      "size": 65,
+      "tag": 5
+    },
+    "CscStTupInsertTunnelInfo": {
+      "rva": 350945,
+      "size": 784,
+      "tag": 5
+    },
+    "CscBitmappSetDiffTransferType": {
+      "rva": 365566,
+      "size": 113,
+      "tag": 5
+    },
+    "CscEnpWriteQid": {
+      "rva": 82308,
+      "size": 19,
+      "tag": 5
+    },
+    "CscEnpReadAttributes": {
+      "rva": 292739,
+      "size": 498,
+      "tag": 5
+    },
+    "FreeUserBuffer": {
+      "rva": 29598,
+      "size": 149,
+      "tag": 5
+    },
+    "FinalizeRequest": {
+      "rva": 29369,
+      "size": 224,
+      "tag": 5
+    },
+    "CscStTupFreeEntry": {
+      "rva": 111827,
+      "size": 36,
+      "tag": 5
+    },
+    "CscEnpGetEasForTombstoneEntry": {
+      "rva": 335477,
+      "size": 576,
+      "tag": 5
+    },
+    "CscEnpEnumWalkTreeCallback": {
+      "rva": 334033,
+      "size": 29,
+      "tag": 5
+    },
+    "CscFindAndSetLViewStoreEntry": {
+      "rva": 203206,
+      "size": 314,
+      "tag": 5
+    },
+    "CscStorepLowIoReadWriteFilePostedRoutine": {
+      "rva": 40104,
+      "size": 148,
+      "tag": 5
+    },
+    "CscDclpCheckFsctlTable": {
+      "rva": 234498,
+      "size": 804,
+      "tag": 5
+    },
+    "CscDclpCleanupFsctlBufferContext": {
+      "rva": 181956,
+      "size": 439,
+      "tag": 5
+    },
+    "CscIsDirectoryRenameDeleteAllowed": {
+      "rva": 267213,
+      "size": 301,
+      "tag": 5
+    },
+    "CscEnpQueryDirectoryGetChildInfo": {
+      "rva": 332112,
+      "size": 1202,
+      "tag": 5
+    },
+    "CscPqpLinkNewAllocation": {
+      "rva": 110109,
+      "size": 218,
+      "tag": 5
+    },
+    "CscEnpUserUpdatePqInfo": {
+      "rva": 360516,
+      "size": 97,
+      "tag": 5
+    },
+    "CscCreateReparseToRemoteCreate": {
+      "rva": 259284,
+      "size": 90,
+      "tag": 5
+    },
+    "CscDclpUpcallReply": {
+      "rva": 29210,
+      "size": 98,
+      "tag": 5
+    },
+    "CscDclpGetSidAccessListBufferLength": {
+      "rva": 371754,
+      "size": 182,
+      "tag": 5
+    },
+    "CscStorepLowIoIsEnoughStackRemaining": {
+      "rva": 13081,
+      "size": 38,
+      "tag": 5
+    },
+    "CscPathPrefixInserverEntrypValidatePath": {
+      "rva": 217614,
+      "size": 127,
+      "tag": 5
+    },
+    "CscStorepLowIoAllocateAndInitializeRenameInformation": {
+      "rva": 104789,
+      "size": 100,
+      "tag": 5
+    },
+    "CscEnpCreateTombstoneCountItemInfoCallback": {
+      "rva": 334973,
+      "size": 70,
+      "tag": 5
+    },
+    "CscEnpEvictAttemptAutocacheEviction": {
+      "rva": 309997,
+      "size": 134,
+      "tag": 5
+    },
+    "CscClearFcbStoreEntry": {
+      "rva": 222722,
+      "size": 113,
+      "tag": 5
+    },
+    "CscQuerypFillInfo": {
+      "rva": 224120,
+      "size": 273,
+      "tag": 5
+    },
+    "write_string": {
+      "rva": 40363,
+      "size": 81,
+      "tag": 5
+    },
+    "CscPqpUpdateEntry": {
+      "rva": 348748,
+      "size": 478,
+      "tag": 5
+    },
+    "CscEnpReadCommonEas": {
+      "rva": 288558,
+      "size": 144,
+      "tag": 5
+    },
+    "CscEnpUnghostEntry": {
+      "rva": 84174,
+      "size": 351,
+      "tag": 5
+    },
+    "CscEnpUnsetOppFlag": {
+      "rva": 84041,
+      "size": 128,
+      "tag": 5
+    },
+    "CscEnpQuotapUpdateAbort": {
+      "rva": 113786,
+      "size": 24,
+      "tag": 5
+    },
+    "CscDclpCleanupFsctlContext": {
+      "rva": 183658,
+      "size": 156,
+      "tag": 5
+    },
+    "CscEnpReadWrite": {
+      "rva": 97308,
+      "size": 183,
+      "tag": 5
+    },
+    "CscEnpUserUpdateInMemoryAndPq": {
+      "rva": 116115,
+      "size": 21,
+      "tag": 5
+    },
+    "CscEnRebootRenamepStripLeadingSlash": {
+      "rva": 85792,
+      "size": 82,
+      "tag": 5
+    },
+    "CscIssueQueryInfoToRdr": {
+      "rva": 56669,
+      "size": 166,
+      "tag": 5
+    },
+    "CscEnpCreateChildInFileSystem": {
+      "rva": 81373,
+      "size": 309,
+      "tag": 5
+    },
+    "CscEnpUserEaFillCommonPart": {
+      "rva": 115656,
+      "size": 38,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepTransitionOfflineLview": {
+      "rva": 283940,
+      "size": 315,
+      "tag": 5
+    },
+    "CscStorepLowIoQueryVolumeInformationFilePostedRoutine": {
+      "rva": 40675,
+      "size": 174,
+      "tag": 5
+    },
+    "CscStorepLowIoPostWorkItemAndWait": {
+      "rva": 104182,
+      "size": 83,
+      "tag": 5
+    },
+    "CscEnMigpFixAndMergeCommonExEa": {
+      "rva": 316896,
+      "size": 277,
+      "tag": 5
+    },
+    "CscEnpUserSetCachedUserInfo": {
+      "rva": 361207,
+      "size": 261,
+      "tag": 5
+    },
+    "CscIsGivenEasPresent": {
+      "rva": 195776,
+      "size": 172,
+      "tag": 5
+    },
+    "CscDclpFree": {
+      "rva": 47987,
+      "size": 23,
+      "tag": 5
+    },
+    "CscEnpRenameFixParent": {
+      "rva": 85294,
+      "size": 144,
+      "tag": 5
+    },
+    "CscEnpUserParseUserEa": {
+      "rva": 361758,
+      "size": 1202,
+      "tag": 5
+    },
+    "CscDclpAllocate": {
+      "rva": 48015,
+      "size": 26,
+      "tag": 5
+    },
+    "CscSetExtensionList": {
+      "rva": 220643,
+      "size": 380,
+      "tag": 5
+    },
+    "CscEnpSendPendingNotifyItemChanged": {
+      "rva": 106578,
+      "size": 222,
+      "tag": 5
+    },
+    "CscEnpUserEaGetAlignedUserInfo": {
+      "rva": 115733,
+      "size": 19,
+      "tag": 5
+    },
+    "CscSidMappSave": {
+      "rva": 344053,
+      "size": 424,
+      "tag": 5
+    },
+    "CscEnpRecreateEntry": {
+      "rva": 341199,
+      "size": 2367,
+      "tag": 5
+    },
+    "CscOfflineLviewCachepClearIgnoreFlag": {
+      "rva": 281772,
+      "size": 103,
+      "tag": 5
+    },
+    "CscDirectoryRenameItemValidateCallback": {
+      "rva": 267519,
+      "size": 280,
+      "tag": 5
+    },
+    "CscStorepLowIoOpenFileByFileId_Internal": {
+      "rva": 48504,
+      "size": 95,
+      "tag": 5
+    },
+    "CscEnpReleaseRenameLocks": {
+      "rva": 86787,
+      "size": 85,
+      "tag": 5
+    },
+    "CscEnpQuotaApplyCharge": {
+      "rva": 352164,
+      "size": 152,
+      "tag": 5
+    },
+    "CscDclpUpcallClose": {
+      "rva": 373356,
+      "size": 221,
+      "tag": 5
+    },
+    "CscDclpNotifyNop": {
+      "rva": 123287,
+      "size": 93,
+      "tag": 5
+    },
+    "CscEnpEvictRelease": {
+      "rva": 87611,
+      "size": 11,
+      "tag": 5
+    },
+    "CscPqpReadLinks": {
+      "rva": 108800,
+      "size": 300,
+      "tag": 5
+    },
+    "CscEnpUserEaGetAlignedCommonPart": {
+      "rva": 115699,
+      "size": 29,
+      "tag": 5
+    },
+    "CscDclpCreateUpcallExcludedFileTypeInformation": {
+      "rva": 372953,
+      "size": 161,
+      "tag": 5
+    },
+    "CscEnpEnumAllocateEnumStackContext": {
+      "rva": 333551,
+      "size": 304,
+      "tag": 5
+    },
+    "CscStorepLowIoReadWriteFileExCallout": {
+      "rva": 38872,
+      "size": 274,
+      "tag": 5
+    },
+    "CscRegistrypDeleteParam": {
+      "rva": 69706,
+      "size": 56,
+      "tag": 5
+    },
+    "CscPqpWriteHeader": {
+      "rva": 107471,
+      "size": 169,
+      "tag": 5
+    },
+    "_imp__IoGetStackLimits": {
+      "rva": 131740,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetOwnerSecurityDescriptor": {
+      "rva": 131176,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyPrefetch": {
+      "rva": 124339,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreExtractEntry": {
+      "rva": 75676,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIsUserCredentialPresent": {
+      "rva": 9070,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetInformationEntry": {
+      "rva": 76416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxAcquireExclusiveFcbPagingInMRx": {
+      "rva": 132084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 131260,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryDatabaseLocation": {
+      "rva": 27476,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStart": {
+      "rva": 277232,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreAttach": {
+      "rva": 233955,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnChangeEntryTypeForCreate": {
+      "rva": 300174,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFinalizeConnection": {
+      "rva": 74342,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsNotifyAllowedBasedOnLViewWasPrevioulyOffline": {
+      "rva": 203719,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongToUShort": {
+      "rva": 44278,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateRestartIo": {
+      "rva": 122429,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateAndInitializeFobxContext": {
+      "rva": 14722,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChargeForUnghost": {
+      "rva": 113561,
+      "size": 0,
+      "tag": 10
+    },
+    "CscForceClosed": {
+      "rva": 11760,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyInitializeSync": {
+      "rva": 204425,
+      "size": 0,
+      "tag": 10
+    },
+    "CscInitNetInfoFromRxContext": {
+      "rva": 255505,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDqqqqq": {
+      "rva": 74532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAbsoluteToSelfRelativeSD": {
+      "rva": 131748,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreUpdateShareProperty": {
+      "rva": 76686,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseFastMutex": {
+      "rva": 131832,
+      "size": 0,
+      "tag": 10
+    },
+    "CscTransitionFcbOffline": {
+      "rva": 68471,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetSecurityEntry": {
+      "rva": 99518,
+      "size": 0,
+      "tag": 10
+    },
+    "RxGetRDBSSProcess": {
+      "rva": 43724,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerOpen": {
+      "rva": 41013,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogateRequestWillBeDisconnected": {
+      "rva": 14961,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetDatabaseEvictionPeriod": {
+      "rva": 248533,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLViewEnumerate": {
+      "rva": 14711,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyChangeDirectoryCompletion": {
+      "rva": 271439,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 148288,
+      "size": 0,
+      "tag": 10
+    },
+    "CscConvertStoreCacheModeToSmbCacheMode": {
+      "rva": 255446,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsLViewOfflineEx": {
+      "rva": 15502,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnIsEntryDirectory": {
+      "rva": 91388,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserFillVisibilityPqInfo": {
+      "rva": 360415,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateGetUncProviderDeviceObject": {
+      "rva": 132160,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFillStoreDatabaseInformation": {
+      "rva": 113295,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateSlashDotOpenCheckReparse": {
+      "rva": 179271,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 73902,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 175010,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 380374,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xZxx": {
+      "rva": 111712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 131532,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDZZqD": {
+      "rva": 51409,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQuerySecurityInformation": {
+      "rva": 23090,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreUpdateEnumerationInformationEntry": {
+      "rva": 76932,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumAddEntry": {
+      "rva": 268100,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirProcessRemainingLocal": {
+      "rva": 211501,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryDatabaseEvictionPeriod": {
+      "rva": 52906,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqClose": {
+      "rva": 108245,
+      "size": 0,
+      "tag": 10
+    },
+    "CscAllocateAndApplyFcbContext": {
+      "rva": 195047,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDevExtn": {
+      "rva": 148284,
+      "size": 0,
+      "tag": 10
+    },
+    "CscConvertSmbCacheModeToStoreCacheMode": {
+      "rva": 255390,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcZqD": {
+      "rva": 51821,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerAddTemporaryFile": {
+      "rva": 111290,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFcbTableNameFromFcb": {
+      "rva": 132124,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDisconnectQueryInfoOpens": {
+      "rva": 195124,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExclusionListCheckCreate": {
+      "rva": 200315,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoOpenFileByFileIdPoster": {
+      "rva": 48428,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathPrefixCleanup": {
+      "rva": 285664,
+      "size": 0,
+      "tag": 10
+    },
+    "GlobalThroughput": {
+      "rva": 147552,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreatepUpdateStateForAdminOpen": {
+      "rva": 17627,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcciDqqq": {
+      "rva": 103834,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirStitchRemoteBuffer": {
+      "rva": 274332,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpOverrideShareInformationIfNeeded": {
+      "rva": 47267,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCreateTombstoneCount": {
+      "rva": 335048,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZD": {
+      "rva": 79804,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDx": {
+      "rva": 61232,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 144364,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreGetTunneledInfo": {
+      "rva": 75206,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoSetEndOfFileInformationFileIrp": {
+      "rva": 346436,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 13995,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpAllocateMemoryCallback": {
+      "rva": 314658,
+      "size": 0,
+      "tag": 10
+    },
+    "RxQueryDeepestLViewInPath": {
+      "rva": 23140,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddx": {
+      "rva": 90347,
+      "size": 0,
+      "tag": 10
+    },
+    "CscWriteCompletion": {
+      "rva": 65181,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoClose": {
+      "rva": 47166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDereference": {
+      "rva": 132116,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqChangeFileIdEntry": {
+      "rva": 110523,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFinalizeNetRoot": {
+      "rva": 263193,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaIsRecovering": {
+      "rva": 113397,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxCreateReplaceDataHandleForSuspendedItem": {
+      "rva": 252272,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheRemoveOfflineEcps": {
+      "rva": 284421,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictStartEvictionThreads": {
+      "rva": 37900,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirResetEnumContext": {
+      "rva": 212906,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCompleteRequestEx": {
+      "rva": 74331,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReadInsertAsyncContext": {
+      "rva": 63795,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetDatabaseInformation": {
+      "rva": 23497,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 131304,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpNotifyQuota": {
+      "rva": 348052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxInitializeLowIoContext": {
+      "rva": 132000,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFinalizeVNetRoot": {
+      "rva": 192721,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccDD": {
+      "rva": 89488,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryDatabaseEvictionPeriod": {
+      "rva": 80472,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dcDD": {
+      "rva": 117036,
+      "size": 0,
+      "tag": 10
+    },
+    "_invalid_parameter": {
+      "rva": 124827,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpDbInfoWriteAttributes": {
+      "rva": 353159,
+      "size": 0,
+      "tag": 10
+    },
+    "CscWrite": {
+      "rva": 24224,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpGetEaFixCommonExEa": {
+      "rva": 335429,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DbgPrintEx": {
+      "rva": 131524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseRundownProtection": {
+      "rva": 131452,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToPagedLookasideList": {
+      "rva": 12266,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcDD": {
+      "rva": 71658,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryDirectoryFile": {
+      "rva": 131668,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMapCreateInMemoryAccessList": {
+      "rva": 345147,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogateCompletionRoutine": {
+      "rva": 47399,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCompleteBufferingStateChangeRequest": {
+      "rva": 214846,
+      "size": 0,
+      "tag": 10
+    },
+    "OverflowBuffersStartEnum": {
+      "rva": 212729,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZcDd": {
+      "rva": 66451,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDDc": {
+      "rva": 54773,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReadWriteAsyncContextAllocate": {
+      "rva": 61678,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFinishFcbInitialization": {
+      "rva": 131988,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictShutdown": {
+      "rva": 88263,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxAcquireExclusiveFcbResourceInMRx": {
+      "rva": 132140,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePool": {
+      "rva": 131228,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoQueryFileId": {
+      "rva": 31421,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 8949,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxPostToWorkerThread": {
+      "rva": 132032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 131100,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallCompleteQueueRequest": {
+      "rva": 29313,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepOpenKey": {
+      "rva": 236554,
+      "size": 0,
+      "tag": 10
+    },
+    "CscAcquireLViewFlushLock": {
+      "rva": 9234,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateRegisterProvider": {
+      "rva": 44120,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChargeForImport": {
+      "rva": 113733,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckTokenMembership": {
+      "rva": 179131,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDDDDDDDDD": {
+      "rva": 44131,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtGetPathWithoutStream": {
+      "rva": 23221,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreIsAttached": {
+      "rva": 19123,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictEntry": {
+      "rva": 83636,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDeleteChildEntryIfClean": {
+      "rva": 87002,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFsCtl": {
+      "rva": 177410,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigExtractEntry": {
+      "rva": 311581,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamePerformRename": {
+      "rva": 236682,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaUpdateTotalOnImportEnd": {
+      "rva": 356035,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUserQueryAllPerUserInfo": {
+      "rva": 364415,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseFastMutexUnsafe": {
+      "rva": 131808,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepInsertIntoTable": {
+      "rva": 44325,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DdDdd": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddddd": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dddDD": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDDD": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDqq": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "CscHandleDeleteOnClose": {
+      "rva": 222840,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStTuFindInTunnelCache": {
+      "rva": 112331,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQueryPinInheritance": {
+      "rva": 85707,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDDDD": {
+      "rva": 99263,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredOrphanCredentialObject": {
+      "rva": 279687,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclDisconnect": {
+      "rva": 124677,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZcDcD": {
+      "rva": 91953,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenameInitialize": {
+      "rva": 233830,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIterateOnFcbOpens": {
+      "rva": 19050,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 147544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIntegerToUnicodeString": {
+      "rva": 131416,
+      "size": 0,
+      "tag": 10
+    },
+    "_flsbuf": {
+      "rva": 124803,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdddd": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDD": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdDDD": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChargeForEntry": {
+      "rva": 113425,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetInformationEntryHandle": {
+      "rva": 77046,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 8880,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDeleteEntry": {
+      "rva": 295863,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryLocationDatabase": {
+      "rva": 27237,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictAutocacheIfNeeded": {
+      "rva": 88676,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyChangeDirectory": {
+      "rva": 275427,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaCommitChange": {
+      "rva": 358604,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerFreeUniqueName": {
+      "rva": 110885,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccccc": {
+      "rva": 51264,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDcDD": {
+      "rva": 99195,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqcqq": {
+      "rva": 69257,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDDDDx": {
+      "rva": 61352,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferQueryOffsets": {
+      "rva": 367006,
+      "size": 0,
+      "tag": 10
+    },
+    "g_EaTypes": {
+      "rva": 144420,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDcDD": {
+      "rva": 69257,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnBreakOnSetFlags": {
+      "rva": 147704,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreRenameEntry": {
+      "rva": 287078,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEncryptDecryptEntry": {
+      "rva": 102593,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqq": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqD": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqd": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegisterMupSurrogate": {
+      "rva": 380059,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigGetItemInformation": {
+      "rva": 121072,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistryDeleteParams": {
+      "rva": 69767,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtCrackFirstComponentEx": {
+      "rva": 17998,
+      "size": 0,
+      "tag": 10
+    },
+    "RxAcquirePrefixTableLockShared": {
+      "rva": 9040,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Ddqq": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDqq": {
+      "rva": 89112,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallInsertQueueRequest": {
+      "rva": 28860,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqFlush": {
+      "rva": 108191,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCreateRxContext": {
+      "rva": 19039,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqD": {
+      "rva": 66226,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iDqq": {
+      "rva": 92756,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoWriteFile": {
+      "rva": 105709,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredUnInitializeList": {
+      "rva": 193260,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetDatabaseEvictionPeriod": {
+      "rva": 80547,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxGetSidIndex": {
+      "rva": 219312,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFlushState": {
+      "rva": 74887,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoReadFileEx": {
+      "rva": 105625,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccqqq": {
+      "rva": 60796,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQueryPrincipalForCurrentThread": {
+      "rva": 101372,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUpcaseUnicodeChar": {
+      "rva": 131324,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsFirstOpenOnFcb": {
+      "rva": 10962,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 131132,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 14222,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqqcD": {
+      "rva": 116968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFlushBuffersFile": {
+      "rva": 131652,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlAnsiCharToUnicodeChar": {
+      "rva": 42712,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DccD": {
+      "rva": 89049,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEvictAbort": {
+      "rva": 75484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ici": {
+      "rva": 92819,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQuerySecurityEntry": {
+      "rva": 99630,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqpIntializeEntry": {
+      "rva": 110332,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDcc": {
+      "rva": 79197,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreShouldCreateGhostInDirectory": {
+      "rva": 48827,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoWriteFileEx": {
+      "rva": 105667,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpGetNewSidIndex": {
+      "rva": 314831,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrySetValueAsDword": {
+      "rva": 30363,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeDestroySecurityDescriptor": {
+      "rva": 332072,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZccD": {
+      "rva": 66566,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDcc": {
+      "rva": 43299,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportEnd": {
+      "rva": 250780,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 30176,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirStateToActions": {
+      "rva": 67189,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaSystemIoQueryInformationFile": {
+      "rva": 33426,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLowIoCompletion": {
+      "rva": 74298,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPrepareLViewForOnlineTransition": {
+      "rva": 68827,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 131828,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryDiffTransferInformation": {
+      "rva": 77354,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryExplicitAccessEntry": {
+      "rva": 99857,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxReleaseFcbResourceInMRx": {
+      "rva": 132148,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQuerySecurityInformation": {
+      "rva": 52682,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetSecurityInformation": {
+      "rva": 67537,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyCleanup": {
+      "rva": 152301,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 131508,
+      "size": 0,
+      "tag": 10
+    },
+    "CscTruncate": {
+      "rva": 258783,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxGetShareRights": {
+      "rva": 131908,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaChargeForGhost": {
+      "rva": 113548,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScopeCharacteristicsCleanup": {
+      "rva": 380670,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigIsCompatibleVersion": {
+      "rva": 119982,
+      "size": 0,
+      "tag": 10
+    },
+    "CscTransitionLViewOffline": {
+      "rva": 68246,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateAndCaptureConnectionStateEx": {
+      "rva": 9266,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIterateOnVNetRoots": {
+      "rva": 132052,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnCheckAccessToOverwriteFile": {
+      "rva": 100158,
+      "size": 0,
+      "tag": 10
+    },
+    "IoRetrievePriorityInfo": {
+      "rva": 32421,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIterateOnLViewFcbsInMRx": {
+      "rva": 73924,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetEaInformation": {
+      "rva": 67502,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepRemoveRedundantSeparators": {
+      "rva": 221752,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBackPatchObject": {
+      "rva": 260994,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 131164,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLocks": {
+      "rva": 23864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireGuardedMutex": {
+      "rva": 131120,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreIsStoreReadOnly": {
+      "rva": 77094,
+      "size": 0,
+      "tag": 10
+    },
+    "mbtowc": {
+      "rva": 42641,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFillInMemorySidAccessFlagArrays": {
+      "rva": 77487,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 131340,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFindRegisteredMiniRedir": {
+      "rva": 23311,
+      "size": 0,
+      "tag": 10
+    },
+    "RxClearLogicalRdrVNetRootCredential": {
+      "rva": 74078,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualUnicodeString": {
+      "rva": 131096,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxIsEnabled": {
+      "rva": 23151,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigReadFileHeader": {
+      "rva": 120013,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxIsCredError": {
+      "rva": 249534,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryVolumeInformation": {
+      "rva": 77247,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreIsAttachedExternal": {
+      "rva": 43890,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetNotifyContext": {
+      "rva": 66289,
+      "size": 0,
+      "tag": 10
+    },
+    "MmSystemRangeStart": {
+      "rva": 131548,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerClose": {
+      "rva": 110901,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExtendForWrite": {
+      "rva": 25551,
+      "size": 0,
+      "tag": 10
+    },
+    "RxUnOrphanCredential": {
+      "rva": 74397,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqOpen": {
+      "rva": 227283,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCleanupFcbContextFlags": {
+      "rva": 12092,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xxxx": {
+      "rva": 56254,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIsCredentialOrphaned": {
+      "rva": 9081,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIsFcbPagingInMRxAcquiredShared": {
+      "rva": 74177,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCreateNetFobx": {
+      "rva": 14689,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoQueryInformationFilePoster": {
+      "rva": 33439,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCreateTombstoneTreeWalkDerefEmbeddedContext": {
+      "rva": 337618,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDZDD": {
+      "rva": 74408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 131308,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpGetShareEntry": {
+      "rva": 83777,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowDeleteTree": {
+      "rva": 226690,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__CcSetDirtyPinnedData": {
+      "rva": 131612,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxAddSid": {
+      "rva": 250206,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepDeleteTable": {
+      "rva": 43494,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualString": {
+      "rva": 131784,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZqq": {
+      "rva": 74408,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyContextSkipLocalIrpSubmit": {
+      "rva": 278588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetEaFile": {
+      "rva": 131672,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaReadEaListWithBuffer": {
+      "rva": 32964,
+      "size": 0,
+      "tag": 10
+    },
+    "CscAllocateSurrogateContext": {
+      "rva": 47455,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyReferenceContext_Real": {
+      "rva": 277562,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpReplaceSuspendedEntry": {
+      "rva": 102522,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryDiffTransferOffsets": {
+      "rva": 249673,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqciDqqq": {
+      "rva": 93120,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChargeForSetEof": {
+      "rva": 113673,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 143360,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheRemoveEntry": {
+      "rva": 283536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 131200,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictAutocacheFiles": {
+      "rva": 308717,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExclusionListCheckRenameAndHardLinkCreate": {
+      "rva": 286299,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExtendForNonCache": {
+      "rva": 26474,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpOpenEnumHandle": {
+      "rva": 182400,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMarkDirtyCreatedTree": {
+      "rva": 338669,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaWrite": {
+      "rva": 354377,
+      "size": 0,
+      "tag": 10
+    },
+    "CscTransitnOKToGoOffline": {
+      "rva": 16248,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtCrackFirstComponent": {
+      "rva": 18186,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepAddToFailedRename": {
+      "rva": 280749,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetInformationFile": {
+      "rva": 131660,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictManualcacheFiles": {
+      "rva": 309511,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUpdateEnumerationInformationEntry": {
+      "rva": 329792,
+      "size": 0,
+      "tag": 10
+    },
+    "RxAcquirePowerContextLock": {
+      "rva": 74067,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFlushFcbInSystemCache": {
+      "rva": 131948,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaCreateGetEaBuffer": {
+      "rva": 42023,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreCreateReplaceDataHandleForSuspendedEntry": {
+      "rva": 77455,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxSetMinirdrCancelRoutine": {
+      "rva": 132100,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpMainIsAcquiredExclusive": {
+      "rva": 80136,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxClearAllConnectionPerf": {
+      "rva": 253861,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqDD": {
+      "rva": 89112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNotifyBufferingManagerOfPendingOpen": {
+      "rva": 131960,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreReferenceEntry": {
+      "rva": 77062,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SePrivilegeCheck": {
+      "rva": 131768,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDD": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaPrepareChange": {
+      "rva": 358129,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZqDD": {
+      "rva": 65664,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnBreakOnClearFlags": {
+      "rva": 147700,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf_l": {
+      "rva": 34862,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRead": {
+      "rva": 19593,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnCheckIfOppCached": {
+      "rva": 18996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRemoveQueue": {
+      "rva": 131544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyFullReportChange": {
+      "rva": 131356,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclpCreateUpcallItemChangeNotificationInformation": {
+      "rva": 372620,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtIsValidStoreEntryName": {
+      "rva": 18230,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryAttach": {
+      "rva": 27262,
+      "size": 0,
+      "tag": 10
+    },
+    "RxpTrackReference": {
+      "rva": 73990,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDoesOplockStateChangeOnSrvOpenClose": {
+      "rva": 132136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetCompletionRoutineEx": {
+      "rva": 131688,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreDetach": {
+      "rva": 74749,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxReleasePowerContextLock": {
+      "rva": 132080,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxCleanupStoreHandleState": {
+      "rva": 254084,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DiiDI": {
+      "rva": 112474,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryItemInformation": {
+      "rva": 211142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 131836,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaCreateSingleEaBuffer": {
+      "rva": 114972,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirSearchForLocalName": {
+      "rva": 272888,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetLViewState": {
+      "rva": 50647,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvict": {
+      "rva": 306478,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictAbort": {
+      "rva": 87903,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreIsEntryReadOnly": {
+      "rva": 77078,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxUnregisterMinirdr": {
+      "rva": 132024,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iDD": {
+      "rva": 107061,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyReconnected": {
+      "rva": 123666,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportFile": {
+      "rva": 251229,
+      "size": 0,
+      "tag": 10
+    },
+    "CscInitializeDispatchTable": {
+      "rva": 376837,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetDatabaseEvictionPeriod": {
+      "rva": 75105,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 131244,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFindOrCreateEntryEx": {
+      "rva": 196052,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictAbortWaitThread": {
+      "rva": 305919,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryDiffTransferOffsets": {
+      "rva": 100364,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSubAuthoritySid": {
+      "rva": 131760,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferGetDiffTransferHandleAllocationInformation": {
+      "rva": 31953,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBuildACL": {
+      "rva": 377446,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpDumpEntry": {
+      "rva": 90901,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxEvictItem": {
+      "rva": 52516,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCreateTombstoneTreeWalkCallback": {
+      "rva": 336812,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCancellableIrpWait": {
+      "rva": 60657,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepFinishFailedRename": {
+      "rva": 236786,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUpdateSuspendedEntry": {
+      "rva": 102878,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDqqqDqD": {
+      "rva": 122787,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxConnect": {
+      "rva": 233379,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 131692,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetLocalInformationEntry": {
+      "rva": 91416,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryLocalInformationEntry": {
+      "rva": 327431,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDbIsCacheReadOnly": {
+      "rva": 80444,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqccZ": {
+      "rva": 59813,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxReleaseLViewRundownInMRx": {
+      "rva": 132152,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetConnectionId": {
+      "rva": 14621,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRetrieveHashData": {
+      "rva": 53650,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreOpenEntryHandle": {
+      "rva": 47882,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFindEntryEx": {
+      "rva": 19162,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReadFinalize": {
+      "rva": 61836,
+      "size": 0,
+      "tag": 10
+    },
+    "RxReleaseFcbPagingInMRx": {
+      "rva": 74012,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPrefetchAttempt": {
+      "rva": 72803,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaMarkQuotaDirtyState": {
+      "rva": 113815,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredFinalizeCredentialObject": {
+      "rva": 279630,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqc": {
+      "rva": 61169,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUninitializeExtensionLists": {
+      "rva": 56316,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxOfflineDirectoryRenameSetEntries": {
+      "rva": 216508,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 131156,
+      "size": 0,
+      "tag": 10
+    },
+    "IoGetIrpExtraCreateParameter": {
+      "rva": 8985,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 14008,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferInvalidateState": {
+      "rva": 119099,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckRdrStatusTransitionIfNetErr": {
+      "rva": 15843,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDqc": {
+      "rva": 61169,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxOrphanCredential": {
+      "rva": 131856,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportQueryTempName": {
+      "rva": 251452,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyUninitializeSync": {
+      "rva": 131348,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReadWriteAsyncContextFree": {
+      "rva": 61612,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirRemoveStaleEntries": {
+      "rva": 274938,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteKey": {
+      "rva": 131428,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDZZqD": {
+      "rva": 89808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cD": {
+      "rva": 60292,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqqqq": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ID": {
+      "rva": 71721,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iD": {
+      "rva": 87336,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dD": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dd": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQueryInformationToken": {
+      "rva": 131104,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpLookupChildInFileSystem": {
+      "rva": 18449,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZD": {
+      "rva": 59354,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Zd": {
+      "rva": 78724,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeAreAllApcsDisabled": {
+      "rva": 131300,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLowIoGetBufferAddress": {
+      "rva": 74287,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 131076,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sD": {
+      "rva": 123035,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxUpdateNetRootCachingMode": {
+      "rva": 131980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFindEa": {
+      "rva": 131912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIsCompatibleSecurityContext": {
+      "rva": 131860,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xD": {
+      "rva": 87336,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDqDD": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddqDD": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqqq": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 14298,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxAcquireLogicalViewRundownInMRx": {
+      "rva": 132112,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_IIIiii": {
+      "rva": 112630,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqcD": {
+      "rva": 71595,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryVolumeInformation": {
+      "rva": 204536,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 131080,
+      "size": 0,
+      "tag": 10
+    },
+    "RxRecreateVNetRoot": {
+      "rva": 74353,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictpEvictGhosts": {
+      "rva": 307615,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_aZqDqq": {
+      "rva": 115355,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirSetOEFlags": {
+      "rva": 268609,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInitializeRundownProtection": {
+      "rva": 131432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualSid": {
+      "rva": 131496,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFsdDispatch": {
+      "rva": 178452,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxRenameItem": {
+      "rva": 52560,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryLViewWasPreviouslyOffline": {
+      "rva": 203776,
+      "size": 0,
+      "tag": 10
+    },
+    "_alloca_probe_16": {
+      "rva": 50148,
+      "size": 0,
+      "tag": 10
+    },
+    "RxReferenceCredential": {
+      "rva": 74364,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnInvalidateDataEntry": {
+      "rva": 91461,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryLicenseValue": {
+      "rva": 131420,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnFindEntryForEviction": {
+      "rva": 86705,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpAsyncRecoverDatabase": {
+      "rva": 80782,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreDeleteEntryPath": {
+      "rva": 75301,
+      "size": 0,
+      "tag": 10
+    },
+    "CscProcessCscEa": {
+      "rva": 151557,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeCreateSecurityDescriptor": {
+      "rva": 33720,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyAllocateAndReferenceContext": {
+      "rva": 279170,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreImportItem": {
+      "rva": 76069,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDereference": {
+      "rva": 73957,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpFindHandleInfo": {
+      "rva": 313454,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdc": {
+      "rva": 61169,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigRead": {
+      "rva": 312586,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigWalkandConstructFullEas": {
+      "rva": 121709,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetLViewIsOppCached": {
+      "rva": 58766,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 50240,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetExcludedFileTypes": {
+      "rva": 222412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 131196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlPrefixUnicodeString": {
+      "rva": 131424,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpDbInfoRelease": {
+      "rva": 49289,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerCreateTemporaryFile": {
+      "rva": 127207,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 50136,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateShareInfoForLogicalView": {
+      "rva": 201197,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogateCheckAndProcessPipeOrIPC": {
+      "rva": 6120,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyTransportArrival": {
+      "rva": 27959,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 50136,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheIsPrefixOfOfflinePath": {
+      "rva": 215479,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryFileInformation": {
+      "rva": 202349,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 54450,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetNameInfoOffsetInDirInfo": {
+      "rva": 213408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeGenericTableAvl": {
+      "rva": 131380,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaInitializeWalkEntry": {
+      "rva": 113946,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 147528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDuplicateUnicodeString": {
+      "rva": 131500,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetSoContext": {
+      "rva": 12365,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 131252,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxGetRDBSSProcess": {
+      "rva": 132016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 131108,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreRecreateAsGhost": {
+      "rva": 76325,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLViewContextHasStoreEntry": {
+      "rva": 173160,
+      "size": 0,
+      "tag": 10
+    },
+    "RxReleaseFcbResourceInMRx": {
+      "rva": 14656,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeReleaseTokenUserInformation": {
+      "rva": 209888,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreWriteData": {
+      "rva": 76994,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDevFcbXXXControlFile": {
+      "rva": 277242,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDqZ": {
+      "rva": 60343,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iiiccdd": {
+      "rva": 112759,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyFullChangeDirectory": {
+      "rva": 242825,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdDqq": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "RxReleaseLViewRundownInMRx": {
+      "rva": 73979,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFindLastLinkEntry": {
+      "rva": 23173,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtGenerateUniqueName": {
+      "rva": 359971,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrypWriteString": {
+      "rva": 69818,
+      "size": 0,
+      "tag": 10
+    },
+    "RxAcquireSharedFcbResourceInMRx": {
+      "rva": 14645,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFinishFcbInitialization": {
+      "rva": 30749,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZqDDd": {
+      "rva": 50918,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDIIIIIID": {
+      "rva": 79107,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMergeTreeForRename": {
+      "rva": 340106,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDereferenceAndDeleteRxContext_Real": {
+      "rva": 132060,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaReadEaListWithSize": {
+      "rva": 32858,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqDDq": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDdqD": {
+      "rva": 58808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDD": {
+      "rva": 90007,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 131140,
+      "size": 0,
+      "tag": 10
+    },
+    "RxReference": {
+      "rva": 74001,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIsUserCredentialPresent": {
+      "rva": 131916,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirDeallocateEnumContext": {
+      "rva": 213281,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 23440,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZZ": {
+      "rva": 58943,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_sZZ": {
+      "rva": 90678,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpFixUserInfoEa": {
+      "rva": 315126,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowEnumChildren": {
+      "rva": 105922,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZZ": {
+      "rva": 71130,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyUninitializeSync": {
+      "rva": 174838,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidSid": {
+      "rva": 131580,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__CcPinRead": {
+      "rva": 131608,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerOpenFile": {
+      "rva": 31691,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEventObjectType": {
+      "rva": 131528,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqcDD": {
+      "rva": 69257,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZZ": {
+      "rva": 71130,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dZZ": {
+      "rva": 122533,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 131696,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEcpGetTypeValue": {
+      "rva": 152689,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCreateRxContext": {
+      "rva": 132056,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSignalNetStatus": {
+      "rva": 26504,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpComputePqQueueCommand": {
+      "rva": 287151,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqDqDqDDqc": {
+      "rva": 115558,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcqc": {
+      "rva": 113103,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqd": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqD": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqq": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZqZ": {
+      "rva": 92074,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCheckEaVersion": {
+      "rva": 31062,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseGuardedMutex": {
+      "rva": 131116,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxpTrackReference": {
+      "rva": 132108,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLViewHasUncachedFcbs": {
+      "rva": 52419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDqD": {
+      "rva": 65664,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRx_Synchronize": {
+      "rva": 14502,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnAccessCheck": {
+      "rva": 188303,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigWritePayloadInfoAndHeader": {
+      "rva": 120391,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsObjectCacheEntryOpen": {
+      "rva": 15457,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEvictFreeEnumContext": {
+      "rva": 75407,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cc": {
+      "rva": 55305,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dc": {
+      "rva": 61118,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dc": {
+      "rva": 61118,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoReOpenFile": {
+      "rva": 40854,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMapFindOrCreateSidIndex": {
+      "rva": 217746,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaRecoverEntry": {
+      "rva": 358969,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryPinInformation": {
+      "rva": 52788,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCopyChunk": {
+      "rva": 310236,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIsCompatibleSecurityContext": {
+      "rva": 74375,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDowngradeFcbToSharedInMRx": {
+      "rva": 131880,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qc": {
+      "rva": 61118,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccqDD": {
+      "rva": 78969,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddddddddd": {
+      "rva": 68154,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreReplaceSid": {
+      "rva": 77519,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 131128,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryDirectory": {
+      "rva": 207483,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpWriteAttributes": {
+      "rva": 83033,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DcqDD": {
+      "rva": 58875,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxEvict": {
+      "rva": 246471,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccqxqD": {
+      "rva": 89551,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xqq": {
+      "rva": 107061,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRequestorProcessId": {
+      "rva": 131592,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 50144,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserEaValueSerialize": {
+      "rva": 361059,
+      "size": 0,
+      "tag": 10
+    },
+    "__lookuptable": {
+      "rva": 138784,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtGenerateStringFromGuid": {
+      "rva": 227774,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqDZZ": {
+      "rva": 92459,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 131512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 131800,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnShouldCreateGhostInDirectory": {
+      "rva": 48840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAssert": {
+      "rva": 131788,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Zccq": {
+      "rva": 66566,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreAttemptDeferredAttach": {
+      "rva": 30760,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumRemoveEntry": {
+      "rva": 267996,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetLocation": {
+      "rva": 74982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyCleanup": {
+      "rva": 131360,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepEnumRegistry": {
+      "rva": 235643,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumLocalItemInfo": {
+      "rva": 267955,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumNext": {
+      "rva": 267804,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateRestartIo": {
+      "rva": 132176,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetPinInformationEntry": {
+      "rva": 324418,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserQueryUserInfoEx": {
+      "rva": 363617,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRetrievePriorityInfo": {
+      "rva": 131680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlInsertExtraCreateParameter": {
+      "rva": 131464,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeCreateAcl": {
+      "rva": 226538,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFindOrCreateEntry": {
+      "rva": 19072,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreUpdateSuspendedEntry": {
+      "rva": 77471,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsLastCloseOnFcb": {
+      "rva": 11971,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirGetNextLocalBuffer": {
+      "rva": 212228,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFindExtraCreateParameter": {
+      "rva": 131488,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFcbTableNameFromFcb": {
+      "rva": 19582,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 131204,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreDeleteChildEntryIfClean": {
+      "rva": 75342,
+      "size": 0,
+      "tag": 10
+    },
+    "MmUserProbeAddress": {
+      "rva": 131596,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCloseSrvOpen": {
+      "rva": 171391,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryDirectory": {
+      "rva": 248459,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferRemoveState": {
+      "rva": 118924,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryPinInformationEntry": {
+      "rva": 76368,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenameAddEntry": {
+      "rva": 281080,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 147540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForRead": {
+      "rva": 131600,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpUpdateMaxQuotaCharge": {
+      "rva": 313764,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 131508,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyLViewReconnect": {
+      "rva": 16051,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpGetEaFixCommonEa": {
+      "rva": 335357,
+      "size": 0,
+      "tag": 10
+    },
+    "OverflowBuffersNextItem": {
+      "rva": 272448,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportItem": {
+      "rva": 321260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeQueue": {
+      "rva": 131536,
+      "size": 0,
+      "tag": 10
+    },
+    "RxUpdateOplockStateOnCreate": {
+      "rva": 74221,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReadCompletion": {
+      "rva": 62706,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheSyncAndRemoveEntries": {
+      "rva": 282974,
+      "size": 0,
+      "tag": 10
+    },
+    "CscTransitionFcbOfflineNoLocksHeld": {
+      "rva": 68582,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxReferenceCredential": {
+      "rva": 131864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRundownQueue": {
+      "rva": 131540,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFindOrCreatePinnedEntry": {
+      "rva": 75222,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxDisable": {
+      "rva": 52997,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxQueryDeepestLViewInPath": {
+      "rva": 131904,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaUpdateDbInfoOnSharePropertyChange": {
+      "rva": 359575,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLowIoCompletion": {
+      "rva": 131892,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDxD": {
+      "rva": 73372,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZZqDD": {
+      "rva": 60463,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigGetFileName": {
+      "rva": 120994,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryInformationEntry": {
+      "rva": 189941,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetDatabase": {
+      "rva": 219057,
+      "size": 0,
+      "tag": 10
+    },
+    "g_EaNames": {
+      "rva": 144388,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryDatabaseInformation": {
+      "rva": 49090,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreDiffTransferSetDiffTransferType": {
+      "rva": 77407,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetPinInformation": {
+      "rva": 247046,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 131744,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDci": {
+      "rva": 122966,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLastComponentUnicodeString": {
+      "rva": 74309,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetInformationEntryOpenHandle": {
+      "rva": 330933,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDiffTransferSetDiffTransferType": {
+      "rva": 100654,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBitmappReadHeader": {
+      "rva": 117305,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDereferenceCredential": {
+      "rva": 74265,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxEnumerateQueue": {
+      "rva": 180366,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxxxxiiD": {
+      "rva": 90594,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreAccessCheck": {
+      "rva": 77126,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIsCredentialOrphaned": {
+      "rva": 131920,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredentialEaPresent": {
+      "rva": 195953,
+      "size": 0,
+      "tag": 10
+    },
+    "_flswbuf": {
+      "rva": 124860,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMiniRedirectorName": {
+      "rva": 143416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxRemoveDollarDataSuffix": {
+      "rva": 131884,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirStitchSingleEntry": {
+      "rva": 273286,
+      "size": 0,
+      "tag": 10
+    },
+    "RxSetMinirdrCancelRoutine": {
+      "rva": 26650,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictAutoThread": {
+      "rva": 225896,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 147548,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxDeleteCredential": {
+      "rva": 248858,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreRebootRename": {
+      "rva": 76217,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxAcquirePowerContextLock": {
+      "rva": 132072,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 131160,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportReferenceHandle": {
+      "rva": 314342,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLockEnumerator": {
+      "rva": 131996,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMapReplaceSid": {
+      "rva": 346076,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReleaseLViewFlushLock": {
+      "rva": 9205,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZq": {
+      "rva": 51712,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTableDelete": {
+      "rva": 279281,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxAbortEviction": {
+      "rva": 246880,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaMigpImportFixUserEa": {
+      "rva": 322113,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZq": {
+      "rva": 59182,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFlushLViewWasPreviouslyOffline": {
+      "rva": 173188,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirReportLocalEntry": {
+      "rva": 270092,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyCleanupAllFcbNotificationsCallback": {
+      "rva": 69647,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigGetPayloadInfoSize": {
+      "rva": 120165,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cZq": {
+      "rva": 69148,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreDiffTransferGetDiffTransferInformation": {
+      "rva": 77391,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDDD": {
+      "rva": 92648,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDD": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DdDD": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dddd": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddDD": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "errno": {
+      "rva": 149456,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyCleanupAllFcbNotifications": {
+      "rva": 279027,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxExtractDir": {
+      "rva": 249877,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 12316,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnGetTunneledInfo": {
+      "rva": 84675,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNotifyBufferingManagerOfCompletedOpen": {
+      "rva": 74188,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDdd": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdDD": {
+      "rva": 89112,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDD": {
+      "rva": 89112,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDq": {
+      "rva": 45884,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxDeleteItem": {
+      "rva": 245886,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxSetBasicInfoInFcb": {
+      "rva": 131940,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 377915,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumSet": {
+      "rva": 212667,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDDD": {
+      "rva": 65664,
+      "size": 0,
+      "tag": 10
+    },
+    "RxOrphanCredential": {
+      "rva": 74386,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxRetrieveHashData": {
+      "rva": 248966,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBackpatchUpdateFobxStateCallback": {
+      "rva": 57178,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreDereferenceEntry": {
+      "rva": 30957,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dxxxx": {
+      "rva": 89174,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreReadData": {
+      "rva": 76948,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDeallocateForFobx": {
+      "rva": 11027,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCountFobxCallback": {
+      "rva": 57118,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryCanSidDecryptEntry": {
+      "rva": 100976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 131296,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreOrphanFileEntryIfClean": {
+      "rva": 75326,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserSetUserInfoEx": {
+      "rva": 363900,
+      "size": 0,
+      "tag": 10
+    },
+    "RxUpdateNetRootCachingMode": {
+      "rva": 74155,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyChangeDirectoryCompletionEntry": {
+      "rva": 67267,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 131408,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetSparseExclusionList": {
+      "rva": 222347,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictUpdateEvictQuota": {
+      "rva": 307734,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetFcbContext": {
+      "rva": 15639,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoReadWriteFileIrp": {
+      "rva": 39151,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogateReparseRelativeOpen": {
+      "rva": 264650,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dcDDD": {
+      "rva": 90279,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccDDD": {
+      "rva": 60796,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryDatabase": {
+      "rva": 23407,
+      "size": 0,
+      "tag": 10
+    },
+    "zzz_AsmCodeRange_End": {
+      "rva": 50530,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZdDcD": {
+      "rva": 66681,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDeregisterSrvOpenWithBufferingManager": {
+      "rva": 74210,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigWriteWithCookie": {
+      "rva": 120191,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathPrefixInit": {
+      "rva": 379982,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeDestroyAcl": {
+      "rva": 34279,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetLViewIsDfs": {
+      "rva": 50605,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigInitialize": {
+      "rva": 234460,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpLookupChildInMemory": {
+      "rva": 18871,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DccDD": {
+      "rva": 106914,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_IIIIIIiii": {
+      "rva": 112543,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetLViewIsDfs": {
+      "rva": 15589,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qccDD": {
+      "rva": 106914,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateFile": {
+      "rva": 131656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryVolumeInformationFile": {
+      "rva": 131644,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeString": {
+      "rva": 131272,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpDbInfoAcquireExclusive": {
+      "rva": 23607,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpAllocateHandleInfo": {
+      "rva": 312813,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaCreateFullEaBufferUsingCb": {
+      "rva": 114942,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryGlobalNewlyCachedEpoch": {
+      "rva": 195345,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFinalizeSrvCall": {
+      "rva": 192978,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcqq": {
+      "rva": 117036,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistryGetValue": {
+      "rva": 45301,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEncryptDecryptEntry": {
+      "rva": 77439,
+      "size": 0,
+      "tag": 10
+    },
+    "FcbIsUncached": {
+      "rva": 50689,
+      "size": 0,
+      "tag": 10
+    },
+    "CscComputeNewBufferingState": {
+      "rva": 22306,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqcZqD": {
+      "rva": 90074,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireFastMutex": {
+      "rva": 131844,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistryGetValueAsULong": {
+      "rva": 45651,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyItemChanged": {
+      "rva": 123849,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCloseAndFreeMRxStateOnFcb": {
+      "rva": 74243,
+      "size": 0,
+      "tag": 10
+    },
+    "CscInitializeExtensionLists": {
+      "rva": 235307,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoSetEaFilePoster": {
+      "rva": 104462,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUnRegisterMupSurrogate": {
+      "rva": 54577,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaSystemIoQueryEaFile": {
+      "rva": 33075,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapComputeNextEntryOffset": {
+      "rva": 42609,
+      "size": 0,
+      "tag": 10
+    },
+    "_fputwc_nolock": {
+      "rva": 40507,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigOpenDataFile": {
+      "rva": 120872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxInitNetInfoFromFcb": {
+      "rva": 132068,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cq": {
+      "rva": 60292,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogatePreProcess": {
+      "rva": 4101,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Iq": {
+      "rva": 87336,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dq": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Zq": {
+      "rva": 59354,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIterateOnLViewFcbsInMRx": {
+      "rva": 132132,
+      "size": 0,
+      "tag": 10
+    },
+    "CscShouldSkipPhysicalRdr": {
+      "rva": 5925,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwAllocateVirtualMemory": {
+      "rva": 131556,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 46419,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreCheckAccessToOverwriteFile": {
+      "rva": 77231,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxPrefixTableInitEnumContext": {
+      "rva": 132040,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDcD": {
+      "rva": 91715,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportStart": {
+      "rva": 314011,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapCreateEaBufferTemplate<_CSC_EA_NAME_ENTRY,_FILE_GET_EA_INFORMATION>": {
+      "rva": 42053,
+      "size": 0,
+      "tag": 10
+    },
+    "RxReleasePowerContextLock": {
+      "rva": 74045,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_IDi": {
+      "rva": 60739,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cccc": {
+      "rva": 51202,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 43007,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxReplaceSid": {
+      "rva": 248621,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsFileSparse": {
+      "rva": 254904,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEcpSetType": {
+      "rva": 285264,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepFree": {
+      "rva": 69674,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameter": {
+      "rva": 131468,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qccc": {
+      "rva": 51942,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyInitializeSync": {
+      "rva": 131344,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallRemoveQueueRequest": {
+      "rva": 26661,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChangeForRename": {
+      "rva": 354811,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxRecreateVNetRoot": {
+      "rva": 131868,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBackPatchFobxCallback": {
+      "rva": 259379,
+      "size": 0,
+      "tag": 10
+    },
+    "RxpTrackDereference": {
+      "rva": 73946,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFindRegisteredMiniRedir": {
+      "rva": 131900,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateGetFileName": {
+      "rva": 122396,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotapGetFudgedImportMaxQuotaCharge": {
+      "rva": 113885,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMatchesGlobalNewlyCachedEpoch": {
+      "rva": 195463,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFreeVirtualMemory": {
+      "rva": 131568,
+      "size": 0,
+      "tag": 10
+    },
+    "RxNotifyBufferingManagerOfPendingOpen": {
+      "rva": 74199,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxPrefixTableLookupName": {
+      "rva": 131928,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpProcessMetadata": {
+      "rva": 310706,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryNetInfoUsingEnum": {
+      "rva": 58097,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 233707,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_MupLog": {
+      "rva": 132252,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaInitializeFullEntry": {
+      "rva": 41920,
+      "size": 0,
+      "tag": 10
+    },
+    "_get_printf_count_output": {
+      "rva": 124833,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDereferenceEntry": {
+      "rva": 13741,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStTuDeleteKeyFromTunnelCache": {
+      "rva": 112301,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDDcccqqqDDDdcddccZ": {
+      "rva": 55029,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheWillRequestBeDisconnected": {
+      "rva": 193342,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshr": {
+      "rva": 50416,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetFileInformation": {
+      "rva": 236816,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQueryShouldEncryptNewFile": {
+      "rva": 101196,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpChangeChildCountEx": {
+      "rva": 288707,
+      "size": 0,
+      "tag": 10
+    },
+    "CscAllocateCreateContext": {
+      "rva": 171320,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaReadVariableSizeEa": {
+      "rva": 32682,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigFindOrCreateSidIndex": {
+      "rva": 219160,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZD": {
+      "rva": 79419,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZd": {
+      "rva": 79419,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetSparseExclusionList": {
+      "rva": 220608,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpReplaceEntryForEncryption": {
+      "rva": 102469,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportQueryGatheredStoreVersion": {
+      "rva": 251654,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 131448,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreGetSidIndex": {
+      "rva": 23638,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateGetUncProviderDeviceObject": {
+      "rva": 8974,
+      "size": 0,
+      "tag": 10
+    },
+    "__wnullstring": {
+      "rva": 147520,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportItem": {
+      "rva": 251000,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryExplicitAccessEntry": {
+      "rva": 77215,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCloseAndFreeMRxStateOnLogicalView": {
+      "rva": 132128,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDoesOplockStateChangeOnSrvOpenClose": {
+      "rva": 73913,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCreateClientSecurity": {
+      "rva": 131700,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxConvertBackoutHandle": {
+      "rva": 253633,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCheckState": {
+      "rva": 13770,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirCleanupEnumContext": {
+      "rva": 213326,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineFsName": {
+      "rva": 143456,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFinalizeLogicalView": {
+      "rva": 174360,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeAreApcsDisabled": {
+      "rva": 131812,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIsFcbPagingInMRxAcquiredExclusive": {
+      "rva": 74166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 131720,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetChildrenCountOnPinOrRename": {
+      "rva": 294872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireFastMutexUnsafe": {
+      "rva": 131816,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryCanSidDecryptEntry": {
+      "rva": 77423,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 131100,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qIccccI": {
+      "rva": 113023,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxClearMinirdrCancelRoutine": {
+      "rva": 132096,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 91778,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetPurgeEntry": {
+      "rva": 75269,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerDeleteContents": {
+      "rva": 41553,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIrpExtraCreateParameter": {
+      "rva": 73891,
+      "size": 0,
+      "tag": 10
+    },
+    "StringCbPrintfExW": {
+      "rva": 34460,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreImportStart": {
+      "rva": 76005,
+      "size": 0,
+      "tag": 10
+    },
+    "CscClearVNetRootLogicalViewCache": {
+      "rva": 202264,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZc": {
+      "rva": 51603,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 377690,
+      "size": 0,
+      "tag": 10
+    },
+    "RxOrphanFobx": {
+      "rva": 74122,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcic": {
+      "rva": 117231,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZc": {
+      "rva": 89242,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferSetEof": {
+      "rva": 119769,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpFixAndMergeCommonEa": {
+      "rva": 316098,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScopeCharacteristicsInsert": {
+      "rva": 286756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxPurgeFcbInSystemCache": {
+      "rva": 132088,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathPrefixPrint": {
+      "rva": 217416,
+      "size": 0,
+      "tag": 10
+    },
+    "CscControlSrvCallName": {
+      "rva": 143400,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRx_GetStoreEntry": {
+      "rva": 210991,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTableIsPresent": {
+      "rva": 205415,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreatepCheckIfLongestPrefixInCacheIsDirty": {
+      "rva": 19294,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZc": {
+      "rva": 103919,
+      "size": 0,
+      "tag": 10
+    },
+    "RxAcquireExclusiveFcbResourceInMRx": {
+      "rva": 14634,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyDereferenceContextAndComplete_Real": {
+      "rva": 277628,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreInitialize": {
+      "rva": 46470,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOKToMarkSparseOnOplockBreak": {
+      "rva": 254978,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyReportChange": {
+      "rva": 278681,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIoPriorityHint": {
+      "rva": 32410,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryDirectory": {
+      "rva": 48722,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxPrincipalIdToSid": {
+      "rva": 52974,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqi": {
+      "rva": 87279,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongMult": {
+      "rva": 37637,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictUpdateManualEvictPeriod": {
+      "rva": 89003,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChangeForTombstone": {
+      "rva": 113624,
+      "size": 0,
+      "tag": 10
+    },
+    "RxRegisterLogicalMinirdr": {
+      "rva": 43713,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumEntryName": {
+      "rva": 267909,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireRundownProtection": {
+      "rva": 131436,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZDD": {
+      "rva": 45536,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnWriteData": {
+      "rva": 98056,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRx_GetHandleInfo": {
+      "rva": 178092,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclInitialize": {
+      "rva": 377747,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferWrite": {
+      "rva": 119846,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 131396,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDD": {
+      "rva": 45536,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZDD": {
+      "rva": 65945,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 131072,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 73536,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 254173,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxpTrackDereference": {
+      "rva": 132120,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyExcludedFileType": {
+      "rva": 124161,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCloseServerStateAndUpdateTime": {
+      "rva": 67787,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxGetHandleType": {
+      "rva": 14595,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnRecreateAsGhost": {
+      "rva": 299291,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDqqDqD": {
+      "rva": 122879,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPopulateRxCreateInfoFromContexts": {
+      "rva": 56547,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 131392,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qiicc": {
+      "rva": 113166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 131332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 131092,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnFindEntry": {
+      "rva": 87129,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsIPCPath": {
+      "rva": 6042,
+      "size": 0,
+      "tag": 10
+    },
+    "RxUpdateFcbPowerState": {
+      "rva": 74056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxNotifyBufferingManagerOfCompletedOpen": {
+      "rva": 131964,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsDereferencePrimaryToken": {
+      "rva": 131704,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFcbForceFlowOpens": {
+      "rva": 255255,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportFile": {
+      "rva": 322633,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBitmappMarkDirty": {
+      "rva": 117569,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferTruncate": {
+      "rva": 119805,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryInformationEntryEx": {
+      "rva": 47517,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 147536,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpFreeMemoryCallback": {
+      "rva": 314803,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDDD": {
+      "rva": 99331,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpNotifyItemChangedEx": {
+      "rva": 189290,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIrpExtraCreateParameter": {
+      "rva": 131476,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueue": {
+      "rva": 131552,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iiiicdd": {
+      "rva": 87438,
+      "size": 0,
+      "tag": 10
+    },
+    "__mb_cur_max": {
+      "rva": 147524,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaInitializeNameEntry": {
+      "rva": 41965,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredResetCredentialObject": {
+      "rva": 279818,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetContextsEx": {
+      "rva": 10829,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateConnectionPerformanceCallback": {
+      "rva": 15677,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyQuota": {
+      "rva": 124009,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetTransparentCacheSettings": {
+      "rva": 222152,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetFobxContext": {
+      "rva": 14923,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryDatabaseEvictionPeriod": {
+      "rva": 74995,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFindEntry": {
+      "rva": 16216,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpGetEntryFullPath": {
+      "rva": 347560,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 131144,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCopyData": {
+      "rva": 340732,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaClearQuotaDirtyState": {
+      "rva": 113850,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqqqqcc": {
+      "rva": 55584,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DZccD": {
+      "rva": 66330,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathUtilsInitParentPathFromFullPath": {
+      "rva": 200410,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUuidCreate": {
+      "rva": 131636,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictEntryDuringCreate": {
+      "rva": 307840,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 131124,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 144368,
+      "size": 0,
+      "tag": 10
+    },
+    "_allrem": {
+      "rva": 32032,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryEaInformation": {
+      "rva": 67467,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateFcbContextOnBackpatch": {
+      "rva": 256405,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDiffTransferGetDiffTransferInformation": {
+      "rva": 100423,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxqD": {
+      "rva": 52137,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreImportEnd": {
+      "rva": 76037,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRequestorProcess": {
+      "rva": 131588,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChangeForReghost": {
+      "rva": 354635,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnReadData": {
+      "rva": 97496,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathPrefixDeleteEntry": {
+      "rva": 215967,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxTransition": {
+      "rva": 243455,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxDDDDDDqDqq": {
+      "rva": 104034,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaInitializeWalker": {
+      "rva": 114016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqqqqq": {
+      "rva": 90517,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxRebootRenameAdd": {
+      "rva": 54077,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathPrefixInsertEntries": {
+      "rva": 216840,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferGetInitialDiffTransferType": {
+      "rva": 118195,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxReference": {
+      "rva": 132104,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEcpRemoveType": {
+      "rva": 285400,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDxDqD": {
+      "rva": 51331,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogatePostpConvertToAbsolutePathCreate": {
+      "rva": 265016,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnReferenceEntry": {
+      "rva": 13665,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUserQueryInMemoryAccessList": {
+      "rva": 116658,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnImportpState": {
+      "rva": 148416,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirOpenAndDeleteCacheEntry": {
+      "rva": 268694,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFreeEntryFullPath": {
+      "rva": 106426,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeGetTokenUserInformation": {
+      "rva": 209610,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyNoTransports": {
+      "rva": 123385,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToULong": {
+      "rva": 103265,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirIsDotOrDotDot": {
+      "rva": 268360,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 254777,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 131840,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcqDDD": {
+      "rva": 89735,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreInvalidateDataEntry": {
+      "rva": 76885,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExtractNetRootName": {
+      "rva": 211309,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqqDc": {
+      "rva": 66802,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 131248,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrypReadString": {
+      "rva": 44792,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreRebootRenameIsValidRename": {
+      "rva": 76186,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpMainRelease": {
+      "rva": 13924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryEaFile": {
+      "rva": 131676,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFillDatabaseInformation": {
+      "rva": 49349,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxOfflineDirectoryRenameRemoveEntries": {
+      "rva": 216327,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxRegisterMinirdr": {
+      "rva": 132012,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreImportFile": {
+      "rva": 76109,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateSetUndecoratedFileName": {
+      "rva": 122418,
+      "size": 0,
+      "tag": 10
+    },
+    "RxPrefixTableLookupName": {
+      "rva": 15279,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckQueryInfoOpenPerFobxCallback": {
+      "rva": 195378,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreReferenceImportHandle": {
+      "rva": 76021,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUpdateAncestorDfsLinkStatus": {
+      "rva": 293242,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 131412,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictAllocateEnumContext": {
+      "rva": 87725,
+      "size": 0,
+      "tag": 10
+    },
+    "OverflowBuffersAddEntry": {
+      "rva": 272532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDeregisterSrvOpenWithBufferingManager": {
+      "rva": 131956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUserProbeAddress": {
+      "rva": 131596,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDereferenceAndDeleteRxContext_Real": {
+      "rva": 19028,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshl": {
+      "rva": 50464,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportDereferenceHandle": {
+      "rva": 314506,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirGetCscInfoFromLocalEntry": {
+      "rva": 268310,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDD": {
+      "rva": 43093,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheFinalizeForLogicalPath": {
+      "rva": 174547,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreIsEntryDirectory": {
+      "rva": 77110,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDD": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DdD": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Ddd": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDd": {
+      "rva": 119925,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaCommit": {
+      "rva": 357378,
+      "size": 0,
+      "tag": 10
+    },
+    "RxLockEnumerator": {
+      "rva": 74144,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdd": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "_alloca_probe": {
+      "rva": 50496,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_RFSMon": {
+      "rva": 132268,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDD": {
+      "rva": 44683,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZdD": {
+      "rva": 44683,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStPercentify": {
+      "rva": 40257,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheCheckAndSetAlwaysOfflineEcp": {
+      "rva": 283684,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEvict": {
+      "rva": 75431,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFieldUpdateRelease": {
+      "rva": 80065,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerGenerateTemporaryFileName": {
+      "rva": 110794,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetLViewStoreEntry": {
+      "rva": 173129,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnFindOrCreateEntry": {
+      "rva": 18398,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryQuotaInformation": {
+      "rva": 67575,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictpQueryName": {
+      "rva": 87936,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUserQueryUserInfo": {
+      "rva": 116330,
+      "size": 0,
+      "tag": 10
+    },
+    "RxPurgeFcbInSystemCache": {
+      "rva": 74023,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCachepIsCscOwned": {
+      "rva": 284471,
+      "size": 0,
+      "tag": 10
+    },
+    "CscWritePreventOplockBreak": {
+      "rva": 25222,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDDcDDcc": {
+      "rva": 78827,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDDcccc": {
+      "rva": 78177,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 54113,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCollapseOpen": {
+      "rva": 213650,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDispatch": {
+      "rva": 147968,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 14250,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 131220,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqQueryEntry": {
+      "rva": 110397,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDdcZcDD": {
+      "rva": 103464,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpMainAcquireShared": {
+      "rva": 47809,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtFreeUniqueName": {
+      "rva": 41691,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlCancellableWaitForSingleObject": {
+      "rva": 131520,
+      "size": 0,
+      "tag": 10
+    },
+    "__CscObtainFcbMostlyExclusive": {
+      "rva": 57231,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetLogicalServerNameFromLogicalName": {
+      "rva": 263069,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZccccDcD": {
+      "rva": 54888,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTableSetStringList": {
+      "rva": 221028,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeAccessCheck": {
+      "rva": 331622,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallDestroyQueue": {
+      "rva": 125115,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFobxAllocateContextCallback": {
+      "rva": 57901,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChargeForSetItemInfo": {
+      "rva": 113482,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQuerySecurityEntry": {
+      "rva": 77183,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 131168,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxDisconnect": {
+      "rva": 248764,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDc": {
+      "rva": 59457,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZZc": {
+      "rva": 59629,
+      "size": 0,
+      "tag": 10
+    },
+    "RxCloseAndFreeMRxStateOnLogicalView": {
+      "rva": 73935,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirOnlineAndUpdateCache": {
+      "rva": 274460,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpEndImportOperation": {
+      "rva": 313835,
+      "size": 0,
+      "tag": 10
+    },
+    "RxClearMinirdrCancelRoutine": {
+      "rva": 28057,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnIsReadOnly": {
+      "rva": 91344,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDc": {
+      "rva": 100919,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 8996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyCleanupAll": {
+      "rva": 131364,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathPrefixIsPathPrefixed": {
+      "rva": 285860,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpDereferenceEntryEx": {
+      "rva": 86628,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqZqqqq": {
+      "rva": 78262,
+      "size": 0,
+      "tag": 10
+    },
+    "RxPrefixTableInitEnumContext": {
+      "rva": 14700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 131752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 131152,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetLViewWasPreviouslyOffline": {
+      "rva": 203525,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetCurrentProcess": {
+      "rva": 131732,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyIrpCompletionRoutine": {
+      "rva": 69412,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclpMRxIsCredErrorCallback": {
+      "rva": 54013,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOkToCacheFileName": {
+      "rva": 200532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExIsResourceAcquiredSharedLite": {
+      "rva": 131316,
+      "size": 0,
+      "tag": 10
+    },
+    "_chkstk": {
+      "rva": 50496,
+      "size": 0,
+      "tag": 10
+    },
+    "RxInitNetInfoFromFcb": {
+      "rva": 19061,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxSetFcbDispatchTable": {
+      "rva": 131936,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldvrm": {
+      "rva": 32256,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapCreateEaBufferTemplate<_CSC_EA_FULL_CB_ENTRY,_FILE_FULL_EA_INFORMATION>": {
+      "rva": 114680,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreClearSidAccessList": {
+      "rva": 77503,
+      "size": 0,
+      "tag": 10
+    },
+    "CscForceFcbStoreEntryClosed": {
+      "rva": 256475,
+      "size": 0,
+      "tag": 10
+    },
+    "RxSetBasicInfoInFcb": {
+      "rva": 74254,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDcccccDDq": {
+      "rva": 79260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 131516,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryInformationFile": {
+      "rva": 131664,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 14273,
+      "size": 0,
+      "tag": 10
+    },
+    "CscApplyStoreHandleToFcbOrDeref": {
+      "rva": 257499,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclIsInternalFsControl": {
+      "rva": 47927,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEnumWalkTree": {
+      "rva": 334067,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeSid": {
+      "rva": 131756,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZxDD": {
+      "rva": 51042,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRx_GetDirectoryHandle": {
+      "rva": 50571,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpWriteAttributesEx": {
+      "rva": 82982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 131820,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 131776,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaInitializeFullCbEntry": {
+      "rva": 114412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDoesRedirSupportLogicalViews": {
+      "rva": 132036,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryInformationExtendedEntry": {
+      "rva": 76853,
+      "size": 0,
+      "tag": 10
+    },
+    "DbgPrint": {
+      "rva": 73525,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetSecurityEntry": {
+      "rva": 77167,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxAcquireSharedFcbResourceInMRx": {
+      "rva": 132144,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqEnumOpen": {
+      "rva": 369979,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxUpdateOplockStateOnCreate": {
+      "rva": 131952,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetQuotaInformation": {
+      "rva": 67613,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSrvCallCompletion": {
+      "rva": 15290,
+      "size": 0,
+      "tag": 10
+    },
+    "QueryDirEnumReset": {
+      "rva": 213614,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSrvOpenCloseStoreStateCallBack": {
+      "rva": 57604,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcdDqd": {
+      "rva": 89735,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDDDDc": {
+      "rva": 89414,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DcDDcD": {
+      "rva": 54699,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaSystemMemAllocate": {
+      "rva": 42272,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqDqZc": {
+      "rva": 60166,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlLongLongMult": {
+      "rva": 107256,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDeallocateForSrvOpen": {
+      "rva": 11399,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cccccccccDDDccccc": {
+      "rva": 68021,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDdDq": {
+      "rva": 90517,
+      "size": 0,
+      "tag": 10
+    },
+    "OverflowBuffersHasMore": {
+      "rva": 212835,
+      "size": 0,
+      "tag": 10
+    },
+    "CscAcquireLViewLock": {
+      "rva": 9092,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 377899,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqcxx": {
+      "rva": 60960,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetChildrenCountOnUnpinOrRename": {
+      "rva": 295325,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdDxqqq": {
+      "rva": 106983,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaComputeChargeForWrite": {
+      "rva": 355221,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetExplicitAccessEntry": {
+      "rva": 340340,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreChangeEntryTypeForCreate": {
+      "rva": 76352,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxTest": {
+      "rva": 251855,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetVolumeInformation": {
+      "rva": 276352,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallRundownQueue": {
+      "rva": 124895,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqDDDc": {
+      "rva": 55981,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapLockedPages": {
+      "rva": 131564,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistryInitializeParams": {
+      "rva": 46095,
+      "size": 0,
+      "tag": 10
+    },
+    "MupSurrogateDeregisterProvider": {
+      "rva": 122407,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsDereferenceImpersonationToken": {
+      "rva": 131708,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnAttachDatabase": {
+      "rva": 228044,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqqcqc": {
+      "rva": 55419,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqDeleteEntry": {
+      "rva": 110482,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCloseAndFreeMRxStateOnFcb": {
+      "rva": 131944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxSidFromRxContext": {
+      "rva": 131932,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaCreateFullEaBuffer": {
+      "rva": 42321,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFsdDispatch": {
+      "rva": 14678,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheAddEntry": {
+      "rva": 284888,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iic": {
+      "rva": 112702,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Iic": {
+      "rva": 112702,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaSystemMemFree": {
+      "rva": 32642,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxRegisterLogicalMinirdr": {
+      "rva": 132020,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDxxxxiiDDD": {
+      "rva": 90404,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpMainAcquireExclusive": {
+      "rva": 13851,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 131180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeTokenType": {
+      "rva": 131764,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheHandleFailedRemoteBypassOpen": {
+      "rva": 284260,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqccqqc": {
+      "rva": 55901,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccDDdDd": {
+      "rva": 67942,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqxxcx": {
+      "rva": 90204,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpFixAndMergeDbEa": {
+      "rva": 317178,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnRemovePinInformationEntry": {
+      "rva": 325147,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigIsFileType": {
+      "rva": 120135,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetSecurityInformation": {
+      "rva": 52738,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetTopLevelIrp": {
+      "rva": 131276,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoReadFile": {
+      "rva": 38678,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryHandleOplockState": {
+      "rva": 52200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDuplicateObject": {
+      "rva": 131088,
+      "size": 0,
+      "tag": 10
+    },
+    "CscForceFlowOpenPerFobxCallback": {
+      "rva": 255124,
+      "size": 0,
+      "tag": 10
+    },
+    "RxQueryNetRootCachingMode": {
+      "rva": 15491,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlStringFromGUID": {
+      "rva": 131632,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoSetInformationFile": {
+      "rva": 48228,
+      "size": 0,
+      "tag": 10
+    },
+    "_alloca_probe_8": {
+      "rva": 50170,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetPeerCachingSettings": {
+      "rva": 222477,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreCleanup": {
+      "rva": 77578,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeAccessCheck": {
+      "rva": 131188,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpImportItemOrGetVersion": {
+      "rva": 318556,
+      "size": 0,
+      "tag": 10
+    },
+    "GlobalLatency": {
+      "rva": 147560,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpPatchEaCallback": {
+      "rva": 317795,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnFlushDatabaseState": {
+      "rva": 80657,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateGetFileName": {
+      "rva": 132172,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigIsDataStreamPresent": {
+      "rva": 121106,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqDDD": {
+      "rva": 67651,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEnumerateGenericTableAvl": {
+      "rva": 131372,
+      "size": 0,
+      "tag": 10
+    },
+    "_woutput_l": {
+      "rva": 35057,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqDqq": {
+      "rva": 99331,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqqqq": {
+      "rva": 99331,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReInitializeRundownProtection": {
+      "rva": 131440,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyQueueNewIrp": {
+      "rva": 278181,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 131404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 131136,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferReset": {
+      "rva": 119296,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqEnumClose": {
+      "rva": 370330,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwWaitForSingleObject": {
+      "rva": 131772,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qIDD": {
+      "rva": 112960,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qiDD": {
+      "rva": 112960,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqCreateEntry": {
+      "rva": 349231,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryVolumeInformation": {
+      "rva": 91559,
+      "size": 0,
+      "tag": 10
+    },
+    "CscInitializePeerCacheAndTransparentCacheSettings": {
+      "rva": 43207,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpGetItemNotifyFromItemStatus": {
+      "rva": 106280,
+      "size": 0,
+      "tag": 10
+    },
+    "CscWriteFinalize": {
+      "rva": 64240,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIoPriorityHint": {
+      "rva": 131684,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoInitialize": {
+      "rva": 43903,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoDisableImplicitTimeUpdates": {
+      "rva": 48046,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckForNoOplockDataSrvOpen": {
+      "rva": 258675,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateNetRootState": {
+      "rva": 263267,
+      "size": 0,
+      "tag": 10
+    },
+    "OverflowBuffersAdvanceBuffer": {
+      "rva": 272357,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExIsResourceAcquiredExclusiveLite": {
+      "rva": 131264,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheFindLongestPrefixEntry": {
+      "rva": 194560,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateSlashDotOpen": {
+      "rva": 175939,
+      "size": 0,
+      "tag": 10
+    },
+    "RxSubjectContextFromRxContext": {
+      "rva": 9018,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrySetULongValue": {
+      "rva": 70413,
+      "size": 0,
+      "tag": 10
+    },
+    "ExEventObjectType": {
+      "rva": 131528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxOrphanFobx": {
+      "rva": 132004,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLViewHasUncachedFcbsCallback": {
+      "rva": 52385,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathUtilsGetFileExtensionFromFileName": {
+      "rva": 205318,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoFlushFile": {
+      "rva": 105750,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMappLookupIndexBySidHaveLock": {
+      "rva": 219482,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeExtraCreateParameter": {
+      "rva": 131456,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFindFirstPhysicalRdrVNetRootFromNetRoot": {
+      "rva": 16991,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIssueQueryNetInfoToRdr": {
+      "rva": 56840,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetLocationDatabase": {
+      "rva": 52934,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExclusionListIsExcludedFileType": {
+      "rva": 205579,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDecrementRdrOpenCountForOrphanedSrvOpen": {
+      "rva": 58378,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsCscEnabled": {
+      "rva": 143408,
+      "size": 0,
+      "tag": 10
+    },
+    "CscProcessSystemControlIrp": {
+      "rva": 54662,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryInformationExtended": {
+      "rva": 91178,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetReadWriteAsyncContext": {
+      "rva": 61795,
+      "size": 0,
+      "tag": 10
+    },
+    "OverflowBuffersEntryName": {
+      "rva": 268250,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccqqDDDDDx": {
+      "rva": 60865,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathUtilsPathIsStream": {
+      "rva": 205702,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZDDD": {
+      "rva": 61435,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeInitializeGuardedMutex": {
+      "rva": 131216,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnCloseEntryOpenHandle": {
+      "rva": 190749,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFlush": {
+      "rva": 49817,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUserOverwriteAccess": {
+      "rva": 365247,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIsFcbPagingInMRxAcquiredExclusive": {
+      "rva": 131972,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxGetConnectionPerf": {
+      "rva": 253946,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDiDqqq": {
+      "rva": 93032,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMappLookupIndexBySid": {
+      "rva": 23808,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDowngradeFcbToSharedInMRx": {
+      "rva": 9029,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAllocateExtraCreateParameterList": {
+      "rva": 131480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxDereferenceCredential": {
+      "rva": 131924,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreatepChangeStateToAvoidMarkingFileSparse": {
+      "rva": 57472,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 14324,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDs": {
+      "rva": 122440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetGroupSecurityDescriptor": {
+      "rva": 131172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterShutdownNotification": {
+      "rva": 131212,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaReadEaList": {
+      "rva": 32737,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictUpdateAutocacheEvictPeriod": {
+      "rva": 89026,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigCleanup": {
+      "rva": 312703,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepGetStatusString": {
+      "rva": 280088,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictInitialize": {
+      "rva": 46772,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_I": {
+      "rva": 50810,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_i": {
+      "rva": 92711,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqUpdateEntry": {
+      "rva": 110439,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetItemInformation": {
+      "rva": 244707,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 73482,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclNotifyDisconnected": {
+      "rva": 123483,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryDatabaseInformation": {
+      "rva": 48604,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCleanupFobx": {
+      "rva": 169293,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_x": {
+      "rva": 50810,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqqqcccc": {
+      "rva": 55499,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DdZZ": {
+      "rva": 45123,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 147532,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapComputeEaBufferSizeTemplate<_CSC_EA_FULL_CB_ENTRY>": {
+      "rva": 114301,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 40352,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DIIIIIIIIIcd": {
+      "rva": 112369,
+      "size": 0,
+      "tag": 10
+    },
+    "RxRemoveDollarDataSuffix": {
+      "rva": 74320,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDq": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdq": {
+      "rva": 119925,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dii": {
+      "rva": 87222,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSrvOpenObtainStoreHandleCallBack": {
+      "rva": 57723,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictpSafeAdd": {
+      "rva": 87667,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFieldUpdateAcquireShared": {
+      "rva": 79992,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoClosePoster": {
+      "rva": 47304,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrypReadULong": {
+      "rva": 43547,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Ddq": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckNetInfoFromRxContext": {
+      "rva": 56384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLastComponentUnicodeString": {
+      "rva": 131888,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaPrepare": {
+      "rva": 356549,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidRelativeSecurityDescriptor": {
+      "rva": 131576,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_IIDD": {
+      "rva": 50855,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsRevertToSelf": {
+      "rva": 131716,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ProbeForWrite": {
+      "rva": 131604,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateVNetRootCompletion": {
+      "rva": 201887,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateRegisterProvider": {
+      "rva": 132180,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScopeCharacteristicsFindp": {
+      "rva": 286542,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictpEvictGhostsCallback": {
+      "rva": 307327,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerAddEaFile": {
+      "rva": 127400,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlLongLongAdd": {
+      "rva": 107118,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnRebootRename": {
+      "rva": 304591,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryKernelPerformanceCounters": {
+      "rva": 23367,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoQueryInformationFile": {
+      "rva": 33570,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEntryIsOppCached": {
+      "rva": 75285,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreImportQueryGatheredStoreVersion": {
+      "rva": 76152,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryPinAllInformationEntry": {
+      "rva": 325027,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlFreeExtraCreateParameterList": {
+      "rva": 131472,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsFileCached": {
+      "rva": 15771,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 131148,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnDetachDatabase": {
+      "rva": 86877,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrypDeleteValue": {
+      "rva": 70058,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBackpatchRemainingBackpatchedFobxs": {
+      "rva": 256254,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqD": {
+      "rva": 43093,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqD": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dqd": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirDetermineItemState": {
+      "rva": 67024,
+      "size": 0,
+      "tag": 10
+    },
+    "RxSetFcbDispatchTable": {
+      "rva": 19151,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBitmappWriteHeader": {
+      "rva": 365684,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPreparseName": {
+      "rva": 14611,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictManualcacheIfNeeded": {
+      "rva": 88373,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxClearLogicalRdrVNetRootCredential": {
+      "rva": 132064,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqD": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 119925,
+      "size": 0,
+      "tag": 10
+    },
+    "RxRegisterMinirdr": {
+      "rva": 43735,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 131804,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBitmappSetEof": {
+      "rva": 368631,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 138880,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateLogicalView": {
+      "rva": 203948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 131312,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZqD": {
+      "rva": 44683,
+      "size": 0,
+      "tag": 10
+    },
+    "memmove": {
+      "rva": 73880,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetChildrenCount": {
+      "rva": 77535,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerpAddFile": {
+      "rva": 111043,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetIrpExtraCreateParameter": {
+      "rva": 131484,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBitmapOfflineWrite": {
+      "rva": 369613,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoSetDeleteDisposition": {
+      "rva": 104659,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreCloseEntryHandle": {
+      "rva": 47793,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathUtilsPathIsInRecycleBin": {
+      "rva": 205179,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqEnumContinue": {
+      "rva": 370536,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 42768,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheGetEntrySize": {
+      "rva": 43704,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigExtractEas": {
+      "rva": 121352,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 131284,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpImplicitTimeUpdate": {
+      "rva": 330343,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLicensingQueryDWord": {
+      "rva": 380609,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryPinAllInformationEntry": {
+      "rva": 76400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 131328,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTableTest": {
+      "rva": 263267,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheck": {
+      "rva": 131648,
+      "size": 0,
+      "tag": 10
+    },
+    "RxIterateOnVNetRoots": {
+      "rva": 74089,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictPqEnumCallback": {
+      "rva": 306108,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpDbInfoAcquireShared": {
+      "rva": 49318,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqc": {
+      "rva": 59457,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 14667,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigIsItemDirectory": {
+      "rva": 121044,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongAdd": {
+      "rva": 37835,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlValidateUnicodeString": {
+      "rva": 131792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeExpandKernelStackAndCalloutEx": {
+      "rva": 131728,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckConnectionProperties": {
+      "rva": 17256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqc": {
+      "rva": 52080,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScanForSpecialEAs": {
+      "rva": 152059,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongAdd": {
+      "rva": 65573,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 131240,
+      "size": 0,
+      "tag": 10
+    },
+    "CscAreFilesAliased": {
+      "rva": 58500,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepPerformRenameCallback": {
+      "rva": 280975,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenameUninitialize": {
+      "rva": 280201,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLoadLViewWasPreviouslyOffline": {
+      "rva": 200854,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeletePagedLookasideList": {
+      "rva": 131208,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineVolumeName": {
+      "rva": 143448,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclCleanup": {
+      "rva": 123122,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreate": {
+      "rva": 153183,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializePagedLookasideList": {
+      "rva": 131224,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRx_GetStoreOpenHandle": {
+      "rva": 50544,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSrvOpenOpenObtainStoreHandle": {
+      "rva": 257274,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEvictEntry": {
+      "rva": 75358,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReadStateEvent": {
+      "rva": 131288,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcIDqc": {
+      "rva": 103759,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepInitUnicodeString": {
+      "rva": 44228,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcq": {
+      "rva": 92252,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapComputeEaBufferSizeTemplate<_CSC_EA_FULL_ENTRY>": {
+      "rva": 31807,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapComputeEaBufferSizeTemplate<_CSC_EA_NAME_ENTRY>": {
+      "rva": 31744,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetExplicitAccessEntry": {
+      "rva": 77199,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxExtractQueryItemLocation": {
+      "rva": 250048,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFindEa": {
+      "rva": 16873,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xxi": {
+      "rva": 87518,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxUpdateFcbPowerState": {
+      "rva": 132076,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportQueryTempName": {
+      "rva": 317945,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFreeCreateContext": {
+      "rva": 171282,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCreateNetFobx": {
+      "rva": 131992,
+      "size": 0,
+      "tag": 10
+    },
+    "RxAcquireExclusiveFcbPagingInMRx": {
+      "rva": 74034,
+      "size": 0,
+      "tag": 10
+    },
+    "__nullstring": {
+      "rva": 147516,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxFlushPriorityQueue": {
+      "rva": 253527,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreFindLongestPrefixEntry": {
+      "rva": 19537,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccDx": {
+      "rva": 55356,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetInformationEntry": {
+      "rva": 325603,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetPrefetch": {
+      "rva": 249382,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTableRemoveRedundantSpace": {
+      "rva": 221879,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictMemFree": {
+      "rva": 87627,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 144372,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaFreeFullEaBuffer": {
+      "rva": 32629,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDq": {
+      "rva": 99403,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetContexts": {
+      "rva": 10998,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcDx": {
+      "rva": 79652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIterateOnFcbOpens": {
+      "rva": 132008,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoGetDiskSpaceInformationPoster": {
+      "rva": 37537,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMapClose": {
+      "rva": 345014,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDDDDDDDq": {
+      "rva": 43746,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForMultipleObjects": {
+      "rva": 131780,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoSetInformationFilePoster": {
+      "rva": 104544,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScopeCharacteristicsFind": {
+      "rva": 286609,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaMigpImportFixCommonEa": {
+      "rva": 321635,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetPurgeEntry": {
+      "rva": 83301,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogateShouldClaimIOInPre": {
+      "rva": 5767,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 131492,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDDDDqD": {
+      "rva": 122879,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStTuDestroyTunnelCache": {
+      "rva": 112178,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoCreateFilePoster": {
+      "rva": 13283,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateDeregisterProvider": {
+      "rva": 132168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlIsGenericTableEmptyAvl": {
+      "rva": 131376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 131560,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 131504,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGenericPassthrough": {
+      "rva": 22814,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupElementGenericTableAvl": {
+      "rva": 131388,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportAssociateHandle": {
+      "rva": 250609,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferCloseHandle": {
+      "rva": 118610,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIoCtl": {
+      "rva": 276662,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZDDdDD": {
+      "rva": 91824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 131084,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateVNetRoot": {
+      "rva": 209925,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 131184,
+      "size": 0,
+      "tag": 10
+    },
+    "zzz_AsmCodeRange_Begin": {
+      "rva": 50496,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qddDDD": {
+      "rva": 55720,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDDD": {
+      "rva": 99331,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeImpersonateClientEx": {
+      "rva": 131712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlNotifyFilterChangeDirectory": {
+      "rva": 131352,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScopeCharacteristicsClear": {
+      "rva": 286422,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 131232,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirectory": {
+      "rva": 205766,
+      "size": 0,
+      "tag": 10
+    },
+    "CscValidTreeConnect": {
+      "rva": 16460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteElementGenericTableAvl": {
+      "rva": 131368,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetPurgeToAncestorEntry": {
+      "rva": 86217,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnOpenEntryOpenHandle": {
+      "rva": 191292,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSrvOpenCloseStoreState": {
+      "rva": 46870,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBackpatchReAcquireLocks": {
+      "rva": 255727,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigImportQueryGatheredStoreVersion": {
+      "rva": 321431,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLowIoGetBufferAddress": {
+      "rva": 131896,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 131640,
+      "size": 0,
+      "tag": 10
+    },
+    "ZwQueryEaFile": {
+      "rva": 33415,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDccqqq": {
+      "rva": 55225,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxPrefixes": {
+      "rva": 143364,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDxl": {
+      "rva": 61289,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcZ": {
+      "rva": 89626,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigpWriteEa": {
+      "rva": 121180,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoQueryDirectoryFilePoster": {
+      "rva": 49653,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoQueryEaFilePoster": {
+      "rva": 33088,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxEnable": {
+      "rva": 52987,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUpdateLocalBasicInformationEntry": {
+      "rva": 91516,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_IDii": {
+      "rva": 71772,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnRebootRenameIsValidRename": {
+      "rva": 304128,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExGetPreviousMode": {
+      "rva": 131584,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcccqd": {
+      "rva": 52005,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreImportQueryTempName": {
+      "rva": 76053,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredQueryCredentialObject": {
+      "rva": 174037,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpValidateEaVersion": {
+      "rva": 315084,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMrxUpdateSuspendedItem": {
+      "rva": 252571,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDii": {
+      "rva": 117099,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qiiD": {
+      "rva": 92876,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetFileInformationAtCleanup": {
+      "rva": 195512,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetBit": {
+      "rva": 131628,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cDDDcDD": {
+      "rva": 115479,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqdqqDD": {
+      "rva": 90517,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPrefetchTrigger": {
+      "rva": 71892,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryCredential": {
+      "rva": 173545,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cZ": {
+      "rva": 66123,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeDestroySid": {
+      "rva": 34279,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZ": {
+      "rva": 65779,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAnsiCharToUnicodeChar": {
+      "rva": 131572,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFindFirstPhysicalRdrVNetRootFromNetRoot": {
+      "rva": 132048,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDDDD": {
+      "rva": 90517,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnFindOrCreatePinnedEntry": {
+      "rva": 86658,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUShortAdd": {
+      "rva": 60116,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDqDDDZDc": {
+      "rva": 92309,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZ": {
+      "rva": 42904,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTableInitialize": {
+      "rva": 235434,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xZ": {
+      "rva": 111322,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_IIi": {
+      "rva": 71835,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iii": {
+      "rva": 87518,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDDDDDqDqq": {
+      "rva": 103605,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 12266,
+      "size": 0,
+      "tag": 10
+    },
+    "CscInternalDeallocateForFobx": {
+      "rva": 14352,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqpReadEntry": {
+      "rva": 108412,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExclusionListIsPathPinned": {
+      "rva": 286137,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContext": {
+      "rva": 131112,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictMemAllocate": {
+      "rva": 31319,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPathUtilsAllocFullPathFromParentPathAndLeafFile": {
+      "rva": 286037,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryPinInformationEntry": {
+      "rva": 324200,
+      "size": 0,
+      "tag": 10
+    },
+    "RxFlushFcbInSystemCache": {
+      "rva": 74232,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictCacheItemsIfNeeded": {
+      "rva": 88979,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoQueryVolumeInformationFilePoster": {
+      "rva": 40581,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xXcD": {
+      "rva": 56140,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsDisabled": {
+      "rva": 147564,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeCreateSid": {
+      "rva": 226287,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoCreateFile": {
+      "rva": 12403,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMigpFreeHandleInfo": {
+      "rva": 313151,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnRenameEntry": {
+      "rva": 300688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxUnOrphanCredential": {
+      "rva": 131852,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclStoreCleanupHandleState": {
+      "rva": 124693,
+      "size": 0,
+      "tag": 10
+    },
+    "CscExtendForCache": {
+      "rva": 65543,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyCleanupAllLViewNotifications": {
+      "rva": 279101,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qiDq": {
+      "rva": 112960,
+      "size": 0,
+      "tag": 10
+    },
+    "CscResetCredential": {
+      "rva": 263526,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaExecuteWalker": {
+      "rva": 114461,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredFindOrCreateCredentialObject": {
+      "rva": 279341,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeBitMap": {
+      "rva": 131624,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryPinAllInformation": {
+      "rva": 52840,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreRelativeQueryInformationEntry": {
+      "rva": 77790,
+      "size": 0,
+      "tag": 10
+    },
+    "CscMigGetFileSize": {
+      "rva": 312639,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxWriteStoreData": {
+      "rva": 53010,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetKernelStackSwapEnable": {
+      "rva": 131724,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoOpenFileByFileId": {
+      "rva": 40971,
+      "size": 0,
+      "tag": 10
+    },
+    "CscQueryDirOpenAndUpdateEntry": {
+      "rva": 268843,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDDqqqD": {
+      "rva": 122705,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaTransferToEntryForReghost": {
+      "rva": 356492,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ccD": {
+      "rva": 78912,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDiffTransferOpenHandle": {
+      "rva": 118218,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DiD": {
+      "rva": 87165,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCleanupDirNotifyOnLogicalView": {
+      "rva": 59934,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateRdrOpenCount": {
+      "rva": 195259,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qID": {
+      "rva": 87165,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcd": {
+      "rva": 71538,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcD": {
+      "rva": 92252,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnMarkDirtyCreatedItemCallback": {
+      "rva": 338163,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoRenameFilePoster": {
+      "rva": 105525,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPreProcessOpen": {
+      "rva": 170690,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCancelIrp": {
+      "rva": 131292,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnExtractQueryItemLocation": {
+      "rva": 310992,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIPC": {
+      "rva": 143424,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreEvictAllocateEnumContext": {
+      "rva": 75374,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 131236,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreTest": {
+      "rva": 78013,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqDDDDDx": {
+      "rva": 61029,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__CcUnpinData": {
+      "rva": 131616,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZZZZDD": {
+      "rva": 78396,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsValidDirectory": {
+      "rva": 270676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFinalizeConnection": {
+      "rva": 131872,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEapCreateEaBufferTemplate<_CSC_EA_FULL_ENTRY,_FILE_FULL_EA_INFORMATION>": {
+      "rva": 42351,
+      "size": 0,
+      "tag": 10
+    },
+    "ZwSetEaFile": {
+      "rva": 124884,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDDII": {
+      "rva": 79038,
+      "size": 0,
+      "tag": 10
+    },
+    "RxGetShareRights": {
+      "rva": 74276,
+      "size": 0,
+      "tag": 10
+    },
+    "RxPostToWorkerThread": {
+      "rva": 74100,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDirCtrlBackpatchIfPossible": {
+      "rva": 268432,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cxxD": {
+      "rva": 67724,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpWriteAttributesInternal": {
+      "rva": 293498,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpWriteNewBasicInfo": {
+      "rva": 83062,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpEvictpQueryFileName": {
+      "rva": 305583,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCreateTombstoneEntry": {
+      "rva": 336058,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMapClearSidAccessList": {
+      "rva": 103392,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxLViewEnumerate": {
+      "rva": 132044,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qcc": {
+      "rva": 55663,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaParseEa": {
+      "rva": 115026,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallDereferenceQueueRequest": {
+      "rva": 29147,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCheckForCollapsibleOpen": {
+      "rva": 214612,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserSetUserInfo": {
+      "rva": 364224,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_di": {
+      "rva": 112909,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Di": {
+      "rva": 112909,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xZZq": {
+      "rva": 111425,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxImportStart": {
+      "rva": 250376,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrypWriteULong": {
+      "rva": 30664,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireCancelSpinLock": {
+      "rva": 131336,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnSetDatabaseInformation": {
+      "rva": 218020,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReleaseLViewLock": {
+      "rva": 9158,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExWaitForRundownProtectionRelease": {
+      "rva": 131444,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRx_GetHandleType": {
+      "rva": 178333,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnicodeStringToInteger": {
+      "rva": 131400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 131268,
+      "size": 0,
+      "tag": 10
+    },
+    "CscHandleStoreError": {
+      "rva": 256867,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xx": {
+      "rva": 56203,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qI": {
+      "rva": 112909,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaReadFixedSizeEa": {
+      "rva": 115111,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmSystemRangeStart": {
+      "rva": 131548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetTopLevelIrp": {
+      "rva": 131736,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpGetItemNotifyFromPinSummary": {
+      "rva": 106341,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DbgPrint": {
+      "rva": 131192,
+      "size": 0,
+      "tag": 10
+    },
+    "CscBumpGlobalNewlyCachedEpoch": {
+      "rva": 254879,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxIsKnownOfflinePath": {
+      "rva": 23322,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeTokenIsAdmin": {
+      "rva": 131256,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqq": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxFsdDispatch": {
+      "rva": 132028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MupSurrogateSetUndecoratedFileName": {
+      "rva": 132164,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dqq": {
+      "rva": 43150,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqq": {
+      "rva": 43093,
+      "size": 0,
+      "tag": 10
+    },
+    "UpCallCreateQueueEx2": {
+      "rva": 32432,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPrepareLViewForOnlineTransitionCallBack": {
+      "rva": 68651,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpCheckDirectoryEmpty": {
+      "rva": 289386,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSidMapOpen": {
+      "rva": 232004,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreSetPinInformationEntry": {
+      "rva": 76384,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxSetConnectionPerf": {
+      "rva": 253731,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertElementGenericTableAvl": {
+      "rva": 131384,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepCompare": {
+      "rva": 43448,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStTuAddToTunnelCache": {
+      "rva": 112247,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnCreateTomstoneTree": {
+      "rva": 337678,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlDoesNameContainWildCards": {
+      "rva": 131320,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFillPqInfo": {
+      "rva": 82020,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxDq": {
+      "rva": 52137,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreUpdateLocalBasicInformationEntry": {
+      "rva": 76901,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnOrphanFileEntryIfClean": {
+      "rva": 86407,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpFieldUpdateAcquireExclusive": {
+      "rva": 79919,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpQuotaInitializeEvictionThreshold": {
+      "rva": 231865,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpWriteQidEx": {
+      "rva": 82218,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSeSinglePrilegeCheck": {
+      "rva": 331564,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserFindVisibiliyInPqInfo": {
+      "rva": 115793,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpWriteMetadataToFile": {
+      "rva": 310800,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDIIc": {
+      "rva": 112840,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogateClearBadPipesCache": {
+      "rva": 27694,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDiiD": {
+      "rva": 117162,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxEncryptDecryptItem": {
+      "rva": 252052,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDeviceObject": {
+      "rva": 148384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxCompleteRequestEx": {
+      "rva": 131876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxSubjectContextFromRxContext": {
+      "rva": 131984,
+      "size": 0,
+      "tag": 10
+    },
+    "CscPqQueryItemCount": {
+      "rva": 110567,
+      "size": 0,
+      "tag": 10
+    },
+    "CscIsLockRealizable": {
+      "rva": 17002,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 34828,
+      "size": 0,
+      "tag": 10
+    },
+    "GlobalHaveScopeCharacteristicsSet": {
+      "rva": 147565,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnQueryPurgeEntry": {
+      "rva": 31182,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlTestBit": {
+      "rva": 131620,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xxxxiiD": {
+      "rva": 74671,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnCreateReplaceDataHandleForSuspendedEntry": {
+      "rva": 343571,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryItemInformationExtended": {
+      "rva": 244553,
+      "size": 0,
+      "tag": 10
+    },
+    "CscNotifyFreeIrp": {
+      "rva": 69325,
+      "size": 0,
+      "tag": 10
+    },
+    "CscUpdateFileInfoOnClose": {
+      "rva": 258193,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStTuCreateTunnelCache": {
+      "rva": 41753,
+      "size": 0,
+      "tag": 10
+    },
+    "RxDoesRedirSupportLogicalViews": {
+      "rva": 9007,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictCleanup": {
+      "rva": 87575,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEaReadAllEas": {
+      "rva": 114095,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 131796,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxQueryNetRootCachingMode": {
+      "rva": 131976,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnUpdateQuotaOnSharePropertyChange": {
+      "rva": 86201,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ZddZd": {
+      "rva": 68964,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreExtractQueryItemLocation": {
+      "rva": 75814,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZDDc": {
+      "rva": 71302,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZddd": {
+      "rva": 79528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxIsFcbPagingInMRxAcquiredShared": {
+      "rva": 131968,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRebootRenamepGetIndexString": {
+      "rva": 280008,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqZ": {
+      "rva": 55792,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreAddSid": {
+      "rva": 75506,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongSub": {
+      "rva": 65619,
+      "size": 0,
+      "tag": 10
+    },
+    "CscLicensingInitializeFeatures": {
+      "rva": 380544,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqqcccdcZ": {
+      "rva": 66876,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DqZ": {
+      "rva": 106805,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclInternalFsControl": {
+      "rva": 183819,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStOrphanerIsEaFilePresent": {
+      "rva": 126981,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSurrogatePostProcess": {
+      "rva": 7098,
+      "size": 0,
+      "tag": 10
+    },
+    "CscFcbContext": {
+      "rva": 12056,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZqq": {
+      "rva": 45536,
+      "size": 0,
+      "tag": 10
+    },
+    "g_CscEnEvictState": {
+      "rva": 149312,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpUserEaValueGetSize": {
+      "rva": 116209,
+      "size": 0,
+      "tag": 10
+    },
+    "CscRegistrySetValue": {
+      "rva": 29752,
+      "size": 0,
+      "tag": 10
+    },
+    "CscSetExcludedFileTypes": {
+      "rva": 220573,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RxReleaseFcbPagingInMRx": {
+      "rva": 132092,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxQueryHandleInformation": {
+      "rva": 14554,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStringTablepAllocateMemory": {
+      "rva": 43414,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtGetPrefixFromRemainingPath": {
+      "rva": 115233,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_cqqZ": {
+      "rva": 59514,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 131280,
+      "size": 0,
+      "tag": 10
+    },
+    "RxUnregisterMinirdr": {
+      "rva": 74111,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_II": {
+      "rva": 87387,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ii": {
+      "rva": 87387,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCreateSrvCall": {
+      "rva": 223546,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDeallocateForFcb": {
+      "rva": 194627,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 50113,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDqDccqq": {
+      "rva": 79715,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDDiDqqq": {
+      "rva": 92939,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 42723,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 42723,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_c": {
+      "rva": 51157,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemoveExtraCreateParameter": {
+      "rva": 131460,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnEvictFreeEnumContext": {
+      "rva": 87887,
+      "size": 0,
+      "tag": 10
+    },
+    "CscReadWriteAsyncRequestComplete": {
+      "rva": 61564,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxRemovePinInformation": {
+      "rva": 52893,
+      "size": 0,
+      "tag": 10
+    },
+    "RxAcquireLogicalViewRundownInMRx": {
+      "rva": 73968,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_iix": {
+      "rva": 87518,
+      "size": 0,
+      "tag": 10
+    },
+    "RxSidFromRxContext": {
+      "rva": 19140,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 50146,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStorepLowIoCleanup": {
+      "rva": 104137,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Z": {
+      "rva": 42807,
+      "size": 0,
+      "tag": 10
+    },
+    "CscScopeCharacteristicsInit": {
+      "rva": 377658,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 50104,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpIsValidDatabaseSizeSetting": {
+      "rva": 31023,
+      "size": 0,
+      "tag": 10
+    },
+    "CscDclMRxIsConnected": {
+      "rva": 26616,
+      "size": 0,
+      "tag": 10
+    },
+    "CscOfflineLviewCacheReleaseEntry": {
+      "rva": 284821,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_s": {
+      "rva": 56059,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 42723,
+      "size": 0,
+      "tag": 10
+    },
+    "CscGetLViewConnectionState": {
+      "rva": 16884,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStoreQueryLocalInformationEntry": {
+      "rva": 76869,
+      "size": 0,
+      "tag": 10
+    },
+    "CscCredInitializeList": {
+      "rva": 174260,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 233485,
+      "size": 0,
+      "tag": 10
+    },
+    "CscStUtGenerateGuid": {
+      "rva": 31885,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xZq": {
+      "rva": 111603,
+      "size": 0,
+      "tag": 10
+    },
+    "CscEnpIsAncestorEntry": {
+      "rva": 83740,
+      "size": 0,
+      "tag": 10
+    },
+    "RxInitializeLowIoContext": {
+      "rva": 74133,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromPagedLookasideList": {
+      "rva": 12316,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qZcc": {
+      "rva": 71423,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

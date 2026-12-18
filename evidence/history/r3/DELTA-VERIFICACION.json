@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "components": 9,
+  "exact_roundtrip": true,
+  "bad_source_rejected_before_output": true,
+  "existing_output_rejected": true,
+  "package": "<WORKSPACE>\\windows7-486\\Windows7-486-r3-componentes.w7p",
+  "sha256": "2f50de88dfb3aac34f87c822fd5630d86c7fd2163c2bd1836283ad98aeaaaafb",
+  "bytes": 1008580
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-30T17:17:36.493123+00:00",
+  "readback_utc": "2026-11-30T17:16:45Z",
+  "observed_after_native_autochk_reboot": true,
+  "SYSTEM_sha256": "3af35791bb6bf962215f46c843743e8c87284b090973b58f1b5516f3544029d1",
+  "SYSTEM_bytes": 8364032,
+  "both_repaired_npfs_aliases_present": true,
+  "SystemSetupInProgress": 0,
+  "native_check_log_not_yet_available": true,
+  "account_service_result_still_pending": true,
+  "user_cpu_change_observed": {
+    "cpu_family": "am5x86",
+    "cpu_multi": 4,
+    "cpu_speed": 160000000,
+    "dynarec": 0
+  },
+  "new_results_must_not_be_labelled_DX4_100MHz": true
+}

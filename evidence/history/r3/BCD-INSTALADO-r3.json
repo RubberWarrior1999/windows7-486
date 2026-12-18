@@ -1,0 +1,160 @@
+{
+  "observed_utc": "2026-11-30T05:43:19.546145+00:00",
+  "read_only": true,
+  "live_snapshot_not_atomic": true,
+  "stores": [
+    {
+      "partition": 0,
+      "path": "/Boot/BCD",
+      "sha256": "0e49077390eeb95206b8da51808f4335bcd0e417bbfa28c4b07b1ce6e0dbf37d",
+      "loaders": [
+        {
+          "guid": "{6efb52bf-1766-41db-a6b3-0ee5eff72bd7}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{7ff607e0-4395-11db-b0de-0800200c9a66}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{bee8c4a1-5443-11bd-9701-a7754d2c9726}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        }
+      ],
+      "all_loader_policies_present": true
+    },
+    {
+      "partition": 1,
+      "path": "/Windows/System32/config/BCD-Template",
+      "sha256": "77739d185d0e5636eb684e840d9d2bb7ab7998b219e067c0f518e2f038ef203b",
+      "loaders": [
+        {
+          "guid": "{6efb52bf-1766-41db-a6b3-0ee5eff72bd7}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{7254a080-1510-4e85-ac0f-e7fb3d444736}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{7ff607e0-4395-11db-b0de-0800200c9a66}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{a1943bbc-ea85-487c-97c7-c9ede908a38a}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{b012b84d-c47c-4ed5-b722-c0c42163e569}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        },
+        {
+          "guid": "{cbd971bf-b7b8-4885-951a-fa03044f5d71}",
+          "checks": {
+            "16000048": true,
+            "16000049": true,
+            "25000020": true,
+            "25000021": true,
+            "25000061": true,
+            "22000011": true,
+            "22000012": true,
+            "26000010": true,
+            "16000009": true
+          },
+          "all_expected_values_present": true
+        }
+      ],
+      "all_loader_policies_present": true
+    }
+  ],
+  "generated_boot_store_present": true,
+  "status": "pass"
+}

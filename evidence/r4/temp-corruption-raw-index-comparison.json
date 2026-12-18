@@ -1,0 +1,973 @@
+{
+  "utc": "2026-11-30T14:53:56.350257+00:00",
+  "read_only": true,
+  "rows": [
+    {
+      "path": "<WORKSPACE>\\windows7-486\\r3\\vm\\disk.img",
+      "bytes": 21474754560,
+      "cluster_bytes": 4096,
+      "records": [
+        {
+          "inode": 532,
+          "record_sha256": "2338026f9fffec28eda549831f55855a077d60e8b81569554897e1e305b6e665",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 16384,
+              "data_bytes": 16384,
+              "initialized_bytes": 16384,
+              "runlist_hex": "310154d50b11011111010a3101f1ebf500c3118787b4d282",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 775508,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900b8dd73020000000000000000000000002800000068090000e80f0000000000000700cb016f0001006100000072007e000000000000000000150200000000010060004e00000000001402000000000100be0ef5e43e04ca01",
+                  "first_block_sha256": "7154838f022083771c25f8202a1bae7a93317e810293c2ed9de6f55b18def2ca"
+                },
+                {
+                  "vcn": 1,
+                  "lcn": 775525,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007ee3050700000000010000000000000028000000200b0000e80f0000000000000d00ca010100ca01cb0101006800740000000000000000006e0500000000010060004c0000000000140200000000010098304092b7f8cb01",
+                  "first_block_sha256": "677b0fe7dd9d4af8a303c50d2ba171cbcb30f8530d6b93aa655ac8684ab0deb2"
+                },
+                {
+                  "vcn": 2,
+                  "lcn": 775535,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d2874020000000002000000000000002800000000080000e80f0000000000000c00ca01010000007e0065000100010000000000000000008c06000000000100680052000000000014020000000001009eeaede43e04ca01",
+                  "first_block_sha256": "dabd7b0e20465887076d6c849cd7a6b6cdcd65e2368077ecdf0c32fdf133453b"
+                },
+                {
+                  "vcn": 3,
+                  "lcn": 115040,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900cd8c670600000000030000000000000028000000500d0000e80f00000000000016000100ca01ca0100000100000000000000000000000000080700000000010060004c00000000001402000000000100a9ba9a583c04ca01",
+                  "first_block_sha256": "7c0ba0569643d30a7c3a9c5d6c74eeb217b10f8b91d8abce60822b6e93e78f29"
+                }
+              ],
+              "run_clusters": 4
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            }
+          ]
+        },
+        {
+          "inode": 1814,
+          "record_sha256": "9d38741f94f807a5d8a4a746c7d86426a3b40b8ccec1d1bb689c7d0a9faf37cf",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 655360,
+              "data_bytes": 655360,
+              "initialized_bytes": 655360,
+              "runlist_hex": "310170d50b11015511010811010531016aa0fa3102024901210183042102e40111025a2104590f2104701221048d192108c70f210811292108b71d21103327211032542110366b3120876c013120f1a80000000000000000",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 775536,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900e009610600000000000000000000000028000000680a0000e80f00000000000006003200a8016c000000010001006c000000000000000000170700000000010060004a000000000016070000000001003ece3d92b7f8cb01",
+                  "first_block_sha256": "9af203bb74fff1f92569a63baffa1f4f165e2753375e81e25565c72fff0eef57"
+                },
+                {
+                  "vcn": 1,
+                  "lcn": 775621,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ae1e5e0300000000010000000000000028000000c0070000e80f0000000000001000ca01ca010100ca010000a80145000000000000000000e20900000000010060004c000000000016070000000001001c305ffb2b04ca01",
+                  "first_block_sha256": "fa964c0487271dea8690ae2efaeaa2ffd23fcb622f263a31701d6a8ae7a14627"
+                },
+                {
+                  "vcn": 2,
+                  "lcn": 775629,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001a283e060000000002000000000000002800000098080000e80f0000000000000a00000072000000ca01ca01010000000000000000000000634600000000010070005a00000000001607000000000100e92071cf1104ca01",
+                  "first_block_sha256": "99f0f2da1b34354d5b6af9350c8dee9c0801c186557c49cb46f8e6ed7f7db653"
+                },
+                {
+                  "vcn": 3,
+                  "lcn": 775634,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d2561060000000003000000000000002800000098080000e80f0000000000000800010069000000ca010000cb01cb0100000000000000009499000000000100780068000000000016070000000001009a28c0c20c04ca01",
+                  "first_block_sha256": "9af0a29c189e733eed73491e4f9a98f2ce9361d5e5dac90afe3e2eca9ecbef18"
+                },
+                {
+                  "vcn": 4,
+                  "lcn": 423484,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900dfaf2c060000000004000000000000002800000018080000e80f00000000000005000100a80150000000cb01a801010000000000000000000e9700000000010070005e00000000001607000000000100f69b7e741704ca01",
+                  "first_block_sha256": "dde15a76f0de26da22431911ab0c6f97253550d333e7a61d568504a107dc8677"
+                },
+                {
+                  "vcn": 5,
+                  "lcn": 507710,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002d6a3b060000000005000000000000002800000030080000e80f0000000000000300000075000000a801a801a801000000000000000000008a4100000000010070005a0000000000160700000000010050fb98881604ca01",
+                  "first_block_sha256": "5452a2b6199612ac65845bede60789414cc7e1d24354de7117c2545f9ce39179"
+                },
+                {
+                  "vcn": 7,
+                  "lcn": 508865,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900925c2d060000000007000000000000002800000028080000e80f0000000000000500010056000000a801ca012d0000000000000000000000409700000000010068005800000000001607000000000100bd98c501fa88cb01",
+                  "first_block_sha256": "bdc6899fee615351a64c819e975c5542939c6cb5bb1ad50b91f94d7674e95526"
+                },
+                {
+                  "vcn": 8,
+                  "lcn": 509349,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d1f520300000000080000000000000028000000b0070000e80f0000000000000200000062000000000065006c0001000000000000000000274100000000010070005a000000000016070000000001009fa7a874fd03ca01",
+                  "first_block_sha256": "a20097cc928848fbd67e8ebf21624a9f2b53fdd77505f1ed1921378c2d011b42"
+                },
+                {
+                  "vcn": 10,
+                  "lcn": 509439,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009005bc95203000000000a0000000000000028000000d0070000e80f00000000000002003000ca010000ca010000cb01cb010000000000000000444100000000010098008600000000001607000000000100d2571f2d0f04ca01",
+                  "first_block_sha256": "3cae5c71e0702c0d0d3ab81de985c643dafb28f08845fcc651131bc510149df4"
+                },
+                {
+                  "vcn": 12,
+                  "lcn": 513368,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002fc43106000000000c0000000000000028000000000d0000e80f0000000000000300000000006400a801cb010100000000000000000000006f410000000001006800560000000000160700000000010030413cbf0f04ca01",
+                  "first_block_sha256": "92c62ac186c75a748795b02fa2962eb4f72456f0149e7a229d52f8fc848eded5"
+                },
+                {
+                  "vcn": 16,
+                  "lcn": 518088,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007b28550300000000100000000000000028000000c0070000e80f0000000000000400ca0101002e00cb0101000100ca010000000000000000e24100000000010070005c0000000000160700000000010097ea2b701304ca01",
+                  "first_block_sha256": "4745e85fd47f963cc3dda47db449b31b0659607ed48e0d74bad0b5d53ad189d5"
+                },
+                {
+                  "vcn": 20,
+                  "lcn": 524629,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900f38d560300000000140000000000000028000000c8070000e80f0000000000000400cb0101006d00a801a801ca01a8010000000000000000374200000000010068005800000000001607000000000100fdb657331104ca01",
+                  "first_block_sha256": "082d414440c799be733a98ad9bed00fb86359307a551200a95a4bfc43c30c07f"
+                },
+                {
+                  "vcn": 24,
+                  "lcn": 528668,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007214580300000000180000000000000028000000f0070000e80f0000000000000200ca0101000000000053003600000000000000000000009a42000000000100680056000000000016070000000001003dc464acf703ca01",
+                  "first_block_sha256": "a57d3cd32a7d0f75ede35563d803995aedd6080e0937aff6188ebd534703a50e"
+                },
+                {
+                  "vcn": 32,
+                  "lcn": 539181,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900e05a2a0600000000200000000000000028000000a0080000e80f0000000000000300ca0100000000ca0100007300ca0100000000000000005f43000000000100680056000000000016070000000001001eaaeff70f04ca01",
+                  "first_block_sha256": "50b1e36058e8122114f746921bd8a8a04e5c3db83d9260697cf279921da83f34"
+                },
+                {
+                  "vcn": 40,
+                  "lcn": 546788,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900d2b15d0300000000280000000000000028000000c8070000e80f0000000000000200cb016c007000a801ca0101006c000000000000000000f843000000000100680056000000000016070000000001001d8066991104ca01",
+                  "first_block_sha256": "f3c7d3a0d1171857280d1d2004235518e2d5350754b5905fd58aec2ca5d6893e"
+                },
+                {
+                  "vcn": 48,
+                  "lcn": 556823,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002e8859060000000030000000000000002800000068080000e80f0000000000000400cb0100006c0076000000000001000000000000000000be4400000000010068005800000000001607000000000100600353471304ca01",
+                  "first_block_sha256": "fe09a81a12e38fcfc76afbd9294e63dc82fb06bda71ff518e2db6dd469b20052"
+                },
+                {
+                  "vcn": 64,
+                  "lcn": 578377,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009003bbc650300000000400000000000000028000000b0070000e80f0000000000000200010001002e0000000000ca01a8010000000000000000f64500000000010070005a00000000001607000000000100cbca8c221104ca01",
+                  "first_block_sha256": "5cb0204409a2b700e382663552c937dcd6e0bb58e48df9966927f295864030b8"
+                },
+                {
+                  "vcn": 80,
+                  "lcn": 605823,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ef892c0600000000500000000000000028000000c0080000e80f0000000000000300000000000000000064000000000000000000000000003f4700000000010068005800000000001607000000000100f9cecc8e1304ca01",
+                  "first_block_sha256": "a2599ec36db8ed844b26977be05d1e499cd5453a70ccee86d425adc948f37e1e"
+                },
+                {
+                  "vcn": 96,
+                  "lcn": 699142,
+                  "clusters": 32,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009008c68710300000000600000000000000028000000c8070000e80f0000000000000500010033000000a80165000000a80100000000000000009e4800000000010068005600000000001607000000000100e5c7a6591104ca01",
+                  "first_block_sha256": "dc3529d7eac1616a9c5a9223cb8243bf9f1faac1adb2dc61a84be7636df1dbf2"
+                },
+                {
+                  "vcn": 128,
+                  "lcn": 742391,
+                  "clusters": 32,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900017d7c0300000000800000000000000028000000d0070000e80f0000000000000200ca01cb01a801ca010000000000000000000000000000664b00000000010068005200000000001607000000000100702be1b90f04ca01",
+                  "first_block_sha256": "6bcd9361516ab424755072cbfb97c1f4241b0c22e8f3afa0cc006b51eb1147a1"
+                }
+              ],
+              "run_clusters": 160
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            }
+          ]
+        },
+        {
+          "inode": 2872,
+          "record_sha256": "cdfc73878b0eaf62b205517b81e94a75bf72ea1ea273d316b2c2d45fb367a167",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\r4\\vm\\disk-before-nsi-trace.img",
+      "bytes": 21474754560,
+      "cluster_bytes": 4096,
+      "records": [
+        {
+          "inode": 532,
+          "record_sha256": "e1d2cc95507d7dfc123b65f010b8c1045acdab416ce2ab1a287c067df0c46b75",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 16384,
+              "data_bytes": 16384,
+              "initialized_bytes": 16384,
+              "runlist_hex": "310154d50b11011111010a3101f1ebf500c3118787b4d282",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 775508,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900b8dd73020000000000000000000000002800000068090000e80f0000000000001300cb016f0001006100000072007e000000000000000000150200000000010060004e00000000001402000000000100be0ef5e43e04ca01",
+                  "first_block_sha256": "3e97c4977717dc3adc98c88e9377357fca12544698fecf81b87f93f367271645"
+                },
+                {
+                  "vcn": 1,
+                  "lcn": 775525,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007ee3050700000000010000000000000028000000200b0000e80f0000000000001300ca010100ca01cb0101006800740000000000000000006e0500000000010060004c0000000000140200000000010098304092b7f8cb01",
+                  "first_block_sha256": "2359cc02ea296a282c4b9b7d1b8ead8b645c0e09ae3dfa8d6bd465d00f00e8d8"
+                },
+                {
+                  "vcn": 2,
+                  "lcn": 775535,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900282501020000000002000000000000002800000068080000e80f0000000000001400ca0100000000690065000100010000000000000000008c06000000000100680052000000000014020000000001009eeaede43e04ca01",
+                  "first_block_sha256": "12ce0533ca1bed7d48b19e06ab4de2f07a2aaa6938cc23308b3c30132e60eaa2"
+                },
+                {
+                  "vcn": 3,
+                  "lcn": 115040,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ea731d0200000000030000000000000028000000180f0000e80f0000000000003000010001000100010000000000c9010000000000000000080700000000010060004c00000000001402000000000100a9ba9a583c04ca01",
+                  "first_block_sha256": "3afe09ca8fcbd145be233c4a877ae229cae8d5dc809189d2ce71a7adb59cf3d6"
+                }
+              ],
+              "run_clusters": 4
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0x100",
+              "name": "$TXF_DATA",
+              "nonresident": false
+            }
+          ]
+        },
+        {
+          "inode": 1814,
+          "record_sha256": "27f579d075a8f61804db65ab16da089bef711ef5689c82fb8919117b88cad3af",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 655360,
+              "data_bytes": 655360,
+              "initialized_bytes": 655360,
+              "runlist_hex": "310170d50b11015511010811010531016aa0fa3102024901210183042102e40111025a2104590f2104701221048d192108c70f210811292108b71d21103327211032542110366b3120876c013120f1a80000000000000000",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 775536,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900e009610600000000000000000000000028000000680a0000e80f0000000000000e003200a8016c000000010001006c000000000000000000170700000000010060004a000000000016070000000001003ece3d92b7f8cb01",
+                  "first_block_sha256": "7e6cc332566d7cb3de4322b8ec14b383e6123e51be95246c6d3b334f773a956c"
+                },
+                {
+                  "vcn": 1,
+                  "lcn": 775621,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ae1e5e0300000000010000000000000028000000c0070000e80f0000000000001100ca01ca010100ca010000a80145000000000000000000e20900000000010060004c000000000016070000000001001c305ffb2b04ca01",
+                  "first_block_sha256": "f0ba0c6e6cc45faf13edb68cd4fe091ba133c767003732b4d6ad118ef56ca1d5"
+                },
+                {
+                  "vcn": 2,
+                  "lcn": 775629,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001a283e060000000002000000000000002800000098080000e80f0000000000000c00000072000000ca01ca01010000000000000000000000634600000000010070005a00000000001607000000000100e92071cf1104ca01",
+                  "first_block_sha256": "d80824be76792bbeb148127bb6a74a9c2aa6bc2bb379bb55ad90cafde25632d0"
+                },
+                {
+                  "vcn": 3,
+                  "lcn": 775634,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d2561060000000003000000000000002800000098080000e80f0000000000000a00010069000000ca010000cb01cb0100000000000000009499000000000100780068000000000016070000000001009a28c0c20c04ca01",
+                  "first_block_sha256": "ccd5a35f2c4d41fe3ec2e4f68a0326ede3d60eb2a3808a8cd16f47503ddf6d9a"
+                },
+                {
+                  "vcn": 4,
+                  "lcn": 423484,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900dfaf2c060000000004000000000000002800000018080000e80f00000000000006000100a80150000000cb01a801010000000000000000000e9700000000010070005e00000000001607000000000100f69b7e741704ca01",
+                  "first_block_sha256": "39dccc3ac09abfa4c5fb3a72cb52f6aa0868a70c8fa804af5c13301e9e99b11b"
+                },
+                {
+                  "vcn": 5,
+                  "lcn": 507710,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002d6a3b060000000005000000000000002800000030080000e80f0000000000000400000075000000a801a801a801000000000000000000008a4100000000010070005a0000000000160700000000010050fb98881604ca01",
+                  "first_block_sha256": "bd5005e0a857c6304ae697e67ddac2a9a40591f372b6875be0c6c130902e0ddb"
+                },
+                {
+                  "vcn": 7,
+                  "lcn": 508865,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900925c2d060000000007000000000000002800000028080000e80f0000000000000700010056000000a801ca012d0000000000000000000000409700000000010068005800000000001607000000000100bd98c501fa88cb01",
+                  "first_block_sha256": "d2b83d776b861d96e09498a1bb7c8f03ffc081ba82d94aeee7dabc19721b748b"
+                },
+                {
+                  "vcn": 8,
+                  "lcn": 509349,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d1f520300000000080000000000000028000000b0070000e80f0000000000000200000062000000000065006c0001000000000000000000274100000000010070005a000000000016070000000001009fa7a874fd03ca01",
+                  "first_block_sha256": "a20097cc928848fbd67e8ebf21624a9f2b53fdd77505f1ed1921378c2d011b42"
+                },
+                {
+                  "vcn": 10,
+                  "lcn": 509439,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009005bc95203000000000a0000000000000028000000d0070000e80f00000000000002003000ca010000ca010000cb01cb010000000000000000444100000000010098008600000000001607000000000100d2571f2d0f04ca01",
+                  "first_block_sha256": "3cae5c71e0702c0d0d3ab81de985c643dafb28f08845fcc651131bc510149df4"
+                },
+                {
+                  "vcn": 12,
+                  "lcn": 513368,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002fc43106000000000c0000000000000028000000000d0000e80f0000000000000600000000006400a801cb010100000000000000000000006f410000000001006800560000000000160700000000010030413cbf0f04ca01",
+                  "first_block_sha256": "514b8744953b7aa8a2c80a7c7992c8e6d68acbfff950bf70a20cbdf4440915e4"
+                },
+                {
+                  "vcn": 16,
+                  "lcn": 518088,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007b28550300000000100000000000000028000000c0070000e80f0000000000000700ca0101002e00cb0101000100ca010000000000000000e24100000000010070005c0000000000160700000000010097ea2b701304ca01",
+                  "first_block_sha256": "f40fc8855a466402292fccc4be993f770ee0593e75e57d2f1d178e9599cb24ce"
+                },
+                {
+                  "vcn": 20,
+                  "lcn": 524629,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900f38d560300000000140000000000000028000000c8070000e80f0000000000000600cb0101006d00a801a801ca01a8010000000000000000374200000000010068005800000000001607000000000100fdb657331104ca01",
+                  "first_block_sha256": "ae4787c1dbc3ca01fbb860b51db40b16708222608b38d8a1a5db1669aefa56aa"
+                },
+                {
+                  "vcn": 24,
+                  "lcn": 528668,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007214580300000000180000000000000028000000f0070000e80f0000000000000200ca0101000000000053003600000000000000000000009a42000000000100680056000000000016070000000001003dc464acf703ca01",
+                  "first_block_sha256": "a57d3cd32a7d0f75ede35563d803995aedd6080e0937aff6188ebd534703a50e"
+                },
+                {
+                  "vcn": 32,
+                  "lcn": 539181,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900e05a2a0600000000200000000000000028000000a0080000e80f0000000000000700ca0100000000ca0100007300ca0100000000000000005f43000000000100680056000000000016070000000001001eaaeff70f04ca01",
+                  "first_block_sha256": "bbeb704234aaac171da574dd9328a4c7849eeb331ad4f4da951ce0129555619e"
+                },
+                {
+                  "vcn": 40,
+                  "lcn": 546788,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900d2b15d0300000000280000000000000028000000c8070000e80f0000000000000400cb016c007000a801ca0101006c000000000000000000f843000000000100680056000000000016070000000001001d8066991104ca01",
+                  "first_block_sha256": "fe17cdf1915a6655ddbb4df51733d6449b2b1cb6812bde48d2d72c9796a2a1e1"
+                },
+                {
+                  "vcn": 48,
+                  "lcn": 556823,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002e8859060000000030000000000000002800000068080000e80f0000000000000500cb0100006c0076000000000001000000000000000000be4400000000010068005800000000001607000000000100600353471304ca01",
+                  "first_block_sha256": "867781414dd29c7b3ee3be0e77a2438f3bfe3466b19fbdf34ab9b907bb191c17"
+                },
+                {
+                  "vcn": 64,
+                  "lcn": 578377,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009003bbc650300000000400000000000000028000000b0070000e80f0000000000000200010001002e0000000000ca01a8010000000000000000f64500000000010070005a00000000001607000000000100cbca8c221104ca01",
+                  "first_block_sha256": "5cb0204409a2b700e382663552c937dcd6e0bb58e48df9966927f295864030b8"
+                },
+                {
+                  "vcn": 80,
+                  "lcn": 605823,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ef892c0600000000500000000000000028000000c0080000e80f0000000000000500000000000000000064000000000000000000000000003f4700000000010068005800000000001607000000000100f9cecc8e1304ca01",
+                  "first_block_sha256": "b41f68210d74cd03e2d93638b276499dd4277fb02c09f6698e6bdcfbe6a0a42f"
+                },
+                {
+                  "vcn": 96,
+                  "lcn": 699142,
+                  "clusters": 32,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009008c68710300000000600000000000000028000000c8070000e80f0000000000000800010033000000a80165000000a80100000000000000009e4800000000010068005600000000001607000000000100e5c7a6591104ca01",
+                  "first_block_sha256": "34abfe3c41f912062b65f0158ba4b10ba4a5854f8257511a18c16e101026bcfb"
+                },
+                {
+                  "vcn": 128,
+                  "lcn": 742391,
+                  "clusters": 32,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900017d7c0300000000800000000000000028000000d0070000e80f0000000000000300ca01cb01a801ca010000000000000000000000000000664b00000000010068005200000000001607000000000100702be1b90f04ca01",
+                  "first_block_sha256": "168db543e77fdb3c641aa1ed0301eed4d3dc12a5ee0ca52fbfe54d0fe01258a0"
+                }
+              ],
+              "run_clusters": 160
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0x100",
+              "name": "$TXF_DATA",
+              "nonresident": false
+            }
+          ]
+        },
+        {
+          "inode": 2872,
+          "record_sha256": "116f8ba27ad94e9c94382d6dd2fe1e658e244b417431a2619a6467c0c4a7bb8c",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 4096,
+              "data_bytes": 4096,
+              "initialized_bytes": 4096,
+              "runlist_hex": "3101352314000000",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 1319733,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900c30f1e020000000000000000000000002800000060040000e80f0000000000000a00a80100000000000000000000000000000000000000009aa70000000003006800580000000000380b000000000100901fa09849e8a801",
+                  "first_block_sha256": "adf718b72571edbb8cdf02a173c9c79d27f5ad824c75ba579f3f52b4f741fdfb"
+                }
+              ],
+              "run_clusters": 1
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "<WORKSPACE>\\windows7-486\\r4\\vm\\disk-temp-corruption-preserved.img",
+      "bytes": 21474754560,
+      "cluster_bytes": 4096,
+      "records": [
+        {
+          "inode": 532,
+          "record_sha256": "fbd043e1679f477f02fac7cb2afba60b2572864e317748ff7cf6315412b7a3e4",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 16384,
+              "data_bytes": 16384,
+              "initialized_bytes": 16384,
+              "runlist_hex": "310154d50b11011111010a3101f1ebf500c3118787b4d282",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 775508,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900b8dd73020000000000000000000000002800000068090000e80f0000000000001200cb016f0001006100000072007e000000000000000000150200000000010060004e00000000001402000000000100be0ef5e43e04ca01",
+                  "first_block_sha256": "cc3292eeeb659086d50b49b45c58974675dcdd8502ddad74f44c44c24c579bfe"
+                },
+                {
+                  "vcn": 1,
+                  "lcn": 775525,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007ee3050700000000010000000000000028000000200b0000e80f0000000000001400ca010100ca01cb0101006800740000000000000000006e0500000000010060004c0000000000140200000000010098304092b7f8cb01",
+                  "first_block_sha256": "18e0989e85c7eda7d832a400075dc5c68ba795c6df4bbb865dab696a8bd85ffd"
+                },
+                {
+                  "vcn": 2,
+                  "lcn": 775535,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ac2701020000000002000000000000002800000068080000e80f0000000000001500ca0100000000690065000100010000000000000000008c06000000000100680052000000000014020000000001009eeaede43e04ca01",
+                  "first_block_sha256": "75fa80c0ba3abff7e175fd60bb5230ce49debd1507ef9e4688cf898a5a017c2f"
+                },
+                {
+                  "vcn": 3,
+                  "lcn": 115040,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900f6d4230200000000030000000000000028000000180f0000e80f0000000000003200010001000100010000000000c9010000000000000000080700000000010060004c00000000001402000000000100a9ba9a583c04ca01",
+                  "first_block_sha256": "e5e6a809a3710a7b3d80c25fe0beadf304f296a7d9a20f0192e67c45b2fd93dc"
+                }
+              ],
+              "run_clusters": 4
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0x100",
+              "name": "$TXF_DATA",
+              "nonresident": false
+            }
+          ]
+        },
+        {
+          "inode": 1814,
+          "record_sha256": "505febc9fd06fde1a382132a4750c0b81a4658b0271d616d4a0cfd16bf217c71",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 655360,
+              "data_bytes": 655360,
+              "initialized_bytes": 655360,
+              "runlist_hex": "310170d50b11015511010811010531016aa0fa3102024901210183042102e40111025a2104590f2104701221048d192108c70f210811292108b71d21103327211032542110366b3120876c013120f1a80000000000000000",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 775536,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900e009610600000000000000000000000028000000680a0000e80f00000000000012003200a8016c000000010001006c000000000000000000170700000000010060004a000000000016070000000001003ece3d92b7f8cb01",
+                  "first_block_sha256": "3f1d96a6d72258049231d54788d67178895198454e609fe279980beea40cfe18"
+                },
+                {
+                  "vcn": 1,
+                  "lcn": 775621,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ae1e5e0300000000010000000000000028000000c0070000e80f0000000000001100ca01ca010100ca010000a80145000000000000000000e20900000000010060004c000000000016070000000001001c305ffb2b04ca01",
+                  "first_block_sha256": "f0ba0c6e6cc45faf13edb68cd4fe091ba133c767003732b4d6ad118ef56ca1d5"
+                },
+                {
+                  "vcn": 2,
+                  "lcn": 775629,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001a283e060000000002000000000000002800000098080000e80f0000000000000c00000072000000ca01ca01010000000000000000000000634600000000010070005a00000000001607000000000100e92071cf1104ca01",
+                  "first_block_sha256": "d80824be76792bbeb148127bb6a74a9c2aa6bc2bb379bb55ad90cafde25632d0"
+                },
+                {
+                  "vcn": 3,
+                  "lcn": 775634,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d2561060000000003000000000000002800000098080000e80f0000000000000b00010069000000ca010000cb01cb0100000000000000009499000000000100780068000000000016070000000001009a28c0c20c04ca01",
+                  "first_block_sha256": "b3e32ebef3f17b672a41298d75cea113259353e76ecdd939ca7d229d214e86f1"
+                },
+                {
+                  "vcn": 4,
+                  "lcn": 423484,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900dfaf2c060000000004000000000000002800000018080000e80f00000000000006000100a80150000000cb01a801010000000000000000000e9700000000010070005e00000000001607000000000100f69b7e741704ca01",
+                  "first_block_sha256": "39dccc3ac09abfa4c5fb3a72cb52f6aa0868a70c8fa804af5c13301e9e99b11b"
+                },
+                {
+                  "vcn": 5,
+                  "lcn": 507710,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002d6a3b060000000005000000000000002800000030080000e80f0000000000000400000075000000a801a801a801000000000000000000008a4100000000010070005a0000000000160700000000010050fb98881604ca01",
+                  "first_block_sha256": "bd5005e0a857c6304ae697e67ddac2a9a40591f372b6875be0c6c130902e0ddb"
+                },
+                {
+                  "vcn": 7,
+                  "lcn": 508865,
+                  "clusters": 1,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900925c2d060000000007000000000000002800000028080000e80f0000000000000700010056000000a801ca012d0000000000000000000000409700000000010068005800000000001607000000000100bd98c501fa88cb01",
+                  "first_block_sha256": "d2b83d776b861d96e09498a1bb7c8f03ffc081ba82d94aeee7dabc19721b748b"
+                },
+                {
+                  "vcn": 8,
+                  "lcn": 509349,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009001d1f520300000000080000000000000028000000b0070000e80f0000000000000200000062000000000065006c0001000000000000000000274100000000010070005a000000000016070000000001009fa7a874fd03ca01",
+                  "first_block_sha256": "a20097cc928848fbd67e8ebf21624a9f2b53fdd77505f1ed1921378c2d011b42"
+                },
+                {
+                  "vcn": 10,
+                  "lcn": 509439,
+                  "clusters": 2,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009005bc95203000000000a0000000000000028000000d0070000e80f00000000000002003000ca010000ca010000cb01cb010000000000000000444100000000010098008600000000001607000000000100d2571f2d0f04ca01",
+                  "first_block_sha256": "3cae5c71e0702c0d0d3ab81de985c643dafb28f08845fcc651131bc510149df4"
+                },
+                {
+                  "vcn": 12,
+                  "lcn": 513368,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002fc43106000000000c0000000000000028000000000d0000e80f0000000000000600000000006400a801cb010100000000000000000000006f410000000001006800560000000000160700000000010030413cbf0f04ca01",
+                  "first_block_sha256": "514b8744953b7aa8a2c80a7c7992c8e6d68acbfff950bf70a20cbdf4440915e4"
+                },
+                {
+                  "vcn": 16,
+                  "lcn": 518088,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007b28550300000000100000000000000028000000c0070000e80f0000000000000800ca0101002e00cb0101000100ca010000000000000000e24100000000010070005c0000000000160700000000010097ea2b701304ca01",
+                  "first_block_sha256": "3193fb4b0f28bb1fe87579298a7bac84507c68fd6997f06cfd15495ce3c61bda"
+                },
+                {
+                  "vcn": 20,
+                  "lcn": 524629,
+                  "clusters": 4,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900f38d560300000000140000000000000028000000c8070000e80f0000000000000600cb0101006d00a801a801ca01a8010000000000000000374200000000010068005800000000001607000000000100fdb657331104ca01",
+                  "first_block_sha256": "ae4787c1dbc3ca01fbb860b51db40b16708222608b38d8a1a5db1669aefa56aa"
+                },
+                {
+                  "vcn": 24,
+                  "lcn": 528668,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009007214580300000000180000000000000028000000f0070000e80f0000000000000200ca0101000000000053003600000000000000000000009a42000000000100680056000000000016070000000001003dc464acf703ca01",
+                  "first_block_sha256": "a57d3cd32a7d0f75ede35563d803995aedd6080e0937aff6188ebd534703a50e"
+                },
+                {
+                  "vcn": 32,
+                  "lcn": 539181,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900e05a2a0600000000200000000000000028000000a0080000e80f0000000000000700ca0100000000ca0100007300ca0100000000000000005f43000000000100680056000000000016070000000001001eaaeff70f04ca01",
+                  "first_block_sha256": "bbeb704234aaac171da574dd9328a4c7849eeb331ad4f4da951ce0129555619e"
+                },
+                {
+                  "vcn": 40,
+                  "lcn": 546788,
+                  "clusters": 8,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900d2b15d0300000000280000000000000028000000c8070000e80f0000000000000400cb016c007000a801ca0101006c000000000000000000f843000000000100680056000000000016070000000001001d8066991104ca01",
+                  "first_block_sha256": "fe17cdf1915a6655ddbb4df51733d6449b2b1cb6812bde48d2d72c9796a2a1e1"
+                },
+                {
+                  "vcn": 48,
+                  "lcn": 556823,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009002e8859060000000030000000000000002800000068080000e80f0000000000000500cb0100006c0076000000000001000000000000000000be4400000000010068005800000000001607000000000100600353471304ca01",
+                  "first_block_sha256": "867781414dd29c7b3ee3be0e77a2438f3bfe3466b19fbdf34ab9b907bb191c17"
+                },
+                {
+                  "vcn": 64,
+                  "lcn": 578377,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009003bbc650300000000400000000000000028000000b0070000e80f0000000000000200010001002e0000000000ca01a8010000000000000000f64500000000010070005a00000000001607000000000100cbca8c221104ca01",
+                  "first_block_sha256": "5cb0204409a2b700e382663552c937dcd6e0bb58e48df9966927f295864030b8"
+                },
+                {
+                  "vcn": 80,
+                  "lcn": 605823,
+                  "clusters": 16,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900ef892c0600000000500000000000000028000000c0080000e80f0000000000000600000000000000000064000000000000000000000000003f4700000000010068005800000000001607000000000100f9cecc8e1304ca01",
+                  "first_block_sha256": "39b98522d2b210a44c4af4360492739d04db3ed6075119f68ecf8c2acfdcb92c"
+                },
+                {
+                  "vcn": 96,
+                  "lcn": 699142,
+                  "clusters": 32,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e4458280009008c68710300000000600000000000000028000000c8070000e80f0000000000000800010033000000a80165000000a80100000000000000009e4800000000010068005600000000001607000000000100e5c7a6591104ca01",
+                  "first_block_sha256": "34abfe3c41f912062b65f0158ba4b10ba4a5854f8257511a18c16e101026bcfb"
+                },
+                {
+                  "vcn": 128,
+                  "lcn": 742391,
+                  "clusters": 32,
+                  "first_block_signature": "494e4458",
+                  "first_block_hex": "494e445828000900017d7c0300000000800000000000000028000000d0070000e80f0000000000000300ca01cb01a801ca010000000000000000000000000000664b00000000010068005200000000001607000000000100702be1b90f04ca01",
+                  "first_block_sha256": "168db543e77fdb3c641aa1ed0301eed4d3dc12a5ee0ca52fbfe54d0fe01258a0"
+                }
+              ],
+              "run_clusters": 160
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0x100",
+              "name": "$TXF_DATA",
+              "nonresident": false
+            }
+          ]
+        },
+        {
+          "inode": 2872,
+          "record_sha256": "abcf2dcded74b80526935b396e633c8116ff647722b286f546dd99dc1456ffb9",
+          "usa_valid": true,
+          "attributes": [
+            {
+              "type": "0x10",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x30",
+              "name": "",
+              "nonresident": false
+            },
+            {
+              "type": "0x90",
+              "name": "$I30",
+              "nonresident": false
+            },
+            {
+              "type": "0xa0",
+              "name": "$I30",
+              "nonresident": true,
+              "allocated_bytes": 4096,
+              "data_bytes": 4096,
+              "initialized_bytes": 4096,
+              "runlist_hex": "3101c4ca15000000",
+              "runs": [
+                {
+                  "vcn": 0,
+                  "lcn": 1428164,
+                  "clusters": 1,
+                  "first_block_signature": "20200000",
+                  "first_block_hex": "20200000000000403b03000000000000000000000000000000000000000000000500720064006200730073000000000011005c00460069006c006500530079007300740065006d005c007200640062007300730001000600620012c000000000",
+                  "first_block_sha256": "e475e19a13c1cc39159eb3e1df23ed5ba04bd649439e0d7e2b26638b67f086c0"
+                }
+              ],
+              "run_clusters": 1
+            },
+            {
+              "type": "0xb0",
+              "name": "$I30",
+              "nonresident": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

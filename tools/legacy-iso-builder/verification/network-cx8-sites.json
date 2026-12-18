@@ -1,0 +1,136 @@
+[
+  {
+    "system": "vista",
+    "name": "netio.sys",
+    "source_sha256": "4349cf595116cf9ab6a0f9d9b45f31d398d0eb3c1590111078af3d68b57ccd97",
+    "sha256": "84f766872ae64b8fd0accf874a88095b92880af17fe1eb9e670b1781ec96e7ed",
+    "new_site": 34082,
+    "section_rva": 241664,
+    "state_iat_rva": 278792,
+    "labels": {
+      "dispatch": 241664,
+      "family_ready": 241767,
+      "software_mode": 241796,
+      "known": 241799,
+      "native": 241989,
+      "native_opcode": 241994,
+      "fallback": 241999,
+      "fallback_opcode": 242004,
+      "atomic": 242009,
+      "imports": 242100,
+      "import_int": 242220,
+      "import_hint": 242228,
+      "import_dll": 242249
+    },
+    "changes": [
+      {
+        "site": "0x6a36",
+        "trampoline": "0x3b193",
+        "length": 6,
+        "label": "direct_driver_cas",
+        "function": "GenerateFlowHandle",
+        "source_bytes": "f00fc70f"
+      },
+      {
+        "site": "0x8522",
+        "trampoline": "0x3b1a3",
+        "length": 6,
+        "label": "direct_driver_cas",
+        "function": "ConstructNewCacheEntry",
+        "source_bytes": "f00fc70f"
+      }
+    ]
+  },
+  {
+    "system": "vista",
+    "name": "rmcast.sys",
+    "source_sha256": "4fa2dfd007ed0b6276d80d7948e5a676620bb120baf2bdb22d2d1e6aba08f1b4",
+    "sha256": "4afbf2a24c395fac7ef355d5dac82896928d7ae8075d719ff16ad123c200cbb5",
+    "new_site": 4941,
+    "section_rva": 196608,
+    "state_iat_rva": 233736,
+    "labels": {
+      "dispatch": 196608,
+      "family_ready": 196711,
+      "software_mode": 196740,
+      "known": 196743,
+      "native": 196933,
+      "native_opcode": 196938,
+      "fallback": 196943,
+      "fallback_opcode": 196948,
+      "atomic": 196953,
+      "imports": 197028,
+      "import_int": 197128,
+      "import_hint": 197136,
+      "import_dll": 197157
+    },
+    "changes": [
+      {
+        "site": "0x134d",
+        "trampoline": "0x30193",
+        "length": 5,
+        "label": "direct_driver_cas",
+        "function": "InterlockedFlushSList",
+        "source_bytes": "f00fc74d00"
+      }
+    ]
+  },
+  {
+    "system": "windows7",
+    "name": "netio.sys",
+    "source_sha256": "1892542e5a2acc76e92c81bd0b8d34d6e384cfe514d73a75704c78dab651bab2",
+    "sha256": "f9d4a318a4a96ec3f9fad39a64336daf784ef244cfcecc5d32ba584c22c674a4",
+    "new_site": 35151,
+    "section_rva": 253952,
+    "state_iat_rva": 295176,
+    "labels": {
+      "dispatch": 253952,
+      "family_ready": 254055,
+      "software_mode": 254084,
+      "known": 254087,
+      "native": 254277,
+      "native_opcode": 254282,
+      "fallback": 254287,
+      "fallback_opcode": 254292,
+      "atomic": 254297,
+      "imports": 254420,
+      "import_int": 254540,
+      "import_hint": 254548,
+      "import_dll": 254569
+    },
+    "changes": [
+      {
+        "site": "0x39e2",
+        "trampoline": "0x3e193",
+        "length": 6,
+        "label": "direct_driver_cas",
+        "function": "GenerateFlowHandle",
+        "source_bytes": "f00fc70f"
+      },
+      {
+        "site": "0x74be",
+        "trampoline": "0x3e1a3",
+        "length": 6,
+        "label": "direct_driver_cas",
+        "function": "WfpPacketTagCountIncrement",
+        "source_bytes": "f00fc70f"
+      },
+      {
+        "site": "0x269c5",
+        "trampoline": "0x3e1b3",
+        "length": 6,
+        "label": "direct_driver_cas",
+        "function": "WfpObjectInsert",
+        "source_bytes": "f00fc70f"
+      },
+      {
+        "site": "0x894f",
+        "trampoline": "0x3e1c3",
+        "length": 6,
+        "label": "direct_driver_cas",
+        "function": "ConstructNewCacheEntry",
+        "source_bytes": "f00fc70f"
+      }
+    ]
+  }
+]

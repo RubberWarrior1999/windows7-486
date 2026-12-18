@@ -1,0 +1,14 @@
+﻿component,label,rva,file_offset_final,bytes_original_or_parent,bytes_r3,baseline
+ntoskrnl.exe,KiTrap06 hook global #UD,0x3757a,0x36d7a,8b5d608b7d68,e9811a400090,original
+ntoskrnl.exe,condición mínima CX8,0x3106c1,0x2cf0c1,0f89c5000000,909090909090,original
+ntoskrnl.exe,condición mínima TSC,0x3106c9,0x2cf0c9,0f84bd000000,909090909090,original
+ntoskrnl.exe,comprobación FPU conservada,0x3106cf,0x2cf0cf,807dd3000f84,807dd3000f84,original
+winload.exe,ImgpFilterValidationFailure,0x29677,0x28c77,f6450c20,33dbeb21,original
+bootmgr-app.exe,ImgpFilterValidationFailure,0x21eba,0x212ba,f6450c20,33dbeb21,original
+halacpi.dll,HalpResetProcessorCounter,0xa3f6,0x97f6,e80b1b0000,e98e350200,r2
+halacpi.dll,HalpRestoreProcessorCounter,0xa44e,0x984e,64a1200000,e936350200,r2
+halacpi.dll,WRMSR: instrucción que falló en r2 (conservada),0x110f4,0x104f4,0f30c20c00,0f30c20c00,original
+ntoskrnl.exe,PspLocateSystemDll: llamada ZwCreateSection (sin parche),0x174714,0x133514,e84fedebff,e84fedebff,original
+ntoskrnl.exe,PspLocateSystemDll: KeBugCheckEx del 0x6B (sin parche),0x17473c,0x13353c,e8c9dcf5ff,e8c9dcf5ff,original
+winlogon.exe,WluiiWaitForServer timeout (inmediato),0x4e8d,0x428d,30750000,c0270900,original
+winsetup.dll,comprobación RAM Setup,0x8f1f5,0x8e7f5,77073d7801,e904000000,original

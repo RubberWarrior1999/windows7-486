@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "mode": "frozen_wims",
+  "frozen_revision": "r3",
+  "source_iso_sha256": "1f80eafc851b58fe5f225c5f63823389a8a1f5bb493442072febd37b4347a939",
+  "output": "<WORKSPACE>\\Windows7-SP1-x86-486-ACPI-r3-reconstruida.iso",
+  "output_sha256": "8ac715a23a7751db0893df129db51ffd7fed79f34724b4268aa134afdba6c0fb",
+  "payload_files": 879,
+  "every_payload_file_identical_to_r3": true,
+  "wim_paths_and_preserved_files_verified": true,
+  "byte_identical_iso_required": false,
+  "note": "New ISO/WIM creation timestamps may change container hashes; r3 is preserved."
+}

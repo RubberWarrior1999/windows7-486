@@ -1,0 +1,4089 @@
+{
+  "generated_utc": "2026-11-30T20:26:18.107716+00:00",
+  "source_sha256": "dae544ed99d2cf570da31343bd87d2f856d0d13529656d38e1bf854c77f017f6",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/volsnap.pdb/1F66E7165E8F4BD982A34A9DFA1BBFD31/volsnap.pdb",
+  "pdb_guid": "1f66e716-5e8f-4bd9-82a3-4a9dfa1bbfd3",
+  "pdb_age": 1,
+  "pdb_sha256": "11b84504c18de2730ae1a0a5409f7fe83475b60f846a9e081eb14fcbed3b6899",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "1f66e716-5e8f-4bd9-82a3-4a9dfa1bbfd3",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "_unwind_handler4": {
+      "rva": 29460,
+      "size": 70,
+      "tag": 5
+    },
+    "_imp___allmul": {
+      "rva": 32928,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLazyPreCopyHotBlocks": {
+      "rva": 97404,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryProtectionModeState": {
+      "rva": 143064,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateDeleteNotificationContext": {
+      "rva": 92814,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 33320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterPlugPlayNotification": {
+      "rva": 33408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allshr": {
+      "rva": 32912,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 33020,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckControlBlockFileLocation": {
+      "rva": 136080,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteThisSnapshot": {
+      "rva": 109160,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIrpsTimerDpc": {
+      "rva": 14216,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateBcStream": {
+      "rva": 13056,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSnapshotLookupCompareRoutine": {
+      "rva": 70954,
+      "size": 0,
+      "tag": 10
+    },
+    "VspProcessDeleteNotificationRange": {
+      "rva": 68466,
+      "size": 0,
+      "tag": 10
+    },
+    "VspExportBitmap": {
+      "rva": 67556,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryRevertProgress": {
+      "rva": 92328,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupControlItemsForSnapshot": {
+      "rva": 101360,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMakeTargetCopyFree": {
+      "rva": 90650,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyBlock": {
+      "rva": 162322,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryBlockCreates": {
+      "rva": 57216,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDependentDisk": {
+      "rva": 12994,
+      "size": 0,
+      "tag": 10
+    },
+    "ThresholdsAndGrowInformation": {
+      "rva": 36864,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase21": {
+      "rva": 130170,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckSecurity": {
+      "rva": 62434,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFindAttributeListEntry": {
+      "rva": 25630,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementRefCount": {
+      "rva": 9850,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 29708,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSizeofWorkItem": {
+      "rva": 29198,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCollectLazyOffsetsPass": {
+      "rva": 50412,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateInitialHeap": {
+      "rva": 157286,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendOffline": {
+      "rva": 63638,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 33124,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::OKHAJAOM::`string'": {
+      "rva": 201442,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateNewDiffAreaBlockPhase2": {
+      "rva": 108594,
+      "size": 0,
+      "tag": 10
+    },
+    "VspComputeIgnorableSet": {
+      "rva": 96178,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchRead": {
+      "rva": 80744,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsFileSystemLocked": {
+      "rva": 70688,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryOriginalVolumeName": {
+      "rva": 62090,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryPerformanceCounters": {
+      "rva": 68950,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapRead": {
+      "rva": 18862,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapVolumeDeviceNotification": {
+      "rva": 196500,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_PRE_EXPOSURE_LEAVE": {
+      "rva": 35336,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_PROTECTED_BITMAP_ENTER": {
+      "rva": 35640,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsNtfs": {
+      "rva": 52486,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryUniqueId": {
+      "rva": 64576,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFindFilter": {
+      "rva": 81620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PoStartNextPowerIrp": {
+      "rva": 33192,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 37152,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryPreCopyPercentages": {
+      "rva": 51582,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 28567,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_TARGET_DEVICE_REMOVE_COMPLETE": {
+      "rva": 35256,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyDataValidate": {
+      "rva": 65458,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_INCREMENT_DWORD": {
+      "rva": 36048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 32832,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOpenAndValidateDiffAreaFiles": {
+      "rva": 189630,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryRevert": {
+      "rva": 187406,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlInsertElementGenericTable": {
+      "rva": 23718,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryDirectoryFile": {
+      "rva": 33340,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRefCountCompletionRoutine": {
+      "rva": 10804,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_ACTIVATE_LOOP_LEAVE": {
+      "rva": 35688,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 28737,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 32968,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPostWorker": {
+      "rva": 92562,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadApplicationInfo": {
+      "rva": 88458,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCompleteNotifyFlushIrps": {
+      "rva": 53484,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryId": {
+      "rva": 70460,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOnline": {
+      "rva": 22434,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapUnload": {
+      "rva": 204806,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLazyPreCopyFreeSpace": {
+      "rva": 97270,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindNextForwardRunClear": {
+      "rva": 32812,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRemoveLookupEntries": {
+      "rva": 64158,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapPower": {
+      "rva": 9880,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 33120,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 33296,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFileOffset": {
+      "rva": 48110,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateSymbolicLink": {
+      "rva": 33380,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateErrorLogEntry": {
+      "rva": 33204,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeWriteContext": {
+      "rva": 41482,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLogErrorWorker": {
+      "rva": 10880,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCallDriverWorker": {
+      "rva": 68858,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_SET_IGNORABLE_LEAVE": {
+      "rva": 35464,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPinFile": {
+      "rva": 54588,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 28668,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRevert": {
+      "rva": 194110,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIoControlItem": {
+      "rva": 100536,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchCowRead": {
+      "rva": 130966,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateNewDiffAreaBlockPhase3": {
+      "rva": 108360,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 33268,
+      "size": 0,
+      "tag": 10
+    },
+    "VspBlockDeleteInTheMiddle": {
+      "rva": 123654,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeSemaphore": {
+      "rva": 33304,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOnlineWorker": {
+      "rva": 22116,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 210976,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQuerySectorSize": {
+      "rva": 61440,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLookupTableEntryWorker": {
+      "rva": 43518,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteSnapshot": {
+      "rva": 122960,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 32880,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 29530,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteSnapshotsForRevert": {
+      "rva": 186840,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMapViewOfSection": {
+      "rva": 52322,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeBack": {
+      "rva": 77214,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAbortCopyOnWrites": {
+      "rva": 145782,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTryPrepareForSnapshot": {
+      "rva": 176242,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseWrites": {
+      "rva": 12456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetThreadProcessId": {
+      "rva": 33148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 32768,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetRevertBit": {
+      "rva": 102682,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInitializeNPTableMap": {
+      "rva": 140858,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupDanglingSnapshots": {
+      "rva": 144794,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateSnapshotOnDiskIrp": {
+      "rva": 57330,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 32956,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIncrementDeviceRefCount": {
+      "rva": 8372,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueueLowPriorityWorkItem": {
+      "rva": 8916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseSemaphore": {
+      "rva": 32824,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_IGNORABLE_PRODUCT_ENTER": {
+      "rva": 35480,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryMoveList": {
+      "rva": 170466,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 33032,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGetNewestSnapshot": {
+      "rva": 65352,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTruncatePreviousDiffArea": {
+      "rva": 151634,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 32848,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetAcdcCallback": {
+      "rva": 10828,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateWriteHeap": {
+      "rva": 80876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualUnicodeString": {
+      "rva": 33476,
+      "size": 0,
+      "tag": 10
+    },
+    "VspResumeVolumeIo": {
+      "rva": 14040,
+      "size": 0,
+      "tag": 10
+    },
+    "IoInitializeWorkItem": {
+      "rva": 29186,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 32884,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPostOnline": {
+      "rva": 10108,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateIrp": {
+      "rva": 41910,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRestartDeletes": {
+      "rva": 123462,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPrepareForShrink": {
+      "rva": 188128,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOpenFilesAndValidateSnapshots": {
+      "rva": 172636,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetPriorityThread": {
+      "rva": 33280,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetOwnerSecurityDescriptor": {
+      "rva": 32980,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPostCloseDiffAreaFiles": {
+      "rva": 75184,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPreCopyOnWriteCompletionRoutine": {
+      "rva": 7868,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRevertPrep": {
+      "rva": 185406,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 32852,
+      "size": 0,
+      "tag": 10
+    },
+    "VspEndCommitSnapshot": {
+      "rva": 180422,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTrimOlderSnapshotBeforeCreate": {
+      "rva": 138866,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_DISCOVER_SNAPSHOTS_LEAVE": {
+      "rva": 35784,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 30430,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeCopy": {
+      "rva": 77146,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwProviderEnabled": {
+      "rva": 33488,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateInitialControlBlockFile": {
+      "rva": 97940,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 33460,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 33060,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetInformationFile": {
+      "rva": 32940,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetDiffAreaBlocksInBitmap": {
+      "rva": 86164,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetSnapshotProtectionMode": {
+      "rva": 142928,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTableUpdatesCompletionWorker": {
+      "rva": 107662,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolume": {
+      "rva": 131386,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_REMOUNT_ENTER": {
+      "rva": 35544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 32932,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeAddToTail": {
+      "rva": 76572,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_IO_VOLUME_DEVICE_INTERFACE": {
+      "rva": 35128,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryConfigInfo": {
+      "rva": 62332,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_ADDTOAVERAGE_DWORD": {
+      "rva": 36064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetIoPriorityHint": {
+      "rva": 32960,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWaitToRegisterWorker": {
+      "rva": 196768,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryBusRelations": {
+      "rva": 69898,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateNewDiffAreaBlockPhase1": {
+      "rva": 108832,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 32776,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddChainToBitmap": {
+      "rva": 104028,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMayIncludeChanges": {
+      "rva": 186982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 33472,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 33272,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDeviceNameFromTarget": {
+      "rva": 5638,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExSizeOfRundownProtectionCacheAware": {
+      "rva": 33328,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase22": {
+      "rva": 129912,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQuerySnapshotPriority": {
+      "rva": 67030,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOpenControlBlockFileWorker": {
+      "rva": 172362,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetApplicationInfo": {
+      "rva": 159528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 33240,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInsertTableEntryWorker": {
+      "rva": 43070,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeMappedSections": {
+      "rva": 62842,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase32": {
+      "rva": 127690,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlGetVirtualDiskNestingLevel": {
+      "rva": 33220,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckMaxSizeWorker": {
+      "rva": 122772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 33352,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 29316,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_SETIFMAX_DWORD": {
+      "rva": 36080,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetSnapshotPriority": {
+      "rva": 117544,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocatePreCopyIrp": {
+      "rva": 92890,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFileSize": {
+      "rva": 46218,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddLocationDescriptionWorker": {
+      "rva": 117902,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendLazyPreCopies": {
+      "rva": 96812,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupControlFile": {
+      "rva": 141248,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlInsertElementGenericTableFull": {
+      "rva": 23772,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadSnapshotPhase2": {
+      "rva": 80348,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadDiffAreaTable": {
+      "rva": 101486,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetUpRecalcBitmap": {
+      "rva": 184248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 32856,
+      "size": 0,
+      "tag": 10
+    },
+    "VspValidatePrepareForSnapshot": {
+      "rva": 58764,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddOnDiskTableEntry": {
+      "rva": 95622,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 29606,
+      "size": 0,
+      "tag": 10
+    },
+    "_StorSqmDWORDEvent": {
+      "rva": 29720,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 32816,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadDiffAreaTableBlock": {
+      "rva": 88918,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInitializeBitMap": {
+      "rva": 23234,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetDeletesInMotion": {
+      "rva": 119218,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDiffArea": {
+      "rva": 61570,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLayDownOnDiskForSnapshot": {
+      "rva": 133254,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualSid": {
+      "rva": 32976,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWaitForWorkerThreadsToExitWorker": {
+      "rva": 44092,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOnDiskIoRead": {
+      "rva": 95042,
+      "size": 0,
+      "tag": 10
+    },
+    "VspComputeIgnorableProduct": {
+      "rva": 115246,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTrimDuringGrow": {
+      "rva": 118962,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 29138,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryPreCopyAmounts": {
+      "rva": 142598,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 29692,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 32996,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryMaxDiffAreaSpace": {
+      "rva": 49668,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupFilter": {
+      "rva": 17572,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 29692,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeGenericTableAvl": {
+      "rva": 33428,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTableFreeRoutine": {
+      "rva": 52366,
+      "size": 0,
+      "tag": 10
+    },
+    "VspArePerformanceCountersTurnedOn": {
+      "rva": 42356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 33152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAreBitsClear": {
+      "rva": 32804,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 33080,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAsynchronousIo": {
+      "rva": 72572,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPnpStart": {
+      "rva": 188992,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPauseVolumeIo": {
+      "rva": 9650,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDiffAreaMinimumSize": {
+      "rva": 65784,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase25": {
+      "rva": 128302,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDismountCleanupOnWrite": {
+      "rva": 144152,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInitializeNPTableMapWorker": {
+      "rva": 140574,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementVolumeRefCount": {
+      "rva": 44706,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapDeviceControl": {
+      "rva": 197070,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDriverReinit": {
+      "rva": 196840,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 29126,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryCowOffset": {
+      "rva": 137334,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase35": {
+      "rva": 106934,
+      "size": 0,
+      "tag": 10
+    },
+    "VspEmptyWorkerQueue": {
+      "rva": 46956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearBits": {
+      "rva": 32784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwUnmapViewOfSection": {
+      "rva": 33112,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateHeap": {
+      "rva": 156288,
+      "size": 0,
+      "tag": 10
+    },
+    "VspClearDiffArea": {
+      "rva": 61396,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchDiffAreaGrow": {
+      "rva": 125046,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckUsableSpace": {
+      "rva": 46462,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 33108,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadSnapshot": {
+      "rva": 137882,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmLockPagableDataSection": {
+      "rva": 33104,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 210660,
+      "size": 0,
+      "tag": 10
+    },
+    "VspEmptyIrpQueue": {
+      "rva": 12256,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateWriteContext": {
+      "rva": 41454,
+      "size": 0,
+      "tag": 10
+    },
+    "VspHasStrongAcl": {
+      "rva": 48544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenFile": {
+      "rva": 32992,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckBlockChainFileOffsets": {
+      "rva": 135776,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 29700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PoCallDriver": {
+      "rva": 33188,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 33464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 32828,
+      "size": 0,
+      "tag": 10
+    },
+    "VspStandardCancelRoutine": {
+      "rva": 7806,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCloseHandlesWorker": {
+      "rva": 88228,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLazyPreCopyWaitForFreeIoWindow": {
+      "rva": 79784,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetAce": {
+      "rva": 32972,
+      "size": 0,
+      "tag": 10
+    },
+    "VspUnmapNextDiffAreaFileMap": {
+      "rva": 151094,
+      "size": 0,
+      "tag": 10
+    },
+    "VspClaimNextDevnodeNumber": {
+      "rva": 58592,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteControlItemsWithGuid": {
+      "rva": 99844,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteDiffAreaFilesTimerDpc": {
+      "rva": 15412,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4_GS": {
+      "rva": 29212,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 33432,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLazyValidateSnapshotState": {
+      "rva": 51172,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapAddDevice": {
+      "rva": 204924,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeChangedTail": {
+      "rva": 49256,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLowerFindNextForwardRunClear": {
+      "rva": 67316,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeBitMap": {
+      "rva": 23632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 32956,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSignalCompletion": {
+      "rva": 9818,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDeltaBitmap": {
+      "rva": 165806,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_END_COMMIT_LEAVE": {
+      "rva": 35400,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCloseDiffAreaFiles": {
+      "rva": 47154,
+      "size": 0,
+      "tag": 10
+    },
+    "VspResetSnapshotProtectionMode": {
+      "rva": 142750,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotification": {
+      "rva": 33400,
+      "size": 0,
+      "tag": 10
+    },
+    "VspBlockDeleteInTheMiddleCancel": {
+      "rva": 123530,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDiscoverSnapshots": {
+      "rva": 191094,
+      "size": 0,
+      "tag": 10
+    },
+    "StorSqmIncrementDWORD": {
+      "rva": 29914,
+      "size": 0,
+      "tag": 10
+    },
+    "FtpSupportsOnlineOffline": {
+      "rva": 9192,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4_GS": {
+      "rva": 29284,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCancelDiffAreaTimers": {
+      "rva": 8426,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_DELETE_PROCESS_LEAVE": {
+      "rva": 35592,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTableAllocateRoutine": {
+      "rva": 156822,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryWriteBitmap": {
+      "rva": 169978,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupVolumeSnapshot": {
+      "rva": 104606,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAreIrpBitsSet": {
+      "rva": 71448,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLazyPreCopyOnWriteWorker": {
+      "rva": 155172,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_PREPARE_ENTER": {
+      "rva": 35288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReInitializeRundownProtectionCacheAware": {
+      "rva": 33176,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAbortPreparedSnapshot": {
+      "rva": 17410,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPopulateHotBlocksBitmap": {
+      "rva": 152010,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_REVERT_ENTER": {
+      "rva": 35608,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_VALIDATE_FILES_ENTER": {
+      "rva": 35704,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapPnp": {
+      "rva": 195504,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckMaxSize": {
+      "rva": 122882,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeAdd": {
+      "rva": 49544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 33028,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetBits": {
+      "rva": 32792,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryTimeIncrement": {
+      "rva": 32952,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWaitForSafeWriteAccess": {
+      "rva": 93218,
+      "size": 0,
+      "tag": 10
+    },
+    "StorSqmProvider": {
+      "rva": 35984,
+      "size": 0,
+      "tag": 10
+    },
+    "VspUsedDevnodeCompareRoutine": {
+      "rva": 66038,
+      "size": 0,
+      "tag": 10
+    },
+    "VspProcessInMemoryCopyOnWrites": {
+      "rva": 134054,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_DISMOUNT_LEAVE": {
+      "rva": 35528,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendEndCommitSnapshotWorker": {
+      "rva": 79926,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupDetectedSnapshots": {
+      "rva": 181290,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckCodeLocked": {
+      "rva": 62670,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenEvent": {
+      "rva": 33228,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddControlItem": {
+      "rva": 101288,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 209120,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseNonPagedResource": {
+      "rva": 15084,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteSnapshotWriteCompletion": {
+      "rva": 135214,
+      "size": 0,
+      "tag": 10
+    },
+    "swprintf_s": {
+      "rva": 29150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoInvalidateDeviceRelations": {
+      "rva": 33260,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDriverObjectExtension": {
+      "rva": 33316,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFlushAndHoldWriteIrpsPart2": {
+      "rva": 81984,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryListOfSnapshotsToDelete": {
+      "rva": 66130,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFlushFileSystemLog": {
+      "rva": 54798,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReferenceFilterBitmapExtension": {
+      "rva": 13664,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryMinimumShrinkSize": {
+      "rva": 188778,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PoRegisterPowerSettingCallback": {
+      "rva": 33420,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeIsEntryNeeded": {
+      "rva": 49320,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 32844,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAdjustBitmap": {
+      "rva": 173676,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlIsTotalDeviceFailure": {
+      "rva": 33264,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWaitForVolumesSafeForWriteAccess": {
+      "rva": 75336,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOfflineForSnapshotProtection": {
+      "rva": 74612,
+      "size": 0,
+      "tag": 10
+    },
+    "MOUNTDEV_MOUNTED_DEVICE_GUID": {
+      "rva": 35128,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReleaseObjectSecurity": {
+      "rva": 33368,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_IO_VOLUME_DISMOUNT": {
+      "rva": 35144,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRecordPreCopyUsed": {
+      "rva": 71352,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTableAllocateRoutine": {
+      "rva": 81296,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQuerySecurityObject": {
+      "rva": 32988,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteOldestSnapshot": {
+      "rva": 105538,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryVolumeSize": {
+      "rva": 52656,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryVolumeInformationFile": {
+      "rva": 32920,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateNewDiffAreaBlockPhase4": {
+      "rva": 108008,
+      "size": 0,
+      "tag": 10
+    },
+    "VspEndCommitDpc": {
+      "rva": 80056,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDiffAreaSizes": {
+      "rva": 159028,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadPreviousBitmap": {
+      "rva": 87356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 33312,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCancelNotifyRoutine": {
+      "rva": 52780,
+      "size": 0,
+      "tag": 10
+    },
+    "VolsnapWriteFilter": {
+      "rva": 15756,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateSection": {
+      "rva": 33244,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMarkFileAllocationInBitmap": {
+      "rva": 55332,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_VOLUME_SAFE_ENTER": {
+      "rva": 35736,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCompressedTableCompareRoutine": {
+      "rva": 52164,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeCopyIrp": {
+      "rva": 51820,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRecordPreCopyUsedWorker": {
+      "rva": 71234,
+      "size": 0,
+      "tag": 10
+    },
+    "VspValidateManageDataSetAttributes": {
+      "rva": 67976,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteSnapshotTableUpdateCompletion": {
+      "rva": 107328,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchDiffAreaFill": {
+      "rva": 118608,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_ADJUST_BITMAP_ENTER": {
+      "rva": 35352,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteContextCompletionRoutine": {
+      "rva": 94128,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryRegistryPreCopyPercentages": {
+      "rva": 49916,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupPreamble": {
+      "rva": 14368,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSystemSid": {
+      "rva": 48444,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAreSnapshotsComplete": {
+      "rva": 140992,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteNotificationRoutine": {
+      "rva": 92750,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupFilterWorker": {
+      "rva": 189576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoForwardIrpSynchronously": {
+      "rva": 33364,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOfflineWorker": {
+      "rva": 21910,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsOffsetInCopyFreeSpace": {
+      "rva": 68180,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateSnapshotExtension": {
+      "rva": 159908,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDriverBootReinit": {
+      "rva": 70920,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateInitialDiffAreaFile": {
+      "rva": 139056,
+      "size": 0,
+      "tag": 10
+    },
+    "_allshr": {
+      "rva": 29114,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddControlItemInfoToLookupTable": {
+      "rva": 57392,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOnDiskIoWrite": {
+      "rva": 95000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetDaclSecurityDescriptor": {
+      "rva": 32984,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyExtentsCompletionRoutine": {
+      "rva": 75686,
+      "size": 0,
+      "tag": 10
+    },
+    "VspResumeSnapshotIo": {
+      "rva": 46996,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryNtfsFreeSpaceBitmap": {
+      "rva": 58828,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadInitialBitmap": {
+      "rva": 86324,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInitializeUnusedAllocationLists": {
+      "rva": 89266,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeTempTableEntry": {
+      "rva": 71008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeResetEvent": {
+      "rva": 33012,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteUnusedDiffAreaFiles": {
+      "rva": 151352,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCommitSnapshot": {
+      "rva": 158190,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetFilterFlushAndHoldState": {
+      "rva": 52918,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendPrepareForCriticalIo": {
+      "rva": 90154,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeClearEvent": {
+      "rva": 33360,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 33056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 33252,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 32968,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSnapshotLookupFreeRoutine": {
+      "rva": 66074,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPauseSnapshotIo": {
+      "rva": 75032,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInitializeTables": {
+      "rva": 109470,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 4252,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlNumberOfSetBits": {
+      "rva": 32800,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 210586,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVICE_INTERFACE_ARRIVAL": {
+      "rva": 35208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupElementGenericTableFullAvl": {
+      "rva": 33456,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddTableToBitmap": {
+      "rva": 114594,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendNewBitmapNotification": {
+      "rva": 51276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObSetSecurityObjectByPointer": {
+      "rva": 33372,
+      "size": 0,
+      "tag": 10
+    },
+    "IoSetIoPriorityHint": {
+      "rva": 28656,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyOnWriteToNonPagedPool": {
+      "rva": 146768,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLookupTableEntry": {
+      "rva": 43620,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_ACTIVATE_ENTER": {
+      "rva": 35416,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExWaitForRundownProtectionReleaseCacheAware": {
+      "rva": 33180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__swprintf_s": {
+      "rva": 32948,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateDiffAreaFileName": {
+      "rva": 53612,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 32872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDetachDevice": {
+      "rva": 33404,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCBSIAddFile": {
+      "rva": 150240,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeIo": {
+      "rva": 76150,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPerformanceWrapperCompletionRoutine": {
+      "rva": 72486,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 28768,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeUsedDiffAreaSpaceFromPointers": {
+      "rva": 46382,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase3": {
+      "rva": 128092,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase2": {
+      "rva": 130556,
+      "size": 0,
+      "tag": 10
+    },
+    "VspForwardIrpSynchronously": {
+      "rva": 13926,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsUserPresent": {
+      "rva": 51052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 33208,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteDosLink": {
+      "rva": 47056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReleaseCancelSpinLock": {
+      "rva": 33008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 32840,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFindLookupTableItem": {
+      "rva": 58162,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquirePagedResource": {
+      "rva": 151378,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseIrpQueue": {
+      "rva": 12310,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteInitialDiffAreaFile": {
+      "rva": 55096,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRootExtension": {
+      "rva": 37196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterDeviceInterface": {
+      "rva": 33392,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGrowPreviouslyTruncatedDiffArea": {
+      "rva": 141484,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDiagTrace": {
+      "rva": 6752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 32904,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 33292,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTempTableFreeRoutine": {
+      "rva": 81588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUninitializeWorkItem": {
+      "rva": 33384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUuidCreate": {
+      "rva": 33284,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 37156,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadAttributeList": {
+      "rva": 25238,
+      "size": 0,
+      "tag": 10
+    },
+    "_allrem": {
+      "rva": 29174,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_IGNORABLE_PRODUCT_LEAVE": {
+      "rva": 35496,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildPartialMdl": {
+      "rva": 33128,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyOnWriteReadCompletion": {
+      "rva": 146088,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseDiffAreaFillWaiters": {
+      "rva": 74466,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckLazyPass1": {
+      "rva": 50900,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeUnlockSubjectContext": {
+      "rva": 33084,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupFilterSync": {
+      "rva": 189470,
+      "size": 0,
+      "tag": 10
+    },
+    "VspNotifyFlushComplete": {
+      "rva": 53208,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupInitialMaps": {
+      "rva": 151256,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPerformanceCounters": {
+      "rva": 4618,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquireNonPagedResource": {
+      "rva": 9306,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_DISCOVER_SNAPSHOTS_ENTER": {
+      "rva": 35768,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckOnDiskNotCommitted": {
+      "rva": 109826,
+      "size": 0,
+      "tag": 10
+    },
+    "VspManageDataSetAttributes": {
+      "rva": 148788,
+      "size": 0,
+      "tag": 10
+    },
+    "VspStartCopyOnWriteCache": {
+      "rva": 145400,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckClusterSize": {
+      "rva": 28054,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlEnumerateGenericTable": {
+      "rva": 23982,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReuseTableUpdateIrp": {
+      "rva": 47530,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToULong": {
+      "rva": 4202,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWriteErrorLogEntry": {
+      "rva": 33200,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 32772,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRelease": {
+      "rva": 41058,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 32820,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIFF_AREA_FILE_GUID": {
+      "rva": 35112,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeFlushPrior": {
+      "rva": 77030,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementVolumeIrpRefCount": {
+      "rva": 74958,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeChangedCurrent": {
+      "rva": 49192,
+      "size": 0,
+      "tag": 10
+    },
+    "StorSqmInitialize": {
+      "rva": 29956,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTempTableAllocateRoutine": {
+      "rva": 52454,
+      "size": 0,
+      "tag": 10
+    },
+    "VspEndActivate": {
+      "rva": 141054,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 32888,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseCriticalAndRoot": {
+      "rva": 41306,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlLookupElementGenericTableFull": {
+      "rva": 23928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAttachDeviceToDeviceStack": {
+      "rva": 33308,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDiskCopy": {
+      "rva": 90062,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 33140,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSnapshotProtectionModeRestart": {
+      "rva": 69842,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPrepareForSnapshot": {
+      "rva": 179692,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPopulateFreeBlocksBitmap": {
+      "rva": 120472,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDetermineGrowAndFillThresholds": {
+      "rva": 46714,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquireCritical": {
+      "rva": 41132,
+      "size": 0,
+      "tag": 10
+    },
+    "VspValidateCbsiBuffer": {
+      "rva": 69054,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDestroyAllSnapshotsWorker": {
+      "rva": 105882,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendOnlineWorker": {
+      "rva": 9978,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 29558,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 33436,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWorkerThread": {
+      "rva": 93872,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 210956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 33156,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCancelRoutine": {
+      "rva": 52842,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCloseDiffAreaFilesWorker": {
+      "rva": 75134,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateAcl": {
+      "rva": 33036,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckForMemoryPressure": {
+      "rva": 80178,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 28644,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRemoveDevice": {
+      "rva": 195444,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGenerateSnapshotName": {
+      "rva": 43702,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteWorkerThread": {
+      "rva": 44158,
+      "size": 0,
+      "tag": 10
+    },
+    "VspProtectDiffAreaClusters": {
+      "rva": 170918,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetThreadHardErrorsAreDisabled": {
+      "rva": 33416,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_PRE_EXPOSURE_ENTER": {
+      "rva": 35320,
+      "size": 0,
+      "tag": 10
+    },
+    "VspTableCompareRoutine": {
+      "rva": 52258,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_PROTECTED_BITMAP_LEAVE": {
+      "rva": 35656,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSignalWorker": {
+      "rva": 63164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 33348,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGetLengthInfo": {
+      "rva": 64978,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseRundownProtectionCacheAware": {
+      "rva": 33184,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateNewDiffAreaBlockAllocate": {
+      "rva": 126314,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFsSizeInformation": {
+      "rva": 44830,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseDiffAreaSpaceWaiters": {
+      "rva": 74290,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 33000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGUIDFromString": {
+      "rva": 33356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryInformationFile": {
+      "rva": 32936,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 29581,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGetAttributeRecord": {
+      "rva": 24224,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFsTimerDpc": {
+      "rva": 81840,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueueDismountCleanup": {
+      "rva": 144724,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSignalContext": {
+      "rva": 44798,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_SET_STRING": {
+      "rva": 36112,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_REMOUNT_LEAVE": {
+      "rva": 35560,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_SET_DWORD": {
+      "rva": 36032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 32876,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 33336,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFileExtents": {
+      "rva": 28162,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteTableEntry": {
+      "rva": 42994,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFindSnapshot": {
+      "rva": 65858,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetThreadId": {
+      "rva": 33164,
+      "size": 0,
+      "tag": 10
+    },
+    "VspJoinLists": {
+      "rva": 9574,
+      "size": 0,
+      "tag": 10
+    },
+    "VspStartDiffAreaFileCleanupTimer": {
+      "rva": 17182,
+      "size": 0,
+      "tag": 10
+    },
+    "VOLSNAP_APPINFO_GUID_SYSTEM_HIDDEN": {
+      "rva": 35096,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetFileSize": {
+      "rva": 46270,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryDeviceName": {
+      "rva": 64386,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryStableGuid": {
+      "rva": 64672,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 210643,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLowPriorityWorkItem": {
+      "rva": 8664,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOptimizeDiffAreaFileLocation": {
+      "rva": 82994,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_START_SESSION": {
+      "rva": 36000,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSqmPriorityInversion": {
+      "rva": 47344,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDiffAreaFillWorker": {
+      "rva": 118090,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAreIrpBitsClear": {
+      "rva": 44414,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetMaxDiffAreaSize": {
+      "rva": 140354,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleasePagedResource": {
+      "rva": 150328,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryApplicationInfo": {
+      "rva": 159752,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInitializeBlockTables": {
+      "rva": 157498,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseWithResource": {
+      "rva": 41092,
+      "size": 0,
+      "tag": 10
+    },
+    "VspUpperFindNextForwardRunClear": {
+      "rva": 67084,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCancelRevert": {
+      "rva": 142058,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 33048,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendPrepareAndAbortSnapshot": {
+      "rva": 69160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeRundownProtectionCacheAware": {
+      "rva": 33300,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadCompletionForReadSnapshot": {
+      "rva": 156170,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDuplicateObject": {
+      "rva": 33344,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueueWorkItem": {
+      "rva": 41804,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAreDiagsTurnedOn": {
+      "rva": 42142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlStringFromGUID": {
+      "rva": 32892,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRevertAtStartup": {
+      "rva": 190598,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 33424,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeAccessCheck": {
+      "rva": 33088,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadjustBitmap": {
+      "rva": 121752,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEnumerateGenericTableAvl": {
+      "rva": 33072,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateContext": {
+      "rva": 4298,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsSetup": {
+      "rva": 208902,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 33144,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 32864,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsNtfsBootSector": {
+      "rva": 62748,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTableUpdates": {
+      "rva": 126856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterBootDriverReinitialization": {
+      "rva": 33440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwWaitForSingleObject": {
+      "rva": 33224,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceProperty": {
+      "rva": 33396,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementDeviceRefCount": {
+      "rva": 8324,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetBcFailureMode": {
+      "rva": 68888,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPnpCleanupDangling": {
+      "rva": 145008,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_IO_VOLUME_MOUNT": {
+      "rva": 35160,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_SET_IGNORABLE_ENTER": {
+      "rva": 35448,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetIoPriorityHint": {
+      "rva": 32836,
+      "size": 0,
+      "tag": 10
+    },
+    "VspActivateSnapshots": {
+      "rva": 181670,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementWaitBlock": {
+      "rva": 65046,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPost": {
+      "rva": 92636,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapCleanup": {
+      "rva": 14514,
+      "size": 0,
+      "tag": 10
+    },
+    "VspValidateUnusedAllocationList": {
+      "rva": 63768,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetInformationThread": {
+      "rva": 33332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoVolumeDeviceToDosName": {
+      "rva": 33212,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_ACTIVATE_LOOP_ENTER": {
+      "rva": 35672,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeBcStream": {
+      "rva": 13542,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementBandwidthContractRefCount": {
+      "rva": 7714,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateWorkerThread": {
+      "rva": 94450,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetIgnorableBlocksInBitmapWorker": {
+      "rva": 176036,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateTempTableEntry": {
+      "rva": 41662,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 32900,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 29632,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetTableIrpPriorityHint": {
+      "rva": 47448,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOpenDiffAreaFile": {
+      "rva": 84698,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeFileExtentList": {
+      "rva": 45032,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_SETIFMIN_DWORD": {
+      "rva": 36096,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTableUpdatesCompletionLoop": {
+      "rva": 107548,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteSnapshot": {
+      "rva": 146884,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 28588,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_ADD_STREAMROW": {
+      "rva": 36128,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOnDiskIo": {
+      "rva": 94910,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwMapViewOfSection": {
+      "rva": 33004,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCompareMemoryForTableEntry": {
+      "rva": 47960,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRewriteInitialBitmap": {
+      "rva": 111194,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDestroyAllSnapshots": {
+      "rva": 106264,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetPrepareVolumeForOffline": {
+      "rva": 69696,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementIrpRefCountWorker": {
+      "rva": 95550,
+      "size": 0,
+      "tag": 10
+    },
+    "StorSqmCleanup": {
+      "rva": 30342,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_TARGET_DEVICE_REMOVE_CANCELLED": {
+      "rva": 35240,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGetControlBlockFileObject": {
+      "rva": 46352,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObGetObjectSecurity": {
+      "rva": 33376,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRevertCopy": {
+      "rva": 193548,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchReadjustBitmap": {
+      "rva": 122550,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMediumPriorityWorkItem": {
+      "rva": 8790,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteSnapshotCompletion": {
+      "rva": 94394,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeLazyContext": {
+      "rva": 51528,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 32908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsTerminateSystemThread": {
+      "rva": 33276,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsZeroGUID": {
+      "rva": 64348,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_ADJUST_BITMAP_LEAVE": {
+      "rva": 35368,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddCopyTargetsToBitmap": {
+      "rva": 18906,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquire": {
+      "rva": 40966,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRemoveControlItemInfoFromLookupTable": {
+      "rva": 88048,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyWaitForExtensionWrites": {
+      "rva": 65088,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateStartBlockWorker": {
+      "rva": 94060,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 36160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 32964,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInsertWithAllocateAndWait": {
+      "rva": 63418,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPrepareForCriticalIo": {
+      "rva": 93332,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetApplicationFlags": {
+      "rva": 142132,
+      "size": 0,
+      "tag": 10
+    },
+    "VspVolumeRefCountCompletionRoutine": {
+      "rva": 60884,
+      "size": 0,
+      "tag": 10
+    },
+    "RootControl": {
+      "rva": 37192,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInsertFileExtent": {
+      "rva": 44956,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPinBootStat": {
+      "rva": 58462,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIncrementRefCount": {
+      "rva": 10658,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryMinimumDiffAreaFileSize": {
+      "rva": 56928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 32860,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 28632,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_IO_VOLUME_LOCK": {
+      "rva": 35176,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSnapshotLookupAllocateRoutine": {
+      "rva": 66100,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeLockSubjectContext": {
+      "rva": 33096,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsSystemOnBattery": {
+      "rva": 51144,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 33480,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlDeleteElementGenericTable": {
+      "rva": 23832,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReadStateEvent": {
+      "rva": 33236,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapReadVolume": {
+      "rva": 18578,
+      "size": 0,
+      "tag": 10
+    },
+    "VspHasChanged": {
+      "rva": 170818,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPostSendEndCommitSnapshot": {
+      "rva": 79974,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_PREPARE_LEAVE": {
+      "rva": 35304,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyDataWorker": {
+      "rva": 164394,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadSnapshotPhase3": {
+      "rva": 148218,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSizeofWorkItem": {
+      "rva": 33324,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteWithAllocateAndWait": {
+      "rva": 63192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFsControlFile": {
+      "rva": 32924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearBit": {
+      "rva": 32788,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFlushAndHoldWrites": {
+      "rva": 82210,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 37160,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueueMediumPriorityWorkItem": {
+      "rva": 9054,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPerformPreExposure": {
+      "rva": 88314,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFileExtentsFromFileRecord": {
+      "rva": 27108,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_ACDC_POWER_SOURCE": {
+      "rva": 35800,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildSynchronousFsdRequest": {
+      "rva": 33256,
+      "size": 0,
+      "tag": 10
+    },
+    "StorSqmSetDWORD": {
+      "rva": 29878,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFlushAndHoldWriteIrpsPart1": {
+      "rva": 52984,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryApplicationFlags": {
+      "rva": 142270,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoInitializeWorkItem": {
+      "rva": 33288,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetPreCopyAmounts": {
+      "rva": 142358,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckDiffAreaFileLocation": {
+      "rva": 136844,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 33468,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateDiffAreaSpaceWithoutChecks": {
+      "rva": 48942,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLookupElementGenericTableAvl": {
+      "rva": 33068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 32868,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 36272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 33040,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryOffline": {
+      "rva": 65678,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 33044,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteElementGenericTableAvl": {
+      "rva": 33116,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPageWriteAreaFileMap": {
+      "rva": 135502,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTagPriority": {
+      "rva": 33232,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyExtents": {
+      "rva": 75974,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase4": {
+      "rva": 150712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwReadFile": {
+      "rva": 33052,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase5": {
+      "rva": 47276,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAutoCleanup": {
+      "rva": 62596,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIncrementVolumeRefCount": {
+      "rva": 44750,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCheckOnlineCompletionRoutine": {
+      "rva": 10292,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteVolumePhase1": {
+      "rva": 130768,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddVolumeToDiffArea": {
+      "rva": 139662,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCallDriver": {
+      "rva": 48410,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendEndCommitSnapshot": {
+      "rva": 52020,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddControlBlocks": {
+      "rva": 99078,
+      "size": 0,
+      "tag": 10
+    },
+    "VOLSNAP_DIAG_TRACE_PROVIDER": {
+      "rva": 35272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteSymbolicLink": {
+      "rva": 32944,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquireCriticalAndRoot": {
+      "rva": 41272,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapDefaultDispatch": {
+      "rva": 44326,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlLookupElementGenericTable": {
+      "rva": 24030,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateSecurityDescriptor": {
+      "rva": 54352,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInsertWithAllocateAndWaitNP": {
+      "rva": 88712,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTableFreeRoutine": {
+      "rva": 52424,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetBit": {
+      "rva": 32796,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDetermineWorkerQueue": {
+      "rva": 41722,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteDiffAreaFilesWorker": {
+      "rva": 143212,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseCritical": {
+      "rva": 41210,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsSetThreadHardErrorsAreDisabled": {
+      "rva": 33412,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQuerySnapshotSupplemental": {
+      "rva": 117618,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMarkFreeSpaceInBitmap": {
+      "rva": 59624,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryListOfExtents": {
+      "rva": 45076,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOpenDiagRegistryKey": {
+      "rva": 42474,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLookupTempTableEntryFull": {
+      "rva": 41340,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryEpic": {
+      "rva": 65618,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 4152,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTriggerDpc": {
+      "rva": 148380,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteTableUpdatesCompletion": {
+      "rva": 107704,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContext": {
+      "rva": 33100,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCleanupInitialSnapshot": {
+      "rva": 157650,
+      "size": 0,
+      "tag": 10
+    },
+    "VspIsVolumeReadyForDelNotifications": {
+      "rva": 68106,
+      "size": 0,
+      "tag": 10
+    },
+    "VspUnpackInteger": {
+      "rva": 24446,
+      "size": 0,
+      "tag": 10
+    },
+    "VspStartCopyOnWrite": {
+      "rva": 146360,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInsertTempTableEntry": {
+      "rva": 41412,
+      "size": 0,
+      "tag": 10
+    },
+    "VspClearFileObject": {
+      "rva": 65434,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadCompletionRoutine": {
+      "rva": 10192,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquireWithResource": {
+      "rva": 41014,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allrem": {
+      "rva": 33136,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGetFileObjectFromIrp": {
+      "rva": 48066,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAbortTableEntryWorker": {
+      "rva": 106054,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeBitMap": {
+      "rva": 33076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAreBitsSet": {
+      "rva": 32808,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPreExposeDevices": {
+      "rva": 69370,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetVersion": {
+      "rva": 33132,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapWriteSnapshot": {
+      "rva": 15458,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLogError": {
+      "rva": 11998,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDeleteTableEntryWorker": {
+      "rva": 42724,
+      "size": 0,
+      "tag": 10
+    },
+    "VsErrorLogSequence": {
+      "rva": 37200,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetDiffAreaFileObject": {
+      "rva": 48334,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFileExtentsFromMappingPairs": {
+      "rva": 24540,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRevertCleanup": {
+      "rva": 187670,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWaitForWorkerThreadsToExit": {
+      "rva": 43946,
+      "size": 0,
+      "tag": 10
+    },
+    "IoUninitializeWorkItem": {
+      "rva": 29304,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateDiffAreaSpace": {
+      "rva": 125502,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryFileRecord": {
+      "rva": 26940,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapTargetDeviceNotification": {
+      "rva": 19422,
+      "size": 0,
+      "tag": 10
+    },
+    "AvlInitialize": {
+      "rva": 23880,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryVolumeName": {
+      "rva": 5856,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeContext": {
+      "rva": 4326,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLookupTempTableEntry": {
+      "rva": 41378,
+      "size": 0,
+      "tag": 10
+    },
+    "VspKillTableUpdates": {
+      "rva": 107180,
+      "size": 0,
+      "tag": 10
+    },
+    "VspKickOffPreCopyOnWrite": {
+      "rva": 155490,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryMftVolumeOffset": {
+      "rva": 25770,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_ACTIVATE_LEAVE": {
+      "rva": 35432,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetOfflineBit": {
+      "rva": 110966,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_IO_VOLUME_LOCK_FAILED": {
+      "rva": 35192,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCreateStartBlock": {
+      "rva": 87386,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 33168,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAllocateDelNotifyRange": {
+      "rva": 68292,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItem": {
+      "rva": 33216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimer": {
+      "rva": 33172,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetDeviceInterfaceState": {
+      "rva": 33388,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapWrite": {
+      "rva": 17140,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwEventEnabled": {
+      "rva": 33160,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAddLocationDescription": {
+      "rva": 72856,
+      "size": 0,
+      "tag": 10
+    },
+    "SQM_END_SESSION": {
+      "rva": 36016,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_TARGET_DEVICE_QUERY_REMOVE": {
+      "rva": 35224,
+      "size": 0,
+      "tag": 10
+    },
+    "VspComputeInitialBitmap": {
+      "rva": 112634,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAcquireCancelSpinLock": {
+      "rva": 33016,
+      "size": 0,
+      "tag": 10
+    },
+    "VspMergeQueryFreeBlock": {
+      "rva": 76328,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleaseTableEntry": {
+      "rva": 141348,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSystemVolumeInformationFolder": {
+      "rva": 33024,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSendPrecopy": {
+      "rva": 149790,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGrowDiffArea": {
+      "rva": 123940,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReadSnapshotPhase1": {
+      "rva": 80474,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSynchronousIo": {
+      "rva": 72148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertElementGenericTableAvl": {
+      "rva": 33064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireRundownProtectionCacheAware": {
+      "rva": 33196,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_END_COMMIT_ENTER": {
+      "rva": 35384,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRevertBlocks": {
+      "rva": 91478,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDeviceReference": {
+      "rva": 33248,
+      "size": 0,
+      "tag": 10
+    },
+    "VspRestartDiffAreaTimers": {
+      "rva": 8548,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 33492,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryCopiedBitmap": {
+      "rva": 168470,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteInitialBitmap": {
+      "rva": 110074,
+      "size": 0,
+      "tag": 10
+    },
+    "VspScheduleWriteTrigger": {
+      "rva": 148632,
+      "size": 0,
+      "tag": 10
+    },
+    "VspSetGptAttributes": {
+      "rva": 184704,
+      "size": 0,
+      "tag": 10
+    },
+    "VspInsertTableEntry": {
+      "rva": 43446,
+      "size": 0,
+      "tag": 10
+    },
+    "VspReleasePagedResourceIfAcquired": {
+      "rva": 49632,
+      "size": 0,
+      "tag": 10
+    },
+    "VspGetGptAttributes": {
+      "rva": 64884,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCompareMemoryWithCopyIrp": {
+      "rva": 47564,
+      "size": 0,
+      "tag": 10
+    },
+    "VspWriteApplicationInfo": {
+      "rva": 140092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 32896,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryMinShrinkSize": {
+      "rva": 187984,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDetermineGrowIncrease": {
+      "rva": 46518,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryCopyFreeBitmap": {
+      "rva": 102772,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchOpenControlBlockFileWorker": {
+      "rva": 184162,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapCreate": {
+      "rva": 204856,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 33484,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_DISMOUNT_ENTER": {
+      "rva": 35512,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFixupFileRecord": {
+      "rva": 24078,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_VOLUME_SAFE_LEAVE": {
+      "rva": 35752,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAdminSid": {
+      "rva": 48490,
+      "size": 0,
+      "tag": 10
+    },
+    "VspAcquirePagedResourceIfReleased": {
+      "rva": 49594,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPnpTimerDpc": {
+      "rva": 145158,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInsertElementGenericTableFullAvl": {
+      "rva": 33452,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_VALIDATE_FILES_LEAVE": {
+      "rva": 35720,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateDriverObjectExtension": {
+      "rva": 33448,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_REVERT_LEAVE": {
+      "rva": 35624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 32916,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetFileObjectGenericMapping": {
+      "rva": 33092,
+      "size": 0,
+      "tag": 10
+    },
+    "VspLaunchAdjustBitmapContext": {
+      "rva": 64746,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 29669,
+      "size": 0,
+      "tag": 10
+    },
+    "VspFreeIrp": {
+      "rva": 42068,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 29702,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 29660,
+      "size": 0,
+      "tag": 10
+    },
+    "VolSnapReadFilter": {
+      "rva": 10344,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 32780,
+      "size": 0,
+      "tag": 10
+    },
+    "VSP_DIAG_DELETE_PROCESS_ENTER": {
+      "rva": 35576,
+      "size": 0,
+      "tag": 10
+    },
+    "IoGetIoPriorityHint": {
+      "rva": 29162,
+      "size": 0,
+      "tag": 10
+    },
+    "VspQueryNamesOfSnapshots": {
+      "rva": 60908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterDriverReinitialization": {
+      "rva": 33444,
+      "size": 0,
+      "tag": 10
+    },
+    "VspCopyData": {
+      "rva": 165390,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 210996,
+      "size": 0,
+      "tag": 10
+    },
+    "VspOpenControlBlockFile": {
+      "rva": 136218,
+      "size": 0,
+      "tag": 10
+    },
+    "VspDecrementIrpRefCount": {
+      "rva": 95084,
+      "size": 0,
+      "tag": 10
+    },
+    "VspPostCleanupFilter": {
+      "rva": 19172,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

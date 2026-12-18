@@ -1,0 +1,405 @@
+{
+  "sha256": "5ce1c84dd71ceb470c1605bf3b24339f95daf0681f8aaa73b44358f98a016291",
+  "bytes": 15872,
+  "iterations": 2000,
+  "repetitions": 5,
+  "rows": [
+    {
+      "index": 0,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 1,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 2,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 3,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 4,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 5,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 6,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 7,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 0
+    },
+    {
+      "index": 8,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 9,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 10,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 11,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 12,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 13,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 14,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 15,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 1
+    },
+    {
+      "index": 16,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 17,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 18,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 19,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 20,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 21,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 22,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 23,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 2
+    },
+    {
+      "index": 24,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 25,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 26,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 27,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 28,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 29,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 30,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 31,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 3
+    },
+    {
+      "index": 32,
+      "direct": true,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 33,
+      "direct": false,
+      "success": true,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 34,
+      "direct": true,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 35,
+      "direct": false,
+      "success": false,
+      "offset": 0,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 36,
+      "direct": true,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 37,
+      "direct": false,
+      "success": true,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 38,
+      "direct": true,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4
+    },
+    {
+      "index": 39,
+      "direct": false,
+      "success": false,
+      "offset": 4,
+      "iterations": 2000,
+      "repeat": 4
+    }
+  ],
+  "report_rva": 33280,
+  "state_rva": 32768,
+  "labels": {
+    "dispatch": 4096,
+    "family_ready": 4199,
+    "software_mode": 4228,
+    "known": 4231,
+    "native": 4410,
+    "native_opcode": 4415,
+    "fallback": 4420,
+    "fallback_opcode": 4425,
+    "atomic": 4430,
+    "trap": 4488,
+    "qpc": 4493,
+    "entry": 4523,
+    "loop_0": 4598,
+    "loop_1": 4845,
+    "loop_2": 5092,
+    "loop_3": 5339,
+    "loop_4": 5586,
+    "loop_5": 5833,
+    "loop_6": 6080,
+    "loop_7": 6327,
+    "loop_8": 6574,
+    "loop_9": 6821,
+    "loop_10": 7068,
+    "loop_11": 7315,
+    "loop_12": 7562,
+    "loop_13": 7809,
+    "loop_14": 8056,
+    "loop_15": 8303,
+    "loop_16": 8550,
+    "loop_17": 8797,
+    "loop_18": 9044,
+    "loop_19": 9291,
+    "loop_20": 9538,
+    "loop_21": 9785,
+    "loop_22": 10032,
+    "loop_23": 10279,
+    "loop_24": 10526,
+    "loop_25": 10773,
+    "loop_26": 11020,
+    "loop_27": 11267,
+    "loop_28": 11514,
+    "loop_29": 11761,
+    "loop_30": 12008,
+    "loop_31": 12255,
+    "loop_32": 12502,
+    "loop_33": 12749,
+    "loop_34": 12996,
+    "loop_35": 13243,
+    "loop_36": 13490,
+    "loop_37": 13737,
+    "loop_38": 13984,
+    "loop_39": 14231,
+    "failed": 14444,
+    "finish": 14461
+  },
+  "entry_rva": 4523,
+  "imports": [
+    [
+      "ntoskrnl.exe",
+      [
+        "KeNumberProcessors"
+      ]
+    ],
+    [
+      "hal.dll",
+      [
+        "KeQueryPerformanceCounter"
+      ]
+    ]
+  ],
+  "actual_UD_path": "LOCK CMPXCHG8B [EDI] -> installed KiTrap06 backend",
+  "clock": "guest HAL KeQueryPerformanceCounter; frequency read at runtime",
+  "scope": "microbenchmark in an isolated UP DX4 WinPE; no full-system performance claim",
+  "included_in_release_ISO": false
+}

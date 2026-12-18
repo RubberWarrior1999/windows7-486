@@ -1,0 +1,13 @@
+{
+  "scope": "runtime observer only; no guest binary or memory modified",
+  "old_control_report": "native-runtime-state-control.json",
+  "discard_old_control_reported_cpu_mhz": true,
+  "reason": "Early observer read PCR+0x3c0 instead of following PCR.Prcb to PRCB.MHz",
+  "correct_PDB_offsets": {
+    "KPCR.Prcb": "0x20",
+    "KPCR.PrcbData": "0x120",
+    "KPRCB.MHz": "0x3c0"
+  },
+  "corrected_native_MHz_observed": 83,
+  "all_other_old_control_checks_unaffected": true
+}

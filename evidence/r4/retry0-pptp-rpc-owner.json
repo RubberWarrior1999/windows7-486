@@ -1,0 +1,81 @@
+{
+  "generated_utc": "2026-11-30T12:45:55.770412+00:00",
+  "read_only": true,
+  "snapshot_sha256": "2531f4be575bf44a013a88cdc21e9ab6e4a7d7edcdc4e21107f43fb0aa09e469",
+  "workers": [
+    {
+      "thread_id": 32,
+      "thread_address": "0x82df1570",
+      "alpc_message_id": 2391765632,
+      "message": "0x8e8f7280",
+      "message_pointer_source_field": "AlpcMessageId",
+      "message_fields": {
+        "WaitingThread": "0x82df1570",
+        "PortQueue": "0x834caaf0",
+        "OwnerPort": "0x8343e598",
+        "CommunicationInfo": "0x8eabdb88",
+        "ConnectionPort": "0x834caaf0",
+        "ServerThread": "0x835ee030"
+      },
+      "ports": {
+        "ConnectionPort": {
+          "port": "0x834caaf0",
+          "owner": {
+            "address": "0x834bdd40",
+            "pid": 1076,
+            "name": "svchost.exe"
+          },
+          "queue_lengths": {
+            "MainQueueLength": 0,
+            "PendingQueueLength": 50,
+            "WaitQueueLength": 0
+          }
+        },
+        "ServerCommunicationPort": {
+          "port": "0x8343e470",
+          "owner": {
+            "address": "0x834bdd40",
+            "pid": 1076,
+            "name": "svchost.exe"
+          },
+          "queue_lengths": {
+            "MainQueueLength": 0,
+            "PendingQueueLength": 0,
+            "WaitQueueLength": 0
+          }
+        },
+        "ClientCommunicationPort": {
+          "port": "0x8343e598",
+          "owner": {
+            "address": "0x82dcd420",
+            "pid": 4,
+            "name": "System"
+          },
+          "queue_lengths": {
+            "MainQueueLength": 0,
+            "PendingQueueLength": 0,
+            "WaitQueueLength": 0
+          }
+        }
+      },
+      "ndis_workitem_dwords": [
+        "0x8362d220",
+        "0x8561e1da",
+        "0x0",
+        "0x890",
+        "0x85683005",
+        "0x8362d220",
+        "0x0",
+        "0x0",
+        "0x40000000",
+        "0x8349c900",
+        "0x834170e0",
+        "0x833104c8",
+        "0x8",
+        "0x218",
+        "0x835e4d01",
+        "0x280"
+      ]
+    }
+  ]
+}

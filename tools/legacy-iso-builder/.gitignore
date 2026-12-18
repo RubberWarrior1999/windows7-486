@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.iso
+*.wim
+*.img
+*.exe
+*.dll
+*.partial
+private-assets/
+work-*/

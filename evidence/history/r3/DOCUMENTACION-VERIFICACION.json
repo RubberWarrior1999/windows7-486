@@ -1,0 +1,130 @@
+{
+  "status": "pass",
+  "iso_sha256": "1f80eafc851b58fe5f225c5f63823389a8a1f5bb493442072febd37b4347a939",
+  "first_stage_completed": true,
+  "full_install_validated": false,
+  "changed_ranges": 503,
+  "labels": 268,
+  "critical_offsets": 13,
+  "files": [
+    {
+      "path": "ARCHIVOS-INSTALADOS-r3.json",
+      "bytes": 17694,
+      "sha256": "e889e3cf056f37f2c467fdef7844e97764514083c522132e76aa14de8295fb3b"
+    },
+    {
+      "path": "BCD-INSTALADO-r3.json",
+      "bytes": 4689,
+      "sha256": "32ab7a722d3e6133b6151df9f3918404ec50a07ff3ab31a6599aa6997662ebb5"
+    },
+    {
+      "path": "CAMBIOS-RVA.csv",
+      "bytes": 42721,
+      "sha256": "ae0208ca7f6af39875399c695431c217d88da7098a0c093444eb50c1d5b88507"
+    },
+    {
+      "path": "CAMBIOS-RVA.json",
+      "bytes": 165829,
+      "sha256": "01568787828be8bd98e42eb6e4542ea7c7dd9531c7aaf3048e0ba774706d1171"
+    },
+    {
+      "path": "COMPONENTES-HASHES.json",
+      "bytes": 3644,
+      "sha256": "7dd384c4ad40374f487ddc446ad5fe4db257f7de84887736421576fa61784f0e"
+    },
+    {
+      "path": "CONSTRUCCION-ENTRADAS.json",
+      "bytes": 2887,
+      "sha256": "e4e9b6d259c94f7bfbd4061ce61bbf649cc0918426a3c8d7129242b36e5e56c6"
+    },
+    {
+      "path": "COPIAS-INTEGRADAS.json",
+      "bytes": 56643,
+      "sha256": "d251f79a7bda86ffc8b82b5398398a3063419340e48d8c927a3728a4fd830b12"
+    },
+    {
+      "path": "DELTA-VERIFICACION.json",
+      "bytes": 350,
+      "sha256": "9a4b3333df3c6cd322d6f76bcf838247e55b544a9f7a7cc82124781c2f265c96"
+    },
+    {
+      "path": "ESTADO-CIERRE-r3.json",
+      "bytes": 1920,
+      "sha256": "9a11dab299927ab72761abdb8b0bfcfc330267bd8dd9d26b2f6013529005ef3a"
+    },
+    {
+      "path": "ESTRUCTURAS-OFFSETS.json",
+      "bytes": 60712,
+      "sha256": "0fce824c832b4083ba76051b2c2b3dd9b280d69e420827eb42d399e67719141e"
+    },
+    {
+      "path": "ETIQUETAS-RVA.csv",
+      "bytes": 13839,
+      "sha256": "496036b9a8cb7fca95627d42ac417d2f8e8a74548e9860e0e9fafef89698a50f"
+    },
+    {
+      "path": "ETIQUETAS-RVA.json",
+      "bytes": 42206,
+      "sha256": "5be1978dcfeb973adf76a17663daff3f5d0d4db70dfcfb0d4a557fc10dbbdc22"
+    },
+    {
+      "path": "FALLO-0x78-r2.json",
+      "bytes": 8271,
+      "sha256": "ed2662e5ae1d5d2009ef489bf5d3a2d5a6053957f555378d5ff57d65e398bd17"
+    },
+    {
+      "path": "FALLO-PROCESS1-r3.json",
+      "bytes": 1645,
+      "sha256": "e7438ca7f4216a77e59bf512c83cafa55ef0edb1cb320d0980e8c57c807076d5"
+    },
+    {
+      "path": "INFORME-TECNICO-R3.txt",
+      "bytes": 18445,
+      "sha256": "e88545722d4b72d4931a4e21a4ba8c4f37569b1011b70b903604065763e56d15"
+    },
+    {
+      "path": "OFFSETS-CLAVE.csv",
+      "bytes": 1308,
+      "sha256": "7425a0d2fa0a90c5b187f25f28f6e62a05156f5c7591fa4dd7dca5c968e2b375"
+    },
+    {
+      "path": "OFFSETS-CLAVE.json",
+      "bytes": 3399,
+      "sha256": "5971a809be4b9f2aef2607b0ca121b4954c3bdfb5444a1e437fa9ff2da6a25a9"
+    },
+    {
+      "path": "PIT-ACARREO-r3.json",
+      "bytes": 3695,
+      "sha256": "99ab71d5b60115d3c709e9b47105f002eabbb075f9bbf3ceb2c976f98289fe40"
+    },
+    {
+      "path": "R90-RECONSTRUCCION-VERIFICADA.json",
+      "bytes": 606,
+      "sha256": "3b2e16ce911fa23d686227c2bfb2aef963a998f9eb53d9353b93c66fd9920405"
+    },
+    {
+      "path": "R91-RECONSTRUCCION-VERIFICADA.json",
+      "bytes": 606,
+      "sha256": "1bee7959daaf2e0322567f89693a7e1ec6a5c529dc50f17610e1b0e61cb8d17f"
+    },
+    {
+      "path": "REPRODUCIR-ISO-R3.txt",
+      "bytes": 8109,
+      "sha256": "dfd8240e1f0e0408b7004e7eac049dea1aa3d3541bf3324b06a51adc744d8965"
+    },
+    {
+      "path": "SCRIPTS-INVENTARIO.json",
+      "bytes": 10050,
+      "sha256": "7240bf52fe27a756f1e160630ed5a2ca10fc41b9a59892e3e52ef7a55df88705"
+    },
+    {
+      "path": "SECCIONES-PE.json",
+      "bytes": 30206,
+      "sha256": "9c728573347a608613950691e87f0d8a5110fad6e7fb00c33bc7d1359f396dfa"
+    }
+  ],
+  "rebuild_modes_verified": [
+    "frozen_wims",
+    "reintegrate"
+  ]
+}

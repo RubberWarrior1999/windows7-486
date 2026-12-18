@@ -1,0 +1,85 @@
+{
+  "status": "pass",
+  "exe_sha256": "3d6fc7fc896ce6a4d22209d5986329099eb785b13ed2a416e3e2eb9e3e631867",
+  "exe_bytes": 26846203,
+  "diagnostic": {
+    "status": "pass",
+    "frozen": true,
+    "embedded_python": "3.14.7",
+    "pycdlib": "1.22.0",
+    "profiles": [
+      "Windows 7 SP1 x86 / HOT-433A / r6 RC2 / multiedición",
+      "Windows Vista SP2 x86 / HOT-433A / r14 RC2 / multiedición"
+    ],
+    "bundled_files_verified": 119,
+    "wimlib": "1.14.5",
+    "gui_initialized": true,
+    "tcl_version": "9.0.4",
+    "embedded_patch_packages_verified": 4,
+    "supported_editions": {
+      "windows7": [
+        "Starter",
+        "HomeBasic",
+        "HomePremium",
+        "Professional",
+        "Ultimate"
+      ],
+      "vista": [
+        "Business",
+        "HomeBasic",
+        "HomePremium",
+        "Ultimate",
+        "HomeBasicN",
+        "BusinessN",
+        "Starter"
+      ]
+    },
+    "GUI_requires_only_original_ISO": true,
+    "host_registry_or_BCD_modified": false,
+    "ISO_built": false,
+    "VM_started": false
+  },
+  "source_was_only_build_input": true,
+  "profile_detected": "vista",
+  "default_Downloads_destination_used": true,
+  "python_absent_from_PATH": true,
+  "guard_tests_passed": 30,
+  "Vista_original_ISO_build": {
+    "status": "iso_created_all_files_verified",
+    "bytes": 6049538048,
+    "sha256": "2cefcee5d4a42626462eac470d8d196b346c664e7ce07a77f2ac9ea915009082",
+    "payloads_verified": 745,
+    "install_images_per_CPU_route": 7,
+    "checkpoint_inputs_survive_EXE_exit": true
+  },
+  "base_profiles_and_delta_packages_changed": false,
+  "BCD_object_key_binding_added": true,
+  "Windows7_expanded_recipe_matches_accepted_release": true,
+  "Windows7_WIM_build_repeated": false,
+  "new_guest_boot_or_installation_test": false,
+  "elapsed_seconds": 481.0,
+  "version": "0.1.0",
+  "revision": "Vista and Windows 7 multiedition",
+  "date": "2026-12-18",
+  "host": "Windows 11 x64",
+  "code_signed": false,
+  "base_profiles_and_four_delta_packages_unchanged": true,
+  "source_guard_tests_passed": 30,
+  "registry_evidence": "VISTA-EDITION-VALIDATION.json",
+  "runtime_source_sha256": {
+    "build_iso.py": "ac7c4103485e2fdabcf6a20f66bab527fce0fb4120c03c03feecd0ae7e877350",
+    "legacy_iso/__init__.py": "475e14a956f61afcdcdf04d627203fc822c4e143b459ce859001a3a48ba5b482",
+    "legacy_iso/automatic.py": "6b7b707c8087d34fad9202378b637b2e029c535f3c4e10d73f53e3a0c8c144d9",
+    "legacy_iso/delta.py": "0fc858e4fbe281f160f498e4b1f234089d5e85c2da539de40864306982b0aae1",
+    "legacy_iso/editions.py": "bd73b3a5153d9f39ceb2e82357f4ec818eaacb8b9838049759a6556f30ac6555",
+    "legacy_iso/engine.py": "3c63d7768b9736d81321b10d3ed9b92131cea1680e8b6a855ea8a9ce93b0dbbf",
+    "legacy_iso/fixed_dates.py": "e90e25b504b26894654e1a839a9701bb340f2a9bd44200f7046bacceb00ddcad",
+    "legacy_iso/gui.py": "6967a4da9f1b583b50e5d5477f2ed80c86a67ebe3067d434248e92618ec5d177",
+    "legacy_iso/hive.py": "3128e1543c693c4a329621373836eee93e42a81cb97855ad0fdd2897d3328b57",
+    "legacy_iso/media.py": "6c2ddd401a822623a688ef7aa445e33516b45a61689a39675e971962086637a4",
+    "legacy_iso/profile.py": "f5964de6c2addff712f0049e014cb7d87f08663c9caac7a69cb1f8a4113c4687",
+    "legacy_iso/standalone.py": "23b1df87f411ae01c4740b1fc4c27908bec29ef7f335df463eb48a58d9e24891",
+    "legacy_iso/util.py": "3a070bfc7e263fccf00ab31d23e195f69b346ffd8cd4f32d36c7e0b895196e33",
+    "legacy_iso/wim.py": "f5cf0f6d23c7520597abbe7322bcfea17bc3561b7d8a0d4ec91d09dd8509eef6"
+  }
+}

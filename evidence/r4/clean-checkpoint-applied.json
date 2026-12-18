@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-30T17:08:17.759157+00:00",
+  "writes": [
+    {
+      "path": "/Windows/System32/config/SYSTEM",
+      "sha256": "ff8add2776cd320c700cbfe5e1ef1f0c20690a73e46b9554dc2835eaa58acec2"
+    },
+    {
+      "path": "/Windows/System32/nt486krn.exe",
+      "sha256": "a04bb5fe796ff043f3b73216f5afe69585621b115a632d529fc9f0df0ac75d97"
+    }
+  ],
+  "logs_preserved": [
+    {
+      "name": "SYSTEM.LOG1",
+      "sha256": "5a9b24edc4928ae968516429d6a5ff270a2983d49a309ce59bd9477db76f2905"
+    },
+    {
+      "name": "SYSTEM.LOG2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "original_checkpoint_untouched": true,
+  "current_vm_untouched": true,
+  "independent_read_only_verification_passed": true,
+  "completion3_not_forced": true,
+  "accounts_and_credentials_unchanged": true,
+  "runtime_test_started": false
+}

@@ -1,0 +1,142 @@
+{
+  "generated_utc": "2026-11-30T07:46:45.190142+00:00",
+  "parent_sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+  "current_sha256": "95bac40dda79f7f059dbb9ee8ef989edd01bbe87ee3c83fa6d230374acab968d",
+  "parent_bytes": 4117504,
+  "current_bytes": 4118016,
+  "range_count": 13,
+  "changed_or_appended_bytes": 536,
+  "ranges": [
+    {
+      "file_offset": "0x27e",
+      "end_exclusive": "0x27f",
+      "bytes": 1,
+      "old_hex": "1c",
+      "new_hex": "1d",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x295",
+      "end_exclusive": "0x296",
+      "bytes": 1,
+      "old_hex": "cc",
+      "new_hex": "ce",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x2c9",
+      "end_exclusive": "0x2ca",
+      "bytes": 1,
+      "old_hex": "30",
+      "new_hex": "40",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x2d0",
+      "end_exclusive": "0x2d3",
+      "bytes": 3,
+      "old_hex": "b4c43f",
+      "new_hex": "42f73e",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7d0",
+      "end_exclusive": "0x7d5",
+      "bytes": 5,
+      "old_hex": "0000000000",
+      "new_hex": "2e77376369",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7d8",
+      "end_exclusive": "0x7d9",
+      "bytes": 1,
+      "old_hex": "00",
+      "new_hex": "6c",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7dd",
+      "end_exclusive": "0x7df",
+      "bytes": 2,
+      "old_hex": "0000",
+      "new_hex": "3044",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7e1",
+      "end_exclusive": "0x7e2",
+      "bytes": 1,
+      "old_hex": "00",
+      "new_hex": "02",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7e5",
+      "end_exclusive": "0x7e7",
+      "bytes": 2,
+      "old_hex": "0000",
+      "new_hex": "d43e",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7f4",
+      "end_exclusive": "0x7f5",
+      "bytes": 1,
+      "old_hex": "00",
+      "new_hex": "20",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x7f7",
+      "end_exclusive": "0x7f8",
+      "bytes": 1,
+      "old_hex": "00",
+      "new_hex": "68",
+      "section": "PE headers or unmapped raw area",
+      "rva": null,
+      "appended": false
+    },
+    {
+      "file_offset": "0x129657",
+      "end_exclusive": "0x12965c",
+      "bytes": 5,
+      "old_hex": "8bc883c020",
+      "new_hex": "e9a4872d00",
+      "section": "PAGE",
+      "rva": "0x16a857",
+      "appended": false
+    },
+    {
+      "file_offset": "0x3ed400",
+      "end_exclusive": "0x3ed600",
+      "bytes": 512,
+      "old_hex": "",
+      "new_hex": "9c6085c00f842a0000008b505485d20f841f000000e8000000005805420000005052e84c78d2ff85c00f840500000083642410f961f7c3060000000f851000000050e8000000005805955dcfffc60000589d8bc883c020e90078d2ff57494e375f3438365f43495f4f4646000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "section": ".w7ci",
+      "rva": "0x443000",
+      "appended": true
+    }
+  ],
+  "other_components_identical_to_r3": true
+}

@@ -1,0 +1,1387 @@
+{
+  "status": "pass",
+  "sha256": "a04bb5fe796ff043f3b73216f5afe69585621b115a632d529fc9f0df0ac75d97",
+  "policy_cases": [
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "flags": "0x246",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "flags": "0x202",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "flags": "0x246",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "flags": "0x202",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "flags": "0x246",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "flags": "0x202",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "flags": "0x246",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "flags": "0x202",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "flags": "0x246",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "flags": "0x202",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "flags": "0x246",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "flags": "0x202",
+      "disabled": false,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "flags": "0x246",
+      "disabled": true,
+      "abi_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "flags": "0x202",
+      "disabled": true,
+      "abi_preserved": true
+    }
+  ],
+  "validation_cases": [
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x0",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x8",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x2",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x4",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x6",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xe",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0xffffffff",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r3",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "0x100",
+      "revision": "r4",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "pass": true
+    }
+  ],
+  "native_option_parser_cases": [
+    {
+      "base": "0x400000",
+      "options": "",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "NUMPROC=1",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "ci_initialize_flags": 0,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "TESTSIGNING",
+      "ci_initialize_flags": 14,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "DISABLE_INTEGRITY_CHECKS TESTSIGNING",
+      "ci_initialize_flags": 8,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "XDISABLE_INTEGRITY_CHECKS",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "WIN7_486_CI_OFF",
+      "ci_initialize_flags": 0,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "WIN7_486_CI_OFF TESTSIGNING",
+      "ci_initialize_flags": 8,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x400000",
+      "options": "XWIN7_486_CI_OFF",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "NUMPROC=1",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "ci_initialize_flags": 0,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "TESTSIGNING",
+      "ci_initialize_flags": 14,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "DISABLE_INTEGRITY_CHECKS TESTSIGNING",
+      "ci_initialize_flags": 8,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "XDISABLE_INTEGRITY_CHECKS",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "WIN7_486_CI_OFF",
+      "ci_initialize_flags": 0,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "WIN7_486_CI_OFF TESTSIGNING",
+      "ci_initialize_flags": 8,
+      "ci_enabled": 0,
+      "pass": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "XWIN7_486_CI_OFF",
+      "ci_initialize_flags": 6,
+      "ci_enabled": 1,
+      "pass": true
+    }
+  ],
+  "r3_rejection_reproduced": true,
+  "native_context_allocation_and_failure_preserved": true,
+  "old_sections_unchanged_except_hook": true
+}

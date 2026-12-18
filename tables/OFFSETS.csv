@@ -1,0 +1,34 @@
+﻿revision,component,label,rva,file_offset,before_hex,after_or_context_hex,baseline_or_note
+r3,ntoskrnl.exe,KiTrap06 hook global #UD,0x3757a,0x36d7a,8b5d608b7d68,e9811a400090,original
+r4 RC4,ntoskrnl.exe,KiTrap06 hook global #UD,0x3757a,0x36f7a,8b5d608b7d68,e981ca400090,original
+r3,ntoskrnl.exe,condición mínima CX8,0x3106c1,0x2cf0c1,0f89c5000000,909090909090,original
+r4 RC4,ntoskrnl.exe,condición mínima CX8,0x3106c1,0x2cf2c1,0f89c5000000,909090909090,original
+r3,ntoskrnl.exe,condición mínima TSC,0x3106c9,0x2cf0c9,0f84bd000000,909090909090,original
+r4 RC4,ntoskrnl.exe,condición mínima TSC,0x3106c9,0x2cf2c9,0f84bd000000,909090909090,original
+r3,ntoskrnl.exe,comprobación FPU conservada,0x3106cf,0x2cf0cf,807dd3000f84,807dd3000f84,original
+r4 RC4,ntoskrnl.exe,comprobación FPU conservada,0x3106cf,0x2cf2cf,807dd3000f84,807dd3000f84,original
+r3,winload.exe,ImgpFilterValidationFailure,0x29677,0x28c77,f6450c20,33dbeb21,original
+r4 RC4,winload.exe,ImgpFilterValidationFailure,0x29677,0x28c77,f6450c20,33dbeb21,original
+r3,bootmgr-app.exe,ImgpFilterValidationFailure,0x21eba,0x212ba,f6450c20,33dbeb21,original
+r4 RC4,bootmgr-app.exe,ImgpFilterValidationFailure,0x21eba,0x212ba,f6450c20,33dbeb21,original
+r3,halacpi.dll,HalpResetProcessorCounter,0xa3f6,0x97f6,e80b1b0000,e98e350200,r2
+r4 RC4,halacpi.dll,HalpResetProcessorCounter,0xa3f6,0x97f6,e80b1b0000,e98e350200,r2
+r3,halacpi.dll,HalpRestoreProcessorCounter,0xa44e,0x984e,64a1200000,e936350200,r2
+r4 RC4,halacpi.dll,HalpRestoreProcessorCounter,0xa44e,0x984e,64a1200000,e936350200,r2
+r3,halacpi.dll,WRMSR: instrucción que falló en r2 (conservada),0x110f4,0x104f4,0f30c20c00,0f30c20c00,original
+r4 RC4,halacpi.dll,WRMSR: instrucción que falló en r2 (conservada),0x110f4,0x104f4,0f30c20c00,0f30c20c00,original
+r3,ntoskrnl.exe,PspLocateSystemDll: llamada ZwCreateSection (sin parche),0x174714,0x133514,e84fedebff,e84fedebff,original
+r4 RC4,ntoskrnl.exe,PspLocateSystemDll: llamada ZwCreateSection (sin parche),0x174714,0x133714,e84fedebff,e84fedebff,original
+r3,ntoskrnl.exe,PspLocateSystemDll: KeBugCheckEx del 0x6B (sin parche),0x17473c,0x13353c,e8c9dcf5ff,e8c9dcf5ff,original
+r4 RC4,ntoskrnl.exe,PspLocateSystemDll: KeBugCheckEx del 0x6B (sin parche),0x17473c,0x13373c,e8c9dcf5ff,e8c9dcf5ff,original
+r3,winlogon.exe,WluiiWaitForServer timeout (inmediato),0x4e8d,0x428d,30750000,c0270900,original
+r4 RC4,winlogon.exe,WluiiWaitForServer timeout (inmediato),0x4e8d,0x428d,30750000,c0270900,original
+r3,winsetup.dll,comprobación RAM Setup,0x8f1f5,0x8e7f5,77073d7801,e904000000,original
+r4 RC4,winsetup.dll,comprobación RAM Setup,0x8f1f5,0x8e7f5,77073d7801,e904000000,original
+r4 RC4,ntoskrnl.exe,ud_hook,0x3757a,0x36f7a,,e981ca40009089550cc74508000ddbba,16-byte context; not a replacement length
+r4 RC4,ntoskrnl.exe,user_worker,0x44401e,0x3ed81e,,5589e581ec900000005356578965e8c7,16-byte context; not a replacement length
+r4 RC4,ntoskrnl.exe,user_admission,0x4441b0,0x3ed9b0,,f7c7030000000f85ef000000f7c70400,16-byte context; not a replacement length
+r4 RC4,ntoskrnl.exe,ci_hook,0x16a857,0x129857,,e9a4872d00f7d91bc95623c85153e823,16-byte context; not a replacement length
+r4 RC4,ntoskrnl.exe,ci_trampoline,0x443000,0x3ed600,,9c6085c00f842a0000008b505485d20f,16-byte context; not a replacement length
+r4 RC4,ntoskrnl.exe,ci_marker,0x44305c,0x3ed65c,,57494e375f3438365f43495f4f464600,16-byte context; not a replacement length
+r4 RC4,ntoskrnl.exe,g_CiEnabled,0x138ddc,,,,BSS; no on-disk byte

@@ -1,0 +1,4204 @@
+{
+  "generated_utc": "2026-11-30T20:26:20.146075+00:00",
+  "source_sha256": "2721d0659aa890172fcad4ec4d926b58acd0ee4887da51545dc7237420d5bf84",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/vhdmp.pdb/660C768BCF3D4A678066B9DDABB4B3DA1/vhdmp.pdb",
+  "pdb_guid": "660c768b-cf3d-4a67-8066-b9ddabb4b3da",
+  "pdb_age": 1,
+  "pdb_sha256": "f8f76b58ab5b79f30fed98e28f7979e87437df32dece61d718e7ca4fc5b4a758",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "660c768b-cf3d-4a67-8066-b9ddabb4b3da",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "VhdmpiSortBlockList": {
+      "rva": 119288,
+      "size": 243,
+      "tag": 5
+    },
+    "VhdmpiIsRunEmpty": {
+      "rva": 119758,
+      "size": 23,
+      "tag": 5
+    },
+    "VhdmpiCompactionMarkUnknownBlocksUnusedIfZeroInLeafVhd": {
+      "rva": 124080,
+      "size": 469,
+      "tag": 5
+    },
+    "_unwind_handler4": {
+      "rva": 78264,
+      "size": 70,
+      "tag": 5
+    },
+    "RtlUnicodeStringValidateSrcWorker": {
+      "rva": 73906,
+      "size": 129,
+      "tag": 5
+    },
+    "VhdmpiClearVolumeClusterBits": {
+      "rva": 120888,
+      "size": 35,
+      "tag": 5
+    },
+    "VhdmpiCompactionTrimUnusedBlocksAboveOffset": {
+      "rva": 125312,
+      "size": 312,
+      "tag": 5
+    },
+    "VhdmpiComputeGeometry": {
+      "rva": 128522,
+      "size": 184,
+      "tag": 5
+    },
+    "VhdmpiCompactionBuildBlockUsageBitmap": {
+      "rva": 124900,
+      "size": 407,
+      "tag": 5
+    },
+    "VhdmpiGetIsVolumeClusterAllocated": {
+      "rva": 122742,
+      "size": 285,
+      "tag": 5
+    },
+    "VhdmpiCompactionMoveBlocks": {
+      "rva": 125630,
+      "size": 377,
+      "tag": 5
+    },
+    "HighestPhysicalFirstCompareCallback": {
+      "rva": 119690,
+      "size": 27,
+      "tag": 5
+    },
+    "VhdmpiAddToBlockList": {
+      "rva": 119560,
+      "size": 72,
+      "tag": 5
+    },
+    "LowestPhysicalFirstCompareCallback": {
+      "rva": 119658,
+      "size": 27,
+      "tag": 5
+    },
+    "VhdmpiSortAndTruncateBlockList": {
+      "rva": 119536,
+      "size": 18,
+      "tag": 5
+    },
+    "VhdmpiInsureVolumeClusterBitmapAllocated": {
+      "rva": 120812,
+      "size": 71,
+      "tag": 5
+    },
+    "VhdmpiCompactionMarkUnusedDeltaBlocksUsedIfParentSaysBlockNonZero": {
+      "rva": 124554,
+      "size": 340,
+      "tag": 5
+    },
+    "VhdmpiReallocateBlockList": {
+      "rva": 119022,
+      "size": 102,
+      "tag": 5
+    },
+    "LowestVirtualBlockIndexFirstCompareCallback": {
+      "rva": 119722,
+      "size": 31,
+      "tag": 5
+    },
+    "VhdmpiSnipAlignedBlockFromRun": {
+      "rva": 122630,
+      "size": 107,
+      "tag": 5
+    },
+    "VhdmpiInitializeBlockList": {
+      "rva": 119130,
+      "size": 45,
+      "tag": 5
+    },
+    "VhdmpiAddToRun": {
+      "rva": 119786,
+      "size": 74,
+      "tag": 5
+    },
+    "VhdmpiCompactionFindAndMoveBlocks": {
+      "rva": 126012,
+      "size": 591,
+      "tag": 5
+    },
+    "VhdmpiMarkUsedSectors": {
+      "rva": 119866,
+      "size": 193,
+      "tag": 5
+    },
+    "VhdmpiCompactionScanFilesystemClustersForUnusedBlocks": {
+      "rva": 123032,
+      "size": 1042,
+      "tag": 5
+    },
+    "VhdmpiReferencePendingWrite": {
+      "rva": 43136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__StorPortNotification": {
+      "rva": 82716,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 82196,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeExpand": {
+      "rva": 128712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateDevice": {
+      "rva": 82652,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterPlugPlayNotification": {
+      "rva": 82184,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeStringToString": {
+      "rva": 82500,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAllocatePhysicalSectors": {
+      "rva": 29128,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocateAlignedPaged": {
+      "rva": 112352,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteIssueIrpWorkItem": {
+      "rva": 25588,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongToUShort": {
+      "rva": 72642,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetFullPathName": {
+      "rva": 133482,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotificationEx": {
+      "rva": 82432,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindSetBits": {
+      "rva": 82488,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeVhdVirtualDisk": {
+      "rva": 19420,
+      "size": 0,
+      "tag": 10
+    },
+    "StorPortExtendedFunction": {
+      "rva": 78548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmSizeOfMdl": {
+      "rva": 82096,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAbsoluteToSelfRelativeSD": {
+      "rva": 82592,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUShortMult": {
+      "rva": 72740,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiForkVhd": {
+      "rva": 110864,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseFastMutex": {
+      "rva": 81980,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetSaclSecurityDescriptor": {
+      "rva": 82660,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateReadCreateClassCreationSettings": {
+      "rva": 138096,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilCreateWstrKey": {
+      "rva": 140886,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFinalizeVhdBackingStore": {
+      "rva": 14684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceAndLeaveCriticalRegion": {
+      "rva": 82016,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 87776,
+      "size": 0,
+      "tag": 10
+    },
+    "wcschr": {
+      "rva": 78784,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 79000,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryParentWin32Name": {
+      "rva": 135764,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiChangeWriteCachingState": {
+      "rva": 48290,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTryTruncateVhdFile": {
+      "rva": 27366,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnwind": {
+      "rva": 78512,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupSectorAllocationTracking": {
+      "rva": 23252,
+      "size": 0,
+      "tag": 10
+    },
+    "AllocNullTerminatedUnicodeString": {
+      "rva": 72908,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 82060,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapSetBitRangeInternal": {
+      "rva": 23984,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetWstrString": {
+      "rva": 141392,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapFindEndOfOnesRun": {
+      "rva": 23582,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSqmNormalEvent": {
+      "rva": 77230,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiEndDoubleBuffering": {
+      "rva": 43986,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRelativePathNameToAbsolute": {
+      "rva": 74040,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpStartIo": {
+      "rva": 9800,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlAddAceToAcl": {
+      "rva": 138595,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteCompleteIrpChainWorkItem": {
+      "rva": 35604,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiValidateFileName": {
+      "rva": 42578,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSRegisterDeviceName": {
+      "rva": 78632,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiUnitPnp": {
+      "rva": 94706,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosCOMDevice": {
+      "rva": 84100,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_qzq": {
+      "rva": 27228,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAddRefSurfaceByVirtualDisk": {
+      "rva": 43728,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompleteBatWrite": {
+      "rva": 30830,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSynchronousWorkerRoutineWrapper": {
+      "rva": 76016,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 86232,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosCONDevice": {
+      "rva": 84132,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 77487,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTriggerSrbProcessingRoutine": {
+      "rva": 44910,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetDiskGeometry": {
+      "rva": 107648,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_szq": {
+      "rva": 63600,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmBuildMdlForNonPagedPool": {
+      "rva": 82100,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dxDx": {
+      "rva": 63438,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseRundownProtection": {
+      "rva": 82304,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdSurfaceError": {
+      "rva": 82864,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTriggerWorkItem": {
+      "rva": 76102,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHaltActiveSurface": {
+      "rva": 60200,
+      "size": 0,
+      "tag": 10
+    },
+    "InitNullTerminatedUnicodeString": {
+      "rva": 72774,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_XXDX": {
+      "rva": 63374,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsPhysicalDisk": {
+      "rva": 109298,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAllocateBalancerRequestContext": {
+      "rva": 22710,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapInitiateRead": {
+      "rva": 33546,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_epilog4": {
+      "rva": 77681,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterBalancer": {
+      "rva": 10816,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapAttachSrbRangeToReadCompletion": {
+      "rva": 26468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSReferenceDependency": {
+      "rva": 81952,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeMerge": {
+      "rva": 127368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aullrem": {
+      "rva": 82480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__StorPortGetLogicalUnit": {
+      "rva": 82720,
+      "size": 0,
+      "tag": 10
+    },
+    "VHDMP_PROVIDER_ID_Context": {
+      "rva": 86664,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeCompact": {
+      "rva": 117486,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindNextForwardRunClear": {
+      "rva": 82456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfReferenceObject": {
+      "rva": 82148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeTimer": {
+      "rva": 82384,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpFirstLevelIrpHandler": {
+      "rva": 14276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateSymbolicLink": {
+      "rva": 82188,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetDependentVolumeSettings": {
+      "rva": 16934,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 86728,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMainIoCompletion": {
+      "rva": 46650,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeSectorAllocationTracking": {
+      "rva": 31248,
+      "size": 0,
+      "tag": 10
+    },
+    "_SEH_prolog4": {
+      "rva": 77612,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSetMetaInformation": {
+      "rva": 7034,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDequeueInitialize": {
+      "rva": 45586,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCancelDequeuedAsyncOp": {
+      "rva": 114482,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongSub": {
+      "rva": 24898,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbLengthW": {
+      "rva": 57078,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInsureMetadataLockAcquireAttempted": {
+      "rva": 44686,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqq": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqD": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildAsynchronousFsdRequest": {
+      "rva": 82260,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 144156,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapDecPrerequisiteIoCount": {
+      "rva": 28734,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWaitForPendingWrites": {
+      "rva": 43188,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBeginDoubleBuffering": {
+      "rva": 43792,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_z": {
+      "rva": 27126,
+      "size": 0,
+      "tag": 10
+    },
+    "IoDevObjCreateDeviceSecure": {
+      "rva": 136686,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUpcaseUnicodeChar": {
+      "rva": 82496,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFreeBalancerRequestContext": {
+      "rva": 22840,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueSetFullBuffer": {
+      "rva": 140799,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsCompactAborted": {
+      "rva": 121914,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 82556,
+      "size": 0,
+      "tag": 10
+    },
+    "_seh_longjmp_unwind4": {
+      "rva": 78334,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFlushBuffersFile": {
+      "rva": 82200,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetFullBuffer": {
+      "rva": 141048,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUIntPtrToUShort": {
+      "rva": 72642,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapCompleteUnnecessaryWrites": {
+      "rva": 32846,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 141452,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCalculateMaxPotentialFooterLocationForSurface": {
+      "rva": 35840,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibIoCreateDeviceSecure": {
+      "rva": 136462,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeVhdBackingStore": {
+      "rva": 16448,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeviceObjectType": {
+      "rva": 82648,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfAcquireSpinLock": {
+      "rva": 81972,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompleteSrbRequest": {
+      "rva": 46236,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 82536,
+      "size": 0,
+      "tag": 10
+    },
+    "CmpRegUtilAllocateUnicodeString": {
+      "rva": 141101,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeSectorBitmapBalancerContexts": {
+      "rva": 22988,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCalculateFooterChecksum": {
+      "rva": 22186,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAbsolutePathNameToRelative": {
+      "rva": 74408,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateDiscriptor": {
+      "rva": 86760,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiComparePathPrefix": {
+      "rva": 133002,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAddAccessAllowedAce": {
+      "rva": 82692,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 9618,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAcquireSurfaceListLock": {
+      "rva": 43238,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCancelAllQueuedIoctlsOnDisk": {
+      "rva": 72056,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 82612,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeNewNonFlatVhd": {
+      "rva": 63770,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetNewVhdFileSize": {
+      "rva": 109046,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIoctlQueueCancelWorkItem": {
+      "rva": 70908,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryVhdInstanceId": {
+      "rva": 91620,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_zq": {
+      "rva": 21824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExReleaseResourceForThreadLite": {
+      "rva": 82340,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetOwnerSecurityDescriptor": {
+      "rva": 82668,
+      "size": 0,
+      "tag": 10
+    },
+    "FirstEntrySList": {
+      "rva": 78070,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapInitiateWriteWorkItem": {
+      "rva": 32492,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFreeVirtualDiskSurface": {
+      "rva": 55916,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDiskAndAdapterObjectDeviceControlHandler": {
+      "rva": 13516,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateVhdBackingStore": {
+      "rva": 18462,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetFileSecurityDescriptor": {
+      "rva": 104746,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateMdl": {
+      "rva": 82620,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMergeTargetBlock": {
+      "rva": 127276,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReferenceSurfaceByAddress": {
+      "rva": 43536,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdSurfaceCancellation": {
+      "rva": 82880,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAllocateGlobalResources": {
+      "rva": 104678,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 86016,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 82540,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRewriteParentLocators": {
+      "rva": 75822,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAccumulateLocalStatus": {
+      "rva": 26436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 82004,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeInternalIoContext": {
+      "rva": 30144,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetInformationFile": {
+      "rva": 82244,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_VHDMPHandle": {
+      "rva": 86656,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSddlSecurityDescriptorFromSDDL": {
+      "rva": 140111,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAcquireReserveResource": {
+      "rva": 26556,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdUnsurface": {
+      "rva": 82848,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoReuseIrp": {
+      "rva": 82616,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetAsyncOpDescriptorFromIrp": {
+      "rva": 114426,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReleaseReserveResource": {
+      "rva": 26658,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeRemoveQueue": {
+      "rva": 82512,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_IO_VOLUME_DEVICE_INTERFACE": {
+      "rva": 83872,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFlushDynamicHeader": {
+      "rva": 113362,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetVirtualDiskFromIrp": {
+      "rva": 42078,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetCompletionRoutineEx": {
+      "rva": 82356,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVerifyParentDiskIdentity": {
+      "rva": 22298,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCancelEnqueuedIrp": {
+      "rva": 72006,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentIrql": {
+      "rva": 81964,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpDriverObject": {
+      "rva": 86740,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteIsNeeded": {
+      "rva": 24944,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapQueueWrite": {
+      "rva": 35178,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInternalStartIo": {
+      "rva": 22468,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapReleaseInternal": {
+      "rva": 28366,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiOpenFile": {
+      "rva": 16126,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPushEntrySList": {
+      "rva": 82628,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosDevicesPrefix": {
+      "rva": 84156,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryProperty": {
+      "rva": 12322,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDequeueControlDeviceIoctl": {
+      "rva": 70468,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpFindAdapter": {
+      "rva": 97340,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateLoadSecurityDescriptor": {
+      "rva": 137745,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueSetUcString": {
+      "rva": 141345,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMakeAllBatsClean": {
+      "rva": 35970,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmProbeAndLockPages": {
+      "rva": 82264,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapAddRefInternal": {
+      "rva": 23956,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdDiskFooterBufferAlwaysZero": {
+      "rva": 86784,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiUnregisterDiskWithDependencyDriver": {
+      "rva": 106382,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompactionBuildSideFreeList": {
+      "rva": 120064,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapSetNormalizedBitWorkItem": {
+      "rva": 28696,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWaitForSurfaceReferences": {
+      "rva": 43110,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiExpandThread": {
+      "rva": 129152,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 86020,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBlockCount": {
+      "rva": 29540,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCsqPeekNextIrp": {
+      "rva": 70754,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExSetResourceOwnerPointer": {
+      "rva": 82332,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongMult": {
+      "rva": 41610,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterWithRootEnumerator": {
+      "rva": 97170,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCsqRemoveIrp": {
+      "rva": 70680,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 82232,
+      "size": 0,
+      "tag": 10
+    },
+    "_local_unwind4": {
+      "rva": 78120,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFindPermanentSurfaceAndDisk": {
+      "rva": 13186,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTryRemoveSurfaceFromSurfaceList": {
+      "rva": 56884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteKey": {
+      "rva": 82164,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesWithReservedMapping": {
+      "rva": 82316,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandRead16": {
+      "rva": 49564,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dD": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsValidSurfaceRequest": {
+      "rva": 57006,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSCheckStoragePrivilege": {
+      "rva": 78596,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpIsValidQuerySymLinkRequest": {
+      "rva": 56114,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 82576,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qD": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qd": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDiskAndAdapterObjectIrpHandler": {
+      "rva": 14218,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xD": {
+      "rva": 63548,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_XD": {
+      "rva": 63548,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_GlobalUnwind": {
+      "rva": 78410,
+      "size": 0,
+      "tag": 10
+    },
+    "StorportIrpHandler": {
+      "rva": 87648,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateReadStackCreationSettingsFromKey": {
+      "rva": 137774,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 82568,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteIsBatEntryDirty": {
+      "rva": 24802,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdQueryPathType": {
+      "rva": 83184,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInitializeRundownProtection": {
+      "rva": 82388,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCsqReleaseLock": {
+      "rva": 70396,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFindTopBackingStoreWithBlockPresent": {
+      "rva": 23494,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_VdrvRootTraceGuid": {
+      "rva": 82944,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdExtendedFunctionTable": {
+      "rva": 86776,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCalculateSparseHeaderChecksum": {
+      "rva": 22242,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 82056,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUIntPtrToUInt8": {
+      "rva": 48948,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryMetadata": {
+      "rva": 114946,
+      "size": 0,
+      "tag": 10
+    },
+    "StorPortGetLogicalUnit": {
+      "rva": 78560,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch": {
+      "rva": 78496,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 82292,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_VHDMP_CONTROL_OBJECT": {
+      "rva": 83072,
+      "size": 0,
+      "tag": 10
+    },
+    "ModePageCaching": {
+      "rva": 86040,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 9706,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Dispatch2": {
+      "rva": 78496,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 4734,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 86712,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__StorPortExtendedFunction": {
+      "rva": 82708,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 82404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAreBitsClear": {
+      "rva": 82452,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeReleaseSubjectContext": {
+      "rva": 82064,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDeleteLastItemFromSortedBlockList": {
+      "rva": 119638,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupSectorBitmapBalancerContexts": {
+      "rva": 22944,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 144082,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryDependentDiskQos": {
+      "rva": 62988,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAccumulateStatus": {
+      "rva": 29614,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpNotifySystemEventDismount": {
+      "rva": 106526,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqDDs": {
+      "rva": 4242,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiThreadPoolThreadRoutine": {
+      "rva": 136120,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiZeroRange": {
+      "rva": 25764,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsValidForkRequest": {
+      "rva": 108776,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 82548,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeWorkItem": {
+      "rva": 75974,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDiskNotification": {
+      "rva": 96178,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiNtPathNameToWin32PathName": {
+      "rva": 133096,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCloseFile": {
+      "rva": 14536,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 77588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSRegisterDeviceName": {
+      "rva": 81928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeStringEx": {
+      "rva": 82112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSRegister": {
+      "rva": 81932,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapQueueInitiateWriteWorkItem": {
+      "rva": 24390,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueGetDword": {
+      "rva": 140945,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 82256,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSDismountForUnsurface": {
+      "rva": 78608,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiForkThread": {
+      "rva": 111484,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateVhdVirtualDisk": {
+      "rva": 20362,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___snwprintf": {
+      "rva": 82672,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDqD": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqqq": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRemoveAdapter": {
+      "rva": 21638,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDqd": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_DISK": {
+      "rva": 83856,
+      "size": 0,
+      "tag": 10
+    },
+    "StorPortNotification": {
+      "rva": 78524,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAppendUnicodeToString": {
+      "rva": 82508,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReferenceSurfaceByPdo": {
+      "rva": 43294,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dS": {
+      "rva": 73450,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 82560,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBlockListCount": {
+      "rva": 119242,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenFile": {
+      "rva": 82436,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMapAndWriteZeroes": {
+      "rva": 27734,
+      "size": 0,
+      "tag": 10
+    },
+    "SeUtilSecurityInfoFromSecurityDescriptor": {
+      "rva": 136976,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Call": {
+      "rva": 78504,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExInterlockedFlushSList": {
+      "rva": 82324,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlUnwind": {
+      "rva": 82544,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiShutdownThreadPoolWorkerThreadsWorkItem": {
+      "rva": 136112,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSReferenceDependency": {
+      "rva": 78668,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 82564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldvrm": {
+      "rva": 82268,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlGetAclForString": {
+      "rva": 138966,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetNextPendingSrbRange": {
+      "rva": 44650,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupMerge": {
+      "rva": 127192,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpDiskIdName": {
+      "rva": 83064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDowncaseUnicodeString": {
+      "rva": 82364,
+      "size": 0,
+      "tag": 10
+    },
+    "_aullrem": {
+      "rva": 78082,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 82052,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCsqInsertIrpEx": {
+      "rva": 70568,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 86724,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteSetBatEntryDirty": {
+      "rva": 24854,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcsncmp": {
+      "rva": 82440,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupPartMgrKey": {
+      "rva": 93542,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 82536,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdSurface": {
+      "rva": 82832,
+      "size": 0,
+      "tag": 10
+    },
+    "Magic10000000": {
+      "rva": 83792,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpParserStartIo": {
+      "rva": 28074,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlDaclFromSDDLString": {
+      "rva": 139733,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeQueue": {
+      "rva": 82528,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteQueueCompleteIrpChainWorkItem": {
+      "rva": 35632,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotification": {
+      "rva": 82156,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetMetaInformation": {
+      "rva": 6412,
+      "size": 0,
+      "tag": 10
+    },
+    "VHDVPDSupportedPages": {
+      "rva": 86052,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 82088,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpAdapterExtension": {
+      "rva": 86736,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlParseWideStringUlong": {
+      "rva": 138758,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdIoError": {
+      "rva": 82912,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWriteVhdFileAtPassiveLevel": {
+      "rva": 42000,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpPartMgrName": {
+      "rva": 83056,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 86732,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlGetFileSize": {
+      "rva": 82080,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueGetFullBuffer": {
+      "rva": 140549,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHwCreateLun": {
+      "rva": 21440,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetDaclSecurityDescriptor": {
+      "rva": 82588,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSendSyncDeviceIoControlToFile": {
+      "rva": 104522,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeGlobalPolicy": {
+      "rva": 143366,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilWstrValueGetFullBuffer": {
+      "rva": 140995,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetBits": {
+      "rva": 82448,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandRequestSense": {
+      "rva": 48140,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 87824,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDD": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryPowerRelations": {
+      "rva": 93930,
+      "size": 0,
+      "tag": 10
+    },
+    "ExAllocateFromNPagedLookasideList": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTryPrepareMoreZeroedSpaceWorkItem": {
+      "rva": 99540,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qdDD": {
+      "rva": 55062,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 143646,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDetermineDosPathNameType": {
+      "rva": 132810,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHaltActiveSurfacePseudoWorkItem": {
+      "rva": 105328,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryInterruptTime": {
+      "rva": 82396,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 9750,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoInvalidateDeviceRelations": {
+      "rva": 82160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 82608,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReleaseSurfaceListLock": {
+      "rva": 43264,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueuePendingSrbRange": {
+      "rva": 44578,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 82132,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiByteswapFooter": {
+      "rva": 112448,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandRead6": {
+      "rva": 49184,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMatchingBackingStoreChain": {
+      "rva": 9436,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiPopulateStructureBounds": {
+      "rva": 121958,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiProcessLunReset": {
+      "rva": 8912,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReleaseVhdVirtualDisk": {
+      "rva": 16000,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDecoupleVirtualDiskSurface": {
+      "rva": 57180,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInternalEndIo": {
+      "rva": 26834,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFindPermanentSurfaceForUnsurface": {
+      "rva": 91888,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapSetNormalizedBitHereOrAsync": {
+      "rva": 24320,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapReadIoCompletion": {
+      "rva": 33076,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDependencyRemoval": {
+      "rva": 106656,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDequeuePushHead": {
+      "rva": 44406,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsnicmp": {
+      "rva": 78094,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReleaseSurface": {
+      "rva": 56078,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryVolumeInformationFile": {
+      "rva": 82072,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeString": {
+      "rva": 82136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteDevice": {
+      "rva": 82124,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_FSDEPENDS": {
+      "rva": 144196,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireFastMutex": {
+      "rva": 81976,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlRemoveDotsFromPath": {
+      "rva": 82504,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupCreate": {
+      "rva": 108486,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdOneZeroPageMdl": {
+      "rva": 86772,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupHandler": {
+      "rva": 91170,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiPopulateSenseInfo": {
+      "rva": 51714,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCloseHandler": {
+      "rva": 5278,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dq": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupFork": {
+      "rva": 108630,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qq": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlLookupAccessMaskInTable": {
+      "rva": 138486,
+      "size": 0,
+      "tag": 10
+    },
+    "g_TheZeroSectorBitmap": {
+      "rva": 87328,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHaltSurfaceOrWait": {
+      "rva": 60626,
+      "size": 0,
+      "tag": 10
+    },
+    "storport_NULL_THUNK_DATA": {
+      "rva": 82724,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 4346,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiPnpHandler": {
+      "rva": 97924,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompleteSectorBitmapWrite": {
+      "rva": 30556,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitString": {
+      "rva": 82344,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpInitialize": {
+      "rva": 4812,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCreateFileEx": {
+      "rva": 82068,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteIsEntryInHashBinInternal": {
+      "rva": 24568,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdMetaOpsError": {
+      "rva": 82896,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeFork": {
+      "rva": 110522,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReferenceSurfaceByVirtualDisk": {
+      "rva": 43654,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiExecuteScsi": {
+      "rva": 51928,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 90944,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFindTopBackingStoreWithBlocksIntersectingByteRange": {
+      "rva": 23352,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterDiskWithDependencyDriver": {
+      "rva": 105412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetDaclSecurityDescriptor": {
+      "rva": 82656,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiExpandOnMount": {
+      "rva": 98902,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSrbProcessingRoutine": {
+      "rva": 44790,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSGetVirtualStoragePolicies": {
+      "rva": 78584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeClearEvent": {
+      "rva": 82240,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMakeLongPathDecorationAppropriate": {
+      "rva": 73156,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 82076,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCsqAcquireLock": {
+      "rva": 70322,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsGetCurrentThreadId": {
+      "rva": 82632,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 24522,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCopyRawSectorsSync": {
+      "rva": 114268,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFindPermanentlySurfacedDiskForNewHandle": {
+      "rva": 92036,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVerifySurfaceAccess": {
+      "rva": 56206,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryDependentDisk": {
+      "rva": 61662,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHaltSurfaceWorkItem": {
+      "rva": 55678,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 144008,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVICE_INTERFACE_ARRIVAL": {
+      "rva": 83024,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteUpdateBatEntryDirty": {
+      "rva": 24728,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVerifyVhdFile": {
+      "rva": 102640,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandRead12": {
+      "rva": 49356,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapFindEndOfZeroesRun": {
+      "rva": 23708,
+      "size": 0,
+      "tag": 10
+    },
+    "SeSetSecurityAccessMask": {
+      "rva": 137156,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAsyncGetMoreSpace": {
+      "rva": 26084,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInternalReadSync": {
+      "rva": 27026,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeIoctlQueue": {
+      "rva": 112030,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExAcquireRundownProtection": {
+      "rva": 82300,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiControlObjectDeviceControlHandler": {
+      "rva": 11366,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosAUXDevice": {
+      "rva": 84116,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSqmCreateDwordStreamEntry": {
+      "rva": 76720,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateErrorLogEntry": {
+      "rva": 44948,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 81992,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBlockListGetElement": {
+      "rva": 119262,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReferenceSurfaceBySrb": {
+      "rva": 43536,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdDriverSubkeyNames": {
+      "rva": 86024,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiUpdateVirtualDiskNestingLevel": {
+      "rva": 15622,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 82224,
+      "size": 0,
+      "tag": 10
+    },
+    "_except_handler4": {
+      "rva": 77712,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 90340,
+      "size": 0,
+      "tag": 10
+    },
+    "_snwprintf": {
+      "rva": 78772,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memmove": {
+      "rva": 82168,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSecurityDescriptor": {
+      "rva": 82680,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDeleteVhdVirtualDisk": {
+      "rva": 93202,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 82600,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFlushMetadataCaches": {
+      "rva": 26266,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilOpenExistingUcKey": {
+      "rva": 140256,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 86720,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReadFromSource": {
+      "rva": 107832,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetLocatorType": {
+      "rva": 107552,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeCreate": {
+      "rva": 109470,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHwStateChange": {
+      "rva": 21342,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbCopyUnicodeString": {
+      "rva": 74884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInsertQueue": {
+      "rva": 82516,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterDiskAddress": {
+      "rva": 56382,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocateMappingAddress": {
+      "rva": 82092,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 82000,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeDpc": {
+      "rva": 82380,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeNullTerminatedUnicodeString": {
+      "rva": 72564,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilCreateUcKey": {
+      "rva": 140341,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibRtlInitUnicodeStringEx": {
+      "rva": 78679,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsZeroedSpaceLow": {
+      "rva": 25670,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 82284,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 86236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildPartialMdl": {
+      "rva": 82252,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetOperationProgress": {
+      "rva": 5798,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_VDRV_REGISTRATION_INTERFACE": {
+      "rva": 82796,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiProcessShutdown": {
+      "rva": 9064,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEnterCriticalRegionAndAcquireResourceShared": {
+      "rva": 82020,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoIsWdmVersionAvailable": {
+      "rva": 82688,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFinalizeVhdVirtualDisk": {
+      "rva": 15674,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeBatWriteTracking": {
+      "rva": 31132,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompactThread": {
+      "rva": 116446,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandWrite16": {
+      "rva": 50500,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandWrite12": {
+      "rva": 50224,
+      "size": 0,
+      "tag": 10
+    },
+    "FsRtlGetFileSize": {
+      "rva": 77576,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToULong": {
+      "rva": 48992,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 91068,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KfReleaseSpinLock": {
+      "rva": 81968,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapSetBitRangeInFlight": {
+      "rva": 24186,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiEnumerateVolumes": {
+      "rva": 118096,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSqmException": {
+      "rva": 77174,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeAdapter": {
+      "rva": 94294,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryVhdFileName": {
+      "rva": 5474,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupSectorBitmapTracking": {
+      "rva": 23118,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlAreVolumeStartupApplicationsComplete": {
+      "rva": 82372,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSendPnpIrp": {
+      "rva": 104150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 82008,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDequeuePushTail": {
+      "rva": 44380,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTranslateVirtualDiskAccessMask": {
+      "rva": 42104,
+      "size": 0,
+      "tag": 10
+    },
+    "VHDMPSqm_Add_StreamRow": {
+      "rva": 82928,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInternalWriteSync": {
+      "rva": 27076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSDismountForUnsurface": {
+      "rva": 81936,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsnicmp": {
+      "rva": 82492,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBlockSizeInclusive": {
+      "rva": 26408,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateKey": {
+      "rva": 82172,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeNestingLevels": {
+      "rva": 76310,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetGroupSecurityDescriptor": {
+      "rva": 82664,
+      "size": 0,
+      "tag": 10
+    },
+    "StorPortInitialize": {
+      "rva": 78536,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterBalancerWithVhd": {
+      "rva": 8534,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWaitUntilBackingStoreWritesAreFinished": {
+      "rva": 26156,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 82580,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDeinitializeBlockList": {
+      "rva": 119180,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapRelease": {
+      "rva": 28658,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDD": {
+      "rva": 47032,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDD": {
+      "rva": 47032,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 82044,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FsRtlQueryMaximumVirtualDiskNestingLevel": {
+      "rva": 82532,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 47032,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDd": {
+      "rva": 47032,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandModeSelect": {
+      "rva": 51542,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 4396,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueSetUcString": {
+      "rva": 141171,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueueIoRequest": {
+      "rva": 48616,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteCompleteIrpChain": {
+      "rva": 35368,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_CallFilterFunc": {
+      "rva": 78362,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 82104,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 144136,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 82152,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpFreeAdapterResources": {
+      "rva": 94370,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbPrintfW": {
+      "rva": 11270,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWin32NTNameToNtPathName": {
+      "rva": 132560,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeNewVhd": {
+      "rva": 67012,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearAllBits": {
+      "rva": 82460,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 77564,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteIssueIrp": {
+      "rva": 25416,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCheckVolumeFreeSpace": {
+      "rva": 42308,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 82220,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiLookupSurfaceByPdo": {
+      "rva": 43038,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlSecurityDescriptorFromSDDLString": {
+      "rva": 139900,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMapSrbStatusToNtStatus": {
+      "rva": 48376,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpScsiCommandInquiry": {
+      "rva": 47090,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSurfaceVirtualDisk": {
+      "rva": 57928,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldvrm": {
+      "rva": 78058,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 82144,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryParentNtName": {
+      "rva": 135428,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_TransferToHandler": {
+      "rva": 78385,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupInternalIoContext": {
+      "rva": 26756,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupCompact": {
+      "rva": 116342,
+      "size": 0,
+      "tag": 10
+    },
+    "MaxNestingLevel": {
+      "rva": 86764,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qXDd": {
+      "rva": 21994,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDeleteVhdBackingStore": {
+      "rva": 14968,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireInStackQueuedSpinLock": {
+      "rva": 81984,
+      "size": 0,
+      "tag": 10
+    },
+    "FreeAligned": {
+      "rva": 112410,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 81996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsCreateSystemThread": {
+      "rva": 82428,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAllocateAndInitializeIrp": {
+      "rva": 45626,
+      "size": 0,
+      "tag": 10
+    },
+    "PfnIoValidateDeviceIoControlAccess": {
+      "rva": 86756,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiShutdownThreadPoolWorkerThreads": {
+      "rva": 76224,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilOpenExistingWstrKey": {
+      "rva": 140836,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetDependencyTypeFlags": {
+      "rva": 61488,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSDismountForSystemEvent": {
+      "rva": 78656,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDeallocateVolumeList": {
+      "rva": 118002,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSGetVirtualStoragePolicies": {
+      "rva": 81944,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiByteswapDynamicHeader": {
+      "rva": 112582,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAcquireSaveStateLock": {
+      "rva": 9556,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapSetNormalizedBit": {
+      "rva": 24224,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 82024,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 144065,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpCleanupTracing": {
+      "rva": 91546,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapLockedPages": {
+      "rva": 82624,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmFreeMappingAddress": {
+      "rva": 82048,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiClearBlockList": {
+      "rva": 119222,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateThread": {
+      "rva": 109860,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosNULDevice": {
+      "rva": 84124,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiShutdownNestingLevels": {
+      "rva": 136170,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiPrepareNewLocator": {
+      "rva": 73566,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateInitEmptyCreationSettings": {
+      "rva": 137212,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateSecurityDescriptor": {
+      "rva": 82584,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSendSyncDeviceIoControlToDevice": {
+      "rva": 104338,
+      "size": 0,
+      "tag": 10
+    },
+    "AsyncOpTypes": {
+      "rva": 86096,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSUnregister": {
+      "rva": 78644,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSCheckFileHandle": {
+      "rva": 78572,
+      "size": 0,
+      "tag": 10
+    },
+    "DependentFSRegister": {
+      "rva": 78620,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnmapReservedMapping": {
+      "rva": 82320,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSqmAddToStream": {
+      "rva": 76750,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReleaseBalancerDeviceContexts": {
+      "rva": 55752,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVerifyVhdFooter": {
+      "rva": 97966,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapIsWriteNeeded": {
+      "rva": 23904,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 82028,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeSectorBitmapTracking": {
+      "rva": 41130,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetAllBits": {
+      "rva": 82484,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRemoveVirtualDisk": {
+      "rva": 60832,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetInternalScsiAddress": {
+      "rva": 42192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReInitializeRundownProtection": {
+      "rva": 82312,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAsyncOpThread": {
+      "rva": 114598,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 82700,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 82552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwWaitForSingleObject": {
+      "rva": 82212,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompactionSetupProgressStructures": {
+      "rva": 121518,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSqmNormal": {
+      "rva": 77092,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeSparseVhd": {
+      "rva": 101218,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeFixedVhd": {
+      "rva": 98510,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCancelAllQueuedIoctlsOnAdapter": {
+      "rva": 72266,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCheckForDelayedExpandOnSurface": {
+      "rva": 29044,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_SURFACE_VIRTUAL_DRIVE": {
+      "rva": 82764,
+      "size": 0,
+      "tag": 10
+    },
+    "IopDevObjAdjustNewDeviceParameters": {
+      "rva": 136493,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterIoCallbacks": {
+      "rva": 8364,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiStartAsyncOp": {
+      "rva": 115526,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteQueueIssueIrpWorkItem": {
+      "rva": 25614,
+      "size": 0,
+      "tag": 10
+    },
+    "FsRtlRemoveDotsFromPath": {
+      "rva": 78106,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSecurityDescriptor": {
+      "rva": 82676,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCsqCompleteCanceledIrp": {
+      "rva": 71760,
+      "size": 0,
+      "tag": 10
+    },
+    "VIRTUAL_STORAGE_TYPE_VENDOR_MICROSOFT": {
+      "rva": 82780,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiQueryVirtualDiskName": {
+      "rva": 7602,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiEnqueueControlDeviceIoctl": {
+      "rva": 71790,
+      "size": 0,
+      "tag": 10
+    },
+    "DecorationLongDrive": {
+      "rva": 84188,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSetParentFilename": {
+      "rva": 113496,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdGlobalResourcesInitialized": {
+      "rva": 87300,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateSysAllInherittedSecurityDescriptor": {
+      "rva": 86256,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExEnterCriticalRegionAndAcquireResourceExclusive": {
+      "rva": 82352,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReferenceVirtualDiskSurface": {
+      "rva": 43012,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMergeThread": {
+      "rva": 127848,
+      "size": 0,
+      "tag": 10
+    },
+    "_EH4_LocalUnwind": {
+      "rva": 78436,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReferencePermanentSurfaceForEject": {
+      "rva": 9250,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_LL": {
+      "rva": 14484,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 77508,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_x": {
+      "rva": 63502,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_X": {
+      "rva": 63502,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 86716,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldiv": {
+      "rva": 77600,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapCompleteWriteChain": {
+      "rva": 32172,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapIsAllOnes": {
+      "rva": 23836,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandWrite": {
+      "rva": 50798,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFlushBatEntrySync": {
+      "rva": 112178,
+      "size": 0,
+      "tag": 10
+    },
+    "IoDeviceObjectType": {
+      "rva": 82648,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 82036,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsTerminateSystemThread": {
+      "rva": 82424,
+      "size": 0,
+      "tag": 10
+    },
+    "VHDMP_PROVIDER_ID": {
+      "rva": 82812,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdDirtySectorBuffer": {
+      "rva": 83200,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHwDeleteLun": {
+      "rva": 21552,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReopenBackingStoreChain": {
+      "rva": 55124,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqD": {
+      "rva": 47032,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qqd": {
+      "rva": 47032,
+      "size": 0,
+      "tag": 10
+    },
+    "VerifyValidUnicodeString": {
+      "rva": 72522,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceSharedLite": {
+      "rva": 82336,
+      "size": 0,
+      "tag": 10
+    },
+    "_load_config_used": {
+      "rva": 84824,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 82248,
+      "size": 0,
+      "tag": 10
+    },
+    "PiRegStateOpenClassKey": {
+      "rva": 137245,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateFreeStackCreationSettings": {
+      "rva": 137712,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiLockUnlockVhdFile": {
+      "rva": 103696,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdNestingLevels": {
+      "rva": 86768,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongSub": {
+      "rva": 72456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSCheckStoragePrivilege": {
+      "rva": 81940,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 4202,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosLPTDevice": {
+      "rva": 84092,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpInitializeTracing": {
+      "rva": 91432,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWin32PathNameToNtPathName": {
+      "rva": 134534,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 82348,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpEmptyString": {
+      "rva": 84172,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdShortTime": {
+      "rva": 83192,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 82604,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInitializeDifferencingVhd": {
+      "rva": 102214,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapIncPrerequisiteIoCount": {
+      "rva": 24428,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiControlObjectIrpHandler": {
+      "rva": 14098,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 77552,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsAsyncOpCancelled": {
+      "rva": 112332,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsImpersonateClient": {
+      "rva": 82408,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompletionTimerExpired": {
+      "rva": 56830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__FirstEntrySList": {
+      "rva": 82328,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetVirtualDiskEaInfo": {
+      "rva": 10688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedPopEntrySList": {
+      "rva": 82636,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateHandler": {
+      "rva": 92246,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVerifyBackingStorePresence": {
+      "rva": 56628,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandModeSense": {
+      "rva": 51176,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiOpenVhdBackingStoreFile": {
+      "rva": 17736,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseInStackQueuedSpinLock": {
+      "rva": 81960,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDependencyUpdate": {
+      "rva": 107066,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwFsControlFile": {
+      "rva": 82376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearBit": {
+      "rva": 82476,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqInsertIrpEx": {
+      "rva": 82416,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAddRefSurfaceByPdo": {
+      "rva": 43460,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiPackDownParentLocatorsAndFooter": {
+      "rva": 120928,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetActualBasePriorityThread": {
+      "rva": 82524,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSetMetadata": {
+      "rva": 115380,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Destination": {
+      "rva": 86240,
+      "size": 0,
+      "tag": 10
+    },
+    "g_TheOneSectorBitmap": {
+      "rva": 87488,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsSetParentRequestValid": {
+      "rva": 113214,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForMultipleObjects": {
+      "rva": 82520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateValueKey": {
+      "rva": 82140,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandReportLuns": {
+      "rva": 47570,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 82360,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiTimeToSecondsSince2000": {
+      "rva": 107576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildSynchronousFsdRequest": {
+      "rva": 82288,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiExpandVirtualBlockDeviceInMemoryStorage": {
+      "rva": 36060,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceInterfaces": {
+      "rva": 82444,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlExtendedMagicDivide": {
+      "rva": 82392,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapWriteIoCompletion": {
+      "rva": 32242,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeGetCurrentThread": {
+      "rva": 82204,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___aulldiv": {
+      "rva": 82208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 82272,
+      "size": 0,
+      "tag": 10
+    },
+    "__safe_se_handler_table": {
+      "rva": 84944,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthSid": {
+      "rva": 82696,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibInit": {
+      "rva": 136367,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeExports": {
+      "rva": 82684,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmAllocatePagesForMdl": {
+      "rva": 82296,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDequeuePopHead": {
+      "rva": 44436,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReadVhdFileAtPassiveLevel": {
+      "rva": 41922,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetParentNameList": {
+      "rva": 112924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeDelayExecutionThread": {
+      "rva": 82216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwReadFile": {
+      "rva": 82572,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVerifyVhdBat": {
+      "rva": 30344,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAttachNewChildToParent": {
+      "rva": 108830,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoDeleteSymbolicLink": {
+      "rva": 82128,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiRegisterDependentDiskName": {
+      "rva": 106174,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiMatchingVirtualDisk": {
+      "rva": 11092,
+      "size": 0,
+      "tag": 10
+    },
+    "IopDevObjApplyPostCreationSettings": {
+      "rva": 136559,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSetBit": {
+      "rva": 82472,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosPRNDevice": {
+      "rva": 84108,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFlushFooters": {
+      "rva": 112726,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__StorPortInitialize": {
+      "rva": 82712,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUShortAdd": {
+      "rva": 72690,
+      "size": 0,
+      "tag": 10
+    },
+    "FSDEPENDS_NULL_THUNK_DATA": {
+      "rva": 81956,
+      "size": 0,
+      "tag": 10
+    },
+    "ExFreeToNPagedLookasideList": {
+      "rva": 4152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeCaptureSubjectContext": {
+      "rva": 82116,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiPushPendingSrbRange": {
+      "rva": 44614,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiUnregisterWithRootEnumerator": {
+      "rva": 93890,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiProcessSrbRange": {
+      "rva": 36512,
+      "size": 0,
+      "tag": 10
+    },
+    "CmRegUtilUcValueGetDword": {
+      "rva": 140454,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSUnregister": {
+      "rva": 81924,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObOpenObjectByPointer": {
+      "rva": 82644,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_storport": {
+      "rva": 144176,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeBitMap": {
+      "rva": 82464,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGetVersion": {
+      "rva": 82400,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteCompleteSingleIrp": {
+      "rva": 35316,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupExpand": {
+      "rva": 128470,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_VOLUME": {
+      "rva": 83872,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosSlashCONDevice": {
+      "rva": 84140,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapSetBitRangeOnDisk": {
+      "rva": 24148,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___strnicmp": {
+      "rva": 82192,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetLongPathAgnosticCompareBaseIndex": {
+      "rva": 73042,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiReleaseSaveStateLock": {
+      "rva": 9586,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDereferencePendingWrite": {
+      "rva": 43162,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsValidCreateRequest": {
+      "rva": 107900,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpQuerySymbolicLink": {
+      "rva": 57444,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiVolumeArrivalCallback": {
+      "rva": 117032,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDeleteControlDevice": {
+      "rva": 93492,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapGetNormalizedBit": {
+      "rva": 24268,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCancelIrp": {
+      "rva": 82280,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWin32NTVolumeNameToNtPathName": {
+      "rva": 132688,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 82120,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDoCompaction": {
+      "rva": 126608,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAdapterPnp": {
+      "rva": 94436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSCheckFileHandle": {
+      "rva": 81948,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSectorBitmapGet": {
+      "rva": 34220,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateSrbRange": {
+      "rva": 48512,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteQueue": {
+      "rva": 25088,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeCancelTimer": {
+      "rva": 82180,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetTimer": {
+      "rva": 82368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateEvent": {
+      "rva": 82108,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandWrite6": {
+      "rva": 49992,
+      "size": 0,
+      "tag": 10
+    },
+    "PpRegStateUpdateStackCreationSettings": {
+      "rva": 137501,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiSetKEventIoCompletion": {
+      "rva": 41890,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExWaitForRundownProtectionRelease": {
+      "rva": 82308,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSqmExceptionEvent": {
+      "rva": 77368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 82228,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpResetBus": {
+      "rva": 5224,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_XX": {
+      "rva": 22134,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xx": {
+      "rva": 22134,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoOpenDeviceRegistryKey": {
+      "rva": 82176,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiAddRefActiveSurfaceByPdo": {
+      "rva": 43378,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCleanupBatWriteTracking": {
+      "rva": 23208,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpDosDevicesUncPrefix": {
+      "rva": 84164,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiBatWriteIoCompletion": {
+      "rva": 35688,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpAdapterControl": {
+      "rva": 9202,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiDereferenceVirtualDiskSurface": {
+      "rva": 43084,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdMaxErrorLogEntries": {
+      "rva": 86036,
+      "size": 0,
+      "tag": 10
+    },
+    "SepSddlGetSidForString": {
+      "rva": 138333,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__DependentFSDismountForSystemEvent": {
+      "rva": 81920,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiFreeAsyncContext": {
+      "rva": 112272,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongAdd": {
+      "rva": 41544,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpSurfaceTimeoutInSeconds": {
+      "rva": 87624,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCreateNewVhd": {
+      "rva": 68600,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiInternalScsiIo": {
+      "rva": 26872,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetAttachedDeviceReference": {
+      "rva": 82084,
+      "size": 0,
+      "tag": 10
+    },
+    "WdmlibInitialized": {
+      "rva": 86748,
+      "size": 0,
+      "tag": 10
+    },
+    "VHDVPDIdentifiers": {
+      "rva": 86060,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlpSlashSlashDot": {
+      "rva": 84148,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiIsBufferZero": {
+      "rva": 45224,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 82704,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongAdd": {
+      "rva": 24662,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlTestBit": {
+      "rva": 82468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwWriteFile": {
+      "rva": 82276,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiParserIoIsZeroBufferChunk": {
+      "rva": 44084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 82040,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCompleteCanceledIrp": {
+      "rva": 71588,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiCallBackWithReservedMappingInChunks": {
+      "rva": 44158,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 82032,
+      "size": 0,
+      "tag": 10
+    },
+    "SecondsToStartOf2000": {
+      "rva": 83800,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiHandlePnpSrbRequest": {
+      "rva": 4822,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdNumberOfDevices": {
+      "rva": 87296,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiGetNtFilePath": {
+      "rva": 135126,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWriteZeroesToBufferChunk": {
+      "rva": 22436,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqRemoveNextIrp": {
+      "rva": 82412,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 82236,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qxxdDx": {
+      "rva": 22058,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetSecurityObject": {
+      "rva": 82640,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify": {
+      "rva": 78473,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 21948,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 21948,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiWriteParentInfo": {
+      "rva": 75020,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandSynchronizeCache": {
+      "rva": 51064,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Return2": {
+      "rva": 78506,
+      "size": 0,
+      "tag": 10
+    },
+    "PfnIoCreateDeviceSecure": {
+      "rva": 86752,
+      "size": 0,
+      "tag": 10
+    },
+    "_NLG_Notify1": {
+      "rva": 78464,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_s": {
+      "rva": 41808,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 21232,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 21948,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 81988,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 90118,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCsqInitializeEx": {
+      "rva": 82420,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcschr": {
+      "rva": 82596,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 144216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeFlushQueuedDpcs": {
+      "rva": 82012,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandReadCapacity": {
+      "rva": 49042,
+      "size": 0,
+      "tag": 10
+    },
+    "DecorationLongUNC": {
+      "rva": 84180,
+      "size": 0,
+      "tag": 10
+    },
+    "VhdmpiScsiCommandRead": {
+      "rva": 49794,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

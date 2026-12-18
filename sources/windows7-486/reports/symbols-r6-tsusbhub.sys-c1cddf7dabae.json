@@ -1,0 +1,5149 @@
+{
+  "generated_utc": "2026-11-30T20:26:57.451064+00:00",
+  "source_sha256": "c1cddf7dabae531c53290c7c70f35dd65751b399d269711865ad65f9e4e43b0b",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/TsUsbHub.pdb/26DD2698D27C4B1DB9BF2623E8536D5B1/TsUsbHub.pdb",
+  "pdb_guid": "26dd2698-d27c-4b1d-b9bf-2623e8536d5b",
+  "pdb_age": 1,
+  "pdb_sha256": "37b7b13df608ae54ae41b66472dea50cd85e57456649a7546c9e22141e445818",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "26dd2698-d27c-4b1d-b9bf-2623e8536d5b",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "GetInstanceOfStub": {
+      "rva": 51149,
+      "size": 299,
+      "tag": 5
+    },
+    "GetInstanceOfProxy": {
+      "rva": 50845,
+      "size": 299,
+      "tag": 5
+    },
+    "RtlStringLengthWorkerW": {
+      "rva": 51559,
+      "size": 50,
+      "tag": 5
+    },
+    "CRIMStreamStub::OnDataReceived": {
+      "rva": 76399,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___allmul": {
+      "rva": 82008,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::UsbIoControl": {
+      "rva": 44227,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::`scalar deleting destructor'": {
+      "rva": 43695,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDevice>::`vftable'": {
+      "rva": 84140,
+      "size": 0,
+      "tag": 10
+    },
+    "Bus_EvtChildListIdentificationDescriptionCleanup": {
+      "rva": 16572,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::`vftable'": {
+      "rva": 91304,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfDriverGlobals": {
+      "rva": 100284,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDeviceSink>::Release": {
+      "rva": 35981,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbIsochTransfer::`vftable'": {
+      "rva": 90764,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::SetNetworkId": {
+      "rva": 41150,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::`vector deleting destructor'": {
+      "rva": 62102,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::QueryBusTime": {
+      "rva": 24742,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::SetChannel": {
+      "rva": 71595,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::CancelRequest": {
+      "rva": 43874,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::RegisterRequestCallback": {
+      "rva": 44048,
+      "size": 0,
+      "tag": 10
+    },
+    "UrbCompletion_JustStatus": {
+      "rva": 53007,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::CMemory": {
+      "rva": 61894,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::`vftable'": {
+      "rva": 82916,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 98624,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_TSUSBHUBCHILD": {
+      "rva": 82488,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 77202,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetInterfaceRequest::TsUrbInitialize": {
+      "rva": 56829,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::`vector deleting destructor'": {
+      "rva": 61314,
+      "size": 0,
+      "tag": 10
+    },
+    "NPagedLookasideList::`vector deleting destructor'": {
+      "rva": 29696,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::`vftable'": {
+      "rva": 85820,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::~CUsbHub": {
+      "rva": 4428,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IWTSWriteCallback>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMObjectPool<CRimWriteCallback> >::operator=": {
+      "rva": 61048,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByHandle": {
+      "rva": 81964,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_p": {
+      "rva": 14784,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMPooledUnknown::OnReturnToPool": {
+      "rva": 59731,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::NegotiateCapabilities": {
+      "rva": 71271,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::CloseChannel": {
+      "rva": 10530,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::Initialize": {
+      "rva": 65181,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::CMessage": {
+      "rva": 62634,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::OnClose": {
+      "rva": 61575,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::Release": {
+      "rva": 33277,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDeviceSink<ITsUsbDeviceSink>::`scalar deleting destructor'": {
+      "rva": 39169,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectInterface::TsUrbInitialize": {
+      "rva": 54077,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>": {
+      "rva": 46720,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 98424,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 28813,
+      "size": 0,
+      "tag": 10
+    },
+    "ListEntry::_Lookaside": {
+      "rva": 100816,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::GetObjectFromId": {
+      "rva": 75263,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::Initialize": {
+      "rva": 62508,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::Invoke": {
+      "rva": 40165,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IMessage>::`vftable'": {
+      "rva": 91400,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::CRIMObjectPool<CMessage>": {
+      "rva": 61212,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::RemoveNextItem": {
+      "rva": 52706,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMObjectPool<CMessage> >::SmartPtr<CRIMObjectPool<CMessage> >": {
+      "rva": 66035,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_IWTSVirtualChannel": {
+      "rva": 82420,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::`vftable'": {
+      "rva": 89180,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_CLIENT_DEVICE_REPORTED": {
+      "rva": 82568,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::FindNextItem": {
+      "rva": 52621,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::CreateInstance": {
+      "rva": 58810,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::RemoveItemByIndex": {
+      "rva": 52563,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnicodeStringPrintf": {
+      "rva": 14948,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbOsFeatureDescriptor::`vftable'": {
+      "rva": 90836,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::`vector deleting destructor'": {
+      "rva": 45996,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtTimerFunc": {
+      "rva": 77878,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveNULLMark": {
+      "rva": 62930,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtRequestCancel_GetRequest": {
+      "rva": 7356,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePool": {
+      "rva": 82048,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMPooledUnknown::`vector deleting destructor'": {
+      "rva": 59741,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IRIMCapabilitiesNegotiator>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbClassRequest::`vftable'": {
+      "rva": 90812,
+      "size": 0,
+      "tag": 10
+    },
+    "CObjBase::operator delete": {
+      "rva": 27854,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IWTSWriteCallback>::`scalar deleting destructor'": {
+      "rva": 62456,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsChannelNotification<ITsChannelNotification>::ChannelCreated": {
+      "rva": 42486,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFileObjectType": {
+      "rva": 81968,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsChannelNotification>::`vector deleting destructor'": {
+      "rva": 36197,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::~KernelResource": {
+      "rva": 30009,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::IssueAsyncReadIrp": {
+      "rva": 31049,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IUnknown>::CImplIUnknownPool<IUnknown>": {
+      "rva": 61696,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::RetractDevice": {
+      "rva": 45822,
+      "size": 0,
+      "tag": 10
+    },
+    "USB_BUS_INTERFACE_USBDI_GUID": {
+      "rva": 82364,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::RegisterCapabilities": {
+      "rva": 71423,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDeviceSink<ITsUsbDeviceSink>::Invoke_AddDevice": {
+      "rva": 50124,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::GetProxyInternal": {
+      "rva": 70693,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_PnpQueryDeviceTextDescription": {
+      "rva": 49073,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtIsochFrameTimerFunc": {
+      "rva": 77934,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbBulkTransfer::TsUrbInitialize": {
+      "rva": 55478,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionBind": {
+      "rva": 81936,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbIsochTransfer::TsUrbCompletion": {
+      "rva": 58463,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IUnknown>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 98616,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_GetPortStatus": {
+      "rva": 25014,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::IoControlCompleteRequest": {
+      "rva": 42692,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::FindEmptySlotForObject": {
+      "rva": 68869,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IUnknown>::`scalar deleting destructor'": {
+      "rva": 60780,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStub>::Release": {
+      "rva": 35703,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::Grow": {
+      "rva": 65525,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::OnChannelClose": {
+      "rva": 40023,
+      "size": 0,
+      "tag": 10
+    },
+    "ListEntry::StaticInitialization": {
+      "rva": 29814,
+      "size": 0,
+      "tag": 10
+    },
+    "DynArray<CRIMObjManager::CObjectEntry,unsigned long>::GetAt": {
+      "rva": 68762,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildAsynchronousFsdRequest": {
+      "rva": 82112,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_HAL": {
+      "rva": 111016,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IWTSWriteCallback>::`vftable'": {
+      "rva": 91604,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::DevicePlugIn": {
+      "rva": 10130,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IMessage>::`vector deleting destructor'": {
+      "rva": 62326,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsRequestCompletion>::~CProxyIUnknown<ITsRequestCompletion>": {
+      "rva": 37479,
+      "size": 0,
+      "tag": 10
+    },
+    "SimpleMutex::`scalar deleting destructor'": {
+      "rva": 31641,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 81952,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::Invoke_UrbCompletionNoData": {
+      "rva": 47862,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IUnknown>::`vector deleting destructor'": {
+      "rva": 66687,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::`vftable'": {
+      "rva": 82828,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IUnknown>::QueryInterface": {
+      "rva": 59989,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CUniqueIdMap::IsUsed": {
+      "rva": 74812,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongAdd": {
+      "rva": 14738,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_IWTSWriteCallback": {
+      "rva": 82436,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::`vftable'": {
+      "rva": 93032,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsChannelNotification>::`scalar deleting destructor'": {
+      "rva": 39132,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::RequestUpcall": {
+      "rva": 6284,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteMemory": {
+      "rva": 73616,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::QueryInterface": {
+      "rva": 59832,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 82028,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveIUnknown": {
+      "rva": 73168,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_3f845961_032f_49ae_b4ba_b933952ba6e4": {
+      "rva": 91140,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::`vector deleting destructor'": {
+      "rva": 43695,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_CtlGuid": {
+      "rva": 82680,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IRIMCapabilitiesNegotiator>::QueryInterface": {
+      "rva": 36583,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::Release": {
+      "rva": 8940,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::PrepareVirtualChannel": {
+      "rva": 8618,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CUsbHubPdoRequest_TYPE_INFO": {
+      "rva": 98384,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::RemoveIUnknown": {
+      "rva": 75395,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_WDFLDR": {
+      "rva": 111036,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::`scalar deleting destructor'": {
+      "rva": 62102,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::GetPrefix": {
+      "rva": 65483,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CCapabilitiesNegotiator::`vftable'": {
+      "rva": 93252,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenControlCallbackV2": {
+      "rva": 4246,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionUnbindClass": {
+      "rva": 81932,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::CreateInstance": {
+      "rva": 12834,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::TsUrbCompletion": {
+      "rva": 15418,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::OnDisconnect": {
+      "rva": 67068,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::OnChannelClose": {
+      "rva": 9402,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::Release": {
+      "rva": 9146,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::`scalar deleting destructor'": {
+      "rva": 61380,
+      "size": 0,
+      "tag": 10
+    },
+    "PdValidatePnpId": {
+      "rva": 103324,
+      "size": 0,
+      "tag": 10
+    },
+    "NPagedLookasideList::`scalar deleting destructor'": {
+      "rva": 29696,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlDescriptor::Initialize": {
+      "rva": 55820,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteUINT32": {
+      "rva": 62835,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelEvent::StaticUninitialization": {
+      "rva": 29784,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbIsochTransfer::TsUrbInitialize": {
+      "rva": 55664,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::ReturnPooledObject": {
+      "rva": 61103,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDevicePropertyData": {
+      "rva": 82024,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::Initialize": {
+      "rva": 15396,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IMessage>::Release": {
+      "rva": 60064,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStream>::`vftable'": {
+      "rva": 95028,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDeviceSink<ITsUsbDeviceSink>::`vftable'": {
+      "rva": 90064,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtFileCleanup": {
+      "rva": 103622,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::`vftable'": {
+      "rva": 92960,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CMemory>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::`vector deleting destructor'": {
+      "rva": 62065,
+      "size": 0,
+      "tag": 10
+    },
+    "___PchSym_": {
+      "rva": 100832,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDeviceSink>::QueryInterface": {
+      "rva": 38787,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDeviceSink<ITsUsbDeviceSink>::`vector deleting destructor'": {
+      "rva": 39169,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::AddRef": {
+      "rva": 59780,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSWriteCallback>::QueryInterface": {
+      "rva": 60614,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 98404,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyWrite_USB_DEVICE_CAPABILITIES": {
+      "rva": 34779,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 82032,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsChannelNotification>::QueryInterface": {
+      "rva": 35628,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetConfigRequest::Initialize": {
+      "rva": 56581,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_DVC_DISCONNECTED": {
+      "rva": 82616,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::`vftable'": {
+      "rva": 89468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeReleaseMutex": {
+      "rva": 82120,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::`scalar deleting destructor'": {
+      "rva": 6522,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::UrbTransferInRequest": {
+      "rva": 45289,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsRequestCompletion>::CProxyIUnknown<ITsRequestCompletion>": {
+      "rva": 39366,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::operator delete": {
+      "rva": 15184,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IUnknown>::`vector deleting destructor'": {
+      "rva": 61761,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_DEVICE_STOPPING": {
+      "rva": 82664,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::OnChannelClose": {
+      "rva": 40023,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::Initialize": {
+      "rva": 21004,
+      "size": 0,
+      "tag": 10
+    },
+    "DEVPKEY_Device_InstallError": {
+      "rva": 82400,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___alldiv": {
+      "rva": 82012,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveFLOAT8": {
+      "rva": 63112,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbCurrentFrame::Initialize": {
+      "rva": 54813,
+      "size": 0,
+      "tag": 10
+    },
+    "UninitializeKernelUtilities": {
+      "rva": 29894,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::`scalar deleting destructor'": {
+      "rva": 45996,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::Reset": {
+      "rva": 63194,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtDeviceFileCreate": {
+      "rva": 4890,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<ITsUsbDeviceSink>::SmartPtr<ITsUsbDeviceSink>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMPooledUnknown::`scalar deleting destructor'": {
+      "rva": 59741,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::RemoveIUnknown": {
+      "rva": 73486,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::Initialize": {
+      "rva": 4500,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IWTSWriteCallback>::`vector deleting destructor'": {
+      "rva": 62443,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::QueryInterface": {
+      "rva": 8760,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsChannelNotification>::`scalar deleting destructor'": {
+      "rva": 36197,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceList::GetDeviceList": {
+      "rva": 52030,
+      "size": 0,
+      "tag": 10
+    },
+    "_DbgPrintMessage": {
+      "rva": 59725,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsChannelNotification<ITsChannelNotification>::`vftable'": {
+      "rva": 86156,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::`vftable'": {
+      "rva": 85960,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::ChannelCreated": {
+      "rva": 9760,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchLengthW": {
+      "rva": 14846,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::Dispatch_Invoke": {
+      "rva": 41649,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::`scalar deleting destructor'": {
+      "rva": 16660,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::AddRef": {
+      "rva": 9300,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectConfig::Initialize": {
+      "rva": 57499,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlSubAuthoritySid": {
+      "rva": 82176,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRimChannel>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CLSID_CObj": {
+      "rva": 83284,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::`vector deleting destructor'": {
+      "rva": 63144,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::AddRef": {
+      "rva": 31775,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchPrintfW": {
+      "rva": 31433,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_ITsUsbDevice": {
+      "rva": 83220,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::Initialize": {
+      "rva": 67068,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::IssueSyncWriteIrp": {
+      "rva": 30809,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IUnknown>::`vector deleting destructor'": {
+      "rva": 60780,
+      "size": 0,
+      "tag": 10
+    },
+    "IRIMChannelCallback::`vftable'": {
+      "rva": 82848,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_CancelRequest": {
+      "rva": 48316,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::~CRIMObjManager": {
+      "rva": 64396,
+      "size": 0,
+      "tag": 10
+    },
+    "IsAnyStringInMultiSzOnStringTable": {
+      "rva": 51941,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 98420,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::~CStub<ITsChannelNotification>": {
+      "rva": 39206,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::CStub<ITsUsbDeviceSink>": {
+      "rva": 41584,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IRIMStub>::SmartPtr<IRIMStub>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "DynArray<CRIMObjManager::CObjectEntry,unsigned long>::Grow": {
+      "rva": 68215,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeEnterCriticalRegion": {
+      "rva": 82068,
+      "size": 0,
+      "tag": 10
+    },
+    "CUniqueIdMap::ReleaseId": {
+      "rva": 74850,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceDisallowList::m_UsbDeviceDisallowList": {
+      "rva": 98464,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbLengthW": {
+      "rva": 51614,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::CRIMStreamStub": {
+      "rva": 66990,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbCurrentFrame::TsUrbInitialize": {
+      "rva": 54842,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::OnChannelClose": {
+      "rva": 10684,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_pq": {
+      "rva": 9224,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveFunction": {
+      "rva": 62967,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IMessage>::`scalar deleting destructor'": {
+      "rva": 62339,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Dd": {
+      "rva": 27454,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DD": {
+      "rva": 27454,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteUINT64": {
+      "rva": 62898,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__SeQueryInformationToken": {
+      "rva": 82164,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::~CStub<IUnknown>": {
+      "rva": 39206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 82204,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::Invoke": {
+      "rva": 41677,
+      "size": 0,
+      "tag": 10
+    },
+    "SimpleMutex::`vector deleting destructor'": {
+      "rva": 31641,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::QueryInterface": {
+      "rva": 31801,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Pd": {
+      "rva": 30322,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectConfig::TsUrbCompletion": {
+      "rva": 53560,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IUnknown>::`scalar deleting destructor'": {
+      "rva": 66687,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsChannelNotification>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "PdUsbdIsDeviceHighSpeed": {
+      "rva": 24968,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::GetProxy": {
+      "rva": 72150,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 81976,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtRequestCancel_GetRequest": {
+      "rva": 103884,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedIncrement": {
+      "rva": 82128,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlEqualSid": {
+      "rva": 82160,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CDeviceSink_TYPE_INFO": {
+      "rva": 98344,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::~CRIMObjectPool<CRimWriteCallback>": {
+      "rva": 61327,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsChannelNotification>::`vector deleting destructor'": {
+      "rva": 39132,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::AddRef": {
+      "rva": 12218,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::RemoveObject": {
+      "rva": 69846,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::Initialize": {
+      "rva": 61455,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 107376,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::CProxyITsUsbDevice<ITsUsbDevice>": {
+      "rva": 43732,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::Invoke_IoControlCompleteRequest": {
+      "rva": 47217,
+      "size": 0,
+      "tag": 10
+    },
+    "_alldiv": {
+      "rva": 28938,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsChannelNotification<ITsChannelNotification>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteResourceLite": {
+      "rva": 82080,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::`scalar deleting destructor'": {
+      "rva": 64556,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveLPWSTR": {
+      "rva": 72846,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IWTSWriteCallback>::Release": {
+      "rva": 62276,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IUnknown>::`vftable'": {
+      "rva": 91344,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlDescriptor::TsUrbCompletion": {
+      "rva": 56051,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IUnknown>::Release": {
+      "rva": 59938,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventRegister": {
+      "rva": 4334,
+      "size": 0,
+      "tag": 10
+    },
+    "_purecall": {
+      "rva": 28890,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 14584,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDeviceSink>::`vftable'": {
+      "rva": 84204,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 98600,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStream>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::CancelNoAckIsochRequests": {
+      "rva": 26106,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDeviceSink<ITsUsbDeviceSink>::CProxyITsUsbDeviceSink<ITsUsbDeviceSink>": {
+      "rva": 46033,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteLONG": {
+      "rva": 62835,
+      "size": 0,
+      "tag": 10
+    },
+    "PdUsbdBusSubmitIsoOutUrb": {
+      "rva": 24248,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::CStubITsRequestCompletion<ITsRequestCompletion>": {
+      "rva": 47183,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::`vftable'": {
+      "rva": 85888,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IRIMCapabilitiesNegotiator>::`vector deleting destructor'": {
+      "rva": 42415,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectInterface::Initialize": {
+      "rva": 57908,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtDeviceFileCreate": {
+      "rva": 103576,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbOsFeatureDescriptor::TsUrbCompletion": {
+      "rva": 56280,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::SetNetworkId": {
+      "rva": 41150,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveUINT16": {
+      "rva": 63049,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::AddObjectInternal": {
+      "rva": 70309,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteIUnknown": {
+      "rva": 74133,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CObjectEntry::CObjectEntry": {
+      "rva": 65956,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyWrite_URBDR_VERSION": {
+      "rva": 34425,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::~CStub<IRIMCapabilitiesNegotiator>": {
+      "rva": 39206,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::QueueOnClose": {
+      "rva": 33029,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 81984,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::`vftable'": {
+      "rva": 91372,
+      "size": 0,
+      "tag": 10
+    },
+    "_allmul": {
+      "rva": 28926,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMObjectPool<CMessage> >::operator=": {
+      "rva": 61048,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::CSession": {
+      "rva": 12266,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlClearBits": {
+      "rva": 82220,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionBindClass": {
+      "rva": 81940,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::OnDisconnect": {
+      "rva": 75906,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmUnlockPages": {
+      "rva": 82100,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::PrepareVirtualChannel": {
+      "rva": 8398,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::`vftable'": {
+      "rva": 82896,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::Release": {
+      "rva": 28798,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::CompleteRequestIoControl": {
+      "rva": 23686,
+      "size": 0,
+      "tag": 10
+    },
+    "WDFLDR_NULL_THUNK_DATA": {
+      "rva": 81944,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsChannelNotification<ITsChannelNotification>::Dispatch_Invoke": {
+      "rva": 47136,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::Dispatch_Invoke": {
+      "rva": 46934,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtFileCleanup": {
+      "rva": 5034,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::~CStub<ITsUsbDeviceSink>": {
+      "rva": 39206,
+      "size": 0,
+      "tag": 10
+    },
+    "rimimpl_GetClassFactories": {
+      "rva": 76962,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::~CSession": {
+      "rva": 7748,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsRequestCompletion>::`vftable'": {
+      "rva": 84968,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveUINT8": {
+      "rva": 63021,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::MimicUsbHub": {
+      "rva": 21820,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::Initialize": {
+      "rva": 21422,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetConfigRequest::`vftable'": {
+      "rva": 90824,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::AddDevice": {
+      "rva": 11122,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSVirtualChannelCallback>::Release": {
+      "rva": 35981,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMObjManager>::SmartPtr<CRIMObjManager>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::~CKDynamicVC": {
+      "rva": 31883,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::ReturnPooledObject": {
+      "rva": 61103,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ss": {
+      "rva": 14064,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::Terminate": {
+      "rva": 60520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 81980,
+      "size": 0,
+      "tag": 10
+    },
+    "KMutex::KMutex": {
+      "rva": 31601,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPoolBase::`vftable'": {
+      "rva": 90884,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStream>::`scalar deleting destructor'": {
+      "rva": 74998,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDeviceSink<ITsUsbDeviceSink>::AddNewVirtualChannel": {
+      "rva": 46067,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfDeviceInterfaceReferenceNoOp": {
+      "rva": 15184,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteINT8": {
+      "rva": 62807,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CUsbHub_TYPE_INFO": {
+      "rva": 98304,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveCHAR": {
+      "rva": 63021,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveHRESULT": {
+      "rva": 62967,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::CKDynamicVC": {
+      "rva": 31680,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDevice>::`vftable'": {
+      "rva": 85112,
+      "size": 0,
+      "tag": 10
+    },
+    "PdUsbdGetUSBDIVersion": {
+      "rva": 24900,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_CLASS_BIND_START": {
+      "rva": 98504,
+      "size": 0,
+      "tag": 10
+    },
+    "Bus_EvtChildListIdentificationDescriptionCompare": {
+      "rva": 15152,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 82192,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::GetIdFromObject": {
+      "rva": 69008,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsChannelNotification>::`vftable'": {
+      "rva": 84060,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IWTSWriteCallback>::CImplIUnknownPool<IWTSWriteCallback>": {
+      "rva": 62391,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::`vector deleting destructor'": {
+      "rva": 75981,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbCurrentFrame::`vftable'": {
+      "rva": 90728,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::IoControlCompleteRequest": {
+      "rva": 28060,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtIoStop": {
+      "rva": 103950,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IMessage>::QueryInterface": {
+      "rva": 60118,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::SetNetworkId": {
+      "rva": 41150,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::CreateInstance": {
+      "rva": 23924,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteINT64": {
+      "rva": 62898,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_GetHubName": {
+      "rva": 25268,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbIsochTransfer::Initialize": {
+      "rva": 58164,
+      "size": 0,
+      "tag": 10
+    },
+    "CUniqueIdMap::AcquireId": {
+      "rva": 74757,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExDeleteNPagedLookasideList": {
+      "rva": 82200,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::`vector deleting destructor'": {
+      "rva": 61314,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsRequestCompletion>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "Microsoft_Windows_TerminalServices_ServerUSBDevicesHandle": {
+      "rva": 98544,
+      "size": 0,
+      "tag": 10
+    },
+    "GetInstanceOfObjectManager": {
+      "rva": 65342,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStub>::`vftable'": {
+      "rva": 83980,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectConfig::`vftable'": {
+      "rva": 90860,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStream>::QueryInterface": {
+      "rva": 66915,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::Initialize": {
+      "rva": 27744,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IMessage>::`scalar deleting destructor'": {
+      "rva": 60825,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsChannelNotification<ITsChannelNotification>::Invoke_ChannelCreated": {
+      "rva": 47015,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 98612,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveMemory": {
+      "rva": 72399,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__wcsncmp": {
+      "rva": 82004,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 82028,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMStream>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsChannelNotification>::CProxyIUnknown<ITsChannelNotification>": {
+      "rva": 39305,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::QueuePostReadCompletion": {
+      "rva": 33100,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::Terminate": {
+      "rva": 60689,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::DevicePlugIn": {
+      "rva": 5872,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::`vftable'": {
+      "rva": 85664,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::`scalar deleting destructor'": {
+      "rva": 14700,
+      "size": 0,
+      "tag": 10
+    },
+    "TopObj::`vector deleting destructor'": {
+      "rva": 31641,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMPooledUnknown::`vftable'": {
+      "rva": 90872,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::WriteCompleted": {
+      "rva": 63316,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::GetObjectsFromHandle": {
+      "rva": 30373,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::`vector deleting destructor'": {
+      "rva": 63415,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::IsConnected": {
+      "rva": 65754,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionBind": {
+      "rva": 59690,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsChannelNotification>::QueryInterface": {
+      "rva": 37134,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IUnknown>::~CProxyIUnknown<IUnknown>": {
+      "rva": 66136,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::Initialize": {
+      "rva": 65115,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::~CRIMStreamProxy": {
+      "rva": 66836,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_UrbTransferOutRequest": {
+      "rva": 49549,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetRelatedDeviceObject": {
+      "rva": 82088,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveINT16": {
+      "rva": 63049,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbBulkTransfer::TsUrbCompletion": {
+      "rva": 55578,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsRequestCompletion>::QueryInterface": {
+      "rva": 35754,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveLPSTR": {
+      "rva": 72533,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMStreamStub>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteFLOAT8": {
+      "rva": 62898,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IMessage>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSWriteCallback>::`vector deleting destructor'": {
+      "rva": 60960,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtDevicePrepareHardware": {
+      "rva": 18302,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtIoDeviceControl": {
+      "rva": 5142,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::`vector deleting destructor'": {
+      "rva": 30219,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::GetPooledObject": {
+      "rva": 76138,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtRequestCancel": {
+      "rva": 104316,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDeviceSink>::`vector deleting destructor'": {
+      "rva": 39169,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtDriverContextCleanup": {
+      "rva": 103532,
+      "size": 0,
+      "tag": 10
+    },
+    "ValidateMultiStrings": {
+      "rva": 51692,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::OnChannelClose": {
+      "rva": 40023,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsRequestCompletion>::`scalar deleting destructor'": {
+      "rva": 36242,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtChildListCreateDevice": {
+      "rva": 104970,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 98620,
+      "size": 0,
+      "tag": 10
+    },
+    "typeWDF_IFR_HEADER": {
+      "rva": 100264,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::AddItemNoDuplicate": {
+      "rva": 52763,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::CreateInstance": {
+      "rva": 33328,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::`vftable'": {
+      "rva": 91288,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::SetChannel": {
+      "rva": 61646,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubInitTypes": {
+      "rva": 29452,
+      "size": 0,
+      "tag": 10
+    },
+    "FxDriverEntryWorker": {
+      "rva": 29040,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CCapabilitiesNegotiator::ExchangeCapabilities": {
+      "rva": 68463,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 110598,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::CRIMObjectPool<CMemory>": {
+      "rva": 61212,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsChannelNotification<ITsChannelNotification>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::`vector deleting destructor'": {
+      "rva": 64556,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::GetPooledObject": {
+      "rva": 63675,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::CProxyITsRequestCompletion<ITsRequestCompletion>": {
+      "rva": 42658,
+      "size": 0,
+      "tag": 10
+    },
+    "McGenEventUnregister": {
+      "rva": 4378,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsChannelNotification>::~CProxyIUnknown<ITsChannelNotification>": {
+      "rva": 36928,
+      "size": 0,
+      "tag": 10
+    },
+    "KMutex::`vftable'": {
+      "rva": 83112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeMdl": {
+      "rva": 82096,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CUsbHubPdo_TYPE_INFO": {
+      "rva": 98364,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IRIMCapabilitiesNegotiator>::`scalar deleting destructor'": {
+      "rva": 42415,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::CRimWriteCallback": {
+      "rva": 63229,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::GetMessageInstance": {
+      "rva": 76596,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveINT32": {
+      "rva": 63080,
+      "size": 0,
+      "tag": 10
+    },
+    "DynArray<CRIMObjManager::CObjectEntry,unsigned long>::Add": {
+      "rva": 68706,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<ITsChannelNotification>::SmartPtr<ITsChannelNotification>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtDeviceSurpriseRemoval": {
+      "rva": 104228,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::AddRef": {
+      "rva": 28044,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::`scalar deleting destructor'": {
+      "rva": 63144,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::CreateInstance": {
+      "rva": 64799,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_UsbIoControl": {
+      "rva": 24286,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetInterfaceRequest::`vftable'": {
+      "rva": 90800,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeKernelUtilities": {
+      "rva": 30043,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::GetNetworkId": {
+      "rva": 74971,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::TsUrbInitialize": {
+      "rva": 15410,
+      "size": 0,
+      "tag": 10
+    },
+    "TopObj::IsValid": {
+      "rva": 29533,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransfer::TsUrbCompletion": {
+      "rva": 55252,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IUnknown>::QueryInterface": {
+      "rva": 66342,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IUnknown>::CProxyIUnknown<IUnknown>": {
+      "rva": 66075,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::Initialize": {
+      "rva": 52073,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionUnbindClass": {
+      "rva": 59714,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtWdmIrpPreprocessCallback_QueryInterface": {
+      "rva": 19298,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::GetChannelCallback": {
+      "rva": 64339,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::DeviceUnplug": {
+      "rva": 6128,
+      "size": 0,
+      "tag": 10
+    },
+    "RIM_USER_FREE": {
+      "rva": 15366,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStream>::`vector deleting destructor'": {
+      "rva": 74998,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 14196,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::~CRIMStreamStub": {
+      "rva": 67076,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtDeviceReleaseHardware": {
+      "rva": 18750,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::ConnectToDynamicVC": {
+      "rva": 7846,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::FindItem": {
+      "rva": 52449,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::`scalar deleting destructor'": {
+      "rva": 75981,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::Initialize": {
+      "rva": 32241,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IUnknown>::`scalar deleting destructor'": {
+      "rva": 61761,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtDeviceSinkCleanup": {
+      "rva": 103836,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_GetHubCount": {
+      "rva": 25124,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_ITsChannelNotification": {
+      "rva": 83252,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlDescriptor::TsUrbInitialize": {
+      "rva": 55941,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::UrbCompletion": {
+      "rva": 28276,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 103400,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectConfig::TsUrbInitialize": {
+      "rva": 53255,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::`vftable'": {
+      "rva": 82908,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IMessage>::CImplIUnknownPool<IMessage>": {
+      "rva": 62224,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::`scalar deleting destructor'": {
+      "rva": 61380,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::`vftable'": {
+      "rva": 82956,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbClassRequest::Initialize": {
+      "rva": 56360,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransfer::`vftable'": {
+      "rva": 90740,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::static_WriteCompletion": {
+      "rva": 30290,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionUnbind": {
+      "rva": 59678,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CObjectEntry::~CObjectEntry": {
+      "rva": 61417,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbCurrentFrame::TsUrbCompletion": {
+      "rva": 54910,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_USB_DEVICE": {
+      "rva": 82348,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IMessage>::`vector deleting destructor'": {
+      "rva": 60825,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::Dispatch_Invoke": {
+      "rva": 41649,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::`scalar deleting destructor'": {
+      "rva": 62065,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::Close": {
+      "rva": 62139,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::~CRimWriteCallback": {
+      "rva": 63357,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToUInt": {
+      "rva": 8710,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelEvent::StaticInitialization": {
+      "rva": 29734,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtDeviceContextCleanup": {
+      "rva": 16702,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::PostNoAckRequest": {
+      "rva": 25662,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IRIMStream>::SmartPtr<IRIMStream>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "TopObj::`scalar deleting destructor'": {
+      "rva": 31641,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbPipeRequest::`vftable'": {
+      "rva": 90716,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlDescriptor::`vftable'": {
+      "rva": 90776,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveUINT64": {
+      "rva": 63112,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeMutex": {
+      "rva": 82124,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::ReleaseMessageId": {
+      "rva": 74904,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_c0da5db2_32cf_43df_8b24_e5ec1f7fc619": {
+      "rva": 93016,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::CMessageEntry::Wait": {
+      "rva": 75086,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::OnDataReceived": {
+      "rva": 71682,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateFile": {
+      "rva": 82140,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IWTSVirtualChannel>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoSetDevicePropertyData": {
+      "rva": 82016,
+      "size": 0,
+      "tag": 10
+    },
+    "USB_Redirector_Event_Provider_Context": {
+      "rva": 98552,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::`scalar deleting destructor'": {
+      "rva": 32204,
+      "size": 0,
+      "tag": 10
+    },
+    "IoFileObjectType": {
+      "rva": 81968,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::CStub<ITsRequestCompletion>": {
+      "rva": 40611,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_ITsUsbDeviceSink": {
+      "rva": 83236,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::`scalar deleting destructor'": {
+      "rva": 10662,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::AddNewVirtualChannel": {
+      "rva": 10052,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtTimerWorkItem": {
+      "rva": 20400,
+      "size": 0,
+      "tag": 10
+    },
+    "DynArray<CRIMObjManager::CObjectEntry,unsigned long>::AddAt": {
+      "rva": 68806,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceDisallowList::CUsbDeviceDisallowList": {
+      "rva": 52038,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<ITsRequestCompletion>::SmartPtr<ITsRequestCompletion>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSWriteCallback>::`scalar deleting destructor'": {
+      "rva": 60960,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 110920,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::`scalar deleting destructor'": {
+      "rva": 30219,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDeviceSink>::`scalar deleting destructor'": {
+      "rva": 39169,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsRequestCompletion>::`vector deleting destructor'": {
+      "rva": 36242,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::CStub<ITsChannelNotification>": {
+      "rva": 40100,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_CLASS_BIND_END": {
+      "rva": 98512,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_UsbInternalIoControl": {
+      "rva": 48786,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::~CRIMObjectPool<CMessage>": {
+      "rva": 61327,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbPipeRequest::TsUrbCompletion": {
+      "rva": 56250,
+      "size": 0,
+      "tag": 10
+    },
+    "`vector constructor iterator'": {
+      "rva": 65843,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_BUS_TYPE_USB": {
+      "rva": 82332,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::CleanAsyncReadIrp": {
+      "rva": 30620,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtIoInternalDeviceControl": {
+      "rva": 104358,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::Invoke": {
+      "rva": 41175,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::OnChannelClose": {
+      "rva": 27546,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::Invoke_UrbCompletion": {
+      "rva": 47504,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSVirtualChannelCallback>::`vector deleting destructor'": {
+      "rva": 60870,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDevice>::CProxyIUnknown<ITsUsbDevice>": {
+      "rva": 39427,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsRequestCompletion>::Release": {
+      "rva": 35703,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteUINT8": {
+      "rva": 62807,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtDeviceContextCleanup": {
+      "rva": 104012,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::CompleteGetRequest_NewDynamicVC": {
+      "rva": 7174,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStub>::`vector deleting destructor'": {
+      "rva": 36107,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::`scalar deleting destructor'": {
+      "rva": 61380,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsChannelNotification<ITsChannelNotification>::`scalar deleting destructor'": {
+      "rva": 39132,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::`scalar deleting destructor'": {
+      "rva": 42415,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::Invoke_ExchangeCapabilities": {
+      "rva": 46754,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ExReleaseResourceLite": {
+      "rva": 82076,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 102628,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::Clean": {
+      "rva": 30644,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtDeviceSurpriseRemoval": {
+      "rva": 15192,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::WriteMessage": {
+      "rva": 75282,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtRequestContextCleanup": {
+      "rva": 77830,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::GetObjectFromId": {
+      "rva": 69534,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 82196,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteUINT16": {
+      "rva": 62867,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_0493a1ca_29aa_4691_89c8_0afbf61cfa12": {
+      "rva": 84124,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::CMessageEntry::SetWaitEvent": {
+      "rva": 75043,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsDereferencePrimaryToken": {
+      "rva": 82156,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::UrbVerifyInterfaceInformation": {
+      "rva": 57375,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback[::CRIMPooledUnknown]::ReleaseResources": {
+      "rva": 63284,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDeviceSink<ITsUsbDeviceSink>::CStubITsUsbDeviceSink<ITsUsbDeviceSink>": {
+      "rva": 50090,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfDeviceInterfaceDereferenceNoOp": {
+      "rva": 15184,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::`vftable'": {
+      "rva": 87016,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 98608,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteINT16": {
+      "rva": 62867,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteHRESULT": {
+      "rva": 62726,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::`scalar deleting destructor'": {
+      "rva": 14662,
+      "size": 0,
+      "tag": 10
+    },
+    "operator new": {
+      "rva": 4102,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDevice>::Release": {
+      "rva": 35855,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::operator new": {
+      "rva": 15652,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IMessage>::Release": {
+      "rva": 62276,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::CStub<IRIMCapabilitiesNegotiator>": {
+      "rva": 39549,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReleaseResources": {
+      "rva": 72272,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCompleteRequest": {
+      "rva": 81992,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::RequestNewDynamicVC": {
+      "rva": 9016,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IUnknown>::`vftable'": {
+      "rva": 92844,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtTimerWorkItem": {
+      "rva": 104498,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::QueryInterface": {
+      "rva": 8760,
+      "size": 0,
+      "tag": 10
+    },
+    "SimpleMutex::SimpleMutex": {
+      "rva": 31527,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 81972,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 98428,
+      "size": 0,
+      "tag": 10
+    },
+    "IsStringOnStringTable": {
+      "rva": 51491,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::CRimChannel": {
+      "rva": 63452,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteBSTR": {
+      "rva": 72187,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::Invoke": {
+      "rva": 39614,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::`scalar deleting destructor'": {
+      "rva": 63415,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::~CRimChannel": {
+      "rva": 61495,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::ReadCompletion": {
+      "rva": 33593,
+      "size": 0,
+      "tag": 10
+    },
+    "Template_pz": {
+      "rva": 15708,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::ReleaseResource": {
+      "rva": 29989,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyReceive_URBDR_VERSION": {
+      "rva": 34619,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::Write": {
+      "rva": 31917,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CCapabilitiesNegotiator::`scalar deleting destructor'": {
+      "rva": 68533,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::Dispatch_Invoke": {
+      "rva": 41649,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 103232,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetInterfaceRequest::Initialize": {
+      "rva": 56740,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::SetNetworkId": {
+      "rva": 41150,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::CreateInstance": {
+      "rva": 52831,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_UsbIoControl": {
+      "rva": 48499,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteLPWSTR": {
+      "rva": 73965,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 82108,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::CUsbHubPdo": {
+      "rva": 15426,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_DEVICE_STARTING": {
+      "rva": 82648,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::QueryInterface": {
+      "rva": 27910,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMObjectPool<CMemory> >::operator=": {
+      "rva": 61048,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveLONG": {
+      "rva": 63080,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbPipeRequest::Initialize": {
+      "rva": 54675,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::Initialize": {
+      "rva": 8564,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::FindTsPipeInfoInPipeHandleTable": {
+      "rva": 53137,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDeviceSink>::`vector deleting destructor'": {
+      "rva": 36332,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMCapabilitiesNegotiator>::`vector deleting destructor'": {
+      "rva": 36152,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::~CUsbHubPdo": {
+      "rva": 22538,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::CommitWrite": {
+      "rva": 72328,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::OnDataReceived": {
+      "rva": 59907,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransferEx::`vftable'": {
+      "rva": 90848,
+      "size": 0,
+      "tag": 10
+    },
+    "CUniqueIdMap::Resize": {
+      "rva": 74591,
+      "size": 0,
+      "tag": 10
+    },
+    "NPagedLookasideList::~NPagedLookasideList": {
+      "rva": 29634,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsChannelNotification<ITsChannelNotification>::`vftable'": {
+      "rva": 89024,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::`vftable'": {
+      "rva": 88896,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::static_MultiThreadPostReadCompletion": {
+      "rva": 31243,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::SubmitRequest": {
+      "rva": 15202,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_cec617f6_43f5_45c3_971e_1306ea117cd4": {
+      "rva": 84228,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_Urb": {
+      "rva": 26390,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_InterlockedDecrement": {
+      "rva": 82144,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::Invoke": {
+      "rva": 67743,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::operator delete": {
+      "rva": 15682,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtIoDeviceControl_GetRequest": {
+      "rva": 7394,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDD": {
+      "rva": 15094,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qDd": {
+      "rva": 15094,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFindClearBitsAndSet": {
+      "rva": 82212,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransfer::Initialize": {
+      "rva": 54981,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtDevicePrepareHardware": {
+      "rva": 104144,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::DeviceUnplug": {
+      "rva": 10360,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetConfigRequest::TsUrbInitialize": {
+      "rva": 56670,
+      "size": 0,
+      "tag": 10
+    },
+    "operator delete": {
+      "rva": 4130,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::`vector deleting destructor'": {
+      "rva": 67107,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectInterface::TsUrbCompletion": {
+      "rva": 54255,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::ExchangeCapabilities": {
+      "rva": 71004,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 14246,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::Terminate": {
+      "rva": 60429,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_ITsRequestCompletion": {
+      "rva": 83204,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtQueryBusTimeWorker": {
+      "rva": 27166,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeNPagedLookasideList": {
+      "rva": 82052,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::QueryPerformanceCounterInMilliSec": {
+      "rva": 15528,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::Initialize": {
+      "rva": 66868,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtDeviceReleaseHardware": {
+      "rva": 104186,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 110996,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwWrite": {
+      "rva": 82040,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMObjManager>::Release": {
+      "rva": 60303,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::GetTsUrb": {
+      "rva": 20128,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::RemoveSession": {
+      "rva": 5840,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_RetractDevice": {
+      "rva": 49828,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_DEVICE_NAME": {
+      "rva": 82632,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::GetItemByIndex": {
+      "rva": 52509,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___wcsicmp": {
+      "rva": 82148,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteCHAR": {
+      "rva": 62807,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 28878,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfVersionBindClass": {
+      "rva": 59702,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetInterfaceRequest::TsUrbCompletion": {
+      "rva": 56280,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlFeature::Initialize": {
+      "rva": 56137,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::~CMessage": {
+      "rva": 73517,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlLengthRequiredSid": {
+      "rva": 82184,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeLeaveCriticalRegion": {
+      "rva": 82072,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetCurrentProcess": {
+      "rva": 82172,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::`vftable'": {
+      "rva": 91688,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubBindClasses": {
+      "rva": 29275,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::PBOPGDP::`string'": {
+      "rva": 110984,
+      "size": 0,
+      "tag": 10
+    },
+    "DEVPKEY_Device_SessionId": {
+      "rva": 82380,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceOptionalList::m_UsbDeviceOptionalList": {
+      "rva": 98480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 82116,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSVirtualChannelCallback>::`scalar deleting destructor'": {
+      "rva": 60870,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveULONG": {
+      "rva": 63080,
+      "size": 0,
+      "tag": 10
+    },
+    "FxDriverEntry": {
+      "rva": 29254,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlGUIDFromString": {
+      "rva": 81948,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtDeviceContextCleanup": {
+      "rva": 103740,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___purecall": {
+      "rva": 81956,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeSid": {
+      "rva": 82180,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::`vector deleting destructor'": {
+      "rva": 61314,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStub>::`scalar deleting destructor'": {
+      "rva": 36107,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsChannelNotification<ITsChannelNotification>::`vector deleting destructor'": {
+      "rva": 39132,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::`vector deleting destructor'": {
+      "rva": 42415,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IRIMStub>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::`vftable'": {
+      "rva": 82760,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbBulkTransfer::`vftable'": {
+      "rva": 90752,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbSelectInterface::`vftable'": {
+      "rva": 90704,
+      "size": 0,
+      "tag": 10
+    },
+    "PdUsbdBusQueryBusInformation": {
+      "rva": 24262,
+      "size": 0,
+      "tag": 10
+    },
+    "RIM_USER_ALLOC_C": {
+      "rva": 43816,
+      "size": 0,
+      "tag": 10
+    },
+    "NPagedLookasideList::NPagedLookasideList": {
+      "rva": 29569,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStub>::QueryInterface": {
+      "rva": 35427,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_CREATE_PDO_FAILED": {
+      "rva": 82536,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::CreateInstance": {
+      "rva": 64957,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_GetControllerName": {
+      "rva": 25550,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::CDeviceSink": {
+      "rva": 12640,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveINT8": {
+      "rva": 63021,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 81988,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__WdfVersionUnbind": {
+      "rva": 81928,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_ResetPort": {
+      "rva": 25516,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::~CDeviceSink": {
+      "rva": 8484,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IMessage>::`vftable'": {
+      "rva": 90936,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IRIMCapabilitiesNegotiator>::SmartPtr<IRIMCapabilitiesNegotiator>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMObjManager>::`vftable'": {
+      "rva": 91180,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::~CRIMStream": {
+      "rva": 75162,
+      "size": 0,
+      "tag": 10
+    },
+    "DEVPKEY_Device_Text_Description": {
+      "rva": 82468,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::`vftable'": {
+      "rva": 85744,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceOptionalClassGuidList::m_UsbDeviceOptionalClassGuidList": {
+      "rva": 98492,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMCapabilitiesNegotiator>::QueryInterface": {
+      "rva": 35502,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetStatus::`vftable'": {
+      "rva": 90800,
+      "size": 0,
+      "tag": 10
+    },
+    "PdUsbdQueryBusTime": {
+      "rva": 24854,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsRequestCompletion>::QueryInterface": {
+      "rva": 37685,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSVirtualChannelCallback>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_UrbTransferInRequest": {
+      "rva": 49345,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStream>::Release": {
+      "rva": 35981,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlULongLongToULong": {
+      "rva": 8710,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::ReceiveMessage": {
+      "rva": 74958,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbClassRequest::TsUrbCompletion": {
+      "rva": 55578,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteFLOAT4": {
+      "rva": 62835,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::CreateInstance": {
+      "rva": 22934,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtSessionCleanup": {
+      "rva": 103788,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtIoDeviceControl_SessionConnected": {
+      "rva": 6642,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::PostQueryBusTimeWorkItem": {
+      "rva": 24562,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteINT32": {
+      "rva": 62835,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDevice>::QueryInterface": {
+      "rva": 38236,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::SingleThreadPostReadCompletion": {
+      "rva": 31330,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CCapabilitiesNegotiator::`vector deleting destructor'": {
+      "rva": 68533,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMStub>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtDeviceAdd": {
+      "rva": 104552,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlStringFromGUID": {
+      "rva": 82000,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsRequestCompletion>::`vftable'": {
+      "rva": 84096,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwRegister": {
+      "rva": 82188,
+      "size": 0,
+      "tag": 10
+    },
+    "USB_Redirector_Event_Provider": {
+      "rva": 82520,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::Initialize": {
+      "rva": 12360,
+      "size": 0,
+      "tag": 10
+    },
+    "TopObj::SetValid": {
+      "rva": 29513,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteLPSTR": {
+      "rva": 73805,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveINT64": {
+      "rva": 63112,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::`scalar deleting destructor'": {
+      "rva": 9380,
+      "size": 0,
+      "tag": 10
+    },
+    "SimpleMutex::AcquireResourceExclusive": {
+      "rva": 31563,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::`vftable'": {
+      "rva": 91288,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 82036,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlFeature::TsUrbCompletion": {
+      "rva": 56250,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::WriteMessage": {
+      "rva": 65627,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimWriteCallback::`vftable'": {
+      "rva": 91904,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceProperty": {
+      "rva": 82020,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::CreateInstance": {
+      "rva": 28568,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::RequestIsIsochUrb": {
+      "rva": 15622,
+      "size": 0,
+      "tag": 10
+    },
+    "SimpleMutex::ReleaseResource": {
+      "rva": 31584,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDeviceSink>::`scalar deleting destructor'": {
+      "rva": 36332,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::OnChannelClose": {
+      "rva": 40023,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMCapabilitiesNegotiator>::`scalar deleting destructor'": {
+      "rva": 36152,
+      "size": 0,
+      "tag": 10
+    },
+    "CUniqueIdMap::CUniqueIdMap": {
+      "rva": 74729,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::EvtRequestCancel": {
+      "rva": 23068,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsChannelNotification<ITsChannelNotification>::CStubITsChannelNotification<ITsChannelNotification>": {
+      "rva": 46981,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDeviceSink<ITsUsbDeviceSink>::AddDevice": {
+      "rva": 46207,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::CRIMObjectPool<CRimWriteCallback>": {
+      "rva": 61212,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::KernelResource": {
+      "rva": 29909,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDevice>::~CProxyIUnknown<ITsUsbDevice>": {
+      "rva": 38030,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtWdmIrpPreprocessCallback": {
+      "rva": 22854,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::OnDataReceived": {
+      "rva": 75734,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Invoke_RegisterRequestCallback": {
+      "rva": 48397,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDeviceSink>::QueryInterface": {
+      "rva": 36032,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::`vftable'": {
+      "rva": 86300,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteIID": {
+      "rva": 62780,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::UrbCompletion": {
+      "rva": 43014,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQueryPerformanceCounter": {
+      "rva": 81920,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::OnChannelClose": {
+      "rva": 40023,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsChannelNotification>::`vftable'": {
+      "rva": 84820,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamStub::`scalar deleting destructor'": {
+      "rva": 67107,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDeviceSink>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::~CMemory": {
+      "rva": 62011,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "IsCallerUsbRedirectionService": {
+      "rva": 59564,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::Close": {
+      "rva": 30747,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::`scalar deleting destructor'": {
+      "rva": 23648,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMCapabilitiesNegotiator>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceList::DeviceListNumEntries": {
+      "rva": 52021,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_17accf68_e9c1_4ce0_a6cf_91db806c34fb": {
+      "rva": 84044,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSVirtualChannelCallback>::QueryInterface": {
+      "rva": 60228,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::static_ReadCompletion": {
+      "rva": 30257,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExQueueWorkItem": {
+      "rva": 82132,
+      "size": 0,
+      "tag": 10
+    },
+    "NPagedLookasideList::operator new": {
+      "rva": 29668,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::UsbInternalIoControl": {
+      "rva": 44549,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::UrbCompletionNoData": {
+      "rva": 27506,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtIoStop": {
+      "rva": 6422,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::CreateInstance": {
+      "rva": 12922,
+      "size": 0,
+      "tag": 10
+    },
+    "g_UrbDrVersion": {
+      "rva": 98408,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbDeviceClassDisallowList::m_UsbDeviceClassDisallowList": {
+      "rva": 98476,
+      "size": 0,
+      "tag": 10
+    },
+    "tsusbprotocol_Initialize2": {
+      "rva": 51453,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::ReceiveMessage": {
+      "rva": 75414,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CRIMObjManager": {
+      "rva": 64188,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_GetBusInfo": {
+      "rva": 25406,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 28834,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::CompleteRequestIoControl": {
+      "rva": 21228,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 98604,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDeviceSink>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDeviceSink<ITsUsbDeviceSink>::`vftable'": {
+      "rva": 88268,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDq": {
+      "rva": 15094,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMCapabilitiesNegotiator>::Release": {
+      "rva": 35577,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDeviceSink<ITsUsbDeviceSink>::Dispatch_Invoke": {
+      "rva": 50780,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtQueryBusTimeWorker": {
+      "rva": 104426,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::GetIdFromObject": {
+      "rva": 75244,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveFLOAT4": {
+      "rva": 63080,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::CStub<ITsUsbDevice>": {
+      "rva": 41085,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::UpdateBusFrame": {
+      "rva": 20236,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDeviceSink>::CProxyIUnknown<ITsUsbDeviceSink>": {
+      "rva": 39488,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::SetNetworkId": {
+      "rva": 41150,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbBulkTransfer::Initialize": {
+      "rva": 55336,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransferEx::Initialize": {
+      "rva": 57098,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::~CStub<ITsRequestCompletion>": {
+      "rva": 39206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 81996,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::PnpQueryDeviceTextDescription": {
+      "rva": 44871,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverUnloadCommon": {
+      "rva": 28949,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMObjManager>::`scalar deleting destructor'": {
+      "rva": 60915,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSVirtualChannelCallback>::`vftable'": {
+      "rva": 91156,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CloseChannel": {
+      "rva": 70073,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetStatus::TsUrbInitialize": {
+      "rva": 56829,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CCapabilitiesNegotiator::CCapabilitiesNegotiator": {
+      "rva": 68403,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsChannelNotification>::Release": {
+      "rva": 35577,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmMapLockedPagesSpecifyCache": {
+      "rva": 82152,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::EvtIoDeviceControl_NewDynamicVC": {
+      "rva": 13424,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::AddNewVirtualChannel": {
+      "rva": 8608,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CCapabilitiesNegotiator::~CCapabilitiesNegotiator": {
+      "rva": 68495,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::~CRIMObjectPool<CMemory>": {
+      "rva": 61327,
+      "size": 0,
+      "tag": 10
+    },
+    "`vector destructor iterator'": {
+      "rva": 61005,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 4160,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 82044,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::GetPooledObject": {
+      "rva": 67417,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 82092,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDeviceSink>::`vftable'": {
+      "rva": 85272,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlFeature::TsUrbInitialize": {
+      "rva": 56166,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_TYPE_INIT_START": {
+      "rva": 98520,
+      "size": 0,
+      "tag": 10
+    },
+    "LIBID_TsUsbLib": {
+      "rva": 83268,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 28902,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMObjManager>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::Dispatch_Invoke": {
+      "rva": 48149,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::`vftable'": {
+      "rva": 83132,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::CUsbHubPdoRequest": {
+      "rva": 15580,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::CStub<IUnknown>": {
+      "rva": 67678,
+      "size": 0,
+      "tag": 10
+    },
+    "RIM_USER_ALLOC": {
+      "rva": 15292,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteULONG": {
+      "rva": 62835,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IRIMCapabilitiesNegotiator>::`vftable'": {
+      "rva": 84476,
+      "size": 0,
+      "tag": 10
+    },
+    "Bus_EvtChildListIdentificationDescriptionDuplicate": {
+      "rva": 15832,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_IRIMCapabilitiesNegotiator": {
+      "rva": 92728,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubUnbindClasses": {
+      "rva": 29371,
+      "size": 0,
+      "tag": 10
+    },
+    "InitializeServiceSid": {
+      "rva": 59412,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::IsClosed": {
+      "rva": 61632,
+      "size": 0,
+      "tag": 10
+    },
+    "KMutex::`scalar deleting destructor'": {
+      "rva": 31641,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverUnload": {
+      "rva": 28987,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtDeviceResourcesQuery": {
+      "rva": 104102,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtWdmIrpPreprocessCallback": {
+      "rva": 104270,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest_QueryBusFrame::CUsbHubPdoRequest_QueryBusFrame": {
+      "rva": 22508,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::Release": {
+      "rva": 59806,
+      "size": 0,
+      "tag": 10
+    },
+    "ExclusiveLock::ExclusiveLock": {
+      "rva": 30590,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::AddDevice": {
+      "rva": 8388,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSWriteCallback>::`vftable'": {
+      "rva": 91236,
+      "size": 0,
+      "tag": 10
+    },
+    "ULongLongToULong": {
+      "rva": 43766,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::Write": {
+      "rva": 64593,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtTimer": {
+      "rva": 20326,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_eb9d428c_20ef_46bb_b2b7_b6221cbf65f0": {
+      "rva": 84080,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_DRIVER_LOAD_TIMEOUT": {
+      "rva": 82552,
+      "size": 0,
+      "tag": 10
+    },
+    "WdfFunctions": {
+      "rva": 98680,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::Initialize": {
+      "rva": 16806,
+      "size": 0,
+      "tag": 10
+    },
+    "FxStubDriverMiniportUnload": {
+      "rva": 29027,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::Invoke": {
+      "rva": 40676,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IRIMCapabilitiesNegotiator>::CProxyIUnknown<IRIMCapabilitiesNegotiator>": {
+      "rva": 39244,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__PsReferencePrimaryToken": {
+      "rva": 82168,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelEvent::_Lookaside": {
+      "rva": 100820,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::operator delete": {
+      "rva": 15184,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_IUnknown": {
+      "rva": 83020,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::`vftable'": {
+      "rva": 85352,
+      "size": 0,
+      "tag": 10
+    },
+    "IID_IRIMChannelCallback": {
+      "rva": 82452,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDevice>::`vector deleting destructor'": {
+      "rva": 36287,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::CTsRequestCompletion": {
+      "rva": 28494,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_DVC_CONNECTED": {
+      "rva": 82600,
+      "size": 0,
+      "tag": 10
+    },
+    "NPagedLookasideList::`vftable'": {
+      "rva": 83064,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::`vftable'": {
+      "rva": 83076,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 82136,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransferEx::TsUrbInitialize": {
+      "rva": 57245,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMCapabilitiesNegotiator>::`vftable'": {
+      "rva": 84024,
+      "size": 0,
+      "tag": 10
+    },
+    "CRimChannel::`vftable'": {
+      "rva": 91308,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory[::CRIMPooledUnknown]::ReleaseResources": {
+      "rva": 61961,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::~CTsRequestCompletion": {
+      "rva": 27792,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::CreateInstance": {
+      "rva": 6544,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::GetRealPipeHandle": {
+      "rva": 53197,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsRequestCompletion::`scalar deleting destructor'": {
+      "rva": 28530,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl_CyclePort": {
+      "rva": 25234,
+      "size": 0,
+      "tag": 10
+    },
+    "CMemory::Initialize": {
+      "rva": 65880,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::BlockNewItem": {
+      "rva": 52753,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::`scalar deleting destructor'": {
+      "rva": 66878,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbOsFeatureDescriptor::TsUrbInitialize": {
+      "rva": 56996,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetConfigRequest::TsUrbCompletion": {
+      "rva": 56280,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::`vftable'": {
+      "rva": 95052,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::GetPipeHandle": {
+      "rva": 53066,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMObjManager>::QueryInterface": {
+      "rva": 60354,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CreateStubObject": {
+      "rva": 68570,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::static_SingleThreadPostReadCompletion": {
+      "rva": 32182,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteFunction": {
+      "rva": 62726,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDevice>::`vector deleting destructor'": {
+      "rva": 45996,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubOrderRequestCompletion::CompleteRequest": {
+      "rva": 21452,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDeviceSink<ITsUsbDeviceSink>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_46c9f566_3412_42e9_a43e_4d9926956afe": {
+      "rva": 84188,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlFeature::`vftable'": {
+      "rva": 90788,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CObjectEntry::`vector deleting destructor'": {
+      "rva": 61813,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStream::CRIMStream": {
+      "rva": 76018,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsRequestCompletion>::`vector deleting destructor'": {
+      "rva": 43695,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyReceive_USB_DEVICE_CAPABILITIES": {
+      "rva": 35115,
+      "size": 0,
+      "tag": 10
+    },
+    "TopObj::`vftable'": {
+      "rva": 83052,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMStream>::SmartPtr<CRIMStream>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "__KMDF_TYPE_INIT_END": {
+      "rva": 98528,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::CreateInstance": {
+      "rva": 24096,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbPipeRequest::TsUrbInitialize": {
+      "rva": 54737,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<IRIMCapabilitiesNegotiator>::~CProxyIUnknown<IRIMCapabilitiesNegotiator>": {
+      "rva": 36377,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitializeBitMap": {
+      "rva": 82208,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlAreBitsSet": {
+      "rva": 82216,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIsochFrameTimer": {
+      "rva": 22236,
+      "size": 0,
+      "tag": 10
+    },
+    "CDeviceSink::ChannelCreated": {
+      "rva": 10830,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::ReturnPooledObject": {
+      "rva": 61103,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_34f6a387_55af_4976_b9df_c09904460cca": {
+      "rva": 91220,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSWriteCallback>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IRIMObjManager>::`vector deleting destructor'": {
+      "rva": 60915,
+      "size": 0,
+      "tag": 10
+    },
+    "PdUsbdEnumLogEntry": {
+      "rva": 24276,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::CRIMStreamProxy": {
+      "rva": 66724,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsRequestCompletion<ITsRequestCompletion>::UrbCompletionNoData": {
+      "rva": 43373,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransferEx::TsUrbCompletion": {
+      "rva": 55578,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CreateProxyObject": {
+      "rva": 67144,
+      "size": 0,
+      "tag": 10
+    },
+    "KernelResource::AcquireResourceExclusive": {
+      "rva": 29959,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbClassRequest::TsUrbInitialize": {
+      "rva": 56457,
+      "size": 0,
+      "tag": 10
+    },
+    "BdEvtIoDeviceControl": {
+      "rva": 103678,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveUINT32": {
+      "rva": 63080,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoCancelIrp": {
+      "rva": 82104,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::AddObject": {
+      "rva": 72116,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::ReferenceSession": {
+      "rva": 5728,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExInitializeResourceLite": {
+      "rva": 82060,
+      "size": 0,
+      "tag": 10
+    },
+    "_WDF_CSession_TYPE_INFO": {
+      "rva": 98324,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteNULLMark": {
+      "rva": 62692,
+      "size": 0,
+      "tag": 10
+    },
+    "TopObj::operator delete": {
+      "rva": 29542,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::Initialize": {
+      "rva": 74473,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IUnknown>::`vftable'": {
+      "rva": 90904,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_a1230208_d6a7_11d8_b9fd_000bdbd1f198": {
+      "rva": 91256,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::`vftable'": {
+      "rva": 92188,
+      "size": 0,
+      "tag": 10
+    },
+    "PdEvtDeviceContextDestroy": {
+      "rva": 104054,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IUnknown>::`vftable'": {
+      "rva": 93188,
+      "size": 0,
+      "tag": 10
+    },
+    "_wcsicmp": {
+      "rva": 59666,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknownPool<IUnknown>::Release": {
+      "rva": 62276,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAcquireResourceExclusiveLite": {
+      "rva": 82064,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_00000000_0000_0000_c000_000000000046": {
+      "rva": 90920,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::ExchangeCapabilities": {
+      "rva": 42120,
+      "size": 0,
+      "tag": 10
+    },
+    "KMutex::`vector deleting destructor'": {
+      "rva": 31641,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<IWTSWriteCallback>::Release": {
+      "rva": 35577,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsChannelNotification>::SetNetworkId": {
+      "rva": 41150,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::CompleteRequestUrb": {
+      "rva": 23168,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHub::EvtIoDeviceControl_SessionDisconnected": {
+      "rva": 7018,
+      "size": 0,
+      "tag": 10
+    },
+    "SimpleMutex::`vftable'": {
+      "rva": 83112,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtWdmIrpPreprocessCallback_QueryDeviceText": {
+      "rva": 19726,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::static_FreeIrp": {
+      "rva": 30502,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtIoInternalDeviceControl": {
+      "rva": 18902,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_ac311787_870a_4580_bb07_ea58b7b66df7": {
+      "rva": 84008,
+      "size": 0,
+      "tag": 10
+    },
+    "EVENT_NOTIFY_CLIENT_DEVICE_REMOVED": {
+      "rva": 82584,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrb::UrbFixupTransferFlags": {
+      "rva": 53075,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDeviceSink>::~CProxyIUnknown<ITsUsbDeviceSink>": {
+      "rva": 38581,
+      "size": 0,
+      "tag": 10
+    },
+    "_GUID_a1230204_d6a7_11d8_b9fd_000bdbd1f198": {
+      "rva": 90888,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::Dispatch_Invoke": {
+      "rva": 41649,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<ITsUsbDevice>::SmartPtr<ITsUsbDevice>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::WriteNULL": {
+      "rva": 62754,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDevice>::`scalar deleting destructor'": {
+      "rva": 36287,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::OnChannelClose": {
+      "rva": 40023,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 82224,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<IUnknown>::SmartPtr<IUnknown>": {
+      "rva": 60193,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 28914,
+      "size": 0,
+      "tag": 10
+    },
+    "ListEntry::StaticUninitialization": {
+      "rva": 29864,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveBSTR": {
+      "rva": 72187,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdo::EvtDeviceResourcesQuery": {
+      "rva": 22708,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetStatus::TsUrbCompletion": {
+      "rva": 56280,
+      "size": 0,
+      "tag": 10
+    },
+    "CKDynamicVC::QueueCompletionContext": {
+      "rva": 32045,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsRequestCompletion>::Dispatch_Invoke": {
+      "rva": 41649,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 81960,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDevice>::QueryInterface": {
+      "rva": 35906,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbControlTransfer::TsUrbInitialize": {
+      "rva": 55128,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbOsFeatureDescriptor::Initialize": {
+      "rva": 56907,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMessage>::Initialize": {
+      "rva": 63936,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<ITsUsbDevice>::~CStub<ITsUsbDevice>": {
+      "rva": 39206,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__EtwUnregister": {
+      "rva": 82056,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::CommitReceive": {
+      "rva": 72470,
+      "size": 0,
+      "tag": 10
+    },
+    "CStub<IRIMCapabilitiesNegotiator>::Dispatch_Invoke": {
+      "rva": 41649,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMStreamProxy::`vector deleting destructor'": {
+      "rva": 66878,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::CStubITsUsbDevice<ITsUsbDevice>": {
+      "rva": 48229,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CRimWriteCallback>::Initialize": {
+      "rva": 64062,
+      "size": 0,
+      "tag": 10
+    },
+    "CTsUrbGetStatus::Initialize": {
+      "rva": 56740,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyCleanupIUnknown": {
+      "rva": 48263,
+      "size": 0,
+      "tag": 10
+    },
+    "SmartPtr<CRIMObjManager>::operator=": {
+      "rva": 65794,
+      "size": 0,
+      "tag": 10
+    },
+    "CUsbHubPdoRequest::~CUsbHubPdoRequest": {
+      "rva": 20952,
+      "size": 0,
+      "tag": 10
+    },
+    "CSimpleHash::FindEmptySlot": {
+      "rva": 52193,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::Dispatch_Invoke": {
+      "rva": 49909,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_TSUSBHUB": {
+      "rva": 82504,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsUsbDevice<ITsUsbDevice>::UrbTransferOutRequest": {
+      "rva": 45537,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 82084,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsUsbDevice>::`scalar deleting destructor'": {
+      "rva": 45996,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjectPool<CMemory>::CreateInstance": {
+      "rva": 63517,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDeviceSink<ITsUsbDeviceSink>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "CImplIUnknown<ITsUsbDevice>::AddRef": {
+      "rva": 35829,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_II": {
+      "rva": 24196,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::CObjectEntry::operator=": {
+      "rva": 68152,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 4200,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_D": {
+      "rva": 4200,
+      "size": 0,
+      "tag": 10
+    },
+    "CMessage::ReceiveIID": {
+      "rva": 62994,
+      "size": 0,
+      "tag": 10
+    },
+    "CRIMObjManager::Terminate": {
+      "rva": 64374,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 7638,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsRequestCompletion<ITsRequestCompletion>::`scalar deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 4200,
+      "size": 0,
+      "tag": 10
+    },
+    "DrCheckCurrentProcessForServiceSid": {
+      "rva": 59286,
+      "size": 0,
+      "tag": 10
+    },
+    "HAL_NULL_THUNK_DATA": {
+      "rva": 81924,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIUnknown<ITsRequestCompletion>::`scalar deleting destructor'": {
+      "rva": 43695,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 102406,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 111056,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyITsChannelNotification<ITsChannelNotification>::CProxyITsChannelNotification<ITsChannelNotification>": {
+      "rva": 42452,
+      "size": 0,
+      "tag": 10
+    },
+    "CProxyIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>::CProxyIRIMCapabilitiesNegotiator<IRIMCapabilitiesNegotiator>": {
+      "rva": 42086,
+      "size": 0,
+      "tag": 10
+    },
+    "CSession::CreateSessionChildList": {
+      "rva": 9568,
+      "size": 0,
+      "tag": 10
+    },
+    "CStubITsUsbDevice<ITsUsbDevice>::`vector deleting destructor'": {
+      "rva": 40574,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

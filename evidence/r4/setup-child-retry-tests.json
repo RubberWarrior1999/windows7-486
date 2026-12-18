@@ -1,0 +1,60 @@
+{
+  "generated_utc": "2026-11-30T12:19:28.346727+00:00",
+  "source_sha256": "3b5e1ca5f885747fe80c7cf22c48b1cb1028f9aa52fec4a8b1486c5e4fe24d13",
+  "status": "pass",
+  "native_machine_code_executed": true,
+  "cases": [
+    {
+      "child": "setup.exe",
+      "child_completion": 0,
+      "native_branch_rva": "0xa6f0",
+      "action": "continue_toward_child_launch"
+    },
+    {
+      "child": "setup.exe",
+      "child_completion": 1,
+      "native_branch_rva": "0xa6f0",
+      "action": "continue_toward_child_launch"
+    },
+    {
+      "child": "setup.exe",
+      "child_completion": 2,
+      "native_branch_rva": "0xa6f0",
+      "action": "continue_toward_child_launch"
+    },
+    {
+      "child": "setup.exe",
+      "child_completion": 3,
+      "native_branch_rva": "0xa807",
+      "action": "skip_child_launch"
+    },
+    {
+      "child": "oobeldr.exe",
+      "child_completion": 0,
+      "native_branch_rva": "0xa887",
+      "action": "continue_toward_child_launch"
+    },
+    {
+      "child": "oobeldr.exe",
+      "child_completion": 1,
+      "native_branch_rva": "0xab12",
+      "action": "skip_child_launch"
+    },
+    {
+      "child": "oobeldr.exe",
+      "child_completion": 2,
+      "native_branch_rva": "0xab12",
+      "action": "skip_child_launch"
+    },
+    {
+      "child": "oobeldr.exe",
+      "child_completion": 3,
+      "native_branch_rva": "0xab12",
+      "action": "skip_child_launch"
+    }
+  ],
+  "correction": "Earlier evidence mislabelled the oobeldr.exe branch as setup.exe. These are separate guards.",
+  "interpretation": "Windeploy launches Setup for values 0/1/2 and skips it for 3. OOBE has a different zero/nonzero guard.",
+  "setup_internal_interrupted_run_guard_tested": false,
+  "registry_retry_outcome_proven": false
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T17:59:04.464197+00:00",
+  "pid": 8876,
+  "desktop_ui_observed": true,
+  "user_reported_desktop": true,
+  "observed_ui": [
+    "Windows 7 wallpaper",
+    "Recycle Bin icon",
+    "Start button and taskbar",
+    "user-opened Run dialog"
+  ],
+  "user": "<LOCAL-USER>",
+  "sid": "<GUEST-SID>-1000",
+  "identity_proof": "desktop-session-identity.json",
+  "snapshot": "recovered-user-desktop",
+  "account_recovery_proof": "account-recovery-success.json",
+  "credentials_entered_by_agent": false,
+  "cpu": "AMD Am5x86 160 MHz interpreter, selected by user",
+  "prior_setup_cpu": "Intel DX4 100 MHz interpreter",
+  "not_a_clean_install_validation": true,
+  "not_a_same_cpu_ab_test": true,
+  "first_desktop_search_wait_completed": true,
+  "original_ntfs_corruption_trigger_unresolved": true,
+  "native_guest_shutdown_not_yet_requested": true,
+  "checkpoint_copy_not_yet_booted": true
+}

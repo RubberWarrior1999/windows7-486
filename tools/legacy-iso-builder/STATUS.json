@@ -1,0 +1,187 @@
+{
+  "both_new_media_boot_tested": true,
+  "format": "legacy-iso-builder-preview-status-v2",
+  "full_bit_identical_rebuild_claimed": false,
+  "host_registry_or_BCD_modified": false,
+  "profiles": {
+    "vista": {
+      "ISO": {
+        "sha256": "7852c0619a2c526c071f4ed96edb5bd17412152890f7da1470705a7ec712fee0",
+        "bytes": 6049599488,
+        "files": 745,
+        "namespaces": [
+          "ISO9660",
+          "Joliet"
+        ]
+      },
+      "WIMs": 4,
+      "complete_build_from_original_iso_file": true,
+      "component_outputs": 30,
+      "fresh_install_tested": false,
+      "profile_sha256": "b56cfc3001015bccdeda94d4d324f9ca5c0684a270cad39c76f83389f4683ecf",
+      "reference": "r14 RC2 / 486 RC5",
+      "status": "experimental-build-tested-from-original-ISO",
+      "additional_editions": "seven original images integrated and verified",
+      "legacy_single_edition_ISO": {
+        "bytes": 5425747968,
+        "files": 739,
+        "namespaces": [
+          "ISO9660",
+          "Joliet"
+        ],
+        "sha256": "6fe17308e72e177464d2d9a0a627d8f067a03a43c98e5146831ab67c2aaf754c"
+      },
+      "supported_editions": [
+        "Business",
+        "HomeBasic",
+        "HomePremium",
+        "Ultimate",
+        "HomeBasicN",
+        "BusinessN",
+        "Starter"
+      ],
+      "edition_catalog": "profiles/vista-editions.json",
+      "output_install_images_per_CPU_route": 7,
+      "all_editions_WIM_build_verified": true,
+      "HOT433A_DX4_WinPE_NETIO_load_verified": true,
+      "prior_revision_full_reference_payload_comparison": {
+        "images": [
+          {
+            "exact_resources": 3184,
+            "files": 3186,
+            "image": "486-boot-1",
+            "logical_hives": 2,
+            "status": "pass"
+          },
+          {
+            "exact_resources": 3831,
+            "files": 3833,
+            "image": "486-boot-2",
+            "logical_hives": 2,
+            "status": "pass"
+          },
+          {
+            "exact_resources": 52723,
+            "files": 52727,
+            "image": "486-install-1",
+            "logical_hives": 4,
+            "status": "pass"
+          },
+          {
+            "exact_resources": 3183,
+            "files": 3185,
+            "image": "native-boot-1",
+            "logical_hives": 2,
+            "status": "pass"
+          },
+          {
+            "exact_resources": 3831,
+            "files": 3833,
+            "image": "native-boot-2",
+            "logical_hives": 2,
+            "status": "pass"
+          },
+          {
+            "exact_resources": 52722,
+            "files": 52726,
+            "image": "native-install-1",
+            "logical_hives": 4,
+            "status": "pass"
+          }
+        ],
+        "status": "pass"
+      },
+      "prior_revision_per_edition_registry_and_SKU_preservation_verified": true
+    },
+    "windows7": {
+      "WIMs": 6,
+      "complete_build_from_original_iso_file": false,
+      "complete_test_input": "reconstructed full DVD tree; retained original boot and install WIMs and boot files",
+      "component_outputs": 42,
+      "fresh_install_tested": false,
+      "profile_sha256": "40512ad987c1271b14eb9402bb8d2a87b4b0a86c992d905390639baa690376ef",
+      "status": "experimental-build-tested",
+      "supported_editions": [
+        "Starter",
+        "HomeBasic",
+        "HomePremium",
+        "Professional",
+        "Ultimate"
+      ],
+      "edition_catalog": "profiles/windows7-editions.json",
+      "output_install_images_per_CPU_route": 5,
+      "all_editions_WIM_build_verified": true,
+      "ISO": {
+        "sha256": "f21bdaff9d1b7909d3fc4eadc27f5671a220eaa05b4be755dd28a116445cdfa9",
+        "bytes": 4964839424,
+        "files": 884,
+        "namespaces": [
+          "ISO9660",
+          "Joliet",
+          "UDF"
+        ]
+      },
+      "HOT433A_DX4_WinPE_NETIO_load_verified": true,
+      "prior_revision_per_edition_registry_equivalence_verified": true
+    }
+  },
+  "published_to_GitHub": true,
+  "published_scope": "builder source, driver delta packages and validation evidence",
+  "executable_0_1_1_release_published": false,
+  "remaining_dependencies": [
+    "own original ISO",
+    "separate hash-pinned GRUB/helpers",
+    "wimlib",
+    "pycdlib",
+    "WIMGAPI",
+    "Offreg"
+  ],
+  "shared_tests": {
+    "offline_hive_preservation": "pass",
+    "profile_separation": "pass",
+    "status": "pass",
+    "unified_GUI_hidden_smoke_test": "pass",
+    "unit_and_media_tests": 31,
+    "original_four_delta_packages_unchanged": true,
+    "two_new_network_packages": true,
+    "network_driver_ISO_readbacks": 92
+  },
+  "updated_utc": "2026-12-18T22:07:36.187871+00:00",
+  "windows_payloads_in_source_delivery": false,
+  "standalone_executable": {
+    "version": "0.1.1",
+    "preview": true,
+    "evidence": "NETWORK-CX8-VALIDATION.json",
+    "no_external_python_required": true,
+    "Vista_ISO_build_verified": true,
+    "Windows7_original_ISO_build_repeated": false,
+    "new_guest_installation_test": false,
+    "ISO_only_GUI": true,
+    "embedded_patch_packages": 6,
+    "automatic_profile_detection": "reference ISO hash or exact complete boot/install WIM pair",
+    "automatic_unique_Downloads_results": true,
+    "source_guard_tests_passed": 31,
+    "revision": "Direct network CX8 in Vista and Windows 7",
+    "supported_Windows7_editions": [
+      "Starter",
+      "HomeBasic",
+      "HomePremium",
+      "Professional",
+      "Ultimate"
+    ],
+    "compiled_exe_mastering_verified": true,
+    "Vista_ISO_build_verified_previous_revision": true,
+    "supported_Vista_editions": [
+      "Business",
+      "HomeBasic",
+      "HomePremium",
+      "Ultimate",
+      "HomeBasicN",
+      "BusinessN",
+      "Starter"
+    ],
+    "Vista_original_ISO_only_input_verified": true,
+    "sha256": "664b8d11e4f240c1e93a600928d7020cd5fcdff56375c5b76be06186976b7e2e",
+    "Windows7_reconstructed_DVD_build_verified": true
+  }
+}

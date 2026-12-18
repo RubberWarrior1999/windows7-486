@@ -1,0 +1,83 @@
+[
+  {
+    "component": "halacpi.dll",
+    "source_name": "halacpi.dll",
+    "source_bytes": 137088,
+    "source_sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+    "output_name": "hal486.dll",
+    "output_bytes": 156672,
+    "output_sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914"
+  },
+  {
+    "component": "winload.exe",
+    "source_name": "winload.exe",
+    "source_bytes": 508904,
+    "source_sha256": "1a516bc932b16ae132cc8a59791abd28b3b343f94b522e2491409dc689c4c8d4",
+    "output_name": "winload.exe",
+    "output_bytes": 528896,
+    "output_sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d"
+  },
+  {
+    "component": "ntoskrnl.exe",
+    "source_name": "ntoskrnl.exe",
+    "source_bytes": 3911040,
+    "source_sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+    "output_name": "nt486krn.exe",
+    "output_bytes": 4120576,
+    "output_sha256": "a04bb5fe796ff043f3b73216f5afe69585621b115a632d529fc9f0df0ac75d97"
+  },
+  {
+    "component": "ntdll.dll",
+    "source_name": "ntdll.dll",
+    "source_bytes": 1288488,
+    "source_sha256": "d35574d2cc42b4edbf217a86639864422fbe02443250a36eb2cd11b22f165c39",
+    "output_name": "ntdll.dll",
+    "output_bytes": 1274880,
+    "output_sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed"
+  },
+  {
+    "component": "bootmgr-app.exe",
+    "source_name": "bootmgr-app.exe",
+    "source_bytes": 523648,
+    "source_sha256": "9fb2640c7dfa492a50d3c79e0447028d8a94aac94cc5ab63a68b594d608729b3",
+    "output_name": "bootmgr-app.exe",
+    "output_bytes": 537088,
+    "output_sha256": "1425d05ba094238efa0bcc37fc8fe7856c7ec7befb54e54d9145fd46d840edbe"
+  },
+  {
+    "component": "BOOTMGR",
+    "source_name": "BOOTMGR",
+    "source_bytes": 383786,
+    "source_sha256": "0769a292114dfe181dc4931159c24cd7adb6a3f3823177e40eb45ee59688ea4a",
+    "output_name": "BOOTMGR",
+    "output_bytes": 380984,
+    "output_sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de"
+  },
+  {
+    "component": "ci.dll",
+    "source_name": "ci.dll",
+    "source_bytes": 690680,
+    "source_sha256": "26be0a2fff2db2b124d5a8449cc03b97bfbe1d6cab7dd4c95f8fedb875431c2c",
+    "output_name": "ci.dll",
+    "output_bytes": 677888,
+    "output_sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128"
+  },
+  {
+    "component": "winlogon.exe",
+    "source_name": "winlogon.exe",
+    "source_bytes": 286720,
+    "source_sha256": "be40e84a824cb201f9c54db4f860f3937630fda3423940d44fcf4ac5dff44271",
+    "output_name": "winlogon.exe",
+    "output_bytes": 286720,
+    "output_sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5"
+  },
+  {
+    "component": "winsetup.dll",
+    "source_name": "winsetup.dll",
+    "source_bytes": 1795584,
+    "source_sha256": "972ea57d2e4437b14168fe09bae0afe2a3f7a9cc356ef82f6b4c7f5750f12c2f",
+    "output_name": "winsetup.dll",
+    "output_bytes": 1795584,
+    "output_sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b"
+  }
+]

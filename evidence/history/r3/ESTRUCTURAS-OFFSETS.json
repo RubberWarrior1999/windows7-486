@@ -1,0 +1,2748 @@
+{
+  "kernel_global_ud_trap_offsets": {
+    "Eax": 68,
+    "Edx": 60,
+    "Ecx": 64,
+    "Ebx": 92,
+    "Edi": 84,
+    "Esi": 88,
+    "Ebp": 96,
+    "Eip": 104,
+    "SegCs": 108,
+    "EFlags": 112,
+    "HardwareSegSs": 120,
+    "SegDs": 56
+  },
+  "kernel_symbols_used_by_ud": {
+    "KiTrap06": 225452,
+    "KiExceptionExit": 221832,
+    "KeNumberProcessors": 1444060,
+    "_except_handler3": 344712,
+    "ProbeForRead": 2303398,
+    "IoAllocateMdl": 440459,
+    "MmProbeAndLockPages": 469180,
+    "MmMapLockedPagesSpecifyCache": 437512,
+    "MmUnmapLockedPages": 660199,
+    "MmUnlockPages": 432203,
+    "IoFreeMdl": 452346,
+    "MmUserProbeAddress": 1443588,
+    "RtlUnwind": 482459,
+    "MmIsAddressValid": 41258
+  },
+  "pdb_types": {
+    "_KTRAP_FRAME": {
+      "bytes": 140,
+      "members": {
+        "DbgEbp": {
+          "offset": 0
+        },
+        "DbgEip": {
+          "offset": 4
+        },
+        "DbgArgMark": {
+          "offset": 8
+        },
+        "DbgArgPointer": {
+          "offset": 12
+        },
+        "TempSegCs": {
+          "offset": 16
+        },
+        "Logging": {
+          "offset": 18
+        },
+        "Reserved": {
+          "offset": 19
+        },
+        "TempEsp": {
+          "offset": 20
+        },
+        "Dr0": {
+          "offset": 24
+        },
+        "Dr1": {
+          "offset": 28
+        },
+        "Dr2": {
+          "offset": 32
+        },
+        "Dr3": {
+          "offset": 36
+        },
+        "Dr6": {
+          "offset": 40
+        },
+        "Dr7": {
+          "offset": 44
+        },
+        "SegGs": {
+          "offset": 48
+        },
+        "SegEs": {
+          "offset": 52
+        },
+        "SegDs": {
+          "offset": 56
+        },
+        "Edx": {
+          "offset": 60
+        },
+        "Ecx": {
+          "offset": 64
+        },
+        "Eax": {
+          "offset": 68
+        },
+        "PreviousPreviousMode": {
+          "offset": 72
+        },
+        "ExceptionList": {
+          "offset": 76
+        },
+        "SegFs": {
+          "offset": 80
+        },
+        "Edi": {
+          "offset": 84
+        },
+        "Esi": {
+          "offset": 88
+        },
+        "Ebx": {
+          "offset": 92
+        },
+        "Ebp": {
+          "offset": 96
+        },
+        "ErrCode": {
+          "offset": 100
+        },
+        "Eip": {
+          "offset": 104
+        },
+        "SegCs": {
+          "offset": 108
+        },
+        "EFlags": {
+          "offset": 112
+        },
+        "HardwareEsp": {
+          "offset": 116
+        },
+        "HardwareSegSs": {
+          "offset": 120
+        },
+        "V86Es": {
+          "offset": 124
+        },
+        "V86Ds": {
+          "offset": 128
+        },
+        "V86Fs": {
+          "offset": 132
+        },
+        "V86Gs": {
+          "offset": 136
+        }
+      }
+    },
+    "_MDL": {
+      "bytes": 28,
+      "members": {
+        "Next": {
+          "offset": 0
+        },
+        "Size": {
+          "offset": 4
+        },
+        "MdlFlags": {
+          "offset": 6
+        },
+        "Process": {
+          "offset": 8
+        },
+        "MappedSystemVa": {
+          "offset": 12
+        },
+        "StartVa": {
+          "offset": 16
+        },
+        "ByteCount": {
+          "offset": 20
+        },
+        "ByteOffset": {
+          "offset": 24
+        }
+      }
+    },
+    "_KPCR": {
+      "bytes": 14152,
+      "members": {
+        "NtTib": {
+          "offset": 0
+        },
+        "Used_ExceptionList": {
+          "offset": 0
+        },
+        "Used_StackBase": {
+          "offset": 4
+        },
+        "Spare2": {
+          "offset": 8
+        },
+        "TssCopy": {
+          "offset": 12
+        },
+        "ContextSwitches": {
+          "offset": 16
+        },
+        "SetMemberCopy": {
+          "offset": 20
+        },
+        "Used_Self": {
+          "offset": 24
+        },
+        "SelfPcr": {
+          "offset": 28
+        },
+        "Prcb": {
+          "offset": 32
+        },
+        "Irql": {
+          "offset": 36
+        },
+        "IRR": {
+          "offset": 40
+        },
+        "IrrActive": {
+          "offset": 44
+        },
+        "IDR": {
+          "offset": 48
+        },
+        "KdVersionBlock": {
+          "offset": 52
+        },
+        "IDT": {
+          "offset": 56
+        },
+        "GDT": {
+          "offset": 60
+        },
+        "TSS": {
+          "offset": 64
+        },
+        "MajorVersion": {
+          "offset": 68
+        },
+        "MinorVersion": {
+          "offset": 70
+        },
+        "SetMember": {
+          "offset": 72
+        },
+        "StallScaleFactor": {
+          "offset": 76
+        },
+        "SpareUnused": {
+          "offset": 80
+        },
+        "Number": {
+          "offset": 81
+        },
+        "Spare0": {
+          "offset": 82
+        },
+        "SecondLevelCacheAssociativity": {
+          "offset": 83
+        },
+        "VdmAlert": {
+          "offset": 84
+        },
+        "KernelReserved": {
+          "offset": 88
+        },
+        "SecondLevelCacheSize": {
+          "offset": 144
+        },
+        "HalReserved": {
+          "offset": 148
+        },
+        "InterruptMode": {
+          "offset": 212
+        },
+        "Spare1": {
+          "offset": 216
+        },
+        "KernelReserved2": {
+          "offset": 220
+        },
+        "PrcbData": {
+          "offset": 288
+        }
+      }
+    },
+    "_KPRCB": {
+      "bytes": 13864,
+      "members": {
+        "MinorVersion": {
+          "offset": 0
+        },
+        "MajorVersion": {
+          "offset": 2
+        },
+        "CurrentThread": {
+          "offset": 4
+        },
+        "NextThread": {
+          "offset": 8
+        },
+        "IdleThread": {
+          "offset": 12
+        },
+        "LegacyNumber": {
+          "offset": 16
+        },
+        "NestingLevel": {
+          "offset": 17
+        },
+        "BuildType": {
+          "offset": 18
+        },
+        "CpuType": {
+          "offset": 20
+        },
+        "CpuID": {
+          "offset": 21
+        },
+        "CpuStep": {
+          "offset": 22
+        },
+        "CpuStepping": {
+          "offset": 22
+        },
+        "CpuModel": {
+          "offset": 23
+        },
+        "ProcessorState": {
+          "offset": 24
+        },
+        "KernelReserved": {
+          "offset": 824
+        },
+        "HalReserved": {
+          "offset": 888
+        },
+        "CFlushSize": {
+          "offset": 952
+        },
+        "CoresPerPhysicalProcessor": {
+          "offset": 956
+        },
+        "LogicalProcessorsPerCore": {
+          "offset": 957
+        },
+        "PrcbPad0": {
+          "offset": 958
+        },
+        "MHz": {
+          "offset": 960
+        },
+        "CpuVendor": {
+          "offset": 964
+        },
+        "GroupIndex": {
+          "offset": 965
+        },
+        "Group": {
+          "offset": 966
+        },
+        "GroupSetMember": {
+          "offset": 968
+        },
+        "Number": {
+          "offset": 972
+        },
+        "PrcbPad1": {
+          "offset": 976
+        },
+        "LockQueue": {
+          "offset": 1048
+        },
+        "NpxThread": {
+          "offset": 1184
+        },
+        "InterruptCount": {
+          "offset": 1188
+        },
+        "KernelTime": {
+          "offset": 1192
+        },
+        "UserTime": {
+          "offset": 1196
+        },
+        "DpcTime": {
+          "offset": 1200
+        },
+        "DpcTimeCount": {
+          "offset": 1204
+        },
+        "InterruptTime": {
+          "offset": 1208
+        },
+        "AdjustDpcThreshold": {
+          "offset": 1212
+        },
+        "PageColor": {
+          "offset": 1216
+        },
+        "DebuggerSavedIRQL": {
+          "offset": 1220
+        },
+        "NodeColor": {
+          "offset": 1221
+        },
+        "PrcbPad20": {
+          "offset": 1222
+        },
+        "NodeShiftedColor": {
+          "offset": 1224
+        },
+        "ParentNode": {
+          "offset": 1228
+        },
+        "SecondaryColorMask": {
+          "offset": 1232
+        },
+        "DpcTimeLimit": {
+          "offset": 1236
+        },
+        "PrcbPad21": {
+          "offset": 1240
+        },
+        "CcFastReadNoWait": {
+          "offset": 1248
+        },
+        "CcFastReadWait": {
+          "offset": 1252
+        },
+        "CcFastReadNotPossible": {
+          "offset": 1256
+        },
+        "CcCopyReadNoWait": {
+          "offset": 1260
+        },
+        "CcCopyReadWait": {
+          "offset": 1264
+        },
+        "CcCopyReadNoWaitMiss": {
+          "offset": 1268
+        },
+        "MmSpinLockOrdering": {
+          "offset": 1272
+        },
+        "IoReadOperationCount": {
+          "offset": 1276
+        },
+        "IoWriteOperationCount": {
+          "offset": 1280
+        },
+        "IoOtherOperationCount": {
+          "offset": 1284
+        },
+        "IoReadTransferCount": {
+          "offset": 1288
+        },
+        "IoWriteTransferCount": {
+          "offset": 1296
+        },
+        "IoOtherTransferCount": {
+          "offset": 1304
+        },
+        "CcFastMdlReadNoWait": {
+          "offset": 1312
+        },
+        "CcFastMdlReadWait": {
+          "offset": 1316
+        },
+        "CcFastMdlReadNotPossible": {
+          "offset": 1320
+        },
+        "CcMapDataNoWait": {
+          "offset": 1324
+        },
+        "CcMapDataWait": {
+          "offset": 1328
+        },
+        "CcPinMappedDataCount": {
+          "offset": 1332
+        },
+        "CcPinReadNoWait": {
+          "offset": 1336
+        },
+        "CcPinReadWait": {
+          "offset": 1340
+        },
+        "CcMdlReadNoWait": {
+          "offset": 1344
+        },
+        "CcMdlReadWait": {
+          "offset": 1348
+        },
+        "CcLazyWriteHotSpots": {
+          "offset": 1352
+        },
+        "CcLazyWriteIos": {
+          "offset": 1356
+        },
+        "CcLazyWritePages": {
+          "offset": 1360
+        },
+        "CcDataFlushes": {
+          "offset": 1364
+        },
+        "CcDataPages": {
+          "offset": 1368
+        },
+        "CcLostDelayedWrites": {
+          "offset": 1372
+        },
+        "CcFastReadResourceMiss": {
+          "offset": 1376
+        },
+        "CcCopyReadWaitMiss": {
+          "offset": 1380
+        },
+        "CcFastMdlReadResourceMiss": {
+          "offset": 1384
+        },
+        "CcMapDataNoWaitMiss": {
+          "offset": 1388
+        },
+        "CcMapDataWaitMiss": {
+          "offset": 1392
+        },
+        "CcPinReadNoWaitMiss": {
+          "offset": 1396
+        },
+        "CcPinReadWaitMiss": {
+          "offset": 1400
+        },
+        "CcMdlReadNoWaitMiss": {
+          "offset": 1404
+        },
+        "CcMdlReadWaitMiss": {
+          "offset": 1408
+        },
+        "CcReadAheadIos": {
+          "offset": 1412
+        },
+        "KeAlignmentFixupCount": {
+          "offset": 1416
+        },
+        "KeExceptionDispatchCount": {
+          "offset": 1420
+        },
+        "KeSystemCalls": {
+          "offset": 1424
+        },
+        "AvailableTime": {
+          "offset": 1428
+        },
+        "PrcbPad22": {
+          "offset": 1432
+        },
+        "PPLookasideList": {
+          "offset": 1440
+        },
+        "PPNPagedLookasideList": {
+          "offset": 1568
+        },
+        "PPPagedLookasideList": {
+          "offset": 3872
+        },
+        "PacketBarrier": {
+          "offset": 6176
+        },
+        "ReverseStall": {
+          "offset": 6180
+        },
+        "IpiFrame": {
+          "offset": 6184
+        },
+        "PrcbPad3": {
+          "offset": 6188
+        },
+        "CurrentPacket": {
+          "offset": 6240
+        },
+        "TargetSet": {
+          "offset": 6252
+        },
+        "WorkerRoutine": {
+          "offset": 6256
+        },
+        "IpiFrozen": {
+          "offset": 6260
+        },
+        "PrcbPad4": {
+          "offset": 6264
+        },
+        "RequestSummary": {
+          "offset": 6304
+        },
+        "SignalDone": {
+          "offset": 6308
+        },
+        "PrcbPad50": {
+          "offset": 6312
+        },
+        "DpcData": {
+          "offset": 6368
+        },
+        "DpcStack": {
+          "offset": 6408
+        },
+        "MaximumDpcQueueDepth": {
+          "offset": 6412
+        },
+        "DpcRequestRate": {
+          "offset": 6416
+        },
+        "MinimumDpcRate": {
+          "offset": 6420
+        },
+        "DpcLastCount": {
+          "offset": 6424
+        },
+        "PrcbLock": {
+          "offset": 6428
+        },
+        "DpcGate": {
+          "offset": 6432
+        },
+        "ThreadDpcEnable": {
+          "offset": 6448
+        },
+        "QuantumEnd": {
+          "offset": 6449
+        },
+        "DpcRoutineActive": {
+          "offset": 6450
+        },
+        "IdleSchedule": {
+          "offset": 6451
+        },
+        "DpcRequestSummary": {
+          "offset": 6452
+        },
+        "DpcRequestSlot": {
+          "offset": 6452
+        },
+        "NormalDpcState": {
+          "offset": 6452
+        },
+        "DpcThreadActive": {
+          "offset": 6454
+        },
+        "ThreadDpcState": {
+          "offset": 6454
+        },
+        "TimerHand": {
+          "offset": 6456
+        },
+        "LastTick": {
+          "offset": 6460
+        },
+        "MasterOffset": {
+          "offset": 6464
+        },
+        "PrcbPad41": {
+          "offset": 6468
+        },
+        "PeriodicCount": {
+          "offset": 6476
+        },
+        "PeriodicBias": {
+          "offset": 6480
+        },
+        "TickOffset": {
+          "offset": 6488
+        },
+        "TimerTable": {
+          "offset": 6496
+        },
+        "CallDpc": {
+          "offset": 12704
+        },
+        "ClockKeepAlive": {
+          "offset": 12736
+        },
+        "ClockCheckSlot": {
+          "offset": 12740
+        },
+        "ClockPollCycle": {
+          "offset": 12741
+        },
+        "PrcbPad6": {
+          "offset": 12742
+        },
+        "DpcWatchdogPeriod": {
+          "offset": 12744
+        },
+        "DpcWatchdogCount": {
+          "offset": 12748
+        },
+        "ThreadWatchdogPeriod": {
+          "offset": 12752
+        },
+        "ThreadWatchdogCount": {
+          "offset": 12756
+        },
+        "KeSpinLockOrdering": {
+          "offset": 12760
+        },
+        "PrcbPad70": {
+          "offset": 12764
+        },
+        "WaitListHead": {
+          "offset": 12768
+        },
+        "WaitLock": {
+          "offset": 12776
+        },
+        "ReadySummary": {
+          "offset": 12780
+        },
+        "QueueIndex": {
+          "offset": 12784
+        },
+        "DeferredReadyListHead": {
+          "offset": 12788
+        },
+        "StartCycles": {
+          "offset": 12792
+        },
+        "CycleTime": {
+          "offset": 12800
+        },
+        "HighCycleTime": {
+          "offset": 12808
+        },
+        "PrcbPad71": {
+          "offset": 12812
+        },
+        "PrcbPad72": {
+          "offset": 12816
+        },
+        "DispatcherReadyListHead": {
+          "offset": 12832
+        },
+        "ChainedInterruptList": {
+          "offset": 13088
+        },
+        "LookasideIrpFloat": {
+          "offset": 13092
+        },
+        "MmPageFaultCount": {
+          "offset": 13096
+        },
+        "MmCopyOnWriteCount": {
+          "offset": 13100
+        },
+        "MmTransitionCount": {
+          "offset": 13104
+        },
+        "MmCacheTransitionCount": {
+          "offset": 13108
+        },
+        "MmDemandZeroCount": {
+          "offset": 13112
+        },
+        "MmPageReadCount": {
+          "offset": 13116
+        },
+        "MmPageReadIoCount": {
+          "offset": 13120
+        },
+        "MmCacheReadCount": {
+          "offset": 13124
+        },
+        "MmCacheIoCount": {
+          "offset": 13128
+        },
+        "MmDirtyPagesWriteCount": {
+          "offset": 13132
+        },
+        "MmDirtyWriteIoCount": {
+          "offset": 13136
+        },
+        "MmMappedPagesWriteCount": {
+          "offset": 13140
+        },
+        "MmMappedWriteIoCount": {
+          "offset": 13144
+        },
+        "CachedCommit": {
+          "offset": 13148
+        },
+        "CachedResidentAvailable": {
+          "offset": 13152
+        },
+        "HyperPte": {
+          "offset": 13156
+        },
+        "PrcbPad8": {
+          "offset": 13160
+        },
+        "VendorString": {
+          "offset": 13164
+        },
+        "InitialApicId": {
+          "offset": 13177
+        },
+        "LogicalProcessorsPerPhysicalProcessor": {
+          "offset": 13178
+        },
+        "PrcbPad9": {
+          "offset": 13179
+        },
+        "FeatureBits": {
+          "offset": 13184
+        },
+        "UpdateSignature": {
+          "offset": 13192
+        },
+        "IsrTime": {
+          "offset": 13200
+        },
+        "RuntimeAccumulation": {
+          "offset": 13208
+        },
+        "PowerState": {
+          "offset": 13216
+        },
+        "DpcWatchdogDpc": {
+          "offset": 13416
+        },
+        "DpcWatchdogTimer": {
+          "offset": 13448
+        },
+        "WheaInfo": {
+          "offset": 13488
+        },
+        "EtwSupport": {
+          "offset": 13492
+        },
+        "InterruptObjectPool": {
+          "offset": 13496
+        },
+        "HypercallPageList": {
+          "offset": 13504
+        },
+        "HypercallPageVirtual": {
+          "offset": 13512
+        },
+        "VirtualApicAssist": {
+          "offset": 13516
+        },
+        "StatisticsPage": {
+          "offset": 13520
+        },
+        "RateControl": {
+          "offset": 13524
+        },
+        "Cache": {
+          "offset": 13528
+        },
+        "CacheCount": {
+          "offset": 13588
+        },
+        "CacheProcessorMask": {
+          "offset": 13592
+        },
+        "PackageProcessorSet": {
+          "offset": 13612
+        },
+        "PrcbPad91": {
+          "offset": 13624
+        },
+        "CoreProcessorSet": {
+          "offset": 13628
+        },
+        "TimerExpirationDpc": {
+          "offset": 13632
+        },
+        "SpinLockAcquireCount": {
+          "offset": 13664
+        },
+        "SpinLockContentionCount": {
+          "offset": 13668
+        },
+        "SpinLockSpinCount": {
+          "offset": 13672
+        },
+        "IpiSendRequestBroadcastCount": {
+          "offset": 13676
+        },
+        "IpiSendRequestRoutineCount": {
+          "offset": 13680
+        },
+        "IpiSendSoftwareInterruptCount": {
+          "offset": 13684
+        },
+        "ExInitializeResourceCount": {
+          "offset": 13688
+        },
+        "ExReInitializeResourceCount": {
+          "offset": 13692
+        },
+        "ExDeleteResourceCount": {
+          "offset": 13696
+        },
+        "ExecutiveResourceAcquiresCount": {
+          "offset": 13700
+        },
+        "ExecutiveResourceContentionsCount": {
+          "offset": 13704
+        },
+        "ExecutiveResourceReleaseExclusiveCount": {
+          "offset": 13708
+        },
+        "ExecutiveResourceReleaseSharedCount": {
+          "offset": 13712
+        },
+        "ExecutiveResourceConvertsCount": {
+          "offset": 13716
+        },
+        "ExAcqResExclusiveAttempts": {
+          "offset": 13720
+        },
+        "ExAcqResExclusiveAcquiresExclusive": {
+          "offset": 13724
+        },
+        "ExAcqResExclusiveAcquiresExclusiveRecursive": {
+          "offset": 13728
+        },
+        "ExAcqResExclusiveWaits": {
+          "offset": 13732
+        },
+        "ExAcqResExclusiveNotAcquires": {
+          "offset": 13736
+        },
+        "ExAcqResSharedAttempts": {
+          "offset": 13740
+        },
+        "ExAcqResSharedAcquiresExclusive": {
+          "offset": 13744
+        },
+        "ExAcqResSharedAcquiresShared": {
+          "offset": 13748
+        },
+        "ExAcqResSharedAcquiresSharedRecursive": {
+          "offset": 13752
+        },
+        "ExAcqResSharedWaits": {
+          "offset": 13756
+        },
+        "ExAcqResSharedNotAcquires": {
+          "offset": 13760
+        },
+        "ExAcqResSharedStarveExclusiveAttempts": {
+          "offset": 13764
+        },
+        "ExAcqResSharedStarveExclusiveAcquiresExclusive": {
+          "offset": 13768
+        },
+        "ExAcqResSharedStarveExclusiveAcquiresShared": {
+          "offset": 13772
+        },
+        "ExAcqResSharedStarveExclusiveAcquiresSharedRecursive": {
+          "offset": 13776
+        },
+        "ExAcqResSharedStarveExclusiveWaits": {
+          "offset": 13780
+        },
+        "ExAcqResSharedStarveExclusiveNotAcquires": {
+          "offset": 13784
+        },
+        "ExAcqResSharedWaitForExclusiveAttempts": {
+          "offset": 13788
+        },
+        "ExAcqResSharedWaitForExclusiveAcquiresExclusive": {
+          "offset": 13792
+        },
+        "ExAcqResSharedWaitForExclusiveAcquiresShared": {
+          "offset": 13796
+        },
+        "ExAcqResSharedWaitForExclusiveAcquiresSharedRecursive": {
+          "offset": 13800
+        },
+        "ExAcqResSharedWaitForExclusiveWaits": {
+          "offset": 13804
+        },
+        "ExAcqResSharedWaitForExclusiveNotAcquires": {
+          "offset": 13808
+        },
+        "ExSetResOwnerPointerExclusive": {
+          "offset": 13812
+        },
+        "ExSetResOwnerPointerSharedNew": {
+          "offset": 13816
+        },
+        "ExSetResOwnerPointerSharedOld": {
+          "offset": 13820
+        },
+        "ExTryToAcqExclusiveAttempts": {
+          "offset": 13824
+        },
+        "ExTryToAcqExclusiveAcquires": {
+          "offset": 13828
+        },
+        "ExBoostExclusiveOwner": {
+          "offset": 13832
+        },
+        "ExBoostSharedOwners": {
+          "offset": 13836
+        },
+        "ExEtwSynchTrackingNotificationsCount": {
+          "offset": 13840
+        },
+        "ExEtwSynchTrackingNotificationsAccountedCount": {
+          "offset": 13844
+        },
+        "Context": {
+          "offset": 13848
+        },
+        "ContextFlags": {
+          "offset": 13852
+        },
+        "ExtendedState": {
+          "offset": 13856
+        }
+      }
+    },
+    "_CONTEXT": {
+      "bytes": 716,
+      "members": {
+        "ContextFlags": {
+          "offset": 0
+        },
+        "Dr0": {
+          "offset": 4
+        },
+        "Dr1": {
+          "offset": 8
+        },
+        "Dr2": {
+          "offset": 12
+        },
+        "Dr3": {
+          "offset": 16
+        },
+        "Dr6": {
+          "offset": 20
+        },
+        "Dr7": {
+          "offset": 24
+        },
+        "FloatSave": {
+          "offset": 28
+        },
+        "SegGs": {
+          "offset": 140
+        },
+        "SegFs": {
+          "offset": 144
+        },
+        "SegEs": {
+          "offset": 148
+        },
+        "SegDs": {
+          "offset": 152
+        },
+        "Edi": {
+          "offset": 156
+        },
+        "Esi": {
+          "offset": 160
+        },
+        "Ebx": {
+          "offset": 164
+        },
+        "Edx": {
+          "offset": 168
+        },
+        "Ecx": {
+          "offset": 172
+        },
+        "Eax": {
+          "offset": 176
+        },
+        "Ebp": {
+          "offset": 180
+        },
+        "Eip": {
+          "offset": 184
+        },
+        "SegCs": {
+          "offset": 188
+        },
+        "EFlags": {
+          "offset": 192
+        },
+        "Esp": {
+          "offset": 196
+        },
+        "SegSs": {
+          "offset": 200
+        },
+        "ExtendedRegisters": {
+          "offset": 204
+        }
+      }
+    },
+    "_EXCEPTION_RECORD": {
+      "bytes": 80,
+      "members": {
+        "ExceptionCode": {
+          "offset": 0
+        },
+        "ExceptionFlags": {
+          "offset": 4
+        },
+        "ExceptionRecord": {
+          "offset": 8
+        },
+        "ExceptionAddress": {
+          "offset": 12
+        },
+        "NumberParameters": {
+          "offset": 16
+        },
+        "ExceptionInformation": {
+          "offset": 20
+        }
+      }
+    },
+    "_EPROCESS": {
+      "bytes": 704,
+      "members": {
+        "Pcb": {
+          "offset": 0
+        },
+        "ProcessLock": {
+          "offset": 152
+        },
+        "CreateTime": {
+          "offset": 160
+        },
+        "ExitTime": {
+          "offset": 168
+        },
+        "RundownProtect": {
+          "offset": 176
+        },
+        "UniqueProcessId": {
+          "offset": 180
+        },
+        "ActiveProcessLinks": {
+          "offset": 184
+        },
+        "ProcessQuotaUsage": {
+          "offset": 192
+        },
+        "ProcessQuotaPeak": {
+          "offset": 200
+        },
+        "CommitCharge": {
+          "offset": 208
+        },
+        "QuotaBlock": {
+          "offset": 212
+        },
+        "CpuQuotaBlock": {
+          "offset": 216
+        },
+        "PeakVirtualSize": {
+          "offset": 220
+        },
+        "VirtualSize": {
+          "offset": 224
+        },
+        "SessionProcessLinks": {
+          "offset": 228
+        },
+        "DebugPort": {
+          "offset": 236
+        },
+        "ExceptionPortData": {
+          "offset": 240
+        },
+        "ExceptionPortValue": {
+          "offset": 240
+        },
+        "ExceptionPortState": {
+          "offset": 240
+        },
+        "ObjectTable": {
+          "offset": 244
+        },
+        "Token": {
+          "offset": 248
+        },
+        "WorkingSetPage": {
+          "offset": 252
+        },
+        "AddressCreationLock": {
+          "offset": 256
+        },
+        "RotateInProgress": {
+          "offset": 260
+        },
+        "ForkInProgress": {
+          "offset": 264
+        },
+        "HardwareTrigger": {
+          "offset": 268
+        },
+        "PhysicalVadRoot": {
+          "offset": 272
+        },
+        "CloneRoot": {
+          "offset": 276
+        },
+        "NumberOfPrivatePages": {
+          "offset": 280
+        },
+        "NumberOfLockedPages": {
+          "offset": 284
+        },
+        "Win32Process": {
+          "offset": 288
+        },
+        "Job": {
+          "offset": 292
+        },
+        "SectionObject": {
+          "offset": 296
+        },
+        "SectionBaseAddress": {
+          "offset": 300
+        },
+        "Cookie": {
+          "offset": 304
+        },
+        "Spare8": {
+          "offset": 308
+        },
+        "WorkingSetWatch": {
+          "offset": 312
+        },
+        "Win32WindowStation": {
+          "offset": 316
+        },
+        "InheritedFromUniqueProcessId": {
+          "offset": 320
+        },
+        "LdtInformation": {
+          "offset": 324
+        },
+        "VdmObjects": {
+          "offset": 328
+        },
+        "ConsoleHostProcess": {
+          "offset": 332
+        },
+        "DeviceMap": {
+          "offset": 336
+        },
+        "EtwDataSource": {
+          "offset": 340
+        },
+        "FreeTebHint": {
+          "offset": 344
+        },
+        "PageDirectoryPte": {
+          "offset": 352
+        },
+        "Filler": {
+          "offset": 352
+        },
+        "Session": {
+          "offset": 360
+        },
+        "ImageFileName": {
+          "offset": 364
+        },
+        "PriorityClass": {
+          "offset": 379
+        },
+        "JobLinks": {
+          "offset": 380
+        },
+        "LockedPagesList": {
+          "offset": 388
+        },
+        "ThreadListHead": {
+          "offset": 392
+        },
+        "SecurityPort": {
+          "offset": 400
+        },
+        "PaeTop": {
+          "offset": 404
+        },
+        "ActiveThreads": {
+          "offset": 408
+        },
+        "ImagePathHash": {
+          "offset": 412
+        },
+        "DefaultHardErrorProcessing": {
+          "offset": 416
+        },
+        "LastThreadExitStatus": {
+          "offset": 420
+        },
+        "Peb": {
+          "offset": 424
+        },
+        "PrefetchTrace": {
+          "offset": 428
+        },
+        "ReadOperationCount": {
+          "offset": 432
+        },
+        "WriteOperationCount": {
+          "offset": 440
+        },
+        "OtherOperationCount": {
+          "offset": 448
+        },
+        "ReadTransferCount": {
+          "offset": 456
+        },
+        "WriteTransferCount": {
+          "offset": 464
+        },
+        "OtherTransferCount": {
+          "offset": 472
+        },
+        "CommitChargeLimit": {
+          "offset": 480
+        },
+        "CommitChargePeak": {
+          "offset": 484
+        },
+        "AweInfo": {
+          "offset": 488
+        },
+        "SeAuditProcessCreationInfo": {
+          "offset": 492
+        },
+        "Vm": {
+          "offset": 496
+        },
+        "MmProcessLinks": {
+          "offset": 604
+        },
+        "HighestUserAddress": {
+          "offset": 612
+        },
+        "ModifiedPageCount": {
+          "offset": 616
+        },
+        "Flags2": {
+          "offset": 620
+        },
+        "JobNotReallyActive": {
+          "offset": 620
+        },
+        "AccountingFolded": {
+          "offset": 620
+        },
+        "NewProcessReported": {
+          "offset": 620
+        },
+        "ExitProcessReported": {
+          "offset": 620
+        },
+        "ReportCommitChanges": {
+          "offset": 620
+        },
+        "LastReportMemory": {
+          "offset": 620
+        },
+        "ReportPhysicalPageChanges": {
+          "offset": 620
+        },
+        "HandleTableRundown": {
+          "offset": 620
+        },
+        "NeedsHandleRundown": {
+          "offset": 620
+        },
+        "RefTraceEnabled": {
+          "offset": 620
+        },
+        "NumaAware": {
+          "offset": 620
+        },
+        "ProtectedProcess": {
+          "offset": 620
+        },
+        "DefaultPagePriority": {
+          "offset": 620
+        },
+        "PrimaryTokenFrozen": {
+          "offset": 620
+        },
+        "ProcessVerifierTarget": {
+          "offset": 620
+        },
+        "StackRandomizationDisabled": {
+          "offset": 620
+        },
+        "AffinityPermanent": {
+          "offset": 620
+        },
+        "AffinityUpdateEnable": {
+          "offset": 620
+        },
+        "PropagateNode": {
+          "offset": 620
+        },
+        "ExplicitAffinity": {
+          "offset": 620
+        },
+        "Flags": {
+          "offset": 624
+        },
+        "CreateReported": {
+          "offset": 624
+        },
+        "NoDebugInherit": {
+          "offset": 624
+        },
+        "ProcessExiting": {
+          "offset": 624
+        },
+        "ProcessDelete": {
+          "offset": 624
+        },
+        "Wow64SplitPages": {
+          "offset": 624
+        },
+        "VmDeleted": {
+          "offset": 624
+        },
+        "OutswapEnabled": {
+          "offset": 624
+        },
+        "Outswapped": {
+          "offset": 624
+        },
+        "ForkFailed": {
+          "offset": 624
+        },
+        "Wow64VaSpace4Gb": {
+          "offset": 624
+        },
+        "AddressSpaceInitialized": {
+          "offset": 624
+        },
+        "SetTimerResolution": {
+          "offset": 624
+        },
+        "BreakOnTermination": {
+          "offset": 624
+        },
+        "DeprioritizeViews": {
+          "offset": 624
+        },
+        "WriteWatch": {
+          "offset": 624
+        },
+        "ProcessInSession": {
+          "offset": 624
+        },
+        "OverrideAddressSpace": {
+          "offset": 624
+        },
+        "HasAddressSpace": {
+          "offset": 624
+        },
+        "LaunchPrefetched": {
+          "offset": 624
+        },
+        "InjectInpageErrors": {
+          "offset": 624
+        },
+        "VmTopDown": {
+          "offset": 624
+        },
+        "ImageNotifyDone": {
+          "offset": 624
+        },
+        "PdeUpdateNeeded": {
+          "offset": 624
+        },
+        "VdmAllowed": {
+          "offset": 624
+        },
+        "CrossSessionCreate": {
+          "offset": 624
+        },
+        "ProcessInserted": {
+          "offset": 624
+        },
+        "DefaultIoPriority": {
+          "offset": 624
+        },
+        "ProcessSelfDelete": {
+          "offset": 624
+        },
+        "SetTimerResolutionLink": {
+          "offset": 624
+        },
+        "ExitStatus": {
+          "offset": 628
+        },
+        "VadRoot": {
+          "offset": 632
+        },
+        "AlpcContext": {
+          "offset": 664
+        },
+        "TimerResolutionLink": {
+          "offset": 680
+        },
+        "RequestedTimerResolution": {
+          "offset": 688
+        },
+        "ActiveThreadsHighWatermark": {
+          "offset": 692
+        },
+        "SmallestTimerResolution": {
+          "offset": 696
+        },
+        "TimerResolutionStackRecord": {
+          "offset": 700
+        }
+      }
+    },
+    "_KPROCESS": {
+      "bytes": 152,
+      "members": {
+        "Header": {
+          "offset": 0
+        },
+        "ProfileListHead": {
+          "offset": 16
+        },
+        "DirectoryTableBase": {
+          "offset": 24
+        },
+        "LdtDescriptor": {
+          "offset": 28
+        },
+        "Int21Descriptor": {
+          "offset": 36
+        },
+        "ThreadListHead": {
+          "offset": 44
+        },
+        "ProcessLock": {
+          "offset": 52
+        },
+        "Affinity": {
+          "offset": 56
+        },
+        "ReadyListHead": {
+          "offset": 68
+        },
+        "SwapListEntry": {
+          "offset": 76
+        },
+        "ActiveProcessors": {
+          "offset": 80
+        },
+        "AutoAlignment": {
+          "offset": 92
+        },
+        "DisableBoost": {
+          "offset": 92
+        },
+        "DisableQuantum": {
+          "offset": 92
+        },
+        "ActiveGroupsMask": {
+          "offset": 92
+        },
+        "ReservedFlags": {
+          "offset": 92
+        },
+        "ProcessFlags": {
+          "offset": 92
+        },
+        "BasePriority": {
+          "offset": 96
+        },
+        "QuantumReset": {
+          "offset": 97
+        },
+        "Visited": {
+          "offset": 98
+        },
+        "Unused3": {
+          "offset": 99
+        },
+        "ThreadSeed": {
+          "offset": 100
+        },
+        "IdealNode": {
+          "offset": 104
+        },
+        "IdealGlobalNode": {
+          "offset": 106
+        },
+        "Flags": {
+          "offset": 108
+        },
+        "Unused1": {
+          "offset": 109
+        },
+        "IopmOffset": {
+          "offset": 110
+        },
+        "Unused4": {
+          "offset": 112
+        },
+        "StackCount": {
+          "offset": 116
+        },
+        "ProcessListEntry": {
+          "offset": 120
+        },
+        "CycleTime": {
+          "offset": 128
+        },
+        "KernelTime": {
+          "offset": 136
+        },
+        "UserTime": {
+          "offset": 140
+        },
+        "VdmTrapcHandler": {
+          "offset": 144
+        }
+      }
+    },
+    "_ETHREAD": {
+      "bytes": 696,
+      "members": {
+        "Tcb": {
+          "offset": 0
+        },
+        "CreateTime": {
+          "offset": 512
+        },
+        "ExitTime": {
+          "offset": 520
+        },
+        "KeyedWaitChain": {
+          "offset": 520
+        },
+        "ExitStatus": {
+          "offset": 528
+        },
+        "PostBlockList": {
+          "offset": 532
+        },
+        "ForwardLinkShadow": {
+          "offset": 532
+        },
+        "StartAddress": {
+          "offset": 536
+        },
+        "TerminationPort": {
+          "offset": 540
+        },
+        "ReaperLink": {
+          "offset": 540
+        },
+        "KeyedWaitValue": {
+          "offset": 540
+        },
+        "ActiveTimerListLock": {
+          "offset": 544
+        },
+        "ActiveTimerListHead": {
+          "offset": 548
+        },
+        "Cid": {
+          "offset": 556
+        },
+        "KeyedWaitSemaphore": {
+          "offset": 564
+        },
+        "AlpcWaitSemaphore": {
+          "offset": 564
+        },
+        "ClientSecurity": {
+          "offset": 584
+        },
+        "IrpList": {
+          "offset": 588
+        },
+        "TopLevelIrp": {
+          "offset": 596
+        },
+        "DeviceToVerify": {
+          "offset": 600
+        },
+        "CpuQuotaApc": {
+          "offset": 604
+        },
+        "Win32StartAddress": {
+          "offset": 608
+        },
+        "LegacyPowerObject": {
+          "offset": 612
+        },
+        "ThreadListEntry": {
+          "offset": 616
+        },
+        "RundownProtect": {
+          "offset": 624
+        },
+        "ThreadLock": {
+          "offset": 628
+        },
+        "ReadClusterSize": {
+          "offset": 632
+        },
+        "MmLockOrdering": {
+          "offset": 636
+        },
+        "CrossThreadFlags": {
+          "offset": 640
+        },
+        "Terminated": {
+          "offset": 640
+        },
+        "ThreadInserted": {
+          "offset": 640
+        },
+        "HideFromDebugger": {
+          "offset": 640
+        },
+        "ActiveImpersonationInfo": {
+          "offset": 640
+        },
+        "Reserved": {
+          "offset": 640
+        },
+        "HardErrorsAreDisabled": {
+          "offset": 640
+        },
+        "BreakOnTermination": {
+          "offset": 640
+        },
+        "SkipCreationMsg": {
+          "offset": 640
+        },
+        "SkipTerminationMsg": {
+          "offset": 640
+        },
+        "CopyTokenOnOpen": {
+          "offset": 640
+        },
+        "ThreadIoPriority": {
+          "offset": 640
+        },
+        "ThreadPagePriority": {
+          "offset": 640
+        },
+        "RundownFail": {
+          "offset": 640
+        },
+        "NeedsWorkingSetAging": {
+          "offset": 640
+        },
+        "SameThreadPassiveFlags": {
+          "offset": 644
+        },
+        "ActiveExWorker": {
+          "offset": 644
+        },
+        "ExWorkerCanWaitUser": {
+          "offset": 644
+        },
+        "MemoryMaker": {
+          "offset": 644
+        },
+        "ClonedThread": {
+          "offset": 644
+        },
+        "KeyedEventInUse": {
+          "offset": 644
+        },
+        "RateApcState": {
+          "offset": 644
+        },
+        "SelfTerminate": {
+          "offset": 644
+        },
+        "SameThreadApcFlags": {
+          "offset": 648
+        },
+        "Spare": {
+          "offset": 648
+        },
+        "StartAddressInvalid": {
+          "offset": 648
+        },
+        "EtwPageFaultCalloutActive": {
+          "offset": 648
+        },
+        "OwnsProcessWorkingSetExclusive": {
+          "offset": 648
+        },
+        "OwnsProcessWorkingSetShared": {
+          "offset": 648
+        },
+        "OwnsSystemCacheWorkingSetExclusive": {
+          "offset": 648
+        },
+        "OwnsSystemCacheWorkingSetShared": {
+          "offset": 648
+        },
+        "OwnsSessionWorkingSetExclusive": {
+          "offset": 648
+        },
+        "OwnsSessionWorkingSetShared": {
+          "offset": 649
+        },
+        "OwnsProcessAddressSpaceExclusive": {
+          "offset": 649
+        },
+        "OwnsProcessAddressSpaceShared": {
+          "offset": 649
+        },
+        "SuppressSymbolLoad": {
+          "offset": 649
+        },
+        "Prefetching": {
+          "offset": 649
+        },
+        "OwnsDynamicMemoryShared": {
+          "offset": 649
+        },
+        "OwnsChangeControlAreaExclusive": {
+          "offset": 649
+        },
+        "OwnsChangeControlAreaShared": {
+          "offset": 649
+        },
+        "OwnsPagedPoolWorkingSetExclusive": {
+          "offset": 650
+        },
+        "OwnsPagedPoolWorkingSetShared": {
+          "offset": 650
+        },
+        "OwnsSystemPtesWorkingSetExclusive": {
+          "offset": 650
+        },
+        "OwnsSystemPtesWorkingSetShared": {
+          "offset": 650
+        },
+        "TrimTrigger": {
+          "offset": 650
+        },
+        "Spare1": {
+          "offset": 650
+        },
+        "PriorityRegionActive": {
+          "offset": 651
+        },
+        "CacheManagerActive": {
+          "offset": 652
+        },
+        "DisablePageFaultClustering": {
+          "offset": 653
+        },
+        "ActiveFaultCount": {
+          "offset": 654
+        },
+        "LockOrderState": {
+          "offset": 655
+        },
+        "AlpcMessageId": {
+          "offset": 656
+        },
+        "AlpcMessage": {
+          "offset": 660
+        },
+        "AlpcReceiveAttributeSet": {
+          "offset": 660
+        },
+        "AlpcWaitListEntry": {
+          "offset": 664
+        },
+        "CacheManagerCount": {
+          "offset": 672
+        },
+        "IoBoostCount": {
+          "offset": 676
+        },
+        "IrpListLock": {
+          "offset": 680
+        },
+        "ReservedForSynchTracking": {
+          "offset": 684
+        },
+        "CmCallbackListHead": {
+          "offset": 688
+        }
+      }
+    },
+    "_KTHREAD": {
+      "bytes": 512,
+      "members": {
+        "Header": {
+          "offset": 0
+        },
+        "CycleTime": {
+          "offset": 16
+        },
+        "HighCycleTime": {
+          "offset": 24
+        },
+        "QuantumTarget": {
+          "offset": 32
+        },
+        "InitialStack": {
+          "offset": 40
+        },
+        "StackLimit": {
+          "offset": 44
+        },
+        "KernelStack": {
+          "offset": 48
+        },
+        "ThreadLock": {
+          "offset": 52
+        },
+        "WaitRegister": {
+          "offset": 56
+        },
+        "Running": {
+          "offset": 57
+        },
+        "Alerted": {
+          "offset": 58
+        },
+        "KernelStackResident": {
+          "offset": 60
+        },
+        "ReadyTransition": {
+          "offset": 60
+        },
+        "ProcessReadyQueue": {
+          "offset": 60
+        },
+        "WaitNext": {
+          "offset": 60
+        },
+        "SystemAffinityActive": {
+          "offset": 60
+        },
+        "Alertable": {
+          "offset": 60
+        },
+        "GdiFlushActive": {
+          "offset": 60
+        },
+        "UserStackWalkActive": {
+          "offset": 60
+        },
+        "ApcInterruptRequest": {
+          "offset": 60
+        },
+        "ForceDeferSchedule": {
+          "offset": 60
+        },
+        "QuantumEndMigrate": {
+          "offset": 60
+        },
+        "UmsDirectedSwitchEnable": {
+          "offset": 60
+        },
+        "TimerActive": {
+          "offset": 60
+        },
+        "SystemThread": {
+          "offset": 60
+        },
+        "Reserved": {
+          "offset": 60
+        },
+        "MiscFlags": {
+          "offset": 60
+        },
+        "ApcState": {
+          "offset": 64
+        },
+        "ApcStateFill": {
+          "offset": 64
+        },
+        "Priority": {
+          "offset": 87
+        },
+        "NextProcessor": {
+          "offset": 88
+        },
+        "DeferredProcessor": {
+          "offset": 92
+        },
+        "ApcQueueLock": {
+          "offset": 96
+        },
+        "ContextSwitches": {
+          "offset": 100
+        },
+        "State": {
+          "offset": 104
+        },
+        "NpxState": {
+          "offset": 105
+        },
+        "WaitIrql": {
+          "offset": 106
+        },
+        "WaitMode": {
+          "offset": 107
+        },
+        "WaitStatus": {
+          "offset": 108
+        },
+        "WaitBlockList": {
+          "offset": 112
+        },
+        "WaitListEntry": {
+          "offset": 116
+        },
+        "SwapListEntry": {
+          "offset": 116
+        },
+        "Queue": {
+          "offset": 124
+        },
+        "WaitTime": {
+          "offset": 128
+        },
+        "KernelApcDisable": {
+          "offset": 132
+        },
+        "SpecialApcDisable": {
+          "offset": 134
+        },
+        "CombinedApcDisable": {
+          "offset": 132
+        },
+        "Teb": {
+          "offset": 136
+        },
+        "Timer": {
+          "offset": 144
+        },
+        "AutoAlignment": {
+          "offset": 184
+        },
+        "DisableBoost": {
+          "offset": 184
+        },
+        "EtwStackTraceApc1Inserted": {
+          "offset": 184
+        },
+        "EtwStackTraceApc2Inserted": {
+          "offset": 184
+        },
+        "CalloutActive": {
+          "offset": 184
+        },
+        "ApcQueueable": {
+          "offset": 184
+        },
+        "EnableStackSwap": {
+          "offset": 184
+        },
+        "GuiThread": {
+          "offset": 184
+        },
+        "UmsPerformingSyscall": {
+          "offset": 184
+        },
+        "VdmSafe": {
+          "offset": 184
+        },
+        "UmsDispatched": {
+          "offset": 184
+        },
+        "ReservedFlags": {
+          "offset": 184
+        },
+        "ThreadFlags": {
+          "offset": 184
+        },
+        "ServiceTable": {
+          "offset": 188
+        },
+        "WaitBlock": {
+          "offset": 192
+        },
+        "QueueListEntry": {
+          "offset": 288
+        },
+        "TrapFrame": {
+          "offset": 296
+        },
+        "FirstArgument": {
+          "offset": 300
+        },
+        "CallbackStack": {
+          "offset": 304
+        },
+        "CallbackDepth": {
+          "offset": 304
+        },
+        "ApcStateIndex": {
+          "offset": 308
+        },
+        "BasePriority": {
+          "offset": 309
+        },
+        "PriorityDecrement": {
+          "offset": 310
+        },
+        "ForegroundBoost": {
+          "offset": 310
+        },
+        "UnusualBoost": {
+          "offset": 310
+        },
+        "Preempted": {
+          "offset": 311
+        },
+        "AdjustReason": {
+          "offset": 312
+        },
+        "AdjustIncrement": {
+          "offset": 313
+        },
+        "PreviousMode": {
+          "offset": 314
+        },
+        "Saturation": {
+          "offset": 315
+        },
+        "SystemCallNumber": {
+          "offset": 316
+        },
+        "FreezeCount": {
+          "offset": 320
+        },
+        "UserAffinity": {
+          "offset": 324
+        },
+        "Process": {
+          "offset": 336
+        },
+        "Affinity": {
+          "offset": 340
+        },
+        "IdealProcessor": {
+          "offset": 352
+        },
+        "UserIdealProcessor": {
+          "offset": 356
+        },
+        "ApcStatePointer": {
+          "offset": 360
+        },
+        "SavedApcState": {
+          "offset": 368
+        },
+        "SavedApcStateFill": {
+          "offset": 368
+        },
+        "WaitReason": {
+          "offset": 391
+        },
+        "SuspendCount": {
+          "offset": 392
+        },
+        "Spare1": {
+          "offset": 393
+        },
+        "OtherPlatformFill": {
+          "offset": 394
+        },
+        "Win32Thread": {
+          "offset": 396
+        },
+        "StackBase": {
+          "offset": 400
+        },
+        "SuspendApc": {
+          "offset": 404
+        },
+        "SuspendApcFill0": {
+          "offset": 404
+        },
+        "ResourceIndex": {
+          "offset": 405
+        },
+        "SuspendApcFill1": {
+          "offset": 404
+        },
+        "QuantumReset": {
+          "offset": 407
+        },
+        "SuspendApcFill2": {
+          "offset": 404
+        },
+        "KernelTime": {
+          "offset": 408
+        },
+        "SuspendApcFill3": {
+          "offset": 404
+        },
+        "WaitPrcb": {
+          "offset": 440
+        },
+        "SuspendApcFill4": {
+          "offset": 404
+        },
+        "LegoData": {
+          "offset": 444
+        },
+        "SuspendApcFill5": {
+          "offset": 404
+        },
+        "LargeStack": {
+          "offset": 451
+        },
+        "UserTime": {
+          "offset": 452
+        },
+        "SuspendSemaphore": {
+          "offset": 456
+        },
+        "SuspendSemaphorefill": {
+          "offset": 456
+        },
+        "SListFaultCount": {
+          "offset": 476
+        },
+        "ThreadListEntry": {
+          "offset": 480
+        },
+        "MutantListHead": {
+          "offset": 488
+        },
+        "SListFaultAddress": {
+          "offset": 496
+        },
+        "ThreadCounters": {
+          "offset": 500
+        },
+        "XStateSave": {
+          "offset": 504
+        }
+      }
+    },
+    "_CLIENT_ID": {
+      "bytes": 8,
+      "members": {
+        "UniqueProcess": {
+          "offset": 0
+        },
+        "UniqueThread": {
+          "offset": 4
+        }
+      }
+    },
+    "_PEB": {
+      "bytes": 584,
+      "members": {
+        "InheritedAddressSpace": {
+          "offset": 0
+        },
+        "ReadImageFileExecOptions": {
+          "offset": 1
+        },
+        "BeingDebugged": {
+          "offset": 2
+        },
+        "BitField": {
+          "offset": 3
+        },
+        "ImageUsesLargePages": {
+          "offset": 3
+        },
+        "IsProtectedProcess": {
+          "offset": 3
+        },
+        "IsLegacyProcess": {
+          "offset": 3
+        },
+        "IsImageDynamicallyRelocated": {
+          "offset": 3
+        },
+        "SkipPatchingUser32Forwarders": {
+          "offset": 3
+        },
+        "SpareBits": {
+          "offset": 3
+        },
+        "Mutant": {
+          "offset": 4
+        },
+        "ImageBaseAddress": {
+          "offset": 8
+        },
+        "Ldr": {
+          "offset": 12
+        },
+        "ProcessParameters": {
+          "offset": 16
+        },
+        "SubSystemData": {
+          "offset": 20
+        },
+        "ProcessHeap": {
+          "offset": 24
+        },
+        "FastPebLock": {
+          "offset": 28
+        },
+        "AtlThunkSListPtr": {
+          "offset": 32
+        },
+        "IFEOKey": {
+          "offset": 36
+        },
+        "CrossProcessFlags": {
+          "offset": 40
+        },
+        "ProcessInJob": {
+          "offset": 40
+        },
+        "ProcessInitializing": {
+          "offset": 40
+        },
+        "ProcessUsingVEH": {
+          "offset": 40
+        },
+        "ProcessUsingVCH": {
+          "offset": 40
+        },
+        "ProcessUsingFTH": {
+          "offset": 40
+        },
+        "ReservedBits0": {
+          "offset": 40
+        },
+        "KernelCallbackTable": {
+          "offset": 44
+        },
+        "UserSharedInfoPtr": {
+          "offset": 44
+        },
+        "SystemReserved": {
+          "offset": 48
+        },
+        "AtlThunkSListPtr32": {
+          "offset": 52
+        },
+        "ApiSetMap": {
+          "offset": 56
+        },
+        "TlsExpansionCounter": {
+          "offset": 60
+        },
+        "TlsBitmap": {
+          "offset": 64
+        },
+        "TlsBitmapBits": {
+          "offset": 68
+        },
+        "ReadOnlySharedMemoryBase": {
+          "offset": 76
+        },
+        "HotpatchInformation": {
+          "offset": 80
+        },
+        "ReadOnlyStaticServerData": {
+          "offset": 84
+        },
+        "AnsiCodePageData": {
+          "offset": 88
+        },
+        "OemCodePageData": {
+          "offset": 92
+        },
+        "UnicodeCaseTableData": {
+          "offset": 96
+        },
+        "NumberOfProcessors": {
+          "offset": 100
+        },
+        "NtGlobalFlag": {
+          "offset": 104
+        },
+        "CriticalSectionTimeout": {
+          "offset": 112
+        },
+        "HeapSegmentReserve": {
+          "offset": 120
+        },
+        "HeapSegmentCommit": {
+          "offset": 124
+        },
+        "HeapDeCommitTotalFreeThreshold": {
+          "offset": 128
+        },
+        "HeapDeCommitFreeBlockThreshold": {
+          "offset": 132
+        },
+        "NumberOfHeaps": {
+          "offset": 136
+        },
+        "MaximumNumberOfHeaps": {
+          "offset": 140
+        },
+        "ProcessHeaps": {
+          "offset": 144
+        },
+        "GdiSharedHandleTable": {
+          "offset": 148
+        },
+        "ProcessStarterHelper": {
+          "offset": 152
+        },
+        "GdiDCAttributeList": {
+          "offset": 156
+        },
+        "LoaderLock": {
+          "offset": 160
+        },
+        "OSMajorVersion": {
+          "offset": 164
+        },
+        "OSMinorVersion": {
+          "offset": 168
+        },
+        "OSBuildNumber": {
+          "offset": 172
+        },
+        "OSCSDVersion": {
+          "offset": 174
+        },
+        "OSPlatformId": {
+          "offset": 176
+        },
+        "ImageSubsystem": {
+          "offset": 180
+        },
+        "ImageSubsystemMajorVersion": {
+          "offset": 184
+        },
+        "ImageSubsystemMinorVersion": {
+          "offset": 188
+        },
+        "ActiveProcessAffinityMask": {
+          "offset": 192
+        },
+        "GdiHandleBuffer": {
+          "offset": 196
+        },
+        "PostProcessInitRoutine": {
+          "offset": 332
+        },
+        "TlsExpansionBitmap": {
+          "offset": 336
+        },
+        "TlsExpansionBitmapBits": {
+          "offset": 340
+        },
+        "SessionId": {
+          "offset": 468
+        },
+        "AppCompatFlags": {
+          "offset": 472
+        },
+        "AppCompatFlagsUser": {
+          "offset": 480
+        },
+        "pShimData": {
+          "offset": 488
+        },
+        "AppCompatInfo": {
+          "offset": 492
+        },
+        "CSDVersion": {
+          "offset": 496
+        },
+        "ActivationContextData": {
+          "offset": 504
+        },
+        "ProcessAssemblyStorageMap": {
+          "offset": 508
+        },
+        "SystemDefaultActivationContextData": {
+          "offset": 512
+        },
+        "SystemAssemblyStorageMap": {
+          "offset": 516
+        },
+        "MinimumStackCommit": {
+          "offset": 520
+        },
+        "FlsCallback": {
+          "offset": 524
+        },
+        "FlsListHead": {
+          "offset": 528
+        },
+        "FlsBitmap": {
+          "offset": 536
+        },
+        "FlsBitmapBits": {
+          "offset": 540
+        },
+        "FlsHighIndex": {
+          "offset": 556
+        },
+        "WerRegistrationData": {
+          "offset": 560
+        },
+        "WerShipAssertPtr": {
+          "offset": 564
+        },
+        "pContextData": {
+          "offset": 568
+        },
+        "pImageHeaderHash": {
+          "offset": 572
+        },
+        "TracingFlags": {
+          "offset": 576
+        },
+        "HeapTracingEnabled": {
+          "offset": 576
+        },
+        "CritSecTracingEnabled": {
+          "offset": 576
+        },
+        "SpareTracingBits": {
+          "offset": 576
+        }
+      }
+    },
+    "_PEB_LDR_DATA": {
+      "bytes": 48,
+      "members": {
+        "Length": {
+          "offset": 0
+        },
+        "Initialized": {
+          "offset": 4
+        },
+        "SsHandle": {
+          "offset": 8
+        },
+        "InLoadOrderModuleList": {
+          "offset": 12
+        },
+        "InMemoryOrderModuleList": {
+          "offset": 20
+        },
+        "InInitializationOrderModuleList": {
+          "offset": 28
+        },
+        "EntryInProgress": {
+          "offset": 36
+        },
+        "ShutdownInProgress": {
+          "offset": 40
+        },
+        "ShutdownThreadId": {
+          "offset": 44
+        }
+      }
+    },
+    "_LDR_DATA_TABLE_ENTRY": {
+      "bytes": 120,
+      "members": {
+        "InLoadOrderLinks": {
+          "offset": 0
+        },
+        "InMemoryOrderLinks": {
+          "offset": 8
+        },
+        "InInitializationOrderLinks": {
+          "offset": 16
+        },
+        "DllBase": {
+          "offset": 24
+        },
+        "EntryPoint": {
+          "offset": 28
+        },
+        "SizeOfImage": {
+          "offset": 32
+        },
+        "FullDllName": {
+          "offset": 36
+        },
+        "BaseDllName": {
+          "offset": 44
+        },
+        "Flags": {
+          "offset": 52
+        },
+        "LoadCount": {
+          "offset": 56
+        },
+        "TlsIndex": {
+          "offset": 58
+        },
+        "HashLinks": {
+          "offset": 60
+        },
+        "SectionPointer": {
+          "offset": 60
+        },
+        "CheckSum": {
+          "offset": 64
+        },
+        "TimeDateStamp": {
+          "offset": 68
+        },
+        "LoadedImports": {
+          "offset": 68
+        },
+        "EntryPointActivationContext": {
+          "offset": 72
+        },
+        "PatchInformation": {
+          "offset": 76
+        },
+        "ForwarderLinks": {
+          "offset": 80
+        },
+        "ServiceTagLinks": {
+          "offset": 88
+        },
+        "StaticLinks": {
+          "offset": 96
+        },
+        "ContextInformation": {
+          "offset": 104
+        },
+        "OriginalBase": {
+          "offset": 108
+        },
+        "LoadTime": {
+          "offset": 112
+        }
+      }
+    },
+    "_MMPTE_TRANSITION": {
+      "bytes": 4,
+      "members": {
+        "Valid": {
+          "offset": 0,
+          "bit_position": 0
+        },
+        "Write": {
+          "offset": 0,
+          "bit_position": 1
+        },
+        "Owner": {
+          "offset": 0,
+          "bit_position": 2
+        },
+        "WriteThrough": {
+          "offset": 0,
+          "bit_position": 3
+        },
+        "CacheDisable": {
+          "offset": 0,
+          "bit_position": 4
+        },
+        "Protection": {
+          "offset": 0,
+          "bit_position": 5
+        },
+        "Prototype": {
+          "offset": 0,
+          "bit_position": 10
+        },
+        "Transition": {
+          "offset": 0,
+          "bit_position": 11
+        },
+        "PageFrameNumber": {
+          "offset": 0,
+          "bit_position": 12
+        }
+      }
+    },
+    "_MMPTE_SOFTWARE": {
+      "bytes": 4,
+      "members": {
+        "Valid": {
+          "offset": 0,
+          "bit_position": 0
+        },
+        "PageFileLow": {
+          "offset": 0,
+          "bit_position": 1
+        },
+        "Protection": {
+          "offset": 0,
+          "bit_position": 5
+        },
+        "Prototype": {
+          "offset": 0,
+          "bit_position": 10
+        },
+        "Transition": {
+          "offset": 0,
+          "bit_position": 11
+        },
+        "PageFileHigh": {
+          "offset": 0,
+          "bit_position": 12
+        }
+      }
+    }
+  },
+  "emulator_cpu_state": {
+    "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+    "module_rva": "0x45070c0",
+    "pc_offset": 68,
+    "cr0_offset": 396,
+    "cs_base_offset": 252,
+    "cs_selector_offset": 262,
+    "fs_base_offset": 348,
+    "flags_offset": 400,
+    "cr3_not_inferred_from_adjacent_fields": true,
+    "layout_source": "https://raw.githubusercontent.com/86Box/86Box/v6.0/src/cpu/cpu.h"
+  }
+}

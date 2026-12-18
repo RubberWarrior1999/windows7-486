@@ -1,0 +1,69 @@
+{
+  "observed_utc": "2026-11-30T06:44:28.313862+00:00",
+  "pid": 25544,
+  "read_only": true,
+  "host_ram_base": "0x1f32e860000",
+  "images": {
+    "ntoskrnl.exe": {
+      "physical": "0x145d000",
+      "size_of_image": 4472832,
+      "cpu_pcr_selected": true,
+      "loaded_global_ud_verified": true,
+      "loaded_admission_patch_verified": true,
+      "active_hook_bytes": "e9811a400090",
+      "active_kernel_patch_missing": false,
+      "admission_init_bytes_present": true,
+      "header_cached": false,
+      "software_cx8_mode": 2,
+      "bugcheck_data": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "processors": 1,
+      "feature_bits": "0x40800200",
+      "ci_enabled": 0,
+      "ci_policy_hook_verified": true,
+      "loader_options": " KERNEL=NT486KRN.EXE  HAL=HAL486.DLL  EXECUTE  NOEXECUTE=ALWAYSOFF  NOPAE  NUMPROC=1 WIN7_486_CI_OFF",
+      "KeTickCount": "0x6b9",
+      "KeLoaderBlock": "0x8082e008",
+      "PsInitialSystemProcess": "0x835e3420",
+      "MmAvailablePages": "0xc038",
+      "MmTotalCommittedPages": "0x3ecc",
+      "MmTotalCommitLimit": "0xff9c",
+      "MmNumberOfPagingFiles": "0x0",
+      "MmNumberOfPhysicalPages": "0xff9c"
+    },
+    "halacpi.dll": {
+      "physical": "0x141b000",
+      "size_of_image": 270336,
+      "cpu_pcr_selected": true,
+      "loaded_qpc_hook_verified": true,
+      "paired_pit_state": [
+        1,
+        24733,
+        21850171,
+        0,
+        0,
+        0,
+        21850171,
+        0,
+        21849604,
+        0,
+        7260,
+        4,
+        4689,
+        180,
+        1,
+        0
+      ],
+      "pit0_reload": 11949,
+      "tsc_write_hooks_verified": {
+        "HalpResetProcessorCounter": true,
+        "HalpRestoreProcessorCounter": true
+      }
+    }
+  }
+}

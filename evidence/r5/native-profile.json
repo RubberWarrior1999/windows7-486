@@ -1,0 +1,642 @@
+{
+  "profile": "family >=5 native CPU instructions; P24T-specific platform PM adapter",
+  "wims": [
+    {
+      "wim": "winre",
+      "path": "<WORKSPACE>\\windows7-486\\r5\\native\\winre.wim",
+      "bytes": 136935591,
+      "sha256": "38e52863446849af830d9bd3f9bb4de399722a6fe37bc944de3b8aaa7068b378",
+      "full_verify": "pass"
+    },
+    {
+      "wim": "boot",
+      "path": "<WORKSPACE>\\windows7-486\\r5\\native\\boot.wim",
+      "bytes": 142001449,
+      "sha256": "345e133822aa065db42a9f2271db63ca14b8c90d0c5602bbf0702c1ad51ffcbf",
+      "full_verify": "pass"
+    },
+    {
+      "wim": "install",
+      "path": "<WORKSPACE>\\windows7-486\\r5\\native\\install.wim",
+      "bytes": 2084290169,
+      "sha256": "2c07599370d75e7c13e992ce86417038280fc0e3221afc19d1c31976bc7a3f1c",
+      "full_verify": "pass"
+    }
+  ],
+  "hal": {
+    "source_sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+    "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+    "bytes": 130560,
+    "labels": {
+      "pm_read": 163840,
+      "mark_native": 163955,
+      "native_port": 163962,
+      "overdrive": 163973,
+      "poll": 164028,
+      "elapsed": 164068,
+      "ready": 164131,
+      "invalid": 164163,
+      "factor": 164168
+    },
+    "changes": [
+      {
+        "rva": "0x961a",
+        "before": "e8fd790000",
+        "after": "e8e1e90100"
+      },
+      {
+        "rva": "0x96c5",
+        "before": "e852790000",
+        "after": "e836e90100"
+      },
+      {
+        "rva": "0x96e0",
+        "before": "e837790000",
+        "after": "e81be90100"
+      },
+      {
+        "rva": "0x97ef",
+        "before": "e828780000",
+        "after": "e80ce80100"
+      },
+      {
+        "rva": "0xb740",
+        "before": "e8d7580000",
+        "after": "e8bbc80100"
+      }
+    ],
+    "native_cpu_instructions_preserved": true,
+    "stale_certificate_gaps_removed": [
+      {
+        "offset": 130048,
+        "bytes": 7168,
+        "sha256": "74a463d80656b1e15c6f78b1d88726549a2cf11ee2eab5a62b9c909951a4ca27"
+      }
+    ],
+    "fixed_83MHz_multiplier_removed": true,
+    "calibration_max_polls": 1000000,
+    "adapter_only_for": "GenuineIntel family5/model3, every stepping; other CPUs delegate to original READ_PORT_ULONG",
+    "hal_paired_pit_backend_installed": false,
+    "synthetic_100MHz_scale_installed": false,
+    "runtime_boot_validated": false
+  },
+  "bootmgr": {
+    "path": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+    "bytes": 378134,
+    "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+    "app_sha256": "87a003a60225dee6c36b8486fc5a1d892e731356e65b0c01ff7e4ddbe865f77c"
+  },
+  "dvd_bootmgr": {
+    "path": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTNAT",
+    "bytes": 378140,
+    "sha256": "0db5adc42074250a0b9480f4cf0e920244945bfe8ce7f293433b00cea55ed0ef",
+    "app_sha256": "1d437c2c90f4cfeb00247c584c3bb989793706513cc911d85a8026557239c0a0"
+  },
+  "dvd_bcd": "<WORKSPACE>\\windows7-486\\r4\\hives\\r5-native\\DVD-BCD-load-policy",
+  "launcher_sha256": "a1fbcf0112a5aefbb27fec1e5c3c9efe532ac4299629b7d659833753fa44c24d",
+  "kernel_ntdll_ci_original": true,
+  "cpu_feature_masking": false,
+  "software_cx8_emulation": false,
+  "synthetic_100MHz_clock": false,
+  "loader_signature_filter_for_platform_HAL": true,
+  "runtime_boot_validated": true,
+  "board_injection_remains_HOT433A_specific": true,
+  "plans": [
+    {
+      "wim": "boot",
+      "source_wim": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\boot.wim",
+      "source_index": 1,
+      "output_index": 1,
+      "renames": [
+        {
+          "source": "Windows/System32/mcupdate_AuthenticAMD.dll",
+          "target": "Windows/System32/mcupdate_AuthenticAMD.dll.486-original",
+          "sha256": "541b14241d50ad8aff0e32f81204b410262265f25434958270b85c7ce8f6d464"
+        },
+        {
+          "source": "Windows/System32/mcupdate_GenuineIntel.dll",
+          "target": "Windows/System32/mcupdate_GenuineIntel.dll.486-original",
+          "sha256": "7a66cc3417f52123ec62cafe9330a0547792693bcfe9ede445a4ce91f945d9c9"
+        }
+      ],
+      "operations": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/Boot/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/Boot/PCAT/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/config/BCD-Template",
+          "source": "<WORKSPACE>\\windows7-486\\r4\\hives\\r5-native\\boot-1-BCD-Template-load-policy",
+          "sha256": "9b4bc6d0231c4f2718883a4943204ab0f9a612ae219447ef6393418f6230ad23",
+          "kind": "native_bcd_template"
+        },
+        {
+          "image_path": "Windows/System32/config/SYSTEM",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-1-SYSTEM",
+          "sha256": "b8c644804804cc2caa9b143ccb0a7c3cd8377a37737eac8a1b6de95f0a339793",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-1-SOFTWARE",
+          "sha256": "935d58e68e3f0e3b5f6f23109869eb8c7929c4842f12e7165976fff9b83f00d1",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/halnat.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\halnat.dll",
+          "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+          "kind": "native_platform_adapter"
+        }
+      ],
+      "preserved": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-os-kernel_31bf3856ad364e35_6.1.7601.17514_none_6e37cb8c12652b73/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-hal_31bf3856ad364e35_6.1.7601.17514_none_ad305c8fb7ec5060/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        }
+      ]
+    },
+    {
+      "wim": "boot",
+      "source_wim": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\boot.wim",
+      "source_index": 2,
+      "output_index": 2,
+      "renames": [
+        {
+          "source": "Windows/System32/mcupdate_AuthenticAMD.dll",
+          "target": "Windows/System32/mcupdate_AuthenticAMD.dll.486-original",
+          "sha256": "541b14241d50ad8aff0e32f81204b410262265f25434958270b85c7ce8f6d464"
+        },
+        {
+          "source": "Windows/System32/mcupdate_GenuineIntel.dll",
+          "target": "Windows/System32/mcupdate_GenuineIntel.dll.486-original",
+          "sha256": "7a66cc3417f52123ec62cafe9330a0547792693bcfe9ede445a4ce91f945d9c9"
+        }
+      ],
+      "operations": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-imagebasedsetup-media_31bf3856ad364e35_6.1.7601.17514_none_721540bbe51e7831/winsetup.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+          "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/Boot/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/Boot/PCAT/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "sources/winsetup.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+          "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/config/BCD-Template",
+          "source": "<WORKSPACE>\\windows7-486\\r4\\hives\\r5-native\\boot-2-BCD-Template-load-policy",
+          "sha256": "a2bb55ec59bcb2c4af7b66e853618fb6b3dbcd9ada817dca5af70da415840a19",
+          "kind": "native_bcd_template"
+        },
+        {
+          "image_path": "Windows/System32/config/SYSTEM",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-2-SYSTEM",
+          "sha256": "cf9bfa9ecbb03a2c701277f92f4920ea63425294f37fcaef58c241315869a9de",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\boot-2-SOFTWARE",
+          "sha256": "0ea6fb63405ff12f8f45db0cd8dfc4b14c536678b7b9dce36c78a93087f22c96",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/halnat.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\halnat.dll",
+          "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/w7native.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\w7native.exe",
+          "sha256": "a1fbcf0112a5aefbb27fec1e5c3c9efe532ac4299629b7d659833753fa44c24d",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winpeshl.ini",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winpeshl.ini",
+          "sha256": "9b2c17e1af0ae48693e74a30d2aa520e5950df0b0462e182ddb8bd221335abbf",
+          "kind": "native_platform_adapter"
+        }
+      ],
+      "preserved": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-os-kernel_31bf3856ad364e35_6.1.7601.17514_none_6e37cb8c12652b73/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-hal_31bf3856ad364e35_6.1.7601.17514_none_ad305c8fb7ec5060/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        }
+      ]
+    },
+    {
+      "wim": "install",
+      "source_wim": "<WORKSPACE>\\windows7-overdrive-acpi\\work\\source\\sources\\install.wim",
+      "source_index": 5,
+      "output_index": 1,
+      "renames": [
+        {
+          "source": "Windows/System32/mcupdate_AuthenticAMD.dll",
+          "target": "Windows/System32/mcupdate_AuthenticAMD.dll.486-original",
+          "sha256": "541b14241d50ad8aff0e32f81204b410262265f25434958270b85c7ce8f6d464"
+        },
+        {
+          "source": "Windows/System32/mcupdate_GenuineIntel.dll",
+          "target": "Windows/System32/mcupdate_GenuineIntel.dll.486-original",
+          "sha256": "7a66cc3417f52123ec62cafe9330a0547792693bcfe9ede445a4ce91f945d9c9"
+        }
+      ],
+      "operations": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-setup-component_31bf3856ad364e35_6.1.7601.17514_none_3433e83a0b8461a2/winsetup.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+          "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/oobe/winsetup.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+          "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/Boot/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/Boot/PCAT/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/config/BCD-Template",
+          "source": "<WORKSPACE>\\windows7-486\\r4\\hives\\r5-native\\install-5-BCD-Template-load-policy",
+          "sha256": "556e4c4aed7b27bd3c598901516d3f64d07930291ecd7c5a8e88b935aad084c7",
+          "kind": "native_bcd_template"
+        },
+        {
+          "image_path": "Windows/System32/config/SYSTEM",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\install-5-SYSTEM",
+          "sha256": "9f36f9af2628c58d56ddaf9b1124f393c0de0f04da40cc6d6069869a9fcf291f",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\install-5-SOFTWARE",
+          "sha256": "6da52139dc1e6b231167b5e0c3702933439cc10811dc11e0f659afa5f42ca1f8",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/halnat.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\halnat.dll",
+          "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/Recovery/Winre.wim",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winre.wim",
+          "sha256": "38e52863446849af830d9bd3f9bb4de399722a6fe37bc944de3b8aaa7068b378",
+          "kind": "embedded_recovery_image"
+        }
+      ],
+      "preserved": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-os-kernel_31bf3856ad364e35_6.1.7601.17514_none_6e37cb8c12652b73/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-hal_31bf3856ad364e35_6.1.7601.17514_none_ad305c8fb7ec5060/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        }
+      ]
+    },
+    {
+      "wim": "winre",
+      "source_wim": "<WORKSPACE>\\windows7-486\\r2\\inputs\\winre.wim",
+      "source_index": 1,
+      "output_index": 1,
+      "renames": [
+        {
+          "source": "Windows/System32/mcupdate_AuthenticAMD.dll",
+          "target": "Windows/System32/mcupdate_AuthenticAMD.dll.486-original",
+          "sha256": "541b14241d50ad8aff0e32f81204b410262265f25434958270b85c7ce8f6d464"
+        },
+        {
+          "source": "Windows/System32/mcupdate_GenuineIntel.dll",
+          "target": "Windows/System32/mcupdate_GenuineIntel.dll.486-original",
+          "sha256": "7a66cc3417f52123ec62cafe9330a0547792693bcfe9ede445a4ce91f945d9c9"
+        }
+      ],
+      "operations": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-winlogon_31bf3856ad364e35_6.1.7601.17514_none_71ca6b0233339500/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-imagebasedsetup-media_31bf3856ad364e35_6.1.7601.17514_none_721540bbe51e7831/winsetup.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+          "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.1.7601.17514_none_5d2e241dcae8f953/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.1.7601.17514_none_c5311c6f11729c15/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.1.7601.17514_none_6b400115eb0cb724/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/winlogon.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winlogon.exe",
+          "sha256": "b6b6610a672c40f663906c4eae5a0c4bf487a6ca0d2a9b7a78a4fa0e554027f5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/Boot/winload.exe",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\winload.exe",
+          "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/Boot/PCAT/bootmgr",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\BOOTMGR",
+          "sha256": "79bdb6ea538ddb19aec1866a922ad79c84a279caead041193b32ccfa13f50db2",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "sources/winsetup.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\bin\\winsetup.dll",
+          "sha256": "d97eefee585ea6c0859884e064a0010190f820c17ad778ab6c1057e469582c1b",
+          "kind": "native_platform_adapter"
+        },
+        {
+          "image_path": "Windows/System32/config/BCD-Template",
+          "source": "<WORKSPACE>\\windows7-486\\r4\\hives\\r5-native\\winre-1-BCD-Template-load-policy",
+          "sha256": "3999e8a6755c699c5845830cdf21ba2cb8d1efa63826e109800433b433e22da5",
+          "kind": "native_bcd_template"
+        },
+        {
+          "image_path": "Windows/System32/config/SYSTEM",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\winre-1-SYSTEM",
+          "sha256": "c251bd7c3f68dfa0253052b936be1b7b6eb5281b61ff299df8756e7b6561dfb1",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "source": "<WORKSPACE>\\windows7-486\\r2\\hives\\winre-1-SOFTWARE",
+          "sha256": "2118548a50edb326b9b788804243e1e2bbbd3358cfda81d141b6fcd9886f2280",
+          "kind": "guest_hive"
+        },
+        {
+          "image_path": "Windows/System32/halnat.dll",
+          "source": "<WORKSPACE>\\windows7-486\\r5\\native\\halnat.dll",
+          "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+          "kind": "native_platform_adapter"
+        }
+      ],
+      "preserved": [
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-os-kernel_31bf3856ad364e35_6.1.7601.17514_none_6e37cb8c12652b73/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/winsxs/x86_microsoft-windows-hal_31bf3856ad364e35_6.1.7601.17514_none_ad305c8fb7ec5060/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/halacpi.dll",
+          "sha256": "778d2c3afd587a2750a941cd98db4c51a7a9460e056c2cd3c432a7942e9524ce",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        },
+        {
+          "image_path": "Windows/System32/ntoskrnl.exe",
+          "sha256": "d74e389d1a3ed4c79ffc7c0af1c092102f13e67168ab66a9296cdde62a2c6cf8",
+          "reason": "canonical kernel/HAL or inactive revision preserved"
+        }
+      ]
+    }
+  ],
+  "normalized_pe_checks": [
+    {
+      "component": "halnat.dll",
+      "sha256": "3bcdd2fdde9b108786b04bceaa4ed48110cc00e40f70eafde7743783d3402320",
+      "bytes": 130560,
+      "checksum": 171793,
+      "raw_sections_contiguous": true,
+      "unmapped_tail_bytes": 0
+    },
+    {
+      "component": "winload.exe",
+      "sha256": "b29935dc17dea9d72439241f4582b2cfba73ef41a58a7e7512026c2c05db48e5",
+      "bytes": 497152,
+      "checksum": 530956,
+      "raw_sections_contiguous": true,
+      "unmapped_tail_bytes": 0
+    }
+  ],
+  "checksum_failure_corrected_but_boot_pending": true,
+  "loader_nointegritychecks_for_modified_bootmgr_and_HAL": true,
+  "runtime_kernel_CI_state_verified": true,
+  "no_WIN7_486_CI_OFF_marker": true,
+  "kernel_CI_hook_added": false,
+  "runtime_WinPE_g_CiEnabled_observed": 0,
+  "runtime_observation_source": "native-runtime-state-control.json",
+  "runtime_boot_scope": "WinPE and Setup GUI from full r5 RC4 ISO; no clean install"
+}

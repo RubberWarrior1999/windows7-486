@@ -1,0 +1,247 @@
+{
+  "observed_utc": "2026-11-30T05:43:06.144156+00:00",
+  "read_only": true,
+  "mounted": false,
+  "live_snapshot_not_atomic": true,
+  "disk": "/mnt/c/Users/user/Downloads/windows7-486/r3/vm/disk.img",
+  "partitions": [
+    {
+      "index": 0,
+      "active": true,
+      "offset": 1048576,
+      "bytes": 104857600,
+      "files": [
+        {
+          "guest_path": "/Boot/BCD",
+          "exit_code": 0,
+          "bytes": 28672,
+          "saved": "p0-0-BCD",
+          "sha256": "0e49077390eeb95206b8da51808f4335bcd0e417bbfa28c4b07b1ce6e0dbf37d"
+        },
+        {
+          "guest_path": "/bootmgr",
+          "exit_code": 0,
+          "bytes": 380984,
+          "saved": "p0-1-bootmgr",
+          "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+          "matches_media": true
+        },
+        {
+          "guest_path": "/Windows/Boot/PCAT/bootmgr",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/System32/config/BCD-Template",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/Panther/setupact.log",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/Panther/setuperr.log",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/$WINDOWS.~BT/Sources/Panther/setupact.log",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/System32/nt486krn.exe",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/System32/hal486.dll",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/System32/winload.exe",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/System32/ntdll.dll",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/System32/ci.dll",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        }
+      ],
+      "root_listing": "Boot\nbootmgr\nBOOTSECT.BAK\n",
+      "volume_information": {
+        "exit_code": 0,
+        "text": "Volume Information \n\tName of device: /dev/loop0\n\tDevice state: 11\n\tVolume Name: System Reserved\n\tVolume State: 91\n\tVolume Flags: 0x0000\n\tVolume Version: 3.1\n\tSector Size: 512\n\tCluster Size: 4096\n\tIndex Block Size: 4096\n\tVolume Size in Clusters: 25599\nMFT Information \n\tMFT Record Size: 1024\n\tMFT Zone Multiplier: 0\n\tMFT Data Position: 24\n\tMFT Zone Start: 8533\n\tMFT Zone End: 11732\n\tMFT Zone Position: 8533\n\tCurrent Position in First Data Zone: 11732\n\tCurrent Position in Second Data Zone: 0\n\tAllocated clusters 64 (0.3%)\n\tLCN of Data Attribute for FILE_MFT: 8533\n\tFILE_MFTMirr Size: 4\n\tLCN of Data Attribute for File_MFTMirr: 2\n\tSize of Attribute Definition Table: 2560\n\tNumber of Attached Extent Inodes: 0\nFILE_Bitmap Information \n\tFILE_Bitmap MFT Record Number: 6\n\tState of FILE_Bitmap Inode: 80\n\tLength of Attribute List: 0\n\tNumber of Attached Extent Inodes: 0\nFILE_Bitmap Data Attribute Information\n\tDecompressed Runlist: not done yet\n\tBase Inode: 6\n\tAttribute Types: not done yet\n\tAttribute Name Length: 0\n\tAttribute State: 3\n\tAttribute Allocated Size: 4096\n\tAttribute Data Size: 3200\n\tAttribute Initialized Size: 3200\n\tAttribute Compressed Size: 0\n\tCompression Block Size: 0\n\tCompression Block Size Bits: 0\n\tCompression Block Clusters: 0\n\tFree Clusters: 19334 (75.5%)\n"
+      },
+      "mft_information": {
+        "exit_code": 0,
+        "text": "Dumping Inode 0 (0x0)\nUpd. Seq. Array Off.:\t 48 (0x30)\nUpd. Seq. Array Count:\t 3 (0x3)\nUpd. Seq. Number:\t 2 (0x2)\nLogFile Seq. Number:\t 0x1022ea\nMFT Record Seq. Numb.:\t 1 (0x1)\nNumber of Hard Links:\t 1 (0x1)\nAttribute Offset:\t 56 (0x38)\nMFT Record Flags:\t IN_USE \nBytes Used:\t\t 416 (0x1a0) bytes\nBytes Allocated:\t 1024 (0x400) bytes\nNext Attribute Instance: 6 (0x6)\nMFT Padding:\t00 00 \nDumping attribute $STANDARD_INFORMATION (0x10) from mft record 0 (0x0)\n\tResident: \t\t Yes\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 0 (0x0)\n\tData size:\t\t 72 (0x48)\n\tResident flags:\t\t 0x00\n\tFile Creation Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tFile Altered Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tMFT Changed Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tLast Accessed Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tFile attributes:\t HIDDEN SYSTEM (0x00000006)\n\tMaximum versions:\t 0 \n\tVersion number:\t\t 0 \n\tClass ID:\t\t 0 \n\tUser ID:\t\t 0 (0x0)\n\tSecurity ID:\t\t 256 (0x100)\n\tQuota charged:\t\t 0 (0x0)\n\tUpdate Sequence Number:\t 0 (0x0)\nDumping attribute $FILE_NAME (0x30) from mft record 0 (0x0)\n\tResident: \t\t Yes\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 3 (0x3)\n\tData size:\t\t 74 (0x4a)\n\tResident flags:\t\t 0x01\n\tParent directory:\t 5 (0x5)\n\tFile Creation Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tFile Altered Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tMFT Changed Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tLast Accessed Time:\t Tue Jan  1 19:50:04 1980 UTC\n\tAllocated Size:\t\t 16384 (0x4000)\n\tData Size:\t\t 16384 (0x4000)\n\tFilename Length:\t 4 (0x4)\n\tFile attributes:\t HIDDEN SYSTEM (0x00000006)\n\tNamespace:\t\t Win32 & DOS\n\tFilename:\t\t '$MFT'\nDumping attribute $DATA (0x80) from mft record 0 (0x0)\n\tResident: \t\t No\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 1 (0x1)\n\tCompression unit:\t 0 (0x0)\n\tData size:\t\t 262144 (0x40000)\n\tAllocated size:\t\t 262144 (0x40000)\n\tInitialized size:\t 262144 (0x40000)\nDumping attribute $BITMAP (0xb0) from mft record 0 (0x0)\n\tResident: \t\t No\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 5 (0x5)\n\tCompression unit:\t 0 (0x0)\n\tData size:\t\t 4104 (0x1008)\n\tAllocated size:\t\t 8192 (0x2000)\n\tInitialized size:\t 4104 (0x1008)\nEnd of inode reached\n"
+      },
+      "metrics": {
+        "free_clusters": 19334,
+        "volume_clusters": 25599,
+        "mft_bytes": 262144,
+        "mft_records_in_use": 90
+      },
+      "own_loop_detached": true
+    },
+    {
+      "index": 1,
+      "active": false,
+      "offset": 105906176,
+      "bytes": 21366833152,
+      "files": [
+        {
+          "guest_path": "/Boot/BCD",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/bootmgr",
+          "exit_code": 1,
+          "bytes": 0,
+          "message": "ERROR: Couldn't open inode: No such file or directory\n"
+        },
+        {
+          "guest_path": "/Windows/Boot/PCAT/bootmgr",
+          "exit_code": 0,
+          "bytes": 380984,
+          "saved": "p1-2-bootmgr",
+          "sha256": "9b5af060ff32ab1303022e67afcf55cf3226000d556b6c0bda37e05056a9c0de",
+          "matches_media": true
+        },
+        {
+          "guest_path": "/Windows/System32/config/BCD-Template",
+          "exit_code": 0,
+          "bytes": 36864,
+          "saved": "p1-3-BCD-Template",
+          "sha256": "77739d185d0e5636eb684e840d9d2bb7ab7998b219e067c0f518e2f038ef203b"
+        },
+        {
+          "guest_path": "/Windows/Panther/setupact.log",
+          "exit_code": 0,
+          "bytes": 267468,
+          "saved": "p1-4-setupact.log",
+          "sha256": "0fdc52d8d8c4a7cf273cbcde3ec91ac2679541aba6020b2c0b54cd7f5a3031bb",
+          "tail": [
+            "1980-01-01 13:04:49, Info                  UI     CallbackWin32UITerminate: Deleted WizardUI",
+            "1980-01-01 13:04:51, Info       [0x090081] PANTHR Destroying any unreferenced modules! (SEQ6)",
+            "1980-01-01 13:04:51, Info                         StoreHostOSInformationOnBB: Host OS = 6.1.7601 (SP 1.0); productname = [Windows (TM) Code Name \"Longhorn\" Preinstallation Environment]",
+            "1980-01-01 13:04:51, Info                  IBS    Successfully logged host OS information onto blackboard",
+            "1980-01-01 13:04:51, Info       [0x0640d2] IBSLIB [Setup Disk Usage] ------ Drive F: ------ ",
+            "1980-01-01 13:04:51, Info       [0x0640d3] IBSLIB [Setup Disk Usage] \tTotal bytes on drive: 20377.0 MB (21366829056 bytes)",
+            "1980-01-01 13:04:51, Info       [0x0640d4] IBSLIB [Setup Disk Usage] \tFree bytes available to user: 14957.6 MB (15684132864 bytes)",
+            "1980-01-01 13:04:51, Info       [0x0640d6] IBSLIB [Setup Disk Usage] \tFound Setup folder/file [BT Folder ].",
+            "1980-01-01 13:04:51, Info       [0x0640d6] IBSLIB [Setup Disk Usage] \tFound Setup folder/file [LS Folder ].",
+            "1980-01-01 13:04:51, Info       [0x0601dc] IBS    Setup has completed phase 2 at 1980-01-01 13:04:51",
+            "1980-01-01 13:04:55, Info       [0x090009] PANTHR CBlackboard::Close: f:\\$windows.~bt\\sources\\panther\\setupinfo."
+          ]
+        },
+        {
+          "guest_path": "/Windows/Panther/setuperr.log",
+          "exit_code": 0,
+          "bytes": 0,
+          "saved": "p1-5-setuperr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tail": []
+        },
+        {
+          "guest_path": "/$WINDOWS.~BT/Sources/Panther/setupact.log",
+          "exit_code": 0,
+          "bytes": 267468,
+          "saved": "p1-6-setupact.log",
+          "sha256": "0fdc52d8d8c4a7cf273cbcde3ec91ac2679541aba6020b2c0b54cd7f5a3031bb",
+          "tail": [
+            "1980-01-01 13:04:49, Info                  UI     CallbackWin32UITerminate: Deleted WizardUI",
+            "1980-01-01 13:04:51, Info       [0x090081] PANTHR Destroying any unreferenced modules! (SEQ6)",
+            "1980-01-01 13:04:51, Info                         StoreHostOSInformationOnBB: Host OS = 6.1.7601 (SP 1.0); productname = [Windows (TM) Code Name \"Longhorn\" Preinstallation Environment]",
+            "1980-01-01 13:04:51, Info                  IBS    Successfully logged host OS information onto blackboard",
+            "1980-01-01 13:04:51, Info       [0x0640d2] IBSLIB [Setup Disk Usage] ------ Drive F: ------ ",
+            "1980-01-01 13:04:51, Info       [0x0640d3] IBSLIB [Setup Disk Usage] \tTotal bytes on drive: 20377.0 MB (21366829056 bytes)",
+            "1980-01-01 13:04:51, Info       [0x0640d4] IBSLIB [Setup Disk Usage] \tFree bytes available to user: 14957.6 MB (15684132864 bytes)",
+            "1980-01-01 13:04:51, Info       [0x0640d6] IBSLIB [Setup Disk Usage] \tFound Setup folder/file [BT Folder ].",
+            "1980-01-01 13:04:51, Info       [0x0640d6] IBSLIB [Setup Disk Usage] \tFound Setup folder/file [LS Folder ].",
+            "1980-01-01 13:04:51, Info       [0x0601dc] IBS    Setup has completed phase 2 at 1980-01-01 13:04:51",
+            "1980-01-01 13:04:55, Info       [0x090009] PANTHR CBlackboard::Close: f:\\$windows.~bt\\sources\\panther\\setupinfo."
+          ]
+        },
+        {
+          "guest_path": "/Windows/System32/nt486krn.exe",
+          "exit_code": 0,
+          "bytes": 4117504,
+          "saved": "p1-7-nt486krn.exe",
+          "sha256": "ea95278f2c0d759c1c5d52c3161c4f7cdd05e04cf8f11cfe7cdbeab3b2cdcfd1",
+          "matches_media": true
+        },
+        {
+          "guest_path": "/Windows/System32/hal486.dll",
+          "exit_code": 0,
+          "bytes": 156672,
+          "saved": "p1-8-hal486.dll",
+          "sha256": "bf568b08851b64043db9b55f0f5d21971c1bca65bc7c732bed64f5d76e9dc914",
+          "matches_media": true
+        },
+        {
+          "guest_path": "/Windows/System32/winload.exe",
+          "exit_code": 0,
+          "bytes": 528896,
+          "saved": "p1-9-winload.exe",
+          "sha256": "e042509f18f17e2afaee0e79b3bbbadeaaf41f559f06aea69855cd32304f537d",
+          "matches_media": true
+        },
+        {
+          "guest_path": "/Windows/System32/ntdll.dll",
+          "exit_code": 0,
+          "bytes": 1274880,
+          "saved": "p1-10-ntdll.dll",
+          "sha256": "3d7c0385befd03d82d7fa3d548a31e0fd34e33d55c8fd820b12620ba92de65ed",
+          "matches_media": true
+        },
+        {
+          "guest_path": "/Windows/System32/ci.dll",
+          "exit_code": 0,
+          "bytes": 677888,
+          "saved": "p1-11-ci.dll",
+          "sha256": "55116456011cd425d5c7eb014fa4ec5bbb34c169669121e7f70e287f603ea128",
+          "matches_media": true
+        }
+      ],
+      "root_listing": "$Recycle.Bin\n$WINDOWS.~BT\n$WINDOWS.~LS\nautoexec.bat\nconfig.sys\nDocuments and Settings\nPerfLogs\nProgram Files\nProgramData\nUsers\nWindows\nWinPEpge.sys\n",
+      "volume_information": {
+        "exit_code": 0,
+        "text": "Volume Information \n\tName of device: /dev/loop0\n\tDevice state: 11\n\tVolume Name: \n\tVolume State: 91\n\tVolume Flags: 0x0000\n\tVolume Version: 3.1\n\tSector Size: 512\n\tCluster Size: 4096\n\tIndex Block Size: 4096\n\tVolume Size in Clusters: 5216511\nMFT Information \n\tMFT Record Size: 1024\n\tMFT Zone Multiplier: 0\n\tMFT Data Position: 24\n\tMFT Zone Start: 786432\n\tMFT Zone End: 1438495\n\tMFT Zone Position: 786432\n\tCurrent Position in First Data Zone: 1438495\n\tCurrent Position in Second Data Zone: 0\n\tAllocated clusters 10752 (0.2%)\n\tLCN of Data Attribute for FILE_MFT: 786432\n\tFILE_MFTMirr Size: 4\n\tLCN of Data Attribute for File_MFTMirr: 2\n\tSize of Attribute Definition Table: 2560\n\tNumber of Attached Extent Inodes: 0\nFILE_Bitmap Information \n\tFILE_Bitmap MFT Record Number: 6\n\tState of FILE_Bitmap Inode: 80\n\tLength of Attribute List: 0\n\tNumber of Attached Extent Inodes: 0\nFILE_Bitmap Data Attribute Information\n\tDecompressed Runlist: not done yet\n\tBase Inode: 6\n\tAttribute Types: not done yet\n\tAttribute Name Length: 0\n\tAttribute State: 3\n\tAttribute Allocated Size: 655360\n\tAttribute Data Size: 652064\n\tAttribute Initialized Size: 652064\n\tAttribute Compressed Size: 0\n\tCompression Block Size: 0\n\tCompression Block Size Bits: 0\n\tCompression Block Clusters: 0\n\tFree Clusters: 3829988 (73.4%)\n"
+      },
+      "mft_information": {
+        "exit_code": 0,
+        "text": "Dumping Inode 0 (0x0)\nUpd. Seq. Array Off.:\t 48 (0x30)\nUpd. Seq. Array Count:\t 3 (0x3)\nUpd. Seq. Number:\t 62 (0x3e)\nLogFile Seq. Number:\t 0x66601c2\nMFT Record Seq. Numb.:\t 1 (0x1)\nNumber of Hard Links:\t 1 (0x1)\nAttribute Offset:\t 56 (0x38)\nMFT Record Flags:\t IN_USE \nBytes Used:\t\t 416 (0x1a0) bytes\nBytes Allocated:\t 1024 (0x400) bytes\nNext Attribute Instance: 6 (0x6)\nMFT Padding:\t00 00 \nDumping attribute $STANDARD_INFORMATION (0x10) from mft record 0 (0x0)\n\tResident: \t\t Yes\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 0 (0x0)\n\tData size:\t\t 72 (0x48)\n\tResident flags:\t\t 0x00\n\tFile Creation Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tFile Altered Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tMFT Changed Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tLast Accessed Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tFile attributes:\t HIDDEN SYSTEM (0x00000006)\n\tMaximum versions:\t 0 \n\tVersion number:\t\t 0 \n\tClass ID:\t\t 0 \n\tUser ID:\t\t 0 (0x0)\n\tSecurity ID:\t\t 256 (0x100)\n\tQuota charged:\t\t 0 (0x0)\n\tUpdate Sequence Number:\t 0 (0x0)\nDumping attribute $FILE_NAME (0x30) from mft record 0 (0x0)\n\tResident: \t\t Yes\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 3 (0x3)\n\tData size:\t\t 74 (0x4a)\n\tResident flags:\t\t 0x01\n\tParent directory:\t 5 (0x5)\n\tFile Creation Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tFile Altered Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tMFT Changed Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tLast Accessed Time:\t Tue Jan  1 19:50:36 1980 UTC\n\tAllocated Size:\t\t 16384 (0x4000)\n\tData Size:\t\t 16384 (0x4000)\n\tFilename Length:\t 4 (0x4)\n\tFile attributes:\t HIDDEN SYSTEM (0x00000006)\n\tNamespace:\t\t Win32 & DOS\n\tFilename:\t\t '$MFT'\nDumping attribute $DATA (0x80) from mft record 0 (0x0)\n\tResident: \t\t No\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 1 (0x1)\n\tCompression unit:\t 0 (0x0)\n\tData size:\t\t 44040192 (0x2a00000)\n\tAllocated size:\t\t 44040192 (0x2a00000)\n\tInitialized size:\t 44040192 (0x2a00000)\nDumping attribute $BITMAP (0xb0) from mft record 0 (0x0)\n\tResident: \t\t No\n\tAttribute flags:\t 0x0000\n\tAttribute instance:\t 5 (0x5)\n\tCompression unit:\t 0 (0x0)\n\tData size:\t\t 8200 (0x2008)\n\tAllocated size:\t\t 12288 (0x3000)\n\tInitialized size:\t 8200 (0x2008)\nEnd of inode reached\n"
+      },
+      "metrics": {
+        "free_clusters": 3829988,
+        "volume_clusters": 5216511,
+        "mft_bytes": 44040192,
+        "mft_records_in_use": 42800
+      },
+      "own_loop_detached": true
+    }
+  ]
+}

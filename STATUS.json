@@ -1,0 +1,31 @@
+{
+  "date_caracas": "2026-11-30",
+  "revision": "r4 RC4",
+  "recovered_desktop": true,
+  "dx2_without_native_cpuid_desktop": true,
+  "clean_install_validated": false,
+  "independent_checkpoint_booted": false,
+  "original_ntfs_corruption_trigger_resolved": false,
+  "hardware_validated": "86Box only",
+  "iso": {
+    "file": "Windows7-SP1-x86-486-ACPI-r4-rc4-reproducible.iso",
+    "bytes": 2472192000,
+    "sha256": "3f0ac8bdef18eff0dc6760a1a1d217f11909a0011027b11c31b5624c43fce46d"
+  },
+  "iso_file_not_modified_by_documentation": true,
+  "new_cpu_dispatch_revision": "r5 candidate built; see tables/R5-STATUS.json for actual functional result",
+  "latest_release": "r6 RC2",
+  "documentation_updated": "2026-12-17",
+  "completed_installation_with_repairs": true,
+  "oobe_and_first_login_completed": true,
+  "clean_install_validation_meaning": "Independent reinstall from a blank disk with the final ISO alone, without the manual repairs used during development; not a denial of the completed original installation",
+  "no_native_cpuid_document": "NO-CPUID.md",
+  "historical_checkpoints_later_deleted": true,
+  "public_screenshot_review": {
+    "reviewed": 7,
+    "redacted": 4,
+    "outside_mask_pixels_identical": true,
+    "original_screenshots_and_old_git_history_in_public_repo": false,
+    "report": "screenshots/REDACTION-REPORT.json"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "format": "legacy-iso-editions-v1",
+  "profile": "vista",
+  "template_sha256": "b56cfc3001015bccdeda94d4d324f9ca5c0684a270cad39c76f83389f4683ecf",
+  "original_wims": {
+    "boot": {
+      "bytes": 134049457,
+      "sha256": "54b25faacfee37587ef8a6c012f267bb51eaf0a9dcf31b185c5d233e76ee6084"
+    },
+    "install": {
+      "bytes": 2939013782,
+      "sha256": "221f11eb3b593c57be721bf08c779adf9bbe66709da087fddd0bec48c806ad42"
+    }
+  },
+  "base_install_index": 4,
+  "images": [
+    {
+      "source_index": 1,
+      "name": "Windows Vista BUSINESS",
+      "edition_id": "Business",
+      "flags": "BUSINESS",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "865353f4fd783440ad66b57b2acf4a39654a603ac0ad20061631806e588fc208",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": [],
+      "hive_object_bindings": {
+        "Windows/System32/config/BCD-Template": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{ac7f1c27-269c-11de-8ee9-bd3b5996689a}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{cccc6a36-6a6f-11db-a283-fc1b7602b809}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{d9fdc942-c7c0-11dc-9c1a-c9918f039316}"
+        }
+      }
+    },
+    {
+      "source_index": 2,
+      "name": "Windows Vista HOMEBASIC",
+      "edition_id": "HomeBasic",
+      "flags": "HOMEBASIC",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "71df1c06a92e871971970271bb6f0ee1b064ecdf9147c0bb1ed706d9fdd69219",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": [],
+      "hive_object_bindings": {
+        "Windows/System32/config/BCD-Template": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{6c2510ff-6a6f-11db-961e-e1b22d128bb7}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{74da4353-269c-11de-a43a-abc6e4228067}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{ae8f6258-c7c0-11dc-930e-cfb991ddd714}"
+        }
+      }
+    },
+    {
+      "source_index": 3,
+      "name": "Windows Vista HOMEPREMIUM",
+      "edition_id": "HomePremium",
+      "flags": "HOMEPREMIUM",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "d3fc30b3187f158f7d613c20dfbb3fa4853b201fb8d27fe75036d84a268aba8f",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": [],
+      "hive_object_bindings": {
+        "Windows/System32/config/BCD-Template": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{4b7fa800-c7c0-11dc-afda-ed2be6b7d208}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{c9790e33-6a6f-11db-815f-ccdb3290320a}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{d959cca0-269c-11de-9ea7-c17f59d655ca}"
+        }
+      }
+    },
+    {
+      "source_index": 4,
+      "name": "Windows Vista ULTIMATE",
+      "edition_id": "Ultimate",
+      "flags": "ULTIMATE",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "5f66d0cf57df2febbb0187bdb9879ba4fed9a2e6a0405caeb3231943374ed2fa",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": []
+    },
+    {
+      "source_index": 5,
+      "name": "Windows Vista HOMEBASICN",
+      "edition_id": "HomeBasicN",
+      "flags": "HOMEBASICN",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "4e53e66d8823e0a1a017f32914cd6dc2b24195495719d8f8a5f7b94f1ff3774b",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": [],
+      "hive_object_bindings": {
+        "Windows/System32/config/BCD-Template": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{3a83f688-c7c1-11dc-9722-f86d04c41a09}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{660b718c-6a6f-11db-974f-e7434fe8c1bc}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{ad49643d-269c-11de-94f4-b3ddc98a1dd4}"
+        }
+      }
+    },
+    {
+      "source_index": 6,
+      "name": "Windows Vista BUSINESSN",
+      "edition_id": "BusinessN",
+      "flags": "BUSINESSN",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "e7439fb4898ca111e2949bb73cd86eed7db220119b5816ecf8587120aa3f6fc3",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": [],
+      "hive_object_bindings": {
+        "Windows/System32/config/BCD-Template": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{399aaa9f-c7c0-11dc-950f-ca2f7fcfa760}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{96fe6c9e-6a6f-11db-a0e2-8ca56c9747b5}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{d587ce63-269c-11de-ba5a-f7e613b704d9}"
+        }
+      }
+    },
+    {
+      "source_index": 7,
+      "name": "Windows Vista STARTER",
+      "edition_id": "Starter",
+      "flags": "STARTER",
+      "hive_sha256": {
+        "Windows/winsxs/x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+        "Windows/winsxs/x86_microsoft-windows-b..-bcdtemplate-client_31bf3856ad364e35_6.0.6001.18000_none_282474660318747d/BCD-Template": "12a940a3b0f8db969889a7e5563774c2ec791d72e6d092b011a16292e6a255e4",
+        "Windows/System32/config/BCD-Template": "c11583d2539f3a3a3c6ee3190ca972f57c780e4f1a3c46a3da69ce0877c76a5d",
+        "Windows/Boot/DVD/PCAT/BCD": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90"
+      },
+      "omit_operations": [],
+      "hive_object_bindings": {
+        "Windows/System32/config/BCD-Template": {
+          "{9b518f1d-6a6f-11db-9389-c43086d5ffb2}": "{95595fd5-269d-11de-a166-a94956d034ca}",
+          "{b8c81856-c7c0-11dc-9356-b7eb2018e903}": "{be4dd038-6a6f-11db-93f2-99bbe430affd}",
+          "{eea90492-269c-11de-8d42-f32d753876d6}": "{eea258ac-c7c0-11dc-8612-b3f6c8947d12}"
+        }
+      }
+    }
+  ],
+  "remove_dvd_files": [],
+  "verified_build": "6.0.6002.18005 x86 en-US",
+  "clean_install_tested": false,
+  "reference_iso": {
+    "bytes": 3243413504,
+    "sha1": "25ad9a776503e6a583bec07879dbcc5dfd20cd6e",
+    "sha256": "9c36fed4255bd05a8506b2da88f9aad73643395e155e609398aacd2b5276289c"
+  }
+}

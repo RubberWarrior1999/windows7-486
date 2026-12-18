@@ -1,0 +1,929 @@
+{
+  "generated_utc": "2026-11-30T20:27:04.427930+00:00",
+  "source_sha256": "84a04e669bca3da26075b296ab574acaa8abc8353fa644e401957e03e163bd6f",
+  "pdb_url": "https://msdl.microsoft.com/download/symbols/usbrpm.pdb/62BE7437DAE44041A9356A3DD56E830A1/usbrpm.pdb",
+  "pdb_guid": "62be7437-dae4-4041-a935-6a3dd56e830a",
+  "pdb_age": 1,
+  "pdb_sha256": "3c0bbd9b5387fa4e7ea9ad1c2ed7e2de7bb0039d621b69cb4b3ef5f46327e369",
+  "pdb_identity_verified": true,
+  "pdb_stream_identity": {
+    "guid": "62be7437-dae4-4041-a935-6a3dd56e830a",
+    "info_age": 2,
+    "dbi_age": 1
+  },
+  "pdb_matching_rule_source": "https://github.com/microsoft/microsoft-pdb/blob/master/PDB/dbi/pdb.cpp#L783-L817",
+  "symbols": {
+    "RtlStringLengthWorkerW": {
+      "rva": 4102,
+      "size": 50,
+      "tag": 5
+    },
+    "RtlUnicodeStringValidateWorker": {
+      "rva": 13182,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoRegisterPlugPlayNotification": {
+      "rva": 16504,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_MAIN_CB": {
+      "rva": 24992,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::FNODOBFM::`string'": {
+      "rva": 13640,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlWriteRegistryValue": {
+      "rva": 16436,
+      "size": 0,
+      "tag": 10
+    },
+    "RegInitClassAndProtStrings": {
+      "rva": 29982,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie": {
+      "rva": 20520,
+      "size": 0,
+      "tag": 10
+    },
+    " ?? ::NNGAKEGL::`string'": {
+      "rva": 35818,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_check_cookie": {
+      "rva": 12850,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_TARGET_DEVICE_REMOVE_COMPLETE": {
+      "rva": 17264,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMRegisterAlternateDriver": {
+      "rva": 10014,
+      "size": 0,
+      "tag": 10
+    },
+    "__decimal_point": {
+      "rva": 20548,
+      "size": 0,
+      "tag": 10
+    },
+    "DllUnload": {
+      "rva": 12754,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCopyWideCharArrayWorker": {
+      "rva": 13362,
+      "size": 0,
+      "tag": 10
+    },
+    "HubPurgeNotification": {
+      "rva": 5458,
+      "size": 0,
+      "tag": 10
+    },
+    "GetHubByID": {
+      "rva": 5354,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppGetVersion": {
+      "rva": 20592,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeWorkItem": {
+      "rva": 16496,
+      "size": 0,
+      "tag": 10
+    },
+    "IoQueueWorkItemEx": {
+      "rva": 12938,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMUnloadAlternateDriverForDevice": {
+      "rva": 12394,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlInitUnicodeString": {
+      "rva": 16432,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xdQ": {
+      "rva": 8778,
+      "size": 0,
+      "tag": 10
+    },
+    "KeTickCount": {
+      "rva": 16576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeAcquireGuardedMutex": {
+      "rva": 16564,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateIrp": {
+      "rva": 16492,
+      "size": 0,
+      "tag": 10
+    },
+    "GetNumberOfHubPorts": {
+      "rva": 8278,
+      "size": 0,
+      "tag": 10
+    },
+    "HubRemoveCompleteNotification": {
+      "rva": 33822,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlQueryRegistryValues": {
+      "rva": 16488,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ObReferenceObjectByPointer": {
+      "rva": 16572,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_GLOBAL_Control": {
+      "rva": 20480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeBugCheckEx": {
+      "rva": 16580,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMGetClientIndex": {
+      "rva": 9922,
+      "size": 0,
+      "tag": 10
+    },
+    "RegUnregisterAlternateDriver": {
+      "rva": 28798,
+      "size": 0,
+      "tag": 10
+    },
+    "RegUnregisterAllDrivers": {
+      "rva": 28900,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xdDQ": {
+      "rva": 8836,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchPrintfW": {
+      "rva": 6184,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoAllocateWorkItem": {
+      "rva": 16512,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDeviceClass": {
+      "rva": 7930,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_Global_NextDeviceOffsetInDeviceExtension": {
+      "rva": 20516,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dd": {
+      "rva": 4576,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Zd": {
+      "rva": 4992,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExAllocatePoolWithTag": {
+      "rva": 16416,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Sd": {
+      "rva": 4460,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDeviceDetails": {
+      "rva": 7988,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xd": {
+      "rva": 8726,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memcpy": {
+      "rva": 16524,
+      "size": 0,
+      "tag": 10
+    },
+    "CallDriverSyncCompletion": {
+      "rva": 5142,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoBuildDeviceIoControlRequest": {
+      "rva": 16528,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMLoadAlternateDriverForDevice": {
+      "rva": 11726,
+      "size": 0,
+      "tag": 10
+    },
+    "WppClassicProviderCallback": {
+      "rva": 9288,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppQueryTraceInformation": {
+      "rva": 20576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeQuerySystemTime": {
+      "rva": 16552,
+      "size": 0,
+      "tag": 10
+    },
+    "HubPnpNotifyInterfaceChange": {
+      "rva": 35280,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMDrvIndex": {
+      "rva": 20608,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIRegistrationControl": {
+      "rva": 16544,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeReleaseGuardedMutex": {
+      "rva": 16560,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_xdQd": {
+      "rva": 8836,
+      "size": 0,
+      "tag": 10
+    },
+    "GetConnectionInformation": {
+      "rva": 8368,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__MmGetSystemRoutineAddress": {
+      "rva": 16536,
+      "size": 0,
+      "tag": 10
+    },
+    "GetUniqueRandomIndex": {
+      "rva": 9590,
+      "size": 0,
+      "tag": 10
+    },
+    "__lookuptable": {
+      "rva": 17376,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__memset": {
+      "rva": 16392,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwRegisterClassicProvider": {
+      "rva": 20588,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeTickCount": {
+      "rva": 16576,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoUnregisterPlugPlayNotification": {
+      "rva": 16500,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVINTERFACE_USB_HUB": {
+      "rva": 17312,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlRandomEx": {
+      "rva": 12962,
+      "size": 0,
+      "tag": 10
+    },
+    "WPPTraceSuite": {
+      "rva": 20596,
+      "size": 0,
+      "tag": 10
+    },
+    "AddInterfaceInformation": {
+      "rva": 6352,
+      "size": 0,
+      "tag": 10
+    },
+    "_fltused": {
+      "rva": 20528,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDDd": {
+      "rva": 4288,
+      "size": 0,
+      "tag": 10
+    },
+    "HubCreate": {
+      "rva": 5542,
+      "size": 0,
+      "tag": 10
+    },
+    "DriverEntry": {
+      "rva": 9580,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoQueueWorkItemEx": {
+      "rva": 16508,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwDeleteValueKey": {
+      "rva": 16412,
+      "size": 0,
+      "tag": 10
+    },
+    "RegDisableUxD": {
+      "rva": 29698,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareUnicodeString": {
+      "rva": 16448,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dq": {
+      "rva": 4576,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbCopyW": {
+      "rva": 8412,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_INIT_CONTROL_ARRAY": {
+      "rva": 8900,
+      "size": 0,
+      "tag": 10
+    },
+    "USBD_NULL_THUNK_DATA": {
+      "rva": 16388,
+      "size": 0,
+      "tag": 10
+    },
+    "WppInitKm": {
+      "rva": 34950,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDeviceString": {
+      "rva": 6758,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_init_cookie": {
+      "rva": 40965,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_DEVICE_INTERFACE_ARRIVAL": {
+      "rva": 17216,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwQueryValueKey": {
+      "rva": 16452,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMAllocateClientIndex": {
+      "rva": 9752,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnicodeStringValidateSrcWorker": {
+      "rva": 13274,
+      "size": 0,
+      "tag": 10
+    },
+    "WppTraceCallback": {
+      "rva": 34346,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringVPrintfWorkerW": {
+      "rva": 13100,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExFreePoolWithTag": {
+      "rva": 16420,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnEtwUnregister": {
+      "rva": 20584,
+      "size": 0,
+      "tag": 10
+    },
+    "__mb_cur_max": {
+      "rva": 20544,
+      "size": 0,
+      "tag": 10
+    },
+    "SendHubIoctl": {
+      "rva": 6516,
+      "size": 0,
+      "tag": 10
+    },
+    "__fastflag": {
+      "rva": 20612,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ExUuidCreate": {
+      "rva": 16568,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoWMIWriteEvent": {
+      "rva": 16532,
+      "size": 0,
+      "tag": 10
+    },
+    "__security_cookie_complement": {
+      "rva": 20524,
+      "size": 0,
+      "tag": 10
+    },
+    "HubPnpNotifyTargetDeviceChange": {
+      "rva": 35176,
+      "size": 0,
+      "tag": 10
+    },
+    "WppCleanupKm": {
+      "rva": 35074,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCopyWorkerW": {
+      "rva": 13008,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeWaitForSingleObject": {
+      "rva": 16472,
+      "size": 0,
+      "tag": 10
+    },
+    "_ldused": {
+      "rva": 20532,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwCreateKey": {
+      "rva": 16476,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dDd": {
+      "rva": 6236,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_ddd": {
+      "rva": 6236,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_DDd": {
+      "rva": 6236,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoGetDeviceObjectPointer": {
+      "rva": 16516,
+      "size": 0,
+      "tag": 10
+    },
+    "W2kTraceMessage": {
+      "rva": 8950,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlUnicodeStringPrintf": {
+      "rva": 4784,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_ntoskrnl": {
+      "rva": 41040,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCbPrintfW": {
+      "rva": 4628,
+      "size": 0,
+      "tag": 10
+    },
+    "RegCanRedirectDevice": {
+      "rva": 30132,
+      "size": 0,
+      "tag": 10
+    },
+    "memset": {
+      "rva": 12926,
+      "size": 0,
+      "tag": 10
+    },
+    "_aulldvrm": {
+      "rva": 13456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeInitializeEvent": {
+      "rva": 16584,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwOpenKey": {
+      "rva": 16428,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDeviceClassDetails": {
+      "rva": 7268,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchLengthW": {
+      "rva": 4724,
+      "size": 0,
+      "tag": 10
+    },
+    "RegRegisterAlternateDriver": {
+      "rva": 31226,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp___vsnwprintf": {
+      "rva": 16588,
+      "size": 0,
+      "tag": 10
+    },
+    "GsDriverEntry": {
+      "rva": 41022,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlRandomEx": {
+      "rva": 16556,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_ThisDir_CTLGUID_UsbrpmDriverTraceGuid": {
+      "rva": 17280,
+      "size": 0,
+      "tag": 10
+    },
+    "RegEnableUxD": {
+      "rva": 29452,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlStringFromGUID": {
+      "rva": 16404,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwSetValueKey": {
+      "rva": 16468,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCompareMemory": {
+      "rva": 16540,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_KeInitializeGuardedMutex": {
+      "rva": 16548,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCheckRegistryKey": {
+      "rva": 16444,
+      "size": 0,
+      "tag": 10
+    },
+    "__report_gsfailure": {
+      "rva": 12871,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_x": {
+      "rva": 5096,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMContext": {
+      "rva": 20640,
+      "size": 0,
+      "tag": 10
+    },
+    "pfnWppTraceMessage": {
+      "rva": 20580,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_TARGET_DEVICE_REMOVE_CANCELLED": {
+      "rva": 17248,
+      "size": 0,
+      "tag": 10
+    },
+    "RegSetUxdRegistry": {
+      "rva": 32084,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_IofCallDriver": {
+      "rva": 16484,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlDeleteRegistryValue": {
+      "rva": 16400,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_": {
+      "rva": 4248,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCopyUnicodeString": {
+      "rva": 16520,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoFreeIrp": {
+      "rva": 16480,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlCreateRegistryKey": {
+      "rva": 16440,
+      "size": 0,
+      "tag": 10
+    },
+    "memcpy": {
+      "rva": 12950,
+      "size": 0,
+      "tag": 10
+    },
+    "HubPurge": {
+      "rva": 6038,
+      "size": 0,
+      "tag": 10
+    },
+    "GetDeviceDescriptor": {
+      "rva": 6646,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwEnumerateValueKey": {
+      "rva": 16424,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__RtlFreeUnicodeString": {
+      "rva": 16396,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__ZwClose": {
+      "rva": 16408,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMGetNextRegisteredClientIndex": {
+      "rva": 9846,
+      "size": 0,
+      "tag": 10
+    },
+    "HubRemoveCancelledNotification": {
+      "rva": 33502,
+      "size": 0,
+      "tag": 10
+    },
+    "GetHubPdo": {
+      "rva": 5174,
+      "size": 0,
+      "tag": 10
+    },
+    "RegisterForHubNotifications": {
+      "rva": 9638,
+      "size": 0,
+      "tag": 10
+    },
+    "DllInitialize": {
+      "rva": 9366,
+      "size": 0,
+      "tag": 10
+    },
+    "__decimal_point_length": {
+      "rva": 20552,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_qSd": {
+      "rva": 8604,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMUnregisterAlternateDriver": {
+      "rva": 10656,
+      "size": 0,
+      "tag": 10
+    },
+    "RPMGetAvailableDevices": {
+      "rva": 11026,
+      "size": 0,
+      "tag": 10
+    },
+    "GUID_TARGET_DEVICE_QUERY_REMOVE": {
+      "rva": 17232,
+      "size": 0,
+      "tag": 10
+    },
+    "gNextHubId": {
+      "rva": 20600,
+      "size": 0,
+      "tag": 10
+    },
+    "HubQueryRemoveNotification": {
+      "rva": 33982,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__IoOpenDeviceRegistryKey": {
+      "rva": 16460,
+      "size": 0,
+      "tag": 10
+    },
+    "RegIsRedirectionAllowed": {
+      "rva": 28678,
+      "size": 0,
+      "tag": 10
+    },
+    "HubWorkerRoutine": {
+      "rva": 32986,
+      "size": 0,
+      "tag": 10
+    },
+    "ntoskrnl_NULL_THUNK_DATA": {
+      "rva": 16592,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringCchCopyUnicodeString": {
+      "rva": 8470,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dxd": {
+      "rva": 6294,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_dxD": {
+      "rva": 6294,
+      "size": 0,
+      "tag": 10
+    },
+    "_vsnwprintf": {
+      "rva": 12914,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp_ObfDereferenceObject": {
+      "rva": 16456,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__USBD_ParseConfigurationDescriptorEx": {
+      "rva": 16384,
+      "size": 0,
+      "tag": 10
+    },
+    "_imp__KeSetEvent": {
+      "rva": 16464,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_d": {
+      "rva": 8558,
+      "size": 0,
+      "tag": 10
+    },
+    "RegHubInUse": {
+      "rva": 31364,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Z": {
+      "rva": 4894,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_S": {
+      "rva": 4350,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_Q": {
+      "rva": 8558,
+      "size": 0,
+      "tag": 10
+    },
+    "WPP_SF_q": {
+      "rva": 8558,
+      "size": 0,
+      "tag": 10
+    },
+    "WppLoadTracingSupport": {
+      "rva": 34124,
+      "size": 0,
+      "tag": 10
+    },
+    "_NULL_IMPORT_DESCRIPTOR": {
+      "rva": 41080,
+      "size": 0,
+      "tag": 10
+    },
+    "_IMPORT_DESCRIPTOR_USBD": {
+      "rva": 41060,
+      "size": 0,
+      "tag": 10
+    },
+    "RtlStringValidateDestW": {
+      "rva": 12974,
+      "size": 0,
+      "tag": 10
+    }
+  },
+  "types": {},
+  "debugger_attached": false
+}

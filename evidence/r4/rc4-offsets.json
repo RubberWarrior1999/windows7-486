@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-11-30T13:58:24.974095+00:00",
+  "kernel_sha256": "a04bb5fe796ff043f3b73216f5afe69585621b115a632d529fc9f0df0ac75d97",
+  "parent_sha256": "95bac40dda79f7f059dbb9ee8ef989edd01bbe87ee3c83fa6d230374acab968d",
+  "file_bytes": 4120576,
+  "file_header_growth": 512,
+  "offsets": {
+    "ud_hook": {
+      "rva": "0x3757a",
+      "file_offset": "0x36f7a",
+      "bytes": "e981ca40009089550cc74508000ddbba"
+    },
+    "user_worker": {
+      "rva": "0x44401e",
+      "file_offset": "0x3ed81e",
+      "bytes": "5589e581ec900000005356578965e8c7"
+    },
+    "user_admission": {
+      "rva": "0x4441b0",
+      "file_offset": "0x3ed9b0",
+      "bytes": "f7c7030000000f85ef000000f7c70400"
+    },
+    "ci_hook": {
+      "rva": "0x16a857",
+      "file_offset": "0x129857",
+      "bytes": "e9a4872d00f7d91bc95623c85153e823"
+    },
+    "ci_trampoline": {
+      "rva": "0x443000",
+      "file_offset": "0x3ed600",
+      "bytes": "9c6085c00f842a0000008b505485d20f"
+    },
+    "ci_marker": {
+      "rva": "0x44305c",
+      "file_offset": "0x3ed65c",
+      "bytes": "57494e375f3438365f43495f4f464600"
+    }
+  },
+  "ci_payload_unchanged_at_rva": true,
+  "old_global_ud_retained_but_unreferenced_by_trap_hook": true
+}

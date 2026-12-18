@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-30T18:01:59.384Z",
+  "path": "<WORKSPACE>/Windows7-SP1-x86-486-r4-system-properties.jpg",
+  "evidence_path": "<WORKSPACE>/windows7-486/r4/screenshots/Windows7-SP1-x86-486-r4-system-properties.jpg",
+  "sha256": "77bf63175da4508d58145a5af82e53768405f5662a0c7268b2b87c3938ade604",
+  "bytes": 79377,
+  "source": "Native Sky screenshot of observed 86Box System control panel",
+  "content": "Windows 7 Ultimate Service Pack 1; x86 Family 4 Model 14 Stepping 0; guest-reported 100 MHz; 256 MB; 32-bit OS; <LOCAL-USER>-PC",
+  "emulator_cpu": "User-selected AMD Am5x86, configured 160MHz; host window title still carries original DX4 trial label",
+  "image_not_edited": true
+}

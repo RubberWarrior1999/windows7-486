@@ -1,0 +1,254 @@
+[
+  {
+    "source_name": "netvsc60.sys",
+    "source_bytes": 126464,
+    "source_sha256": "d91dcef02d28868cf3e21246f47cdbfe0fa89788f68517abe2d8118f84d22c7f",
+    "output_name": "netvsc60.sys",
+    "output_bytes": 128000,
+    "output_sha256": "3e01014db0bb7a32c4d56023afc6473c09aadc0cf0bf164fc52cf5bd300bee19",
+    "delta_member": "delta/0.zlib"
+  },
+  {
+    "source_name": "volsnap.sys",
+    "source_bytes": 245632,
+    "source_sha256": "dae544ed99d2cf570da31343bd87d2f856d0d13529656d38e1bf854c77f017f6",
+    "output_name": "volsnap.sys",
+    "output_bytes": 240128,
+    "output_sha256": "4883c3acb4f9b8931ab79159a92bca621ff3d883803de298648ded7307fe0689",
+    "delta_member": "delta/1.zlib"
+  },
+  {
+    "source_name": "vhdmp.sys",
+    "source_bytes": 160128,
+    "source_sha256": "2721d0659aa890172fcad4ec4d926b58acd0ee4887da51545dc7237420d5bf84",
+    "output_name": "vhdmp.sys",
+    "output_bytes": 154624,
+    "output_sha256": "f686dfb10d3a70d15753b9c5fe60de43a537dae1d15565592b32ec77d28e07cc",
+    "delta_member": "delta/2.zlib"
+  },
+  {
+    "source_name": "FWPKCLNT.SYS",
+    "source_bytes": 187776,
+    "source_sha256": "428ee8d67a83db14309f835d28a07ef8e083bfe4b809cae8e689abe831eff3d9",
+    "output_name": "FWPKCLNT.SYS",
+    "output_bytes": 182272,
+    "output_sha256": "0e0fd40de43608a2de026d210b443fa7212755ca3a06f79783b543c443cf5c1e",
+    "delta_member": "delta/3.zlib"
+  },
+  {
+    "source_name": "tcpip.sys",
+    "source_bytes": 1290112,
+    "source_sha256": "fdda99b7501cdbc3032aa12fd8e929f5e3b47da112d0f8a05e2d833e5609edea",
+    "output_name": "tcpip.sys",
+    "output_bytes": 1285632,
+    "output_sha256": "a337b7d6d418487962bbd4137257608130482650a81127382ca4b4857a74d60c",
+    "delta_member": "delta/4.zlib"
+  },
+  {
+    "source_name": "mrxsmb20.sys",
+    "source_bytes": 96768,
+    "source_sha256": "4014a1f0720f6d15a2fb0cf4f1f970595bc29929f92f461cdd68e4513f49563e",
+    "output_name": "mrxsmb20.sys",
+    "output_bytes": 98304,
+    "output_sha256": "8acc3a18ebbce0ec9ab6aab4ed6451f767c24ef0164bd8683fc007c03ac9d5b1",
+    "delta_member": "delta/5.zlib"
+  },
+  {
+    "source_name": "wanarp.sys",
+    "source_bytes": 63488,
+    "source_sha256": "35284174a42039c3c1ff8a3c8bc187a5e067c7782fc62d19749c2cb28c4e36c7",
+    "output_name": "wanarp.sys",
+    "output_bytes": 65024,
+    "output_sha256": "61568d680d014c410fe65dae18f9fffc159370fc477dcbd3596e2293aa0423c2",
+    "delta_member": "delta/6.zlib"
+  },
+  {
+    "source_name": "ntfs.sys",
+    "source_bytes": 1211264,
+    "source_sha256": "de46c7a53c3606f036ded1ee8a81b79caf3171a7e97da2f71712e2da046a262e",
+    "output_name": "ntfs.sys",
+    "output_bytes": 1206272,
+    "output_sha256": "e4ed7dac755c73564f11df02abd9793a0cb5f43d16118c87c0e0069a8720f1f6",
+    "delta_member": "delta/7.zlib"
+  },
+  {
+    "source_name": "netio.sys",
+    "source_bytes": 240000,
+    "source_sha256": "1892542e5a2acc76e92c81bd0b8d34d6e384cfe514d73a75704c78dab651bab2",
+    "output_name": "netio.sys",
+    "output_bytes": 234496,
+    "output_sha256": "9b9063fec08e538963fc478543eb1ba52372d6225403903472265f06cd7352ee",
+    "delta_member": "delta/8.zlib"
+  },
+  {
+    "source_name": "cng.sys",
+    "source_bytes": 369568,
+    "source_sha256": "a55c41b2b343b1cf53d737ed1752d0510052094ffc60fdb833279a8a52398132",
+    "output_name": "cng.sys",
+    "output_bytes": 360448,
+    "output_sha256": "4adfa1b5c2857a0509f5eae9ca261430bc1842f0ab533bff20926afcbebb6316",
+    "delta_member": "delta/9.zlib"
+  },
+  {
+    "source_name": "fltMgr.sys",
+    "source_bytes": 198208,
+    "source_sha256": "6ec65511b4838a7172a8f89e35c2f9df4f0bfce3be12eda790f3eb567102ff67",
+    "output_name": "fltMgr.sys",
+    "output_bytes": 192512,
+    "output_sha256": "c27937030b370a4f39408540c6abdeb974b67e03f0e2086afd7c1c31c50c066c",
+    "delta_member": "delta/10.zlib"
+  },
+  {
+    "source_name": "fileinfo.sys",
+    "source_bytes": 58448,
+    "source_sha256": "f65f35324a2fb9dfb533b1c4d089d990cc242218fe83414329d07b786d8eff33",
+    "output_name": "fileinfo.sys",
+    "output_bytes": 52736,
+    "output_sha256": "6b76c7c93787f19fe0a8665f7483ca169e5b30b1e50ce2a0784ff2fb8a2c2736",
+    "delta_member": "delta/11.zlib"
+  },
+  {
+    "source_name": "dfsc.sys",
+    "source_bytes": 78336,
+    "source_sha256": "7ef1e241892e098a472bca14c724dff1aaccf190954af1c4a38b6d542cc74bd2",
+    "output_name": "dfsc.sys",
+    "output_bytes": 79872,
+    "output_sha256": "ec5e991478ecd7809408bfea746cb286a50a095db579bbcd31422e76fe8fe26a",
+    "delta_member": "delta/12.zlib"
+  },
+  {
+    "source_name": "dmvsc.sys",
+    "source_bytes": 62464,
+    "source_sha256": "c83511685ee1ce85a5adf9b5be96c375a521601f66024bdc3ee044c0b6e85d69",
+    "output_name": "dmvsc.sys",
+    "output_bytes": 64000,
+    "output_sha256": "fe860eb458df611d907f1ab8dc002e636876b4fffcf5c9db9e012eac1f1aaa6b",
+    "delta_member": "delta/13.zlib"
+  },
+  {
+    "source_name": "tsusbhub.sys",
+    "source_bytes": 112640,
+    "source_sha256": "c1cddf7dabae531c53290c7c70f35dd65751b399d269711865ad65f9e4e43b0b",
+    "output_name": "tsusbhub.sys",
+    "output_bytes": 114176,
+    "output_sha256": "a164175b05882eca54c83210790ef5d61d9345a5bfdfa7f31d9935dc6f12e6bb",
+    "delta_member": "delta/14.zlib"
+  },
+  {
+    "source_name": "Synth3dVsc.sys",
+    "source_bytes": 77184,
+    "source_sha256": "fac91e940d3735738908447e58792c32e6f86427612114a624041b7213831105",
+    "output_name": "Synth3dVsc.sys",
+    "output_bytes": 71680,
+    "output_sha256": "17abb0b5e82dd84eff0ce1f43eab450abf93aa739ecf53332d5dad67dd7d0d4d",
+    "delta_member": "delta/15.zlib"
+  },
+  {
+    "source_name": "rdvgkmd.sys",
+    "source_bytes": 93568,
+    "source_sha256": "b4dd0ac69604c06b3fc8b5c235cf6523d4307c966e79eb419747cb9e94de1a0a",
+    "output_name": "rdvgkmd.sys",
+    "output_bytes": 88064,
+    "output_sha256": "f09b214ef71c2bede1f7b64b44001d3ea6f07bc45174864c13781bd267d96ae5",
+    "delta_member": "delta/16.zlib"
+  },
+  {
+    "source_name": "msdsm.sys",
+    "source_bytes": 116096,
+    "source_sha256": "c2c9fd1f61302997117b1cd0835e8234405bb80084065ed05363b77868397304",
+    "output_name": "msdsm.sys",
+    "output_bytes": 110592,
+    "output_sha256": "5e3628a0c1099604867b4dcf4cbc0ad9fcc10801ed95eba87130525069f3aa25",
+    "delta_member": "delta/17.zlib"
+  },
+  {
+    "source_name": "usbrpm.sys",
+    "source_bytes": 26112,
+    "source_sha256": "84a04e669bca3da26075b296ab574acaa8abc8353fa644e401957e03e163bd6f",
+    "output_name": "usbrpm.sys",
+    "output_bytes": 27648,
+    "output_sha256": "ede908084ad8dadd68c72223e1696c9bb553886ad94212bbfa8d94fa9a1768d6",
+    "delta_member": "delta/18.zlib"
+  },
+  {
+    "source_name": "tunnel.sys",
+    "source_bytes": 108544,
+    "source_sha256": "0146931b733cab1cd87f94c35f97e110d6ed6c55eaff03345400a29aede99bde",
+    "output_name": "tunnel.sys",
+    "output_bytes": 110080,
+    "output_sha256": "829431b3521bf76a8c84df88e54057230d46627f6d15d00b7f05d21b2355c302",
+    "delta_member": "delta/19.zlib"
+  },
+  {
+    "source_name": "discache.sys",
+    "source_bytes": 32256,
+    "source_sha256": "79d74f4679a2ee040faaf4d0392a9311239a10a5f8a5ccb48656c6f89b6d62fb",
+    "output_name": "discache.sys",
+    "output_bytes": 33792,
+    "output_sha256": "cfd7131578ba8f07b0424bc9e0ea8c930b386fe1d03ac55fc9862206dc6964ef",
+    "delta_member": "delta/20.zlib"
+  },
+  {
+    "source_name": "srvnet.sys",
+    "source_bytes": 114176,
+    "source_sha256": "25a68a6f943fcba79a0d97abc5b2eaeeb65c268f1cb2dd445abf7e2758df2802",
+    "output_name": "srvnet.sys",
+    "output_bytes": 115712,
+    "output_sha256": "fb384565cc379c9370a3a9532fb3c597cb047938eb2a5bedd2b10fa80b89e022",
+    "delta_member": "delta/21.zlib"
+  },
+  {
+    "source_name": "rmcast.sys",
+    "source_bytes": 117760,
+    "source_sha256": "b6fd3fd29ce337cd3d50495e4988c49a3bda4aaf20384c969ea7209611db20a4",
+    "output_name": "rmcast.sys",
+    "output_bytes": 119296,
+    "output_sha256": "6651282462073be16050e7ca9f8879537476247ebda1910794600ab24ba96d39",
+    "delta_member": "delta/22.zlib"
+  },
+  {
+    "source_name": "pacer.sys",
+    "source_bytes": 104448,
+    "source_sha256": "463209cbaf1b0e269dc8fc6fbdee5bb7e5adb5d3f024930bfd0b97e0a9678883",
+    "output_name": "pacer.sys",
+    "output_bytes": 105984,
+    "output_sha256": "13e6f26e982d43a4557f4a00ee0adb9361f3148e712fc46e67182fe2d45d30ff",
+    "delta_member": "delta/23.zlib"
+  },
+  {
+    "source_name": "csc.sys",
+    "source_bytes": 388096,
+    "source_sha256": "98575cbd0664586e6211d02e71bdd52cbaa149a1658573550e29e74e5f7b1553",
+    "output_name": "csc.sys",
+    "output_bytes": 389632,
+    "output_sha256": "7f8f9036c0dc46e9c680d026117b143f2d4aecf43982c25c818ba5e940fb6208",
+    "delta_member": "delta/24.zlib"
+  },
+  {
+    "source_name": "dxgmms1.sys",
+    "source_bytes": 211968,
+    "source_sha256": "0655202d1c6ee05afb6ad113cb415ab8fa4a63b3a5c12931f4bb8a51a4a5ed61",
+    "output_name": "dxgmms1.sys",
+    "output_bytes": 220160,
+    "output_sha256": "64742b8f6f0f652e1e5dc2435a57dae6a00593d952e5b03cc94ca36c06248c3a",
+    "delta_member": "delta/25.zlib"
+  },
+  {
+    "source_name": "ipnat.sys",
+    "source_bytes": 101888,
+    "source_sha256": "edb828d596e43372f97dae1aada46428c4c45fb80646ddc64fad5f25c826cf63",
+    "output_name": "ipnat.sys",
+    "output_bytes": 103424,
+    "output_sha256": "c250d9b53d8d044ce937c45a254f784b120c91c2aa6fca33e389d10daf7e8fa5",
+    "delta_member": "delta/26.zlib"
+  },
+  {
+    "source_name": "http.sys",
+    "source_bytes": 513536,
+    "source_sha256": "30c702008d0ee57d63f74864967dd19a55a268e77e42b5b3cc73037ad51d2987",
+    "output_name": "http.sys",
+    "output_bytes": 516096,
+    "output_sha256": "dd863749e606f0e564dc66aa090a25a27d96de1b70e1dd8042fd902ba282f254",
+    "delta_member": "delta/27.zlib"
+  }
+]
